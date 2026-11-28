@@ -436,5 +436,17 @@
   },
   "panelRemoteRefresh": {
     "message": "Yenile"
+  },
+  "filterPeterLoweName": {
+    "message": "Peter Lowe's Blocklist"
+  },
+  "filterPeterLoweDesc": {
+    "message": "Reklam ve izleyici sunucuları. pgl.yoyo.org adresinden uzaktan bağlanır."
+  },
+  "panelRemotePermission": {
+    "message": "Bu listeyi yüklemek için $1 sitesine erişime izin verin"
+  },
+  "panelRemoteGrant": {
+    "message": "İzin ver"
   }
 }

@@ -142,6 +142,37 @@ function formatNumber(value) {
   }
 }
 
+function originPatternFor(url) {
+  try {
+    const parsed = new URL(url);
+    return `${parsed.protocol}//${parsed.hostname}/*`;
+  } catch (e) {
+    return null;
+  }
+}
+
+function remoteHost(url) {
+  try {
+    return new URL(url).hostname;
+  } catch (e) {
+    return String(url || '');
+  }
+}
+
+// Must run directly from a user gesture: Firefox only shows the host access
+// prompt while the click that triggered it is still active.
+async function requestListAccess(list) {
+  const pattern = list?.remoteUrl ? originPatternFor(list.remoteUrl) : null;
+  if (!pattern || !_browser.permissions || typeof _browser.permissions.request !== 'function') {
+    return false;
+  }
+  try {
+    return await _browser.permissions.request({ origins: [pattern] });
+  } catch (e) {
+    return false;
+  }
+}
+
 function listName(list) {
   return list.name || message(list.nameKey, list.id);
 }
@@ -1002,7 +1033,15 @@ function renderFilterRow(list) {
       meta.textContent = message('panelRemoteLoading', 'Fetching remote list…');
     } else if (remote.status === 'error') {
       meta.classList.add('is-error');
-      meta.textContent = message('panelRemoteError', 'Failed to load remote list ($1)', [remote.error || 'error']);
+      if (remote.errorCode === 'permission') {
+        meta.textContent = message(
+          'panelRemotePermission',
+          'Allow access to $1 to load this list',
+          [remoteHost(list.remoteUrl)]
+        );
+      } else {
+        meta.textContent = message('panelRemoteError', 'Failed to load remote list ($1)', [remote.error || 'error']);
+      }
     } else if (typeof remote.ruleCount === 'number') {
       const metaParts = [
         message('panelRules', '$1 rules', [formatNumber(remote.ruleCount)]),
@@ -1031,6 +1070,15 @@ function renderFilterRow(list) {
   controls.className = 'row-switch';
 
   if (list.remoteUrl && state.filters[list.id] && remote?.status !== 'loading') {
+    if (remote?.errorCode === 'permission') {
+      const grantBtn = document.createElement('button');
+      grantBtn.type = 'button';
+      grantBtn.className = 'text-btn';
+      grantBtn.dataset.grantList = list.id;
+      grantBtn.textContent = message('panelRemoteGrant', 'Allow access');
+      controls.appendChild(grantBtn);
+    }
+
     const refreshBtn = document.createElement('button');
     refreshBtn.type = 'button';
     refreshBtn.className = 'text-btn';
@@ -1114,11 +1162,19 @@ function setupEvents() {
     focusStatsBar(next);
   });
 
-  els.filterCategories.addEventListener('change', event => {
+  els.filterCategories.addEventListener('change', async event => {
     const input = event.target.closest('input[data-list-id]');
     if (!input) return;
     const id = input.dataset.listId;
     if (!(id in state.filters)) return;
+
+    // A remote list can only be fetched when the extension holds host access
+    // for its origin. Ask while the toggle click still counts as a gesture.
+    if (input.checked) {
+      const list = (state.meta?.lists || []).find(item => item.id === id);
+      if (list?.remoteUrl) await requestListAccess(list);
+    }
+
     state.filters = { ...state.filters, [id]: input.checked };
     saveFilters();
     renderMetrics();
@@ -1127,7 +1183,18 @@ function setupEvents() {
     if (next) next.focus();
   });
 
-  els.filterCategories.addEventListener('click', event => {
+  els.filterCategories.addEventListener('click', async event => {
+    const grantButton = event.target.closest('button[data-grant-list]');
+    if (grantButton) {
+      const listId = grantButton.dataset.grantList;
+      const list = (state.meta?.lists || []).find(item => item.id === listId);
+      if (!list) return;
+      if (await requestListAccess(list)) {
+        await _browser.runtime.sendMessage({ action: 'refreshRemoteFilter', listId }).catch(() => {});
+      }
+      return;
+    }
+
     const button = event.target.closest('button[data-refresh-list]');
     if (!button) return;
     const listId = button.dataset.refreshList;

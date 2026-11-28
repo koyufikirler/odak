@@ -436,5 +436,17 @@
   },
   "panelRemoteRefresh": {
     "message": "Refresh"
+  },
+  "filterPeterLoweName": {
+    "message": "Peter Lowe's Blocklist"
+  },
+  "filterPeterLoweDesc": {
+    "message": "Ad and tracking servers. Connected remotely from pgl.yoyo.org."
+  },
+  "panelRemotePermission": {
+    "message": "Allow access to $1 to load this list"
+  },
+  "panelRemoteGrant": {
+    "message": "Allow access"
   }
 }

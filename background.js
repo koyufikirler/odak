@@ -372,6 +372,32 @@ function buildRemoteDnrRules(text, maxRules) {
   return { rules, domainCount: uniqueDomains.size };
 }
 
+function remoteOriginPattern(url) {
+  try {
+    const parsed = new URL(url);
+    return `${parsed.protocol}//${parsed.hostname}/*`;
+  } catch (e) {
+    return null;
+  }
+}
+
+// Remote lists are fetched from the background context. Firefox and Chrome
+// only lift the cross-origin restriction when the extension actually holds
+// host access for the list's origin, and Firefox lets users revoke that access
+// after installation. Servers that send CORS headers keep working without it,
+// so a missing grant looks like a random network error on the others.
+async function hasRemoteHostAccess(url) {
+  const pattern = remoteOriginPattern(url);
+  if (!pattern) return true;
+  const permissions = _browser.permissions;
+  if (!permissions || typeof permissions.contains !== 'function') return true;
+  try {
+    return await permissions.contains({ origins: [pattern] });
+  } catch (e) {
+    return true;
+  }
+}
+
 async function setRemoteMetaEntry(listId, entry) {
   const stored = await _browser.storage.local.get(ADBLOCK_REMOTE_META_KEY).catch(() => ({}));
   const current = stored[ADBLOCK_REMOTE_META_KEY] && typeof stored[ADBLOCK_REMOTE_META_KEY] === 'object'
@@ -459,11 +485,16 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
       combinedRules.push(...rules);
       activeSignatureParts.push(`${list.id}:${updatedAt}`);
     } catch (err) {
+      // Servers without CORS headers only work while the extension holds host
+      // access for their origin. Say so, instead of surfacing Firefox's opaque
+      // "NetworkError" and leaving the user with no way to fix it.
+      const missingAccess = !(await hasRemoteHostAccess(list.remoteUrl));
       await setRemoteMetaEntry(list.id, {
         ...prevMeta,
         url: list.remoteUrl,
         status: 'error',
-        error: err?.message || 'Failed to fetch list',
+        errorCode: missingAccess ? 'permission' : 'network',
+        error: missingAccess ? null : (err?.message || 'Failed to fetch list'),
       });
 
       if (cached && Array.isArray(cached.rules)) {
@@ -499,6 +530,7 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
         ...prevMeta,
         url: list.remoteUrl,
         status: 'error',
+        errorCode: 'apply',
         error: err?.message || 'Failed to apply rules',
       });
     }

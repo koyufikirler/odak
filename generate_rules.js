@@ -228,6 +228,16 @@ const LISTS = [
     attribution: 'EasyList',
   },
   {
+    id: 'pgl',
+    remoteUrl: 'https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0&mimetype=plaintext',
+    category: 'privacy',
+    nameKey: 'filterPeterLoweName',
+    descKey: 'filterPeterLoweDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'Peter Lowe',
+  },
+  {
     id: 'privacy',
     remoteUrl: 'https://easylist.to/easylist/easyprivacy.txt',
     category: 'privacy',
