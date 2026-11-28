@@ -41,15 +41,12 @@
     },
     {
       "id": "privacy",
-      "file": "rules/easyprivacy.json",
+      "remoteUrl": "https://easylist.to/easylist/easyprivacy.txt",
       "category": "privacy",
       "nameKey": "filterEasyPrivacyName",
       "descKey": "filterEasyPrivacyDesc",
       "defaultEnabled": true,
       "recommended": true,
-      "ruleCount": 5930,
-      "domainCount": 47572,
-      "allowRuleCount": 841,
       "attribution": "EasyPrivacy"
     },
     {

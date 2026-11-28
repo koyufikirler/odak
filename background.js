@@ -41,10 +41,10 @@ const ADBLOCK_REMOTE_RULE_BASE = 20000;
 // Used only when rules/lists.json cannot be read. The catalogue is the source
 // of truth: it carries the core lists plus the 38 regional rulesets.
 const ADBLOCK_FALLBACK_LISTS = [
-  { id: 'ads', defaultEnabled: true, autoLangs: [] },
-  { id: 'privacy', defaultEnabled: true, autoLangs: [] },
-  { id: 'mobile', defaultEnabled: true, autoLangs: [] },
-  { id: 'risky', defaultEnabled: true, autoLangs: [] },
+  { id: 'ads', defaultEnabled: true, autoLangs: [], remoteUrl: null },
+  { id: 'privacy', defaultEnabled: true, autoLangs: [], remoteUrl: 'https://easylist.to/easylist/easyprivacy.txt' },
+  { id: 'mobile', defaultEnabled: true, autoLangs: [], remoteUrl: null },
+  { id: 'risky', defaultEnabled: true, autoLangs: [], remoteUrl: null },
 ];
 
 const STATS_KEY = 'dh_stats';
@@ -406,6 +406,7 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
     : {};
 
   const combinedRules = [];
+  const activeSignatureParts = [];
   let needsDnrUpdate = existingRemoteIds.length === 0 || forceIds.size > 0;
 
   for (const list of activeLists) {
@@ -422,6 +423,7 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
 
     if (isFresh) {
       combinedRules.push(...cached.rules);
+      activeSignatureParts.push(`${list.id}:${cached.updatedAt}`);
       continue;
     }
 
@@ -455,6 +457,7 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
       });
 
       combinedRules.push(...rules);
+      activeSignatureParts.push(`${list.id}:${updatedAt}`);
     } catch (err) {
       await setRemoteMetaEntry(list.id, {
         ...prevMeta,
@@ -465,11 +468,16 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
 
       if (cached && Array.isArray(cached.rules)) {
         combinedRules.push(...cached.rules);
+        activeSignatureParts.push(`${list.id}:${cached.updatedAt || 0}`);
       }
     }
   }
 
-  if (!needsDnrUpdate && existingRemoteIds.length === combinedRules.length) {
+  const targetCount = Math.min(combinedRules.length, budget);
+  const signatureKey = 'dh_remoteAppliedSignature';
+  const nextSignature = activeSignatureParts.join('|');
+  const sigStored = await _browser.storage.local.get(signatureKey).catch(() => ({}));
+  if (!needsDnrUpdate && existingRemoteIds.length === targetCount && sigStored[signatureKey] === nextSignature) {
     return;
   }
 
@@ -483,6 +491,7 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
       removeRuleIds: existingRemoteIds,
       addRules,
     });
+    await _browser.storage.local.set({ [signatureKey]: nextSignature }).catch(() => {});
   } catch (err) {
     for (const list of activeLists) {
       const prevMeta = metaMap[list.id] || {};

@@ -22,11 +22,6 @@
         "path": "rules/ads.json"
       },
       {
-        "id": "privacy",
-        "enabled": true,
-        "path": "rules/easyprivacy.json"
-      },
-      {
         "id": "mobile",
         "enabled": true,
         "path": "rules/mobile.json"

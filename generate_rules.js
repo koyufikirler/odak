@@ -229,8 +229,7 @@ const LISTS = [
   },
   {
     id: 'privacy',
-    file: 'easyprivacy.json',
-    external: true,
+    remoteUrl: 'https://easylist.to/easylist/easyprivacy.txt',
     category: 'privacy',
     nameKey: 'filterEasyPrivacyName',
     descKey: 'filterEasyPrivacyDesc',
