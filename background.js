@@ -431,7 +431,7 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
     ? metaStored[ADBLOCK_REMOTE_META_KEY]
     : {};
 
-  const combinedRules = [];
+  const collected = [];
   const activeSignatureParts = [];
   let needsDnrUpdate = existingRemoteIds.length === 0 || forceIds.size > 0;
 
@@ -448,7 +448,7 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
       !forceIds.has(list.id);
 
     if (isFresh) {
-      combinedRules.push(...cached.rules);
+      collected.push({ id: list.id, rules: cached.rules, updatedAt: cached.updatedAt });
       activeSignatureParts.push(`${list.id}:${cached.updatedAt}`);
       continue;
     }
@@ -482,7 +482,7 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
         error: null,
       });
 
-      combinedRules.push(...rules);
+      collected.push({ id: list.id, rules, updatedAt });
       activeSignatureParts.push(`${list.id}:${updatedAt}`);
     } catch (err) {
       // Servers without CORS headers only work while the extension holds host
@@ -498,12 +498,30 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
       });
 
       if (cached && Array.isArray(cached.rules)) {
-        combinedRules.push(...cached.rules);
+        collected.push({ id: list.id, rules: cached.rules, updatedAt: cached.updatedAt || 0 });
         activeSignatureParts.push(`${list.id}:${cached.updatedAt || 0}`);
       }
     }
   }
 
+  // Share the dynamic-rule budget fairly. A large list may have been cached
+  // while it was the only active one, and would otherwise push cheaper lists
+  // (Peter Lowe's is 18 rules for ~3,500 domains) past the cap.
+  let totalRules = collected.reduce((sum, item) => sum + item.rules.length, 0);
+  while (totalRules > budget) {
+    let largest = null;
+    for (const item of collected) {
+      if (item.rules.length > 1 && (!largest || item.rules.length > largest.rules.length)) {
+        largest = item;
+      }
+    }
+    if (!largest) break;
+    const drop = Math.min(totalRules - budget, largest.rules.length - 1);
+    largest.rules = largest.rules.slice(0, largest.rules.length - drop);
+    totalRules -= drop;
+  }
+
+  const combinedRules = collected.flatMap(item => item.rules);
   const targetCount = Math.min(combinedRules.length, budget);
   const signatureKey = 'dh_remoteAppliedSignature';
   const nextSignature = activeSignatureParts.join('|');
