@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "ページを散らかし、閲覧の妨げになる Cookie 通知、ポップアップ、その他の不要なオーバーレイを静かに非表示にします。"
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Fanboy Cookie Monster リスト"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "Cookie の同意や権限に関するオーバーレイをブロックします。secure.fanboy.co.nz からリモート接続されています。"
   }
 }

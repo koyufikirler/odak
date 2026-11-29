@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "Döljer diskret cookiemeddelanden, popup-fönster och andra onödiga överlägg som skräpar ned sidan och är i vägen."
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Fanboys Cookie Monster-lista"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "Blockerar överlägg för cookiesamtycke och behörigheter. Ansluten på distans från secure.fanboy.co.nz."
   }
 }

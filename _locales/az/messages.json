@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "Səhifəni qarışdıran və mane olan kuki bildirişlərini, açılan pəncərələri və digər lazımsız örtükləri sakitcə gizlədir."
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Fanboy Cookie Monster siyahısı"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "Kuki razılıq və icazə pəncərələrini bloklayır. secure.fanboy.co.nz ünvanından uzaqdan qoşulub."
   }
 }

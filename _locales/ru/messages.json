@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "Незаметно скрывает уведомления о файлах cookie, всплывающие окна и другие ненужные наложения, которые загромождают страницу и мешают просмотру."
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Список Fanboy Cookie Monster"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "Блокирует наложения с запросами согласия на использование cookie и разрешений. Удалённое подключение из secure.fanboy.co.nz."
   }
 }

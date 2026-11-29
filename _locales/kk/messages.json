@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "Бетті шатастыратын және кедергі келтіретін cookie хабарламаларын, қалқымалы терезелер мен басқа да қажетсіз қабаттарды білдірмей жасырады."
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Fanboy Cookie Monster тізімі"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "Cookie келісімі мен рұқсат қабаттарын бұғаттайды. secure.fanboy.co.nz сайтынан қашықтан қосылған."
   }
 }

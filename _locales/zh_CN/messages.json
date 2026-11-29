@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "静默隐藏使页面杂乱并影响浏览的 Cookie 提示、弹窗及其他多余的悬浮层。"
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Fanboy Cookie Monster 列表"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "阻止 Cookie 同意和权限覆盖层。通过 secure.fanboy.co.nz 远程连接。"
   }
 }

@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "Oculta discretamente los avisos de cookies, ventanas emergentes y otras superposiciones innecesarias que saturan la página y estorban."
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Lista Cookie Monster de Fanboy"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "Bloquea superposiciones de consentimiento de cookies y permisos. Conectado de forma remota desde secure.fanboy.co.nz."
   }
 }

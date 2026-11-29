@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "Skjuler i stillhet informasjonskapselvarsler, sprettoppvinduer og andre unødvendige overlegg som roter til siden og er i veien."
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Fanboys Cookie Monster-liste"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "Blokkerer overlegg for informasjonskapselsamtykke og tillatelser. Koblet til eksternt fra secure.fanboy.co.nz."
   }
 }

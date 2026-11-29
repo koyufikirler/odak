@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "Quietly hides cookie notices, pop-ups and other needless overlays that clutter the page and get in the way."
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Fanboy's Cookie Monster List"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "Blocks cookie consent and permission overlays. Connected remotely from secure.fanboy.co.nz."
   }
 }

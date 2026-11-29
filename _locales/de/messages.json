@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "Blendet Cookie-Hinweise, Pop-ups und andere unnötige Overlays, die die Seite überladen und stören, dezent aus."
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Fanboy's Cookie Monster List"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "Blockiert Cookie-Einwilligungs- und Berechtigungs-Overlays. Remote verbunden über secure.fanboy.co.nz."
   }
 }

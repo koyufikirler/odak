@@ -288,6 +288,16 @@ const LISTS = [
     attribution: 'Fanboy',
   },
   {
+    id: 'fanboy-cookiemonster',
+    remoteUrl: 'https://secure.fanboy.co.nz/fanboy-cookiemonster.txt',
+    category: 'visual',
+    nameKey: 'filterFanboyCookieMonsterName',
+    descKey: 'filterFanboyCookieMonsterDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'Fanboy',
+  },
+  {
     id: 'mobile',
     file: 'mobile.json',
     category: 'ads',

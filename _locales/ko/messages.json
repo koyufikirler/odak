@@ -481,5 +481,11 @@
     },
     "filterFanboyAnnoyanceDesc": {
         "message": "페이지를 어수선하게 만들고 방해가 되는 쿠키 알림, 팝업 및 기타 불필요한 오버레이를 조용히 숨깁니다."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy Cookie Monster 목록"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "쿠키 동의 및 권한 오버레이를 차단합니다. secure.fanboy.co.nz에서 원격으로 연결됩니다."
     }
 }

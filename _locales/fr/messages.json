@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "Masque discrètement les avis de cookies, les pop-ups et les autres superpositions inutiles qui encombrent la page et gênent la navigation."
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Liste Cookie Monster de Fanboy"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "Bloque les superpositions de consentement aux cookies et d'autorisations. Connecté à distance depuis secure.fanboy.co.nz."
   }
 }

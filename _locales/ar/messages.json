@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "تُخفي بهدوء إشعارات ملفات تعريف الارتباط والنوافذ المنبثقة والعناصر المتراكبة غير الضرورية التي تُسبب فوضى في الصفحة وتعترض طريقك."
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "قائمة Fanboy لحجب إشعارات ملفات تعريف الارتباط"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "تحجب إشعارات الموافقة على ملفات تعريف الارتباط وطلبات الأذونات المتراكبة. متصلة عن بُعد من secure.fanboy.co.nz."
   }
 }

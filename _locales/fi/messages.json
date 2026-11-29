@@ -481,5 +481,11 @@
   },
   "filterFanboyAnnoyanceDesc": {
     "message": "Piilottaa huomaamattomasti evästeilmoitukset, ponnahdusikkunat ja muut tarpeettomat peittokuvat, jotka sotkevat sivua ja ovat tiellä."
+  },
+  "filterFanboyCookieMonsterName": {
+    "message": "Fanboyn Cookie Monster -lista"
+  },
+  "filterFanboyCookieMonsterDesc": {
+    "message": "Estää evästesuostumus- ja lupapeittokuvat. Yhdistetty etänä osoitteesta secure.fanboy.co.nz."
   }
 }
