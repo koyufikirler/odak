@@ -60,6 +60,16 @@
       "attribution": "Peter Lowe"
     },
     {
+      "id": "fanboy-antifacebook",
+      "remoteUrl": "https://secure.fanboy.co.nz/fanboy-antifacebook.txt",
+      "category": "privacy",
+      "nameKey": "filterFanboyAntiFacebookName",
+      "descKey": "filterFanboyAntiFacebookDesc",
+      "defaultEnabled": false,
+      "recommended": false,
+      "attribution": "Fanboy"
+    },
+    {
       "id": "mobile",
       "file": "rules/mobile.json",
       "category": "ads",

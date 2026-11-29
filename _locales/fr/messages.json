@@ -448,5 +448,11 @@
   },
   "panelRemoteGrant": {
     "message": "Allow access"
+  },
+  "filterFanboyAntiFacebookName": {
+    "message": "Fanboy's Anti-Facebook List"
+  },
+  "filterFanboyAntiFacebookDesc": {
+    "message": "Facebook, Instagram and Messenger trackers. Connected remotely from secure.fanboy.co.nz."
   }
 }

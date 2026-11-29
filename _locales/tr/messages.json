@@ -448,5 +448,11 @@
   },
   "panelRemoteGrant": {
     "message": "İzin ver"
+  },
+  "filterFanboyAntiFacebookName": {
+    "message": "Fanboy'un Facebook Karşıtı Listesi"
+  },
+  "filterFanboyAntiFacebookDesc": {
+    "message": "Facebook, Instagram ve Messenger izleyicileri. secure.fanboy.co.nz adresinden uzaktan bağlanır."
   }
 }
