@@ -174,154 +174,154 @@
     "message": "Rensa $1"
   },
   "adblockTitle": {
-    "message": "Ad Blocking"
+    "message": "Annonsblockerare"
   },
   "adblockActive": {
-    "message": "Ads & trackers blocked"
+    "message": "Annonser och spårare blockerade"
   },
   "adblockInactive": {
-    "message": "Off — ads and trackers are allowed"
+    "message": "Av — annonser och spårare tillåts"
   },
   "adblockPaused": {
-    "message": "Paused on this site"
+    "message": "Pausad på denna webbplats"
   },
   "adblockPause": {
-    "message": "Pause on this site"
+    "message": "Pausa på denna webbplats"
   },
   "adblockResume": {
-    "message": "Resume on this site"
+    "message": "Återuppta på denna webbplats"
   },
   "aboutFeature4": {
-    "message": "Ads & trackers blocked by default"
+    "message": "Annonser och spårare blockeras som standard"
   },
   "adblockManage": {
-    "message": "Manage filters"
+    "message": "Hantera filter"
   },
   "panelTitle": {
-    "message": "Control Panel"
+    "message": "Kontrollpanel"
   },
   "panelGeneral": {
-    "message": "General"
+    "message": "Allmänt"
   },
   "panelFilters": {
-    "message": "Filters"
+    "message": "Filter"
   },
   "panelAbout": {
-    "message": "About"
+    "message": "Om"
   },
   "panelOn": {
-    "message": "Protection on"
+    "message": "Skydd på"
   },
   "panelOff": {
-    "message": "Protection off"
+    "message": "Skydd av"
   },
   "panelProtectionTitle": {
-    "message": "Ad Blocking"
+    "message": "Annonsblockerare"
   },
   "panelProtectionDesc": {
-    "message": "Blocks ads and trackers across every site."
+    "message": "Blockerar annonser och spårare på alla webbplatser."
   },
   "panelActiveLists": {
-    "message": "Active lists"
+    "message": "Aktiva listor"
   },
   "panelPausedCount": {
-    "message": "Paused sites"
+    "message": "Pausade webbplatser"
   },
   "panelPausedSites": {
-    "message": "Paused sites"
+    "message": "Pausade webbplatser"
   },
   "panelPausedDesc": {
-    "message": "Ad blocking is off on these sites. Everything else stays protected."
+    "message": "Annonsblockeraren är avstängd på dessa webbplatser. Allt annat förblir skyddat."
   },
   "panelNoPaused": {
-    "message": "No paused sites"
+    "message": "Inga pausade webbplatser"
   },
   "panelResumeAll": {
-    "message": "Resume all"
+    "message": "Återuppta alla"
   },
   "panelResume": {
-    "message": "Resume"
+    "message": "Återuppta"
   },
   "panelFiltersDesc": {
-    "message": "Filter rules applied natively by the browser. Nothing is downloaded."
+    "message": "Filterregler tillämpas inbyggt av webbläsaren. Ingenting laddas ned."
   },
   "panelFiltersNote": {
-    "message": "Changes apply instantly. Disabling a list stops its network rules; nothing else changes."
+    "message": "Ändringar träder i kraft omedelbart. Om du inaktiverar en lista stoppas dess nätverksregler; inget annat ändras."
   },
   "panelFiltersSummary": {
-    "message": "$1 of $2 lists · $3 domains"
+    "message": "$1 av $2 listor · $3 domäner"
   },
   "panelDomains": {
-    "message": "$1 domains"
+    "message": "$1 domäner"
   },
   "panelRecommended": {
-    "message": "Recommended"
+    "message": "Rekommenderad"
   },
   "panelVersion": {
     "message": "Version"
   },
   "panelAboutDesc": {
-    "message": "A quieter web. Pick Mode hides distractions; Ad Blocking removes ads and trackers."
+    "message": "En lugnare webb. Markeringsläget döljer distraktioner; annonsblockeraren tar bort annonser och spårare."
   },
   "panelFeature1Title": {
-    "message": "Native blocking"
+    "message": "Inbyggd blockering"
   },
   "panelFeature1Desc": {
-    "message": "Rules run inside the browser, not in a script on every page."
+    "message": "Regler körs inuti webbläsaren, inte som ett skript på varje sida."
   },
   "panelFeature2Title": {
-    "message": "Nothing downloaded"
+    "message": "Ingenting laddas ned"
   },
   "panelFeature2Desc": {
-    "message": "Lists ship with the extension. No accounts, no subscriptions."
+    "message": "Listorna medföljer tillägget. Inga konton, inga prenumerationer."
   },
   "panelFeature3Title": {
-    "message": "Private by design"
+    "message": "Integritet som standard"
   },
   "panelFeature3Desc": {
-    "message": "No telemetry. Nothing about your browsing is reported."
+    "message": "Ingen telemetri. Inget om din surfning rapporteras."
   },
   "panelAttributionTitle": {
-    "message": "Filter data"
+    "message": "Filterdata"
   },
   "panelAttributionBody": {
-    "message": "EasyPrivacy is maintained by the EasyList authors and bundled in a browser-native format. Licensed under CC BY-SA 3.0 / GPLv3."
+    "message": "EasyPrivacy underhålls av EasyList-författarna och paketeras i ett webbläsarinternt format. Licensierad under CC BY-SA 3.0 / GPLv3."
   },
   "categoryAds": {
-    "message": "Ads"
+    "message": "Annonser"
   },
   "categorySecurity": {
-    "message": "Security"
+    "message": "Säkerhet"
   },
   "categoryRegional": {
-    "message": "Regions & languages"
+    "message": "Regioner och språk"
   },
   "filterAdsName": {
     "message": "ODAK Ads"
   },
   "filterAdsDesc": {
-    "message": "Display, video and native ad networks."
+    "message": "Display-, video- och inbyggda annonsnätverk."
   },
   "filterEasyPrivacyName": {
     "message": "EasyPrivacy"
   },
   "filterEasyPrivacyDesc": {
-    "message": "Trackers, analytics and session recording. Maintained by the EasyList authors."
+    "message": "Spårare, analys och sessionsinspelning. Underhålls av EasyList-författarna."
   },
   "filterMobileName": {
-    "message": "Mobile ads"
+    "message": "Mobilannonser"
   },
   "filterMobileDesc": {
-    "message": "In-app ad SDKs and mediation networks."
+    "message": "Annons-SDK:er i appar och medieringsnätverk."
   },
   "filterRiskyName": {
-    "message": "Pop-ups & risky ads"
+    "message": "Popup-fönster och riskfyllda annonser"
   },
   "filterRiskyDesc": {
-    "message": "Aggressive pop-under, push and low-quality ad networks."
+    "message": "Aggressiva pop-under-fönster, push-aviseringar och annonsnätverk av låg kvalitet."
   },
   "categoryPrivacy": {
-    "message": "Privacy"
+    "message": "Integritet"
   },
   "panelRules": {
     "message": "$1 regler"
@@ -339,13 +339,13 @@
     "message": "Regional annons- och spårningslista för $1."
   },
   "panelRegionalAttribution": {
-    "message": "Regionala listor konverteras från uBlock Origins regionssamling."
+    "message": "Regionala listor har konverterats från uBlock Origins regionsamling."
   },
   "panelStatistics": {
     "message": "Statistik"
   },
   "statsLede": {
-    "message": "En stilla överblick över det du har städat bort."
+    "message": "En tyst överblick över det du har rensat bort."
   },
   "statsHiddenTotal": {
     "message": "Dolda element"
@@ -354,25 +354,25 @@
     "message": "Aktiva dagar"
   },
   "statsSites": {
-    "message": "Städade webbplatser"
+    "message": "Rensade webbplatser"
   },
   "statsRange": {
     "message": "Senaste $1 dagarna"
   },
   "statsPeriodTotal": {
-    "message": "$1 totalt"
+    "message": "Totalt $1"
   },
   "statsDailyAverage": {
     "message": "$1 per dag"
   },
   "statsTopSites": {
-    "message": "Toppwebbplatser"
+    "message": "Webbplatser med flest dolda element"
   },
   "statsNoActivity": {
     "message": "Ingen aktivitet ännu"
   },
   "statsNoActivityHint": {
-    "message": "Dölj ett element med urvalsläget så visas det här."
+    "message": "Dölj element med markeringsläget så visas de här."
   },
   "statsNoSites": {
     "message": "Inga dolda element ännu"
@@ -384,7 +384,7 @@
     "message": "$1 element var redan dolda när spårningen började."
   },
   "statsPrivacyNote": {
-    "message": "Statistiken stannar på den här enheten."
+    "message": "Statistiken stannar på denna enhet."
   },
   "statsToday": {
     "message": "Idag"
@@ -393,16 +393,16 @@
     "message": "Diagramintervall"
   },
   "statsInsightMore": {
-    "message": "$1 % mer än de senaste $2 dagarna"
+    "message": "$1 % fler än under de föregående $2 dagarna"
   },
   "statsInsightFewer": {
-    "message": "$1 % mindre än de senaste $2 dagarna"
+    "message": "$1 % färre än under de föregående $2 dagarna"
   },
   "statsInsightSame": {
-    "message": "Ungefär som de senaste $1 dagarna"
+    "message": "Ungefär samma som under de föregående $1 dagarna"
   },
   "statsNoActivityPeriod": {
-    "message": "Ingen aktivitet under perioden"
+    "message": "Ingen aktivitet under denna period"
   },
   "statsRemovedTotal": {
     "message": "Borttagna element"
@@ -411,66 +411,66 @@
     "message": "Dolda av dig"
   },
   "statsSeriesCleaned": {
-    "message": "Rensade automatiskt"
+    "message": "Automatiskt rensade"
   },
   "statsBarAria": {
-    "message": "$1 — $2 totalt ($3 dolda, $4 rensade)"
+    "message": "$1 — totalt $2 ($3 dolda, $4 automatiska)"
   },
   "filterEasyListName": {
     "message": "EasyList"
   },
   "filterEasyListDesc": {
-    "message": "Blocks ads across websites. Connected remotely from easylist.to."
+    "message": "Blockerar annonser på webbplatser. Fjärransluten från easylist.to."
   },
   "panelRemoteBadge": {
-    "message": "Remote"
+    "message": "Fjärr"
   },
   "panelRemoteLoading": {
-    "message": "Fetching remote list…"
+    "message": "Hämtar fjärrlista…"
   },
   "panelRemoteError": {
-    "message": "Failed to load remote list ($1)"
+    "message": "Kunde inte läsa in fjärrlistan ($1)"
   },
   "panelRemoteSource": {
-    "message": "Remote · $1"
+    "message": "Fjärr · $1"
   },
   "panelRemoteRefresh": {
-    "message": "Refresh"
+    "message": "Uppdatera"
   },
   "filterPeterLoweName": {
-    "message": "Peter Lowe's Blocklist"
+    "message": "Peter Lowes blockeringslista"
   },
   "filterPeterLoweDesc": {
-    "message": "Ad and tracking servers. Connected remotely from pgl.yoyo.org."
+    "message": "Annons- och spårningsservrar. Fjärransluten från pgl.yoyo.org."
   },
   "panelRemotePermission": {
-    "message": "Allow access to $1 to load this list"
+    "message": "Tillåt åtkomst till $1 för att läsa in denna lista"
   },
   "panelRemoteGrant": {
-    "message": "Allow access"
+    "message": "Tillåt åtkomst"
   },
   "filterFanboyAntiFacebookName": {
-    "message": "Fanboy's Anti-Facebook List"
+    "message": "Fanboys Anti-Facebook-lista"
   },
   "filterFanboyAntiFacebookDesc": {
-    "message": "Facebook, Instagram and Messenger trackers. Connected remotely from secure.fanboy.co.nz."
+    "message": "Spårare från Facebook, Instagram och Messenger. Fjärransluten från secure.fanboy.co.nz."
   },
   "categorySocial": {
-    "message": "Social tools"
+    "message": "Sociala verktyg"
   },
   "filterFanboySocialName": {
-    "message": "Fanboy's Social Blocking List"
+    "message": "Fanboys sociala blockeringslista"
   },
   "filterFanboySocialDesc": {
-    "message": "Social widgets, share buttons and trackers. Connected remotely from easylist.to."
+    "message": "Sociala widgetar, delningsknappar och spårare. Fjärransluten från easylist.to."
   },
   "categoryOther": {
-    "message": "Other"
+    "message": "Övrigt"
   },
   "filterFanboyAntiFontsName": {
-    "message": "Fanboy's Anti-Fonts List"
+    "message": "Fanboys Anti-Fonts-lista"
   },
   "filterFanboyAntiFontsDesc": {
-    "message": "Third-party web fonts and font fingerprinting. Connected remotely from secure.fanboy.co.nz."
+    "message": "Webbtypsnitt från tredje part och typsnitts-fingeravtryck. Fjärransluten från secure.fanboy.co.nz."
   }
 }
