@@ -268,6 +268,16 @@ const LISTS = [
     attribution: 'Fanboy',
   },
   {
+    id: 'fanboy-antifonts',
+    remoteUrl: 'https://secure.fanboy.co.nz/fanboy-antifonts.txt',
+    category: 'other',
+    nameKey: 'filterFanboyAntiFontsName',
+    descKey: 'filterFanboyAntiFontsDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'Fanboy',
+  },
+  {
     id: 'mobile',
     file: 'mobile.json',
     category: 'ads',
@@ -295,6 +305,7 @@ const CATEGORIES = [
   { id: 'social', nameKey: 'categorySocial' },
   { id: 'security', nameKey: 'categorySecurity' },
   { id: 'regional', nameKey: 'categoryRegional' },
+  { id: 'other', nameKey: 'categoryOther' },
 ];
 
 const DOMAINS_PER_RULE = 200;

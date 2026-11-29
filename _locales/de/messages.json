@@ -463,5 +463,14 @@
   },
   "filterFanboySocialDesc": {
     "message": "Social widgets, share buttons and trackers. Connected remotely from easylist.to."
+  },
+  "categoryOther": {
+    "message": "Other"
+  },
+  "filterFanboyAntiFontsName": {
+    "message": "Fanboy's Anti-Fonts List"
+  },
+  "filterFanboyAntiFontsDesc": {
+    "message": "Third-party web fonts and font fingerprinting. Connected remotely from secure.fanboy.co.nz."
   }
 }

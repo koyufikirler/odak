@@ -17,6 +17,10 @@
       "nameKey": "categorySecurity"
     },
     {
+      "id": "other",
+      "nameKey": "categoryOther"
+    },
+    {
       "id": "regional",
       "nameKey": "categoryRegional"
     }
@@ -79,6 +83,16 @@
       "category": "social",
       "nameKey": "filterFanboySocialName",
       "descKey": "filterFanboySocialDesc",
+      "defaultEnabled": false,
+      "recommended": false,
+      "attribution": "Fanboy"
+    },
+    {
+      "id": "fanboy-antifonts",
+      "remoteUrl": "https://secure.fanboy.co.nz/fanboy-antifonts.txt",
+      "category": "other",
+      "nameKey": "filterFanboyAntiFontsName",
+      "descKey": "filterFanboyAntiFontsDesc",
       "defaultEnabled": false,
       "recommended": false,
       "attribution": "Fanboy"

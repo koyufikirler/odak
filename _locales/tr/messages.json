@@ -463,5 +463,14 @@
   },
   "filterFanboySocialDesc": {
     "message": "Sosyal medya bileşenleri, paylaşım düğmeleri ve izleyiciler. easylist.to adresinden uzaktan bağlanır."
+  },
+  "categoryOther": {
+    "message": "Diğer"
+  },
+  "filterFanboyAntiFontsName": {
+    "message": "Fanboy'un Yazı Tipi Karşıtı Listesi"
+  },
+  "filterFanboyAntiFontsDesc": {
+    "message": "Üçüncü taraf web yazı tipleri ve yazı tipi parmak izi. secure.fanboy.co.nz adresinden uzaktan bağlanır."
   }
 }
