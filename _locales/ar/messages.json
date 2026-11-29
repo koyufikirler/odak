@@ -420,52 +420,52 @@
     "message": "EasyList"
   },
   "filterEasyListDesc": {
-    "message": "Blocks ads across websites. Connected remotely from easylist.to."
+    "message": "يحجب الإعلانات عبر مواقع الويب. يتم الاتصال عن بُعد بموقع easylist.to."
   },
   "panelRemoteBadge": {
-    "message": "Remote"
+    "message": "بعيد"
   },
   "panelRemoteLoading": {
-    "message": "Fetching remote list…"
+    "message": "جاري جلب القائمة البعيدة…"
   },
   "panelRemoteError": {
-    "message": "Failed to load remote list ($1)"
+    "message": "تعذّر تحميل القائمة البعيدة ($1)"
   },
   "panelRemoteSource": {
-    "message": "Remote · $1"
+    "message": "عن بُعد · 1 دولار"
   },
   "panelRemoteRefresh": {
-    "message": "Refresh"
+    "message": "ينعش"
   },
   "filterPeterLoweName": {
-    "message": "Peter Lowe's Blocklist"
+    "message": "قائمة الحظر الخاصة ببيتر لو (Peter Lowe)"
   },
   "filterPeterLoweDesc": {
-    "message": "Ad and tracking servers. Connected remotely from pgl.yoyo.org."
+    "message": "خوادم الإعلانات والتتبع. متصلة عن بُعد من pgl.yoyo.org."
   },
   "panelRemotePermission": {
-    "message": "Allow access to $1 to load this list"
+    "message": "اسمح بالوصول إلى $1 لتحميل هذه القائمة"
   },
   "panelRemoteGrant": {
-    "message": "Allow access"
+    "message": "السماح بالوصول"
   },
   "filterFanboyAntiFacebookName": {
     "message": "Fanboy's Anti-Facebook List"
   },
   "filterFanboyAntiFacebookDesc": {
-    "message": "Facebook, Instagram and Messenger trackers. Connected remotely from secure.fanboy.co.nz."
+    "message": "أدوات التتبع الخاصة بـ Facebook وInstagram وMessenger. يتم الاتصال بها عن بُعد من secure.fanboy.co.nz."
   },
   "categorySocial": {
-    "message": "Social tools"
+    "message": "أدوات اجتماعية"
   },
   "filterFanboySocialName": {
-    "message": "Fanboy's Social Blocking List"
+    "message": "قائمة 'Fanboy' للحجب الاجتماعي"
   },
   "filterFanboySocialDesc": {
-    "message": "Social widgets, share buttons and trackers. Connected remotely from easylist.to."
+    "message": "أدوات التواصل الاجتماعي، وأزرار المشاركة، وأدوات التتبع. يتم الاتصال بها عن بُعد من موقع easylist.to."
   },
   "categoryOther": {
-    "message": "Other"
+    "message": "آخر"
   },
   "filterFanboyAntiFontsName": {
     "message": "Fanboy's Anti-Fonts List"
