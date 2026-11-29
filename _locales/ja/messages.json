@@ -174,157 +174,157 @@
     "message": "$1 をクリア"
   },
   "adblockTitle": {
-    "message": "Ad Blocking"
+    "message": "広告ブロック"
   },
   "adblockActive": {
-    "message": "Ads & trackers blocked"
+    "message": "広告とトラッカーをブロック中"
   },
   "adblockInactive": {
-    "message": "Off — ads and trackers are allowed"
+    "message": "オフ — 広告とトラッカーを許可しています"
   },
   "adblockPaused": {
-    "message": "Paused on this site"
+    "message": "このサイトでは一時停止中"
   },
   "adblockPause": {
-    "message": "Pause on this site"
+    "message": "このサイトで一時停止"
   },
   "adblockResume": {
-    "message": "Resume on this site"
+    "message": "このサイトで再開"
   },
   "aboutFeature4": {
-    "message": "Ads & trackers blocked by default"
+    "message": "広告とトラッカーをデフォルトでブロック"
   },
   "adblockManage": {
-    "message": "Manage filters"
+    "message": "フィルターを管理"
   },
   "panelTitle": {
-    "message": "Control Panel"
+    "message": "コントロールパネル"
   },
   "panelGeneral": {
-    "message": "General"
+    "message": "一般"
   },
   "panelFilters": {
-    "message": "Filters"
+    "message": "フィルター"
   },
   "panelAbout": {
-    "message": "About"
+    "message": "概要"
   },
   "panelOn": {
-    "message": "Protection on"
+    "message": "保護オン"
   },
   "panelOff": {
-    "message": "Protection off"
+    "message": "保護オフ"
   },
   "panelProtectionTitle": {
-    "message": "Ad Blocking"
+    "message": "広告ブロック"
   },
   "panelProtectionDesc": {
-    "message": "Blocks ads and trackers across every site."
+    "message": "すべてのサイトで広告とトラッカーをブロックします。"
   },
   "panelActiveLists": {
-    "message": "Active lists"
+    "message": "有効なリスト"
   },
   "panelPausedCount": {
-    "message": "Paused sites"
+    "message": "一時停止中のサイト"
   },
   "panelPausedSites": {
-    "message": "Paused sites"
+    "message": "一時停止中のサイト"
   },
   "panelPausedDesc": {
-    "message": "Ad blocking is off on these sites. Everything else stays protected."
+    "message": "これらのサイトでは広告ブロックがオフになっています。それ以外は保護されたままです。"
   },
   "panelNoPaused": {
-    "message": "No paused sites"
+    "message": "一時停止中のサイトはありません"
   },
   "panelResumeAll": {
-    "message": "Resume all"
+    "message": "すべて再開"
   },
   "panelResume": {
-    "message": "Resume"
+    "message": "再開"
   },
   "panelFiltersDesc": {
-    "message": "Filter rules applied natively by the browser. Nothing is downloaded."
+    "message": "フィルタールールはブラウザーによってネイティブに適用されます。何もダウンロードされません。"
   },
   "panelFiltersNote": {
-    "message": "Changes apply instantly. Disabling a list stops its network rules; nothing else changes."
+    "message": "変更はすぐに反映されます。リストを無効にするとそのネットワークルールが停止しますが、それ以外に変化はありません。"
   },
   "panelFiltersSummary": {
-    "message": "$1 of $2 lists · $3 domains"
+    "message": "$2件中 $1件のリスト · $3ドメイン"
   },
   "panelDomains": {
-    "message": "$1 domains"
+    "message": "$1ドメイン"
   },
   "panelRecommended": {
-    "message": "Recommended"
+    "message": "推奨"
   },
   "panelVersion": {
-    "message": "Version"
+    "message": "バージョン"
   },
   "panelAboutDesc": {
-    "message": "A quieter web. Pick Mode hides distractions; Ad Blocking removes ads and trackers."
+    "message": "より静かなウェブへ。選択モードは気が散る要素を隠し、広告ブロックは広告とトラッカーを削除します。"
   },
   "panelFeature1Title": {
-    "message": "Native blocking"
+    "message": "ネイティブブロック"
   },
   "panelFeature1Desc": {
-    "message": "Rules run inside the browser, not in a script on every page."
+    "message": "ルールは各ページのスクリプトではなく、ブラウザー内部で実行されます。"
   },
   "panelFeature2Title": {
-    "message": "Nothing downloaded"
+    "message": "ダウンロードなし"
   },
   "panelFeature2Desc": {
-    "message": "Lists ship with the extension. No accounts, no subscriptions."
+    "message": "リストは拡張機能にあらかじめ同梱されています。アカウントもサブスクリプションも不要です。"
   },
   "panelFeature3Title": {
-    "message": "Private by design"
+    "message": "設計段階からのプライバシー保護"
   },
   "panelFeature3Desc": {
-    "message": "No telemetry. Nothing about your browsing is reported."
+    "message": "テレメトリーはありません。ブラウジングに関する情報は一切送信されません。"
   },
   "panelAttributionTitle": {
-    "message": "Filter data"
+    "message": "フィルターデータ"
   },
   "panelAttributionBody": {
-    "message": "EasyPrivacy is maintained by the EasyList authors and bundled in a browser-native format. Licensed under CC BY-SA 3.0 / GPLv3."
+    "message": "EasyPrivacy は EasyList の作成者によって保守されており、ブラウザーネイティブ形式で同梱されています。CC BY-SA 3.0 / GPLv3 ライセンスで提供されています。"
   },
   "categoryAds": {
-    "message": "Ads"
+    "message": "広告"
   },
   "categorySecurity": {
-    "message": "Security"
+    "message": "セキュリティ"
   },
   "categoryRegional": {
-    "message": "Regions & languages"
+    "message": "地域と言語"
   },
   "filterAdsName": {
     "message": "ODAK Ads"
   },
   "filterAdsDesc": {
-    "message": "Display, video and native ad networks."
+    "message": "ディスプレイ、動画、ネイティブ広告ネットワーク。"
   },
   "filterEasyPrivacyName": {
     "message": "EasyPrivacy"
   },
   "filterEasyPrivacyDesc": {
-    "message": "Trackers, analytics and session recording. Maintained by the EasyList authors."
+    "message": "トラッカー、アクセス解析、セッション記録。EasyList の作成者によって保守されています。"
   },
   "filterMobileName": {
-    "message": "Mobile ads"
+    "message": "モバイル広告"
   },
   "filterMobileDesc": {
-    "message": "In-app ad SDKs and mediation networks."
+    "message": "アプリ内広告 SDK とメディエーションネットワーク。"
   },
   "filterRiskyName": {
-    "message": "Pop-ups & risky ads"
+    "message": "ポップアップとリスクのある広告"
   },
   "filterRiskyDesc": {
-    "message": "Aggressive pop-under, push and low-quality ad networks."
+    "message": "攻撃的なポップアンダー、プッシュ通知、低品質な広告ネットワーク。"
   },
   "categoryPrivacy": {
-    "message": "Privacy"
+    "message": "プライバシー"
   },
   "panelRules": {
-    "message": "$1 件のルール"
+    "message": "$1件のルール"
   },
   "panelSearchPlaceholder": {
     "message": "リストを検索…"
@@ -336,25 +336,25 @@
     "message": "お使いの言語向け"
   },
   "filterRegionalDesc": {
-    "message": "$1 向けの地域別広告・トラッカーリスト"
+    "message": "$1 向けの地域別広告およびトラッカーリスト。"
   },
   "panelRegionalAttribution": {
-    "message": "地域別リストは uBlock Origin の地域コレクションから変換されています。"
+    "message": "地域別リストは uBlock Origin の地域コレクションから変換されました。"
   },
   "panelStatistics": {
     "message": "統計"
   },
   "statsLede": {
-    "message": "片付けたものを静かに記録します。"
+    "message": "クリーンアップした内容の静かな記録。"
   },
   "statsHiddenTotal": {
     "message": "非表示にした要素"
   },
   "statsActiveDays": {
-    "message": "アクティブな日数"
+    "message": "アクティブ日数"
   },
   "statsSites": {
-    "message": "整理したサイト"
+    "message": "クリーンアップしたサイト"
   },
   "statsRange": {
     "message": "過去 $1 日間"
@@ -366,7 +366,7 @@
     "message": "1日あたり $1"
   },
   "statsTopSites": {
-    "message": "上位サイト"
+    "message": "非表示にした要素が多いサイト"
   },
   "statsNoActivity": {
     "message": "まだアクティビティはありません"
@@ -375,16 +375,16 @@
     "message": "選択モードで要素を非表示にすると、ここに表示されます。"
   },
   "statsNoSites": {
-    "message": "非表示にした要素はまだありません"
+    "message": "まだ非表示にした要素はありません"
   },
   "statsSince": {
     "message": "$1 から"
   },
   "statsBaselineNote": {
-    "message": "追跡開始時点で $1 個の要素がすでに非表示でした。"
+    "message": "トラッキング開始時点で、すでに $1 個の要素が非表示になっていました。"
   },
   "statsPrivacyNote": {
-    "message": "統計はこのデバイス内に保存されます。"
+    "message": "統計データはこのデバイス内に保存されます。"
   },
   "statsToday": {
     "message": "今日"
@@ -393,84 +393,84 @@
     "message": "グラフの期間"
   },
   "statsInsightMore": {
-    "message": "過去 $2 日間より $1% 多い"
+    "message": "前の $2 日間と比べて $1% 増加"
   },
   "statsInsightFewer": {
-    "message": "過去 $2 日間より $1% 少ない"
+    "message": "前の $2 日間と比べて $1% 減少"
   },
   "statsInsightSame": {
-    "message": "過去 $1 日間とほぼ同じ"
+    "message": "前の $1 日間とほぼ同じ"
   },
   "statsNoActivityPeriod": {
     "message": "この期間のアクティビティはありません"
   },
   "statsRemovedTotal": {
-    "message": "削除した要素"
+    "message": "削除された要素"
   },
   "statsSeriesHidden": {
-    "message": "あなたが非表示にしたもの"
+    "message": "あなたが非表示にした要素"
   },
   "statsSeriesCleaned": {
-    "message": "自動で整理されたもの"
+    "message": "自動クリーンアップ"
   },
   "statsBarAria": {
-    "message": "$1 — 合計 $2（非表示 $3、自動整理 $4）"
+    "message": "$1 — 合計 $2（非表示 $3、自動 $4）"
   },
   "filterEasyListName": {
     "message": "EasyList"
   },
   "filterEasyListDesc": {
-    "message": "Blocks ads across websites. Connected remotely from easylist.to."
+    "message": "ウェブサイトの広告をブロックします。easylist.to からリモート接続。"
   },
   "panelRemoteBadge": {
-    "message": "Remote"
+    "message": "リモート"
   },
   "panelRemoteLoading": {
-    "message": "Fetching remote list…"
+    "message": "リモートリストを取得中…"
   },
   "panelRemoteError": {
-    "message": "Failed to load remote list ($1)"
+    "message": "リモートリストの読み込みに失敗しました（$1）"
   },
   "panelRemoteSource": {
-    "message": "Remote · $1"
+    "message": "リモート · $1"
   },
   "panelRemoteRefresh": {
-    "message": "Refresh"
+    "message": "更新"
   },
   "filterPeterLoweName": {
-    "message": "Peter Lowe's Blocklist"
+    "message": "Peter Lowe のブロックリスト"
   },
   "filterPeterLoweDesc": {
-    "message": "Ad and tracking servers. Connected remotely from pgl.yoyo.org."
+    "message": "広告およびトラッキングサーバー。pgl.yoyo.org からリモート接続。"
   },
   "panelRemotePermission": {
-    "message": "Allow access to $1 to load this list"
+    "message": "このリストを読み込むには $1 へのアクセスを許可してください"
   },
   "panelRemoteGrant": {
-    "message": "Allow access"
+    "message": "アクセスを許可"
   },
   "filterFanboyAntiFacebookName": {
-    "message": "Fanboy's Anti-Facebook List"
+    "message": "Fanboy の Anti-Facebook リスト"
   },
   "filterFanboyAntiFacebookDesc": {
-    "message": "Facebook, Instagram and Messenger trackers. Connected remotely from secure.fanboy.co.nz."
+    "message": "Facebook、Instagram、Messenger のトラッカー。secure.fanboy.co.nz からリモート接続。"
   },
   "categorySocial": {
-    "message": "Social tools"
+    "message": "ソーシャルツール"
   },
   "filterFanboySocialName": {
-    "message": "Fanboy's Social Blocking List"
+    "message": "Fanboy のソーシャルブロックリスト"
   },
   "filterFanboySocialDesc": {
-    "message": "Social widgets, share buttons and trackers. Connected remotely from easylist.to."
+    "message": "ソーシャルウィジェット、共有ボタン、トラッカー。easylist.to からリモート接続。"
   },
   "categoryOther": {
-    "message": "Other"
+    "message": "その他"
   },
   "filterFanboyAntiFontsName": {
-    "message": "Fanboy's Anti-Fonts List"
+    "message": "Fanboy の Anti-Fonts リスト"
   },
   "filterFanboyAntiFontsDesc": {
-    "message": "Third-party web fonts and font fingerprinting. Connected remotely from secure.fanboy.co.nz."
+    "message": "サードパーティ製ウェブフォントとフォントフィンガープリンティング。secure.fanboy.co.nz からリモート接続。"
   }
 }
