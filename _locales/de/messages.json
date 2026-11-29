@@ -174,154 +174,154 @@
     "message": "$1 löschen"
   },
   "adblockTitle": {
-    "message": "Ad Blocking"
+    "message": "Werbeblocker"
   },
   "adblockActive": {
-    "message": "Ads & trackers blocked"
+    "message": "Werbung & Tracker blockiert"
   },
   "adblockInactive": {
-    "message": "Off — ads and trackers are allowed"
+    "message": "Aus — Werbung und Tracker sind erlaubt"
   },
   "adblockPaused": {
-    "message": "Paused on this site"
+    "message": "Auf dieser Website pausiert"
   },
   "adblockPause": {
-    "message": "Pause on this site"
+    "message": "Auf dieser Website pausieren"
   },
   "adblockResume": {
-    "message": "Resume on this site"
+    "message": "Auf dieser Website fortsetzen"
   },
   "aboutFeature4": {
-    "message": "Ads & trackers blocked by default"
+    "message": "Werbung & Tracker standardmäßig blockiert"
   },
   "adblockManage": {
-    "message": "Manage filters"
+    "message": "Filter verwalten"
   },
   "panelTitle": {
-    "message": "Control Panel"
+    "message": "Kontrollzentrum"
   },
   "panelGeneral": {
-    "message": "General"
+    "message": "Allgemein"
   },
   "panelFilters": {
-    "message": "Filters"
+    "message": "Filter"
   },
   "panelAbout": {
-    "message": "About"
+    "message": "Über"
   },
   "panelOn": {
-    "message": "Protection on"
+    "message": "Schutz aktiv"
   },
   "panelOff": {
-    "message": "Protection off"
+    "message": "Schutz aus"
   },
   "panelProtectionTitle": {
-    "message": "Ad Blocking"
+    "message": "Werbeblocker"
   },
   "panelProtectionDesc": {
-    "message": "Blocks ads and trackers across every site."
+    "message": "Blockiert Werbung und Tracker auf jeder Website."
   },
   "panelActiveLists": {
-    "message": "Active lists"
+    "message": "Aktive Listen"
   },
   "panelPausedCount": {
-    "message": "Paused sites"
+    "message": "Pausierte Websites"
   },
   "panelPausedSites": {
-    "message": "Paused sites"
+    "message": "Pausierte Websites"
   },
   "panelPausedDesc": {
-    "message": "Ad blocking is off on these sites. Everything else stays protected."
+    "message": "Der Werbeblocker ist auf diesen Websites deaktiviert. Alles andere bleibt geschützt."
   },
   "panelNoPaused": {
-    "message": "No paused sites"
+    "message": "Keine pausierten Websites"
   },
   "panelResumeAll": {
-    "message": "Resume all"
+    "message": "Alle fortsetzen"
   },
   "panelResume": {
-    "message": "Resume"
+    "message": "Fortsetzen"
   },
   "panelFiltersDesc": {
-    "message": "Filter rules applied natively by the browser. Nothing is downloaded."
+    "message": "Filterregeln werden nativ vom Browser angewendet. Es wird nichts heruntergeladen."
   },
   "panelFiltersNote": {
-    "message": "Changes apply instantly. Disabling a list stops its network rules; nothing else changes."
+    "message": "Änderungen werden sofort wirksam. Das Deaktivieren einer Liste stoppt deren Netzwerkregeln; sonst ändert sich nichts."
   },
   "panelFiltersSummary": {
-    "message": "$1 of $2 lists · $3 domains"
+    "message": "$1 von $2 Listen · $3 Domains"
   },
   "panelDomains": {
-    "message": "$1 domains"
+    "message": "$1 Domains"
   },
   "panelRecommended": {
-    "message": "Recommended"
+    "message": "Empfohlen"
   },
   "panelVersion": {
     "message": "Version"
   },
   "panelAboutDesc": {
-    "message": "A quieter web. Pick Mode hides distractions; Ad Blocking removes ads and trackers."
+    "message": "Ein ruhigeres Web. Der Auswahlmodus blendet Ablenkungen aus; der Werbeblocker entfernt Werbung und Tracker."
   },
   "panelFeature1Title": {
-    "message": "Native blocking"
+    "message": "Natives Blockieren"
   },
   "panelFeature1Desc": {
-    "message": "Rules run inside the browser, not in a script on every page."
+    "message": "Regeln laufen direkt im Browser, nicht als Skript auf jeder Seite."
   },
   "panelFeature2Title": {
-    "message": "Nothing downloaded"
+    "message": "Kein Herunterladen"
   },
   "panelFeature2Desc": {
-    "message": "Lists ship with the extension. No accounts, no subscriptions."
+    "message": "Listen sind in der Erweiterung enthalten. Keine Konten, keine Abonnements."
   },
   "panelFeature3Title": {
-    "message": "Private by design"
+    "message": "Datenschutz durch Technikgestaltung"
   },
   "panelFeature3Desc": {
-    "message": "No telemetry. Nothing about your browsing is reported."
+    "message": "Keine Telemetrie. Es werden keine Daten über Ihr Surfverhalten gesendet."
   },
   "panelAttributionTitle": {
-    "message": "Filter data"
+    "message": "Filterdaten"
   },
   "panelAttributionBody": {
-    "message": "EasyPrivacy is maintained by the EasyList authors and bundled in a browser-native format. Licensed under CC BY-SA 3.0 / GPLv3."
+    "message": "EasyPrivacy wird von den EasyList-Autoren gepflegt und in einem browsernativen Format bereitgestellt. Lizenziert unter CC BY-SA 3.0 / GPLv3."
   },
   "categoryAds": {
-    "message": "Ads"
+    "message": "Werbung"
   },
   "categorySecurity": {
-    "message": "Security"
+    "message": "Sicherheit"
   },
   "categoryRegional": {
-    "message": "Regions & languages"
+    "message": "Regionen & Sprachen"
   },
   "filterAdsName": {
     "message": "ODAK Ads"
   },
   "filterAdsDesc": {
-    "message": "Display, video and native ad networks."
+    "message": "Display-, Video- und native Werbenetzwerke."
   },
   "filterEasyPrivacyName": {
     "message": "EasyPrivacy"
   },
   "filterEasyPrivacyDesc": {
-    "message": "Trackers, analytics and session recording. Maintained by the EasyList authors."
+    "message": "Tracker, Analysen und Sitzungsaufzeichnungen. Gepflegt von den EasyList-Autoren."
   },
   "filterMobileName": {
-    "message": "Mobile ads"
+    "message": "Mobile Werbung"
   },
   "filterMobileDesc": {
-    "message": "In-app ad SDKs and mediation networks."
+    "message": "In-App-Werbe-SDKs und Vermittlungsnetzwerke."
   },
   "filterRiskyName": {
-    "message": "Pop-ups & risky ads"
+    "message": "Pop-ups & riskante Werbung"
   },
   "filterRiskyDesc": {
-    "message": "Aggressive pop-under, push and low-quality ad networks."
+    "message": "Aggressive Pop-under-, Push- und minderwertige Werbenetzwerke."
   },
   "categoryPrivacy": {
-    "message": "Privacy"
+    "message": "Datenschutz"
   },
   "panelRules": {
     "message": "$1 Regeln"
@@ -330,22 +330,22 @@
     "message": "Listen durchsuchen…"
   },
   "panelNoMatches": {
-    "message": "Keine Listen entsprechen Ihrer Suche."
+    "message": "Keine Listen gefunden, die Ihrer Suche entsprechen."
   },
   "panelForYourLanguage": {
     "message": "Für Ihre Sprache"
   },
   "filterRegionalDesc": {
-    "message": "Regionale Werbe- und Trackerliste für $1."
+    "message": "Regionale Werbe- und Tracker-Liste für $1."
   },
   "panelRegionalAttribution": {
-    "message": "Regionale Listen stammen aus der Regionssammlung von uBlock Origin."
+    "message": "Regionale Listen wurden aus der Regionen-Sammlung von uBlock Origin konvertiert."
   },
   "panelStatistics": {
-    "message": "Statistik"
+    "message": "Statistiken"
   },
   "statsLede": {
-    "message": "Ein ruhiger Überblick über das, was du aufgeräumt hast."
+    "message": "Eine ruhige Aufzeichnung dessen, was Sie entfernt haben."
   },
   "statsHiddenTotal": {
     "message": "Ausgeblendete Elemente"
@@ -360,28 +360,28 @@
     "message": "Letzte $1 Tage"
   },
   "statsPeriodTotal": {
-    "message": "$1 insgesamt"
+    "message": "Gesamt $1"
   },
   "statsDailyAverage": {
     "message": "$1 pro Tag"
   },
   "statsTopSites": {
-    "message": "Top-Websites"
+    "message": "Am häufigsten ausgeblendete Websites"
   },
   "statsNoActivity": {
     "message": "Noch keine Aktivität"
   },
   "statsNoActivityHint": {
-    "message": "Blende ein Element mit dem Auswahlmodus aus, dann erscheint es hier."
+    "message": "Blenden Sie Elemente im Auswahlmodus aus, um sie hier zu sehen."
   },
   "statsNoSites": {
     "message": "Noch keine ausgeblendeten Elemente"
   },
   "statsSince": {
-    "message": "Seit $1"
+    "message": "Seit dem $1"
   },
   "statsBaselineNote": {
-    "message": "$1 Elemente waren bereits ausgeblendet, als die Erfassung begann."
+    "message": "Bei Beginn der Aufzeichnung waren bereits $1 Elemente ausgeblendet."
   },
   "statsPrivacyNote": {
     "message": "Statistiken bleiben auf diesem Gerät."
@@ -399,7 +399,7 @@
     "message": "$1 % weniger als in den vorherigen $2 Tagen"
   },
   "statsInsightSame": {
-    "message": "Etwa gleich wie in den vorherigen $1 Tagen"
+    "message": "Ungefähr gleich wie in den vorherigen $1 Tagen"
   },
   "statsNoActivityPeriod": {
     "message": "Keine Aktivität in diesem Zeitraum"
@@ -408,69 +408,69 @@
     "message": "Entfernte Elemente"
   },
   "statsSeriesHidden": {
-    "message": "Von dir ausgeblendet"
+    "message": "Von Ihnen ausgeblendet"
   },
   "statsSeriesCleaned": {
     "message": "Automatisch bereinigt"
   },
   "statsBarAria": {
-    "message": "$1 — $2 insgesamt ($3 ausgeblendet, $4 bereinigt)"
+    "message": "$1 — insgesamt $2 ($3 ausgeblendet, $4 automatisch)"
   },
   "filterEasyListName": {
     "message": "EasyList"
   },
   "filterEasyListDesc": {
-    "message": "Blocks ads across websites. Connected remotely from easylist.to."
+    "message": "Blockiert Werbung auf Websites. Remote verbunden über easylist.to."
   },
   "panelRemoteBadge": {
     "message": "Remote"
   },
   "panelRemoteLoading": {
-    "message": "Fetching remote list…"
+    "message": "Remote-Liste wird abgerufen…"
   },
   "panelRemoteError": {
-    "message": "Failed to load remote list ($1)"
+    "message": "Remote-Liste konnte nicht geladen werden ($1)"
   },
   "panelRemoteSource": {
     "message": "Remote · $1"
   },
   "panelRemoteRefresh": {
-    "message": "Refresh"
+    "message": "Aktualisieren"
   },
   "filterPeterLoweName": {
     "message": "Peter Lowe's Blocklist"
   },
   "filterPeterLoweDesc": {
-    "message": "Ad and tracking servers. Connected remotely from pgl.yoyo.org."
+    "message": "Werbe- und Tracking-Server. Remote verbunden über pgl.yoyo.org."
   },
   "panelRemotePermission": {
-    "message": "Allow access to $1 to load this list"
+    "message": "Zugriff auf $1 erlauben, um diese Liste zu laden"
   },
   "panelRemoteGrant": {
-    "message": "Allow access"
+    "message": "Zugriff erlauben"
   },
   "filterFanboyAntiFacebookName": {
     "message": "Fanboy's Anti-Facebook List"
   },
   "filterFanboyAntiFacebookDesc": {
-    "message": "Facebook, Instagram and Messenger trackers. Connected remotely from secure.fanboy.co.nz."
+    "message": "Facebook-, Instagram- und Messenger-Tracker. Remote verbunden über secure.fanboy.co.nz."
   },
   "categorySocial": {
-    "message": "Social tools"
+    "message": "Soziale Tools"
   },
   "filterFanboySocialName": {
     "message": "Fanboy's Social Blocking List"
   },
   "filterFanboySocialDesc": {
-    "message": "Social widgets, share buttons and trackers. Connected remotely from easylist.to."
+    "message": "Social-Widgets, Teilen-Schaltflächen und Tracker. Remote verbunden über easylist.to."
   },
   "categoryOther": {
-    "message": "Other"
+    "message": "Sonstiges"
   },
   "filterFanboyAntiFontsName": {
     "message": "Fanboy's Anti-Fonts List"
   },
   "filterFanboyAntiFontsDesc": {
-    "message": "Third-party web fonts and font fingerprinting. Connected remotely from secure.fanboy.co.nz."
+    "message": "Webfonts von Drittanbietern und Font-Fingerprinting. Remote verbunden über secure.fanboy.co.nz."
   }
 }
