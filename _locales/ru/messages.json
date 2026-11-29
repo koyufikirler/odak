@@ -174,154 +174,154 @@
     "message": "Очистить $1"
   },
   "adblockTitle": {
-    "message": "Ad Blocking"
+    "message": "Блокировка рекламы"
   },
   "adblockActive": {
-    "message": "Ads & trackers blocked"
+    "message": "Реклама и трекеры заблокированы"
   },
   "adblockInactive": {
-    "message": "Off — ads and trackers are allowed"
+    "message": "Выключено — реклама и трекеры разрешены"
   },
   "adblockPaused": {
-    "message": "Paused on this site"
+    "message": "Приостановлено на этом сайте"
   },
   "adblockPause": {
-    "message": "Pause on this site"
+    "message": "Приостановить на этом сайте"
   },
   "adblockResume": {
-    "message": "Resume on this site"
+    "message": "Возобновить на этом сайте"
   },
   "aboutFeature4": {
-    "message": "Ads & trackers blocked by default"
+    "message": "Реклама и трекеры блокируются по умолчанию"
   },
   "adblockManage": {
-    "message": "Manage filters"
+    "message": "Управление фильтрами"
   },
   "panelTitle": {
-    "message": "Control Panel"
+    "message": "Панель управления"
   },
   "panelGeneral": {
-    "message": "General"
+    "message": "Общие"
   },
   "panelFilters": {
-    "message": "Filters"
+    "message": "Фильтры"
   },
   "panelAbout": {
-    "message": "About"
+    "message": "О программе"
   },
   "panelOn": {
-    "message": "Protection on"
+    "message": "Защита включена"
   },
   "panelOff": {
-    "message": "Protection off"
+    "message": "Защита выключена"
   },
   "panelProtectionTitle": {
-    "message": "Ad Blocking"
+    "message": "Блокировка рекламы"
   },
   "panelProtectionDesc": {
-    "message": "Blocks ads and trackers across every site."
+    "message": "Блокирует рекламу и трекеры на всех сайтах."
   },
   "panelActiveLists": {
-    "message": "Active lists"
+    "message": "Активные списки"
   },
   "panelPausedCount": {
-    "message": "Paused sites"
+    "message": "Сайты на паузе"
   },
   "panelPausedSites": {
-    "message": "Paused sites"
+    "message": "Сайты на паузе"
   },
   "panelPausedDesc": {
-    "message": "Ad blocking is off on these sites. Everything else stays protected."
+    "message": "На этих сайтах блокировка рекламы отключена. Всё остальное остаётся под защитой."
   },
   "panelNoPaused": {
-    "message": "No paused sites"
+    "message": "Нет сайтов на паузе"
   },
   "panelResumeAll": {
-    "message": "Resume all"
+    "message": "Возобновить все"
   },
   "panelResume": {
-    "message": "Resume"
+    "message": "Возобновить"
   },
   "panelFiltersDesc": {
-    "message": "Filter rules applied natively by the browser. Nothing is downloaded."
+    "message": "Правила фильтрации применяются браузером нативно. Ничего не скачивается."
   },
   "panelFiltersNote": {
-    "message": "Changes apply instantly. Disabling a list stops its network rules; nothing else changes."
+    "message": "Изменения применяются мгновенно. Отключение списка останавливает его сетевые правила; больше ничего не меняется."
   },
   "panelFiltersSummary": {
-    "message": "$1 of $2 lists · $3 domains"
+    "message": "$1 из $2 списков · $3 доменов"
   },
   "panelDomains": {
-    "message": "$1 domains"
+    "message": "$1 доменов"
   },
   "panelRecommended": {
-    "message": "Recommended"
+    "message": "Рекомендуемые"
   },
   "panelVersion": {
-    "message": "Version"
+    "message": "Версия"
   },
   "panelAboutDesc": {
-    "message": "A quieter web. Pick Mode hides distractions; Ad Blocking removes ads and trackers."
+    "message": "Более спокойный веб. Режим выбора скрывает отвлекающие элементы; блокировка рекламы удаляет рекламу и трекеры."
   },
   "panelFeature1Title": {
-    "message": "Native blocking"
+    "message": "Нативная блокировка"
   },
   "panelFeature1Desc": {
-    "message": "Rules run inside the browser, not in a script on every page."
+    "message": "Правила выполняются внутри браузера, а не в виде скрипта на каждой странице."
   },
   "panelFeature2Title": {
-    "message": "Nothing downloaded"
+    "message": "Ничего не скачивается"
   },
   "panelFeature2Desc": {
-    "message": "Lists ship with the extension. No accounts, no subscriptions."
+    "message": "Списки поставляются вместе с расширением. Без аккаунтов и подписок."
   },
   "panelFeature3Title": {
-    "message": "Private by design"
+    "message": "Приватность по замыслу"
   },
   "panelFeature3Desc": {
-    "message": "No telemetry. Nothing about your browsing is reported."
+    "message": "Никакой телеметрии. Данные о вашем просмотре страниц никуда не отправляются."
   },
   "panelAttributionTitle": {
-    "message": "Filter data"
+    "message": "Данные фильтров"
   },
   "panelAttributionBody": {
-    "message": "EasyPrivacy is maintained by the EasyList authors and bundled in a browser-native format. Licensed under CC BY-SA 3.0 / GPLv3."
+    "message": "EasyPrivacy поддерживается авторами EasyList и поставляется в нативном для браузера формате. Распространяется по лицензиям CC BY-SA 3.0 / GPLv3."
   },
   "categoryAds": {
-    "message": "Ads"
+    "message": "Реклама"
   },
   "categorySecurity": {
-    "message": "Security"
+    "message": "Безопасность"
   },
   "categoryRegional": {
-    "message": "Regions & languages"
+    "message": "Регионы и языки"
   },
   "filterAdsName": {
     "message": "ODAK Ads"
   },
   "filterAdsDesc": {
-    "message": "Display, video and native ad networks."
+    "message": "Баннерные, видео- и нативные рекламные сети."
   },
   "filterEasyPrivacyName": {
     "message": "EasyPrivacy"
   },
   "filterEasyPrivacyDesc": {
-    "message": "Trackers, analytics and session recording. Maintained by the EasyList authors."
+    "message": "Трекеры, аналитика и запись сеансов. Поддерживается авторами EasyList."
   },
   "filterMobileName": {
-    "message": "Mobile ads"
+    "message": "Мобильная реклама"
   },
   "filterMobileDesc": {
-    "message": "In-app ad SDKs and mediation networks."
+    "message": "Рекламные SDK в приложениях и сети медиации."
   },
   "filterRiskyName": {
-    "message": "Pop-ups & risky ads"
+    "message": "Всплывающие окна и рискованная реклама"
   },
   "filterRiskyDesc": {
-    "message": "Aggressive pop-under, push and low-quality ad networks."
+    "message": "Агрессивные pop-under, push-уведомления и низкокачественные рекламные сети."
   },
   "categoryPrivacy": {
-    "message": "Privacy"
+    "message": "Приватность"
   },
   "panelRules": {
     "message": "$1 правил"
@@ -330,7 +330,7 @@
     "message": "Поиск по спискам…"
   },
   "panelNoMatches": {
-    "message": "Нет списков, соответствующих запросу."
+    "message": "Списки, соответствующие вашему запросу, не найдены."
   },
   "panelForYourLanguage": {
     "message": "Для вашего языка"
@@ -339,13 +339,13 @@
     "message": "Региональный список рекламы и трекеров для $1."
   },
   "panelRegionalAttribution": {
-    "message": "Региональные списки преобразованы из коллекции регионов uBlock Origin."
+    "message": "Региональные списки конвертированы из коллекции регионов uBlock Origin."
   },
   "panelStatistics": {
     "message": "Статистика"
   },
   "statsLede": {
-    "message": "Тихая летопись того, что вы убрали."
+    "message": "Спокойная запись того, что вы очистили."
   },
   "statsHiddenTotal": {
     "message": "Скрытые элементы"
@@ -360,19 +360,19 @@
     "message": "Последние $1 дней"
   },
   "statsPeriodTotal": {
-    "message": "$1 всего"
+    "message": "Всего $1"
   },
   "statsDailyAverage": {
     "message": "$1 в день"
   },
   "statsTopSites": {
-    "message": "Популярные сайты"
+    "message": "Сайты с наибольшим числом скрытых элементов"
   },
   "statsNoActivity": {
     "message": "Активности пока нет"
   },
   "statsNoActivityHint": {
-    "message": "Скройте элемент в режиме выбора, и он появится здесь."
+    "message": "Скройте элементы в режиме выбора, и они появятся здесь."
   },
   "statsNoSites": {
     "message": "Скрытых элементов пока нет"
@@ -381,10 +381,10 @@
     "message": "С $1"
   },
   "statsBaselineNote": {
-    "message": "$1 элементов уже были скрыты к началу отслеживания."
+    "message": "К началу отслеживания уже было скрыто элементов: $1."
   },
   "statsPrivacyNote": {
-    "message": "Статистика остаётся на этом устройстве."
+    "message": "Статистика хранится на этом устройстве."
   },
   "statsToday": {
     "message": "Сегодня"
@@ -393,13 +393,13 @@
     "message": "Диапазон графика"
   },
   "statsInsightMore": {
-    "message": "На $1% больше, чем за предыдущие $2 дней"
+    "message": "На $1 % больше, чем за предыдущие $2 дн."
   },
   "statsInsightFewer": {
-    "message": "На $1% меньше, чем за предыдущие $2 дней"
+    "message": "На $1 % меньше, чем за предыдущие $2 дн."
   },
   "statsInsightSame": {
-    "message": "Примерно столько же, сколько за предыдущие $1 дней"
+    "message": "Примерно столько же, сколько за предыдущие $1 дн."
   },
   "statsNoActivityPeriod": {
     "message": "За этот период активности нет"
@@ -408,69 +408,69 @@
     "message": "Удалённые элементы"
   },
   "statsSeriesHidden": {
-    "message": "Скрытые вами"
+    "message": "Скрыто вами"
   },
   "statsSeriesCleaned": {
     "message": "Очищено автоматически"
   },
   "statsBarAria": {
-    "message": "$1 — всего $2 (скрыто $3, очищено $4)"
+    "message": "$1 — всего $2 (скрыто: $3, автоматически: $4)"
   },
   "filterEasyListName": {
     "message": "EasyList"
   },
   "filterEasyListDesc": {
-    "message": "Blocks ads across websites. Connected remotely from easylist.to."
+    "message": "Блокирует рекламу на веб-сайтах. Удалённое подключение с easylist.to."
   },
   "panelRemoteBadge": {
-    "message": "Remote"
+    "message": "Удалённый"
   },
   "panelRemoteLoading": {
-    "message": "Fetching remote list…"
+    "message": "Загрузка удалённого списка…"
   },
   "panelRemoteError": {
-    "message": "Failed to load remote list ($1)"
+    "message": "Не удалось загрузить удалённый список ($1)"
   },
   "panelRemoteSource": {
-    "message": "Remote · $1"
+    "message": "Удалённый · $1"
   },
   "panelRemoteRefresh": {
-    "message": "Refresh"
+    "message": "Обновить"
   },
   "filterPeterLoweName": {
-    "message": "Peter Lowe's Blocklist"
+    "message": "Список блокировки Питера Лоу"
   },
   "filterPeterLoweDesc": {
-    "message": "Ad and tracking servers. Connected remotely from pgl.yoyo.org."
+    "message": "Рекламные и отслеживающие серверы. Удалённое подключение с pgl.yoyo.org."
   },
   "panelRemotePermission": {
-    "message": "Allow access to $1 to load this list"
+    "message": "Разрешите доступ к $1, чтобы загрузить этот список"
   },
   "panelRemoteGrant": {
-    "message": "Allow access"
+    "message": "Разрешить доступ"
   },
   "filterFanboyAntiFacebookName": {
-    "message": "Fanboy's Anti-Facebook List"
+    "message": "Список Fanboy против Facebook"
   },
   "filterFanboyAntiFacebookDesc": {
-    "message": "Facebook, Instagram and Messenger trackers. Connected remotely from secure.fanboy.co.nz."
+    "message": "Трекеры Facebook, Instagram и Messenger. Удалённое подключение с secure.fanboy.co.nz."
   },
   "categorySocial": {
-    "message": "Social tools"
+    "message": "Социальные инструменты"
   },
   "filterFanboySocialName": {
-    "message": "Fanboy's Social Blocking List"
+    "message": "Список блокировки социальных элементов Fanboy"
   },
   "filterFanboySocialDesc": {
-    "message": "Social widgets, share buttons and trackers. Connected remotely from easylist.to."
+    "message": "Социальные виджеты, кнопки «Поделиться» и трекеры. Удалённое подключение с easylist.to."
   },
   "categoryOther": {
-    "message": "Other"
+    "message": "Другое"
   },
   "filterFanboyAntiFontsName": {
-    "message": "Fanboy's Anti-Fonts List"
+    "message": "Список Fanboy против шрифтов"
   },
   "filterFanboyAntiFontsDesc": {
-    "message": "Third-party web fonts and font fingerprinting. Connected remotely from secure.fanboy.co.nz."
+    "message": "Сторонние веб-шрифты и фингерпринтинг шрифтов. Удалённое подключение с secure.fanboy.co.nz."
   }
 }
