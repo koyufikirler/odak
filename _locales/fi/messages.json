@@ -174,169 +174,169 @@
     "message": "Tyhjennä $1"
   },
   "adblockTitle": {
-    "message": "Ad Blocking"
+    "message": "Mainosten esto"
   },
   "adblockActive": {
-    "message": "Ads & trackers blocked"
+    "message": "Mainokset ja seuranta estetty"
   },
   "adblockInactive": {
-    "message": "Off — ads and trackers are allowed"
+    "message": "Pois päältä — mainokset ja seuranta sallittu"
   },
   "adblockPaused": {
-    "message": "Paused on this site"
+    "message": "Keskeytetty tällä sivustolla"
   },
   "adblockPause": {
-    "message": "Pause on this site"
+    "message": "Keskeytä tällä sivustolla"
   },
   "adblockResume": {
-    "message": "Resume on this site"
+    "message": "Jatka tällä sivustolla"
   },
   "aboutFeature4": {
-    "message": "Ads & trackers blocked by default"
+    "message": "Mainokset ja seuranta estetty oletuksena"
   },
   "adblockManage": {
-    "message": "Manage filters"
+    "message": "Hallitse suodattimia"
   },
   "panelTitle": {
-    "message": "Control Panel"
+    "message": "Ohjauspaneeli"
   },
   "panelGeneral": {
-    "message": "General"
+    "message": "Yleiset"
   },
   "panelFilters": {
-    "message": "Filters"
+    "message": "Suodattimet"
   },
   "panelAbout": {
-    "message": "About"
+    "message": "Tietoja"
   },
   "panelOn": {
-    "message": "Protection on"
+    "message": "Suojaus päällä"
   },
   "panelOff": {
-    "message": "Protection off"
+    "message": "Suojaus pois päältä"
   },
   "panelProtectionTitle": {
-    "message": "Ad Blocking"
+    "message": "Mainosten esto"
   },
   "panelProtectionDesc": {
-    "message": "Blocks ads and trackers across every site."
+    "message": "Estää mainokset ja seurannan kaikilla sivustoilla."
   },
   "panelActiveLists": {
-    "message": "Active lists"
+    "message": "Aktiiviset listat"
   },
   "panelPausedCount": {
-    "message": "Paused sites"
+    "message": "Keskeytetyt sivustot"
   },
   "panelPausedSites": {
-    "message": "Paused sites"
+    "message": "Keskeytetyt sivustot"
   },
   "panelPausedDesc": {
-    "message": "Ad blocking is off on these sites. Everything else stays protected."
+    "message": "Mainosten esto on pois päältä näillä sivustoilla. Kaikki muu pysyy suojattuna."
   },
   "panelNoPaused": {
-    "message": "No paused sites"
+    "message": "Ei keskeytettyjä sivustoja"
   },
   "panelResumeAll": {
-    "message": "Resume all"
+    "message": "Jatka kaikkia"
   },
   "panelResume": {
-    "message": "Resume"
+    "message": "Jatka"
   },
   "panelFiltersDesc": {
-    "message": "Filter rules applied natively by the browser. Nothing is downloaded."
+    "message": "Selain ottaa suodatussäännöt käyttöön natiivisti. Mitään ei ladata."
   },
   "panelFiltersNote": {
-    "message": "Changes apply instantly. Disabling a list stops its network rules; nothing else changes."
+    "message": "Muutokset astuvat voimaan heti. Listan poistaminen käytöstä pysäyttää sen verkkosäännöt; mikään muu ei muutu."
   },
   "panelFiltersSummary": {
-    "message": "$1 of $2 lists · $3 domains"
+    "message": "$1 / $2 listaa · $3 verkkotunnusta"
   },
   "panelDomains": {
-    "message": "$1 domains"
+    "message": "$1 verkkotunnusta"
   },
   "panelRecommended": {
-    "message": "Recommended"
+    "message": "Suositeltu"
   },
   "panelVersion": {
-    "message": "Version"
+    "message": "Versio"
   },
   "panelAboutDesc": {
-    "message": "A quieter web. Pick Mode hides distractions; Ad Blocking removes ads and trackers."
+    "message": "Rauhallisempi verkko. Valintatila piilottaa häiriötekijät; mainosten esto poistaa mainokset ja seurannan."
   },
   "panelFeature1Title": {
-    "message": "Native blocking"
+    "message": "Natiivi esto"
   },
   "panelFeature1Desc": {
-    "message": "Rules run inside the browser, not in a script on every page."
+    "message": "Säännöt toimivat selaimen sisällä, eivät jokaisella sivulla ajettavana skriptinä."
   },
   "panelFeature2Title": {
-    "message": "Nothing downloaded"
+    "message": "Mitään ei ladata"
   },
   "panelFeature2Desc": {
-    "message": "Lists ship with the extension. No accounts, no subscriptions."
+    "message": "Listat toimitetaan laajennuksen mukana. Ei tilejä, ei tilauksia."
   },
   "panelFeature3Title": {
-    "message": "Private by design"
+    "message": "Yksityinen suunnittelultaan"
   },
   "panelFeature3Desc": {
-    "message": "No telemetry. Nothing about your browsing is reported."
+    "message": "Ei telemetriaa. Selaamisestasi ei lähetetä mitään tietoja."
   },
   "panelAttributionTitle": {
-    "message": "Filter data"
+    "message": "Suodatintiedot"
   },
   "panelAttributionBody": {
-    "message": "EasyPrivacy is maintained by the EasyList authors and bundled in a browser-native format. Licensed under CC BY-SA 3.0 / GPLv3."
+    "message": "EasyPrivacy on EasyListin tekijöiden ylläpitämä ja pakattu selaimen natiiviin muotoon. Lisensoitu CC BY-SA 3.0 / GPLv3 -lisenssillä."
   },
   "categoryAds": {
-    "message": "Ads"
+    "message": "Mainokset"
   },
   "categorySecurity": {
-    "message": "Security"
+    "message": "Tietoturva"
   },
   "categoryRegional": {
-    "message": "Regions & languages"
+    "message": "Alueet ja kielet"
   },
   "filterAdsName": {
     "message": "ODAK Ads"
   },
   "filterAdsDesc": {
-    "message": "Display, video and native ad networks."
+    "message": "Display-, video- ja natiivimainosverkostot."
   },
   "filterEasyPrivacyName": {
     "message": "EasyPrivacy"
   },
   "filterEasyPrivacyDesc": {
-    "message": "Trackers, analytics and session recording. Maintained by the EasyList authors."
+    "message": "Seuranta, analytiikka ja istuntojen tallennus. Ylläpitäjänä EasyListin tekijät."
   },
   "filterMobileName": {
-    "message": "Mobile ads"
+    "message": "Mobiilimainokset"
   },
   "filterMobileDesc": {
-    "message": "In-app ad SDKs and mediation networks."
+    "message": "Sovellusten sisäiset mainos-SDK:t ja välitysverkostot."
   },
   "filterRiskyName": {
-    "message": "Pop-ups & risky ads"
+    "message": "Ponnahdusikkunat ja haitalliset mainokset"
   },
   "filterRiskyDesc": {
-    "message": "Aggressive pop-under, push and low-quality ad networks."
+    "message": "Aggressiiviset taustaponnahdusikkunat, push-ilmoitukset ja heikkolaatuiset mainosverkostot."
   },
   "categoryPrivacy": {
-    "message": "Privacy"
+    "message": "Yksityisyys"
   },
   "panelRules": {
     "message": "$1 sääntöä"
   },
   "panelSearchPlaceholder": {
-    "message": "Hae listoilta…"
+    "message": "Hae listoista…"
   },
   "panelNoMatches": {
-    "message": "Hakua vastaavia listoja ei ole."
+    "message": "Hakuasi vastaavia listoja ei löytynyt."
   },
   "panelForYourLanguage": {
     "message": "Kielellesi"
   },
   "filterRegionalDesc": {
-    "message": "Alueellinen mainos- ja seurantalista kielelle $1."
+    "message": "Alueellinen mainos- ja seurantalista kielelle/alueelle $1."
   },
   "panelRegionalAttribution": {
     "message": "Alueelliset listat on muunnettu uBlock Originin aluekokoelmasta."
@@ -345,7 +345,7 @@
     "message": "Tilastot"
   },
   "statsLede": {
-    "message": "Rauhallinen katsaus siihen, mitä olet siivonnut."
+    "message": "Rauhallinen loki siitä, mitä olet siivonnut."
   },
   "statsHiddenTotal": {
     "message": "Piilotetut elementit"
@@ -366,19 +366,19 @@
     "message": "$1 päivässä"
   },
   "statsTopSites": {
-    "message": "Suosikkisivustot"
+    "message": "Eniten piilotetut sivustot"
   },
   "statsNoActivity": {
     "message": "Ei vielä toimintaa"
   },
   "statsNoActivityHint": {
-    "message": "Piilota elementti valintatilassa, niin se näkyy täällä."
+    "message": "Piilota elementtejä valintatilassa, niin ne näkyvät täällä."
   },
   "statsNoSites": {
     "message": "Ei vielä piilotettuja elementtejä"
   },
   "statsSince": {
-    "message": "$1 lähtien"
+    "message": "Alkaen $1"
   },
   "statsBaselineNote": {
     "message": "$1 elementtiä oli jo piilotettu seurannan alkaessa."
@@ -393,84 +393,84 @@
     "message": "Kaavion aikaväli"
   },
   "statsInsightMore": {
-    "message": "$1 % enemmän kuin edellisinä $2 päivänä"
+    "message": "$1 % enemmän kuin edellisen $2 päivän aikana"
   },
   "statsInsightFewer": {
-    "message": "$1 % vähemmän kuin edellisinä $2 päivänä"
+    "message": "$1 % vähemmän kuin edellisen $2 päivän aikana"
   },
   "statsInsightSame": {
-    "message": "Suunnilleen sama kuin edellisinä $1 päivänä"
+    "message": "Noin saman verran kuin edellisen $1 päivän aikana"
   },
   "statsNoActivityPeriod": {
-    "message": "Ei toimintaa tällä jaksolla"
+    "message": "Ei toimintaa tällä ajanjaksolla"
   },
   "statsRemovedTotal": {
     "message": "Poistetut elementit"
   },
   "statsSeriesHidden": {
-    "message": "Sinun piilottamasi"
+    "message": "Itse piilottamasi"
   },
   "statsSeriesCleaned": {
-    "message": "Automaattisesti siivottu"
+    "message": "Automaattisesti siivotut"
   },
   "statsBarAria": {
-    "message": "$1 — yhteensä $2 ($3 piilotettu, $4 siivottu)"
+    "message": "$1 — yhteensä $2 ($3 piilotettua, $4 automaattista)"
   },
   "filterEasyListName": {
     "message": "EasyList"
   },
   "filterEasyListDesc": {
-    "message": "Blocks ads across websites. Connected remotely from easylist.to."
+    "message": "Estää mainoksia verkkosivustoilla. Yhdistetty etänä osoitteesta easylist.to."
   },
   "panelRemoteBadge": {
-    "message": "Remote"
+    "message": "Etä"
   },
   "panelRemoteLoading": {
-    "message": "Fetching remote list…"
+    "message": "Haetaan etälistaa…"
   },
   "panelRemoteError": {
-    "message": "Failed to load remote list ($1)"
+    "message": "Etälistan lataaminen epäonnistui ($1)"
   },
   "panelRemoteSource": {
-    "message": "Remote · $1"
+    "message": "Etä · $1"
   },
   "panelRemoteRefresh": {
-    "message": "Refresh"
+    "message": "Päivitä"
   },
   "filterPeterLoweName": {
-    "message": "Peter Lowe's Blocklist"
+    "message": "Peter Lowen estolista"
   },
   "filterPeterLoweDesc": {
-    "message": "Ad and tracking servers. Connected remotely from pgl.yoyo.org."
+    "message": "Mainos- ja seurantapalvelimet. Yhdistetty etänä osoitteesta pgl.yoyo.org."
   },
   "panelRemotePermission": {
-    "message": "Allow access to $1 to load this list"
+    "message": "Salli pääsy osoitteeseen $1 tämän listan lataamiseksi"
   },
   "panelRemoteGrant": {
-    "message": "Allow access"
+    "message": "Salli pääsy"
   },
   "filterFanboyAntiFacebookName": {
-    "message": "Fanboy's Anti-Facebook List"
+    "message": "Fanboyn Anti-Facebook-lista"
   },
   "filterFanboyAntiFacebookDesc": {
-    "message": "Facebook, Instagram and Messenger trackers. Connected remotely from secure.fanboy.co.nz."
+    "message": "Facebookin, Instagramin ja Messengerin seuranta. Yhdistetty etänä osoitteesta secure.fanboy.co.nz."
   },
   "categorySocial": {
-    "message": "Social tools"
+    "message": "Sosiaalisen median työkalut"
   },
   "filterFanboySocialName": {
-    "message": "Fanboy's Social Blocking List"
+    "message": "Fanboyn sosiaalisen median estolista"
   },
   "filterFanboySocialDesc": {
-    "message": "Social widgets, share buttons and trackers. Connected remotely from easylist.to."
+    "message": "Sosiaalisen median widgetit, jakopainikkeet ja seuranta. Yhdistetty etänä osoitteesta easylist.to."
   },
   "categoryOther": {
-    "message": "Other"
+    "message": "Muut"
   },
   "filterFanboyAntiFontsName": {
-    "message": "Fanboy's Anti-Fonts List"
+    "message": "Fanboyn Anti-Fonts-lista"
   },
   "filterFanboyAntiFontsDesc": {
-    "message": "Third-party web fonts and font fingerprinting. Connected remotely from secure.fanboy.co.nz."
+    "message": "Kolmannen osapuolen verkkofontit ja fonttien sormenjälkitunnistus. Yhdistetty etänä osoitteesta secure.fanboy.co.nz."
   }
 }
