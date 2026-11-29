@@ -472,5 +472,14 @@
     },
     "filterFanboyAntiFontsDesc": {
         "message": "타사 웹 글꼴 및 글꼴 핑거프린팅을 차단합니다. secure.fanboy.co.nz에서 원격으로 연결됩니다."
+    },
+    "categoryVisual": {
+        "message": "시각적 방해 요소"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy 성가신 요소 차단 목록"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "페이지를 어수선하게 만들고 방해가 되는 쿠키 알림, 팝업 및 기타 불필요한 오버레이를 조용히 숨깁니다."
     }
 }

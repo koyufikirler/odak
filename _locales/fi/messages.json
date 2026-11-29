@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Kolmannen osapuolen verkkofontit ja fonttien sormenjälkitunnistus. Yhdistetty etänä osoitteesta secure.fanboy.co.nz."
+  },
+  "categoryVisual": {
+    "message": "Visuaalinen häly"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Fanboyn häiriötekijöiden estolista"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Piilottaa huomaamattomasti evästeilmoitukset, ponnahdusikkunat ja muut tarpeettomat peittokuvat, jotka sotkevat sivua ja ovat tiellä."
   }
 }

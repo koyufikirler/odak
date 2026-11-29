@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Üçüncü taraf web yazı tipleri ve yazı tipi parmak izi. secure.fanboy.co.nz adresinden uzaktan bağlanır."
+  },
+  "categoryVisual": {
+    "message": "Görsel gürültü"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Fanboy'un Rahatsız Edici Öğeler Listesi"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Çerez bildirimlerini, açılır pencereleri ve sayfa düzenini bozan, oyalayan gereksiz katmanları sessizce gizler."
   }
 }

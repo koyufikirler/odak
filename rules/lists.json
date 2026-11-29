@@ -13,6 +13,10 @@
       "nameKey": "categorySocial"
     },
     {
+      "id": "visual",
+      "nameKey": "categoryVisual"
+    },
+    {
       "id": "security",
       "nameKey": "categorySecurity"
     },
@@ -93,6 +97,16 @@
       "category": "other",
       "nameKey": "filterFanboyAntiFontsName",
       "descKey": "filterFanboyAntiFontsDesc",
+      "defaultEnabled": false,
+      "recommended": false,
+      "attribution": "Fanboy"
+    },
+    {
+      "id": "fanboy-annoyance",
+      "remoteUrl": "https://secure.fanboy.co.nz/fanboy-annoyance.txt",
+      "category": "visual",
+      "nameKey": "filterFanboyAnnoyanceName",
+      "descKey": "filterFanboyAnnoyanceDesc",
       "defaultEnabled": false,
       "recommended": false,
       "attribution": "Fanboy"

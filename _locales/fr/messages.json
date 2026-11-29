@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Polices web tierces et empreinte numérique des polices. Connecté à distance depuis secure.fanboy.co.nz."
+  },
+  "categoryVisual": {
+    "message": "Bruit visuel"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Liste anti-nuisances de Fanboy"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Masque discrètement les avis de cookies, les pop-ups et les autres superpositions inutiles qui encombrent la page et gênent la navigation."
   }
 }

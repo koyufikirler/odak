@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Fuentes web de terceros y fingerprinting de fuentes. Conectado de forma remota desde secure.fanboy.co.nz."
+  },
+  "categoryVisual": {
+    "message": "Ruido visual"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Lista de molestias de Fanboy"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Oculta discretamente los avisos de cookies, ventanas emergentes y otras superposiciones innecesarias que saturan la página y estorban."
   }
 }

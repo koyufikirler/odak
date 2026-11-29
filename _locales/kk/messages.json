@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Үшінші тарап веб-қаріптері және қаріптер арқылы саусақ ізін алу (fingerprinting). secure.fanboy.co.nz сайтынан қашықтан қосылған."
+  },
+  "categoryVisual": {
+    "message": "Көрнекі шуыл"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Fanboy-дың кедергі келтіретін элементтер тізімі"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Бетті шатастыратын және кедергі келтіретін cookie хабарламаларын, қалқымалы терезелер мен басқа да қажетсіз қабаттарды білдірмей жасырады."
   }
 }

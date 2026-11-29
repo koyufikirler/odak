@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Tredjeparts nettskrifter og skrift-fingeravtrykk. Tilkoblet eksternt fra secure.fanboy.co.nz."
+  },
+  "categoryVisual": {
+    "message": "Visuell støy"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Fanboys liste mot forstyrrelser"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Skjuler i stillhet informasjonskapselvarsler, sprettoppvinduer og andre unødvendige overlegg som roter til siden og er i veien."
   }
 }

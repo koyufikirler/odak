@@ -278,6 +278,16 @@ const LISTS = [
     attribution: 'Fanboy',
   },
   {
+    id: 'fanboy-annoyance',
+    remoteUrl: 'https://secure.fanboy.co.nz/fanboy-annoyance.txt',
+    category: 'visual',
+    nameKey: 'filterFanboyAnnoyanceName',
+    descKey: 'filterFanboyAnnoyanceDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'Fanboy',
+  },
+  {
     id: 'mobile',
     file: 'mobile.json',
     category: 'ads',
@@ -303,9 +313,10 @@ const CATEGORIES = [
   { id: 'ads', nameKey: 'categoryAds' },
   { id: 'privacy', nameKey: 'categoryPrivacy' },
   { id: 'social', nameKey: 'categorySocial' },
+  { id: 'visual', nameKey: 'categoryVisual' },
   { id: 'security', nameKey: 'categorySecurity' },
-  { id: 'regional', nameKey: 'categoryRegional' },
   { id: 'other', nameKey: 'categoryOther' },
+  { id: 'regional', nameKey: 'categoryRegional' },
 ];
 
 const DOMAINS_PER_RULE = 200;

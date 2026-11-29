@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Third-party web fonts and font fingerprinting. Connected remotely from secure.fanboy.co.nz."
+  },
+  "categoryVisual": {
+    "message": "Visual noise"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Fanboy's Annoyance List"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Quietly hides cookie notices, pop-ups and other needless overlays that clutter the page and get in the way."
   }
 }

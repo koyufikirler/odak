@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Font web di terze parti e fingerprinting dei font. Connesso da remoto da secure.fanboy.co.nz."
+  },
+  "categoryVisual": {
+    "message": "Rumore visivo"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Elenco anti-fastidi di Fanboy"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Nasconde discretamente gli avvisi sui cookie, i pop-up e altre sovrapposizioni superflue che ingombrano la pagina e danno fastidio."
   }
 }

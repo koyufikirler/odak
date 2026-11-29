@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Сторонние веб-шрифты и фингерпринтинг шрифтов. Удалённое подключение с secure.fanboy.co.nz."
+  },
+  "categoryVisual": {
+    "message": "Визуальный шум"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Список раздражающих элементов Fanboy"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Незаметно скрывает уведомления о файлах cookie, всплывающие окна и другие ненужные наложения, которые загромождают страницу и мешают просмотру."
   }
 }

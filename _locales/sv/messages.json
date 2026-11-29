@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Webbtypsnitt från tredje part och typsnitts-fingeravtryck. Fjärransluten från secure.fanboy.co.nz."
+  },
+  "categoryVisual": {
+    "message": "Visuellt brus"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Fanboys lista mot störningsmoment"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Döljer diskret cookiemeddelanden, popup-fönster och andra onödiga överlägg som skräpar ned sidan och är i vägen."
   }
 }

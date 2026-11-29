@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Webfonts von Drittanbietern und Font-Fingerprinting. Remote verbunden über secure.fanboy.co.nz."
+  },
+  "categoryVisual": {
+    "message": "Visuelle Ablenkung"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Fanboy's Annoyance List"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Blendet Cookie-Hinweise, Pop-ups und andere unnötige Overlays, die die Seite überladen und stören, dezent aus."
   }
 }

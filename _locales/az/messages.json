@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "Üçüncü tərəf veb şriftləri və şrift barmaq izi. secure.fanboy.co.nz saytından uzaqdan qoşulur."
+  },
+  "categoryVisual": {
+    "message": "Vizual səs-küy"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Fanboy-un Narahatedici Elementlər Siyahısı"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "Səhifəni qarışdıran və mane olan kuki bildirişlərini, açılan pəncərələri və digər lazımsız örtükləri sakitcə gizlədir."
   }
 }

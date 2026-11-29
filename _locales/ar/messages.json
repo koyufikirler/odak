@@ -471,6 +471,15 @@
     "message": "Fanboy's Anti-Fonts List"
   },
   "filterFanboyAntiFontsDesc": {
-    "message": "Third-party web fonts and font fingerprinting. Connected remotely from secure.fanboy.co.nz."
+    "message": "خطوط الويب التابعة لجهات خارجية وبصمة الخطوط. متصلة عن بُعد من secure.fanboy.co.nz."
+  },
+  "categoryVisual": {
+    "message": "التشويش البصري"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "قائمة Fanboy لحجب الإزعاج"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "تُخفي بهدوء إشعارات ملفات تعريف الارتباط والنوافذ المنبثقة والعناصر المتراكبة غير الضرورية التي تُسبب فوضى في الصفحة وتعترض طريقك."
   }
 }

@@ -472,5 +472,14 @@
   },
   "filterFanboyAntiFontsDesc": {
     "message": "第三方网页字体和字体指纹跟踪。从 secure.fanboy.co.nz 远程连接。"
+  },
+  "categoryVisual": {
+    "message": "视觉干扰"
+  },
+  "filterFanboyAnnoyanceName": {
+    "message": "Fanboy 烦恼元素列表"
+  },
+  "filterFanboyAnnoyanceDesc": {
+    "message": "静默隐藏使页面杂乱并影响浏览的 Cookie 提示、弹窗及其他多余的悬浮层。"
   }
 }
