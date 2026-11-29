@@ -1,48 +1,48 @@
 {
   "menuKeys": {
-    "message": "키"
+    "message": "Пернелер"
   },
   "keysTitle": {
-    "message": "키보드 단축키"
+    "message": "Пернелер тіркесімдері"
   },
   "keysDescription": {
-    "message": "단축키를 클릭한 다음 사용할 키를 누르세요."
+    "message": "Тіркесімді басыңыз, содан кейін пайдаланғыңыз келетін пернелерді басыңыз."
   },
   "keysReset": {
-    "message": "초기화"
+    "message": "Қалпына келтіру"
   },
   "keysNote": {
-    "message": "단축키는 웹페이지에서 작동합니다. 입력란에 입력하는 동안에는 실행되지 않습니다."
+    "message": "Тіркесімдер веб-беттерде жұмыс істейді. Өріске мәтін теріп жатқанда олар іске қосылмайды."
   },
   "keysRecording": {
-    "message": "키를 누르세요."
+    "message": "Пернелер тіркесімін басыңыз…"
   },
   "keysConflict": {
-    "message": "해당 단축키가 이미 사용 중입니다."
+    "message": "Бұл тіркесім қазірдің өзінде қолданыста."
   },
   "keysSaved": {
-    "message": "단축키가 저장되었습니다."
+    "message": "Тіркесім сақталды."
   },
   "keysResetSuccess": {
-    "message": "기본 단축키가 복원되었습니다."
+    "message": "Әдепкі тіркесімдер қалпына келтірілді."
   },
   "shortcutTogglePickMode": {
-    "message": "선택 모드 전환"
+    "message": "Таңдау режимін қосу/өшіру"
   },
   "shortcutExitPickMode": {
-    "message": "선택 모드 종료"
+    "message": "Таңдау режимінен шығу"
   },
   "shortcutUndoLast": {
-    "message": "마지막 실행 취소"
+    "message": "Соңғысын болдырмау"
   },
   "shortcutRestoreAll": {
-    "message": "모두 복원"
+    "message": "Барлығын қалпына келтіру"
   },
   "extName": {
     "message": "ODAK"
   },
   "extDesc": {
-    "message": "Керемет бөлшектердің еру эффектісі арқылы кез келген веб-беттегі алаңдататын элементтерді жасырыңыз."
+    "message": "Кез келген веб-беттегі алаңдататын элементтерді әсерлі бөлшектерге ыдырау эффектісімен жасырыңыз. Таңдау үшін басыңыз, ыдырауын тамашалаңыз."
   },
   "tagline": {
     "message": "Маңызды нәрсеге назар аударыңыз"
@@ -51,16 +51,16 @@
     "message": "Таңдау режимі"
   },
   "pickModeInactive": {
-    "message": "Жасыру үшін элементтердің үстіне апарыңыз"
+    "message": "Элементтерді жасыру үшін меңзерді үстіне апарыңыз"
   },
   "pickModeActive": {
-    "message": "Жою үшін кез келген элементті басыңыз"
+    "message": "Ыдырату үшін кез келген элементті басыңыз"
   },
   "pickHintInactive": {
-    "message": "Жасыруды бастау үшін түймені басыңыз"
+    "message": "Алаңдататын элементтерді жасыруды бастау үшін қосқышты басыңыз"
   },
   "pickHintActive": {
-    "message": "Таңдау үшін үстіне апарыңыз • Жою үшін басыңыз • Тоқтату үшін Esc"
+    "message": "Таңдау үшін апарыңыз • Ыдырату үшін басыңыз • Тоқтату үшін Esc басыңыз"
   },
   "pickHintRestricted": {
     "message": "Бұл бетте қолжетімсіз"
@@ -72,13 +72,13 @@
     "message": "Бетте жасырылған"
   },
   "badgeInactive": {
-    "message": "Бексенді емес"
+    "message": "Белсенді емес"
   },
   "badgeActive": {
     "message": "Белсенді"
   },
   "btnUndo": {
-    "message": "Болдырмау"
+    "message": "Соңғысын болдырмау"
   },
   "btnRestore": {
     "message": "Барлығын қалпына келтіру"
@@ -87,10 +87,10 @@
     "message": "Дайын (Esc)"
   },
   "footerText": {
-    "message": "Таңдау режимінен шығу үшін Esc басыңыз"
+    "message": "Таңдау режимінен шығу үшін Esc пернесін басыңыз"
   },
   "footerTextShortcut": {
-    "message": "Таңдау режимінен шығу үшін $1 басыңыз"
+    "message": "Таңдау режимінен шығу үшін $1 пернесін басыңыз"
   },
   "barHidden": {
     "message": "Жасырылған:"
@@ -111,34 +111,34 @@
     "message": "Біз туралы"
   },
   "aboutTagline": {
-    "message": "Тек назар аудару, алаңдаусыз"
+    "message": "Таза зейін, нөл алаңдаушылық"
   },
   "aboutDesc": {
-    "message": "Алаңдататын нәрселерді жасырғыш кез келген веб-бетті оңай тазалауға көмектеседі."
+    "message": "Distraction Hider бір рет басу арқылы бөлшектерге ыдырату эффектісімен кез келген веб-бетті артық элементтерден оңай тазартуға мүмкіндік береді."
   },
   "aboutFeature1": {
-    "message": "Элементтердің лезде еруі"
+    "message": "Элементтердің лезде ыдырауы"
   },
   "aboutFeature2": {
-    "message": "100% Құпиялылық, бақылаусыз"
+    "message": "100% құпия, ешқандай бақылау жоқ"
   },
   "aboutFeature3": {
     "message": "Өте жылдам және жеңіл"
   },
   "aboutVersion": {
-    "message": "Нұсқа"
+    "message": "Нұсқасы"
   },
   "donateTitle": {
     "message": "Бізді қолдаңыз"
   },
   "donateSubtitle": {
-    "message": "Тегін әрі жарнамасыз қалуына көмектесіңіз"
+    "message": "Бұл құралдың тегін және жарнамасыз болып қалуына көмектесіңіз"
   },
   "donateDesc": {
-    "message": "Бұл құрал ұнаса, оның дамуына қолдау көрсете аласыз."
+    "message": "Егер сізге Distraction Hider ұнаса, оның алдағы дамуын қолдауды қарастырыңыз. Әрбір үлес жобаның жұмысын жалғастыруға көмектеседі!"
   },
   "donateCoffee": {
-    "message": "Кофе алып беріңіз"
+    "message": "Buy Me a Coffee"
   },
   "donateSponsors": {
     "message": "GitHub Sponsors"
@@ -150,7 +150,7 @@
     "message": "Open Collective"
   },
   "donateReview": {
-    "message": "Бағалау және пікір"
+    "message": "Бағалау және пікір қалдыру"
   },
   "btnBack": {
     "message": "Артқа"
@@ -159,184 +159,184 @@
     "message": "Сайттар"
   },
   "sitesTotalHidden": {
-    "message": "Жалпы жасырылған"
+    "message": "Барлығы жасырылған"
   },
   "clearAll": {
-    "message": "Барлығын тазалау"
+    "message": "Барлығын тазарту"
   },
   "sitesEmpty": {
     "message": "Ешбір сайтта жасырылған элементтер жоқ"
   },
   "siteHiddenCount": {
-    "message": "$1 жасырылған"
+    "message": "$1 жасырылды"
   },
   "clearSite": {
-    "message": "$1 тазалау"
+    "message": "$1 тазарту"
   },
   "adblockTitle": {
-    "message": "Ad Blocking"
+    "message": "Жарнаманы бұғаттау"
   },
   "adblockActive": {
-    "message": "Ads & trackers blocked"
+    "message": "Жарнамалар мен трекерлер бұғатталған"
   },
   "adblockInactive": {
-    "message": "Off — ads and trackers are allowed"
+    "message": "Өшірулі — жарнамалар мен трекерлерге рұқсат етілген"
   },
   "adblockPaused": {
-    "message": "Paused on this site"
+    "message": "Бұл сайтта уақытша тоқтатылған"
   },
   "adblockPause": {
-    "message": "Pause on this site"
+    "message": "Бұл сайтта уақытша тоқтату"
   },
   "adblockResume": {
-    "message": "Resume on this site"
+    "message": "Бұл сайтта жалғастыру"
   },
   "aboutFeature4": {
-    "message": "Ads & trackers blocked by default"
+    "message": "Жарнамалар мен трекерлер әдепкі бойынша бұғатталады"
   },
   "adblockManage": {
-    "message": "Manage filters"
+    "message": "Сүзгілерді басқару"
   },
   "panelTitle": {
-    "message": "Control Panel"
+    "message": "Басқару панелі"
   },
   "panelGeneral": {
-    "message": "General"
+    "message": "Жалпы"
   },
   "panelFilters": {
-    "message": "Filters"
+    "message": "Сүзгілер"
   },
   "panelAbout": {
-    "message": "About"
+    "message": "Қосымша туралы"
   },
   "panelOn": {
-    "message": "Protection on"
+    "message": "Қорғаныс қосулы"
   },
   "panelOff": {
-    "message": "Protection off"
+    "message": "Қорғаныс өшірулі"
   },
   "panelProtectionTitle": {
-    "message": "Ad Blocking"
+    "message": "Жарнаманы бұғаттау"
   },
   "panelProtectionDesc": {
-    "message": "Blocks ads and trackers across every site."
+    "message": "Барлық сайттарда жарнамалар мен трекерлерді бұғаттайды."
   },
   "panelActiveLists": {
-    "message": "Active lists"
+    "message": "Белсенді тізімдер"
   },
   "panelPausedCount": {
-    "message": "Paused sites"
+    "message": "Тоқтатылған сайттар"
   },
   "panelPausedSites": {
-    "message": "Paused sites"
+    "message": "Тоқтатылған сайттар"
   },
   "panelPausedDesc": {
-    "message": "Ad blocking is off on these sites. Everything else stays protected."
+    "message": "Бұл сайттарда жарнаманы бұғаттау өшірулі. Қалған барлық сайттар қорғалған күйде қалады."
   },
   "panelNoPaused": {
-    "message": "No paused sites"
+    "message": "Тоқтатылған сайттар жоқ"
   },
   "panelResumeAll": {
-    "message": "Resume all"
+    "message": "Барлығын жалғастыру"
   },
   "panelResume": {
-    "message": "Resume"
+    "message": "Жалғастыру"
   },
   "panelFiltersDesc": {
-    "message": "Filter rules applied natively by the browser. Nothing is downloaded."
+    "message": "Сүзгі ережелерін браузердің өзі тікелей қолданады. Ештеңе жүктелмейді."
   },
   "panelFiltersNote": {
-    "message": "Changes apply instantly. Disabling a list stops its network rules; nothing else changes."
+    "message": "Өзгерістер бірден қолданылады. Тізімді өшіру оның желілік ережелерін тоқтатады; басқа ештеңе өзгермейді."
   },
   "panelFiltersSummary": {
-    "message": "$1 of $2 lists · $3 domains"
+    "message": "$2 тізімнің $1-і · $3 домен"
   },
   "panelDomains": {
-    "message": "$1 domains"
+    "message": "$1 домен"
   },
   "panelRecommended": {
-    "message": "Recommended"
+    "message": "Ұсынылады"
   },
   "panelVersion": {
-    "message": "Version"
+    "message": "Нұсқасы"
   },
   "panelAboutDesc": {
-    "message": "A quieter web. Pick Mode hides distractions; Ad Blocking removes ads and trackers."
+    "message": "Тыныш веб-кеңістік. Таңдау режимі алаңдататын элементтерді жасырады; Жарнаманы бұғаттау жарнамалар мен трекерлерді жояды."
   },
   "panelFeature1Title": {
-    "message": "Native blocking"
+    "message": "Кіріктірілген бұғаттау"
   },
   "panelFeature1Desc": {
-    "message": "Rules run inside the browser, not in a script on every page."
+    "message": "Ережелер әр беттегі скрипт арқылы емес, тікелей браузердің ішінде орындалады."
   },
   "panelFeature2Title": {
-    "message": "Nothing downloaded"
+    "message": "Ештеңе жүктелмейді"
   },
   "panelFeature2Desc": {
-    "message": "Lists ship with the extension. No accounts, no subscriptions."
+    "message": "Тізімдер кеңейтіммен бірге жеткізіледі. Есептік жазбалар да, жазылымдар да жоқ."
   },
   "panelFeature3Title": {
-    "message": "Private by design"
+    "message": "Әуелден құпия"
   },
   "panelFeature3Desc": {
-    "message": "No telemetry. Nothing about your browsing is reported."
+    "message": "Телеметрия жоқ. Браузердегі әрекеттеріңіз туралы ешқандай дерек жіберілмейді."
   },
   "panelAttributionTitle": {
-    "message": "Filter data"
+    "message": "Сүзгі деректері"
   },
   "panelAttributionBody": {
-    "message": "EasyPrivacy is maintained by the EasyList authors and bundled in a browser-native format. Licensed under CC BY-SA 3.0 / GPLv3."
+    "message": "EasyPrivacy тізіміне EasyList авторлары қолдау көрсетеді және ол браузерге тән форматта жинақталған. CC BY-SA 3.0 / GPLv3 лицензиясы бойынша таратылады."
   },
   "categoryAds": {
-    "message": "Ads"
+    "message": "Жарнамалар"
   },
   "categorySecurity": {
-    "message": "Security"
+    "message": "Қауіпсіздік"
   },
   "categoryRegional": {
-    "message": "Regions & languages"
+    "message": "Аймақтар мен тілдер"
   },
   "filterAdsName": {
     "message": "ODAK Ads"
   },
   "filterAdsDesc": {
-    "message": "Display, video and native ad networks."
+    "message": "Баннерлік, бейне және табиғи (native) жарнама желілері."
   },
   "filterEasyPrivacyName": {
     "message": "EasyPrivacy"
   },
   "filterEasyPrivacyDesc": {
-    "message": "Trackers, analytics and session recording. Maintained by the EasyList authors."
+    "message": "Трекерлер, аналитика және сеанстарды жазу құралдары. EasyList авторлары қолдайды."
   },
   "filterMobileName": {
-    "message": "Mobile ads"
+    "message": "Мобильді жарнамалар"
   },
   "filterMobileDesc": {
-    "message": "In-app ad SDKs and mediation networks."
+    "message": "Қолданба ішіндегі жарнамалық SDK және медиация желілері."
   },
   "filterRiskyName": {
-    "message": "Pop-ups & risky ads"
+    "message": "Қалқымалы терезелер мен қауіпті жарнамалар"
   },
   "filterRiskyDesc": {
-    "message": "Aggressive pop-under, push and low-quality ad networks."
+    "message": "Агрессивті pop-under, push-хабарламалар және сапасыз жарнама желілері."
   },
   "categoryPrivacy": {
-    "message": "Privacy"
+    "message": "Құпиялылық"
   },
   "panelRules": {
     "message": "$1 ереже"
   },
   "panelSearchPlaceholder": {
-    "message": "Тізімдерден іздеу…"
+    "message": "Тізімдерді іздеу…"
   },
   "panelNoMatches": {
-    "message": "Іздеуіңізге сәйкес тізім жоқ."
+    "message": "Іздеуіңізге сәйкес келетін тізімдер табылмады."
   },
   "panelForYourLanguage": {
     "message": "Сіздің тіліңіз үшін"
   },
   "filterRegionalDesc": {
-    "message": "$1 үшін аймақтық жарнама және трекерлер тізімі."
+    "message": "$1 тіліне арналған аймақтық жарнама мен трекерлер тізімі."
   },
   "panelRegionalAttribution": {
     "message": "Аймақтық тізімдер uBlock Origin аймақтар жинағынан түрлендірілген."
@@ -345,7 +345,7 @@
     "message": "Статистика"
   },
   "statsLede": {
-    "message": "Тазалағандарыңыздың тыныш жазбасы."
+    "message": "Сіз тазартқан нәрселердің тыныш есебі."
   },
   "statsHiddenTotal": {
     "message": "Жасырылған элементтер"
@@ -354,7 +354,7 @@
     "message": "Белсенді күндер"
   },
   "statsSites": {
-    "message": "Тазаланған сайттар"
+    "message": "Тазартылған сайттар"
   },
   "statsRange": {
     "message": "Соңғы $1 күн"
@@ -372,105 +372,105 @@
     "message": "Әзірге белсенділік жоқ"
   },
   "statsNoActivityHint": {
-    "message": "Таңдау режимімен элементті жасырыңыз, ол осында көрінеді."
+    "message": "Қорғанысты қосып сайттарды шолыңыз немесе Таңдау режимі арқылы элементті жасырыңыз."
   },
   "statsNoSites": {
-    "message": "Әзірге жасырылған элемент жоқ"
+    "message": "Әзірге жасырылған элементтер жоқ"
   },
   "statsSince": {
     "message": "$1 бастап"
   },
   "statsBaselineNote": {
-    "message": "Бақылау басталғанда $1 элемент жасырылған болатын."
+    "message": "Бақылау басталған кезде $1 элемент бұрыннан жасырылған болатын."
   },
   "statsPrivacyNote": {
-    "message": "Статистика осы құрылғыда қалады."
+    "message": "Статистика осы құрылғыда сақталады."
   },
   "statsToday": {
     "message": "Бүгін"
   },
   "statsChartRange": {
-    "message": "Диаграмма ауқымы"
+    "message": "Диаграмма аралығы"
   },
   "statsInsightMore": {
-    "message": "Алдыңғы $2 күнмен салыстырғанда $1% көп"
+    "message": "Алдыңғы $2 күнге қарағанда $1% көбірек"
   },
   "statsInsightFewer": {
-    "message": "Алдыңғы $2 күнмен салыстырғанда $1% аз"
+    "message": "Алдыңғы $2 күнге қарағанда $1% азырақ"
   },
   "statsInsightSame": {
     "message": "Алдыңғы $1 күнмен шамамен бірдей"
   },
   "statsNoActivityPeriod": {
-    "message": "Бұл кезеңде белсенділік жоқ"
+    "message": "Бұл кезеңде белсенділік болмады"
   },
   "statsRemovedTotal": {
     "message": "Жойылған элементтер"
   },
   "statsSeriesHidden": {
-    "message": "Сіз жасырғандар"
+    "message": "Сіз жасырған"
   },
   "statsSeriesCleaned": {
-    "message": "Автоматты тазаланған"
+    "message": "Автоматты түрде тазартылған"
   },
   "statsBarAria": {
-    "message": "$1 — барлығы $2 ($3 жасырылған, $4 автоматты)"
+    "message": "$1 — барлығы $2 ($3 жасырылған, $4 тазартылған)"
   },
   "filterEasyListName": {
     "message": "EasyList"
   },
   "filterEasyListDesc": {
-    "message": "Blocks ads across websites. Connected remotely from easylist.to."
+    "message": "Веб-сайттардағы жарнамаларды бұғаттайды. easylist.to сайтынан қашықтан қосылған."
   },
   "panelRemoteBadge": {
-    "message": "Remote"
+    "message": "Қашықтан"
   },
   "panelRemoteLoading": {
-    "message": "Fetching remote list…"
+    "message": "Қашықтағы тізім жүктелуде…"
   },
   "panelRemoteError": {
-    "message": "Failed to load remote list ($1)"
+    "message": "Қашықтағы тізімді жүктеу сәтсіз аяқталды ($1)"
   },
   "panelRemoteSource": {
-    "message": "Remote · $1"
+    "message": "Қашықтан · $1"
   },
   "panelRemoteRefresh": {
-    "message": "Refresh"
+    "message": "Жаңарту"
   },
   "filterPeterLoweName": {
     "message": "Peter Lowe's Blocklist"
   },
   "filterPeterLoweDesc": {
-    "message": "Ad and tracking servers. Connected remotely from pgl.yoyo.org."
+    "message": "Жарнама және бақылау серверлері. pgl.yoyo.org сайтынан қашықтан қосылған."
   },
   "panelRemotePermission": {
-    "message": "Allow access to $1 to load this list"
+    "message": "Бұл тізімді жүктеу үшін $1 ресурсына кіруге рұқсат беріңіз"
   },
   "panelRemoteGrant": {
-    "message": "Allow access"
+    "message": "Кіруге рұқсат беру"
   },
   "filterFanboyAntiFacebookName": {
     "message": "Fanboy's Anti-Facebook List"
   },
   "filterFanboyAntiFacebookDesc": {
-    "message": "Facebook, Instagram and Messenger trackers. Connected remotely from secure.fanboy.co.nz."
+    "message": "Facebook, Instagram және Messenger трекерлері. secure.fanboy.co.nz сайтынан қашықтан қосылған."
   },
   "categorySocial": {
-    "message": "Social tools"
+    "message": "Әлеуметтік құралдар"
   },
   "filterFanboySocialName": {
     "message": "Fanboy's Social Blocking List"
   },
   "filterFanboySocialDesc": {
-    "message": "Social widgets, share buttons and trackers. Connected remotely from easylist.to."
+    "message": "Әлеуметтік виджеттер, бөлісу батырмалары және трекерлер. easylist.to сайтынан қашықтан қосылған."
   },
   "categoryOther": {
-    "message": "Other"
+    "message": "Басқа"
   },
   "filterFanboyAntiFontsName": {
     "message": "Fanboy's Anti-Fonts List"
   },
   "filterFanboyAntiFontsDesc": {
-    "message": "Third-party web fonts and font fingerprinting. Connected remotely from secure.fanboy.co.nz."
+    "message": "Үшінші тарап веб-қаріптері және қаріптер арқылы саусақ ізін алу (fingerprinting). secure.fanboy.co.nz сайтынан қашықтан қосылған."
   }
 }
