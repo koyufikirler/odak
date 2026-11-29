@@ -1,0 +1,476 @@
+{
+    "menuKeys": {
+        "message": "按鍵"
+    },
+    "keysTitle": {
+        "message": "鍵盤快速鍵"
+    },
+    "keysDescription": {
+        "message": "點擊快速鍵，然後按下您想要使用的按鍵。"
+    },
+    "keysReset": {
+        "message": "重設"
+    },
+    "keysNote": {
+        "message": "快速鍵可在網頁上使用。當您在欄位中輸入文字時不會觸發。"
+    },
+    "keysRecording": {
+        "message": "請按下按鍵組合…"
+    },
+    "keysConflict": {
+        "message": "該快速鍵已被使用。"
+    },
+    "keysSaved": {
+        "message": "快速鍵已儲存。"
+    },
+    "keysResetSuccess": {
+        "message": "已還原預設快速鍵。"
+    },
+    "shortcutTogglePickMode": {
+        "message": "切換選取模式"
+    },
+    "shortcutExitPickMode": {
+        "message": "結束選取模式"
+    },
+    "shortcutUndoLast": {
+        "message": "復原上一步"
+    },
+    "shortcutRestoreAll": {
+        "message": "全部還原"
+    },
+    "extName": {
+        "message": "ODAK"
+    },
+    "extDesc": {
+        "message": "透過驚豔的粒子消散效果隱藏任何網頁上的干擾元素。點擊選取，見證它隨之消散。"
+    },
+    "tagline": {
+        "message": "專注於真正重要的事物"
+    },
+    "pickModeTitle": {
+        "message": "選取模式"
+    },
+    "pickModeInactive": {
+        "message": "將游標移至元素上方以隱藏它們"
+    },
+    "pickModeActive": {
+        "message": "點擊任何元素以使其消散"
+    },
+    "pickHintInactive": {
+        "message": "點擊開關以開始隱藏干擾元素"
+    },
+    "pickHintActive": {
+        "message": "移動游標選取 • 點擊消散 • 按 Esc 停止"
+    },
+    "pickHintRestricted": {
+        "message": "無法在此頁面使用"
+    },
+    "pickStatusRestricted": {
+        "message": "請前往一般網頁"
+    },
+    "statsLabel": {
+        "message": "頁面已隱藏"
+    },
+    "badgeInactive": {
+        "message": "未啟用"
+    },
+    "badgeActive": {
+        "message": "已啟用"
+    },
+    "btnUndo": {
+        "message": "復原上一步"
+    },
+    "btnRestore": {
+        "message": "全部還原"
+    },
+    "btnDone": {
+        "message": "完成 (Esc)"
+    },
+    "footerText": {
+        "message": "按 Esc 結束選取模式"
+    },
+    "footerTextShortcut": {
+        "message": "按 $1 結束選取模式"
+    },
+    "barHidden": {
+        "message": "已隱藏："
+    },
+    "settings": {
+        "message": "設定"
+    },
+    "menuHome": {
+        "message": "控制"
+    },
+    "menuAboutUs": {
+        "message": "關於我們"
+    },
+    "menuDonate": {
+        "message": "贊助"
+    },
+    "aboutTitle": {
+        "message": "關於我們"
+    },
+    "aboutTagline": {
+        "message": "純粹專注，零干擾"
+    },
+    "aboutDesc": {
+        "message": "Distraction Hider 讓您透過輕鬆的點擊消散粒子效果，清理任何網頁上的雜亂元素。"
+    },
+    "aboutFeature1": {
+        "message": "即時元素消散"
+    },
+    "aboutFeature2": {
+        "message": "100% 隱私保護，零追蹤"
+    },
+    "aboutFeature3": {
+        "message": "極致快速且輕量"
+    },
+    "aboutVersion": {
+        "message": "版本"
+    },
+    "donateTitle": {
+        "message": "支持我們"
+    },
+    "donateSubtitle": {
+        "message": "協助維持此工具免費且無廣告"
+    },
+    "donateDesc": {
+        "message": "如果您喜歡使用 Distraction Hider，請考慮贊助未來的開發。每一份支持都能讓這個專案持續運作！"
+    },
+    "donateCoffee": {
+        "message": "Buy Me a Coffee"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "評分與評論"
+    },
+    "btnBack": {
+        "message": "返回"
+    },
+    "menuSites": {
+        "message": "網站"
+    },
+    "sitesTotalHidden": {
+        "message": "隱藏總數"
+    },
+    "clearAll": {
+        "message": "全部清除"
+    },
+    "sitesEmpty": {
+        "message": "任何網站上均無隱藏項目"
+    },
+    "siteHiddenCount": {
+        "message": "已隱藏 $1 個"
+    },
+    "clearSite": {
+        "message": "清除 $1"
+    },
+    "adblockTitle": {
+        "message": "廣告封鎖"
+    },
+    "adblockActive": {
+        "message": "已封鎖廣告與追蹤器"
+    },
+    "adblockInactive": {
+        "message": "已關閉 — 允許顯示廣告與追蹤器"
+    },
+    "adblockPaused": {
+        "message": "已在此網站暫停"
+    },
+    "adblockPause": {
+        "message": "在此網站暫停"
+    },
+    "adblockResume": {
+        "message": "在此網站繼續"
+    },
+    "aboutFeature4": {
+        "message": "預設封鎖廣告與追蹤器"
+    },
+    "adblockManage": {
+        "message": "管理過濾器"
+    },
+    "panelTitle": {
+        "message": "控制面板"
+    },
+    "panelGeneral": {
+        "message": "一般"
+    },
+    "panelFilters": {
+        "message": "過濾器"
+    },
+    "panelAbout": {
+        "message": "關於"
+    },
+    "panelOn": {
+        "message": "防護已開啟"
+    },
+    "panelOff": {
+        "message": "防護已關閉"
+    },
+    "panelProtectionTitle": {
+        "message": "廣告封鎖"
+    },
+    "panelProtectionDesc": {
+        "message": "在所有網站上封鎖廣告與追蹤器。"
+    },
+    "panelActiveLists": {
+        "message": "啟用的清單"
+    },
+    "panelPausedCount": {
+        "message": "已暫停的網站"
+    },
+    "panelPausedSites": {
+        "message": "已暫停的網站"
+    },
+    "panelPausedDesc": {
+        "message": "這些網站已關閉廣告封鎖。其他所有網站仍受保護。"
+    },
+    "panelNoPaused": {
+        "message": "沒有已暫停的網站"
+    },
+    "panelResumeAll": {
+        "message": "全部繼續"
+    },
+    "panelResume": {
+        "message": "繼續"
+    },
+    "panelFiltersDesc": {
+        "message": "由瀏覽器原生套用的過濾規則。不會下載任何內容。"
+    },
+    "panelFiltersNote": {
+        "message": "變更會立即生效。停用清單只會停止其網路規則；不會變更其他設定。"
+    },
+    "panelFiltersSummary": {
+        "message": "$1 / $2 個清單 · $3 個網域"
+    },
+    "panelDomains": {
+        "message": "$1 個網域"
+    },
+    "panelRecommended": {
+        "message": "推薦"
+    },
+    "panelVersion": {
+        "message": "版本"
+    },
+    "panelAboutDesc": {
+        "message": "更清靜的網路體驗。選取模式可隱藏干擾元素；廣告封鎖可移除廣告與追蹤器。"
+    },
+    "panelFeature1Title": {
+        "message": "原生封鎖"
+    },
+    "panelFeature1Desc": {
+        "message": "規則直接在瀏覽器內部執行，而非透過每個頁面上的指令碼。"
+    },
+    "panelFeature2Title": {
+        "message": "無需下載"
+    },
+    "panelFeature2Desc": {
+        "message": "清單已內建於擴充功能中。無需帳號，無需訂閱。"
+    },
+    "panelFeature3Title": {
+        "message": "隱私優先設計"
+    },
+    "panelFeature3Desc": {
+        "message": "無遙測數據。不會回報任何關於您瀏覽活動的資訊。"
+    },
+    "panelAttributionTitle": {
+        "message": "過濾器資料"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy 由 EasyList 作者群維護，並以瀏覽器原生格式內建。採用 CC BY-SA 3.0 / GPLv3 授權條款。"
+    },
+    "categoryAds": {
+        "message": "廣告"
+    },
+    "categorySecurity": {
+        "message": "安全性"
+    },
+    "categoryRegional": {
+        "message": "地區與語言"
+    },
+    "filterAdsName": {
+        "message": "ODAK Ads"
+    },
+    "filterAdsDesc": {
+        "message": "多媒體廣告、影音廣告及原生廣告聯播網。"
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "追蹤器、分析工具與工作階段錄製。由 EasyList 作者群維護。"
+    },
+    "filterMobileName": {
+        "message": "行動裝置廣告"
+    },
+    "filterMobileDesc": {
+        "message": "應用程式內廣告 SDK 與中介聯播網。"
+    },
+    "filterRiskyName": {
+        "message": "彈出式視窗與高風險廣告"
+    },
+    "filterRiskyDesc": {
+        "message": "侵入式背投廣告、推播廣告與低品質廣告聯播網。"
+    },
+    "categoryPrivacy": {
+        "message": "隱私權"
+    },
+    "panelRules": {
+        "message": "$1 條規則"
+    },
+    "panelSearchPlaceholder": {
+        "message": "搜尋清單…"
+    },
+    "panelNoMatches": {
+        "message": "找不到符合搜尋條件的清單。"
+    },
+    "panelForYourLanguage": {
+        "message": "適用於您的語言"
+    },
+    "filterRegionalDesc": {
+        "message": "適用於 $1 的地區性廣告與追蹤器清單。"
+    },
+    "panelRegionalAttribution": {
+        "message": "地區性清單轉換自 uBlock Origin 的地區清單集。"
+    },
+    "panelStatistics": {
+        "message": "統計資料"
+    },
+    "statsLede": {
+        "message": "靜靜記錄您所清理的一切。"
+    },
+    "statsHiddenTotal": {
+        "message": "已隱藏元素"
+    },
+    "statsActiveDays": {
+        "message": "活躍天數"
+    },
+    "statsSites": {
+        "message": "已清理網站"
+    },
+    "statsRange": {
+        "message": "過去 $1 天"
+    },
+    "statsPeriodTotal": {
+        "message": "總計 $1 個"
+    },
+    "statsDailyAverage": {
+        "message": "每日平均 $1 個"
+    },
+    "statsTopSites": {
+        "message": "熱門網站"
+    },
+    "statsNoActivity": {
+        "message": "尚無活動紀錄"
+    },
+    "statsNoActivityHint": {
+        "message": "開啟防護並瀏覽網頁，或使用選取模式隱藏元素。"
+    },
+    "statsNoSites": {
+        "message": "尚無隱藏的元素"
+    },
+    "statsSince": {
+        "message": "自 $1 起"
+    },
+    "statsBaselineNote": {
+        "message": "開始統計時已有 $1 個元素處於隱藏狀態。"
+    },
+    "statsPrivacyNote": {
+        "message": "統計資料僅儲存在此裝置上。"
+    },
+    "statsToday": {
+        "message": "今天"
+    },
+    "statsChartRange": {
+        "message": "圖表範圍"
+    },
+    "statsInsightMore": {
+        "message": "比前 $2 天多出 $1%"
+    },
+    "statsInsightFewer": {
+        "message": "比前 $2 天減少 $1%"
+    },
+    "statsInsightSame": {
+        "message": "與前 $1 天大致相同"
+    },
+    "statsNoActivityPeriod": {
+        "message": "此期間內無活動紀錄"
+    },
+    "statsRemovedTotal": {
+        "message": "已移除元素"
+    },
+    "statsSeriesHidden": {
+        "message": "由您隱藏"
+    },
+    "statsSeriesCleaned": {
+        "message": "自動清理"
+    },
+    "statsBarAria": {
+        "message": "$1 — 總計 $2 個（$3 個已隱藏，$4 個已清理）"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "封鎖各大網站上的廣告。從 easylist.to 遠端連線。"
+    },
+    "panelRemoteBadge": {
+        "message": "遠端"
+    },
+    "panelRemoteLoading": {
+        "message": "正在擷取遠端清單…"
+    },
+    "panelRemoteError": {
+        "message": "無法載入遠端清單 ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "遠端 · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "重新整理"
+    },
+    "filterPeterLoweName": {
+        "message": "Peter Lowe's Blocklist"
+    },
+    "filterPeterLoweDesc": {
+        "message": "廣告與追蹤伺服器。從 pgl.yoyo.org 遠端連線。"
+    },
+    "panelRemotePermission": {
+        "message": "允許存取 $1 以載入此清單"
+    },
+    "panelRemoteGrant": {
+        "message": "允許存取"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Facebook、Instagram 與 Messenger 追蹤器。從 secure.fanboy.co.nz 遠端連線。"
+    },
+    "categorySocial": {
+        "message": "社交工具"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "社交小工具、分享按鈕與追蹤器。從 easylist.to 遠端連線。"
+    },
+    "categoryOther": {
+        "message": "其他"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "第三方網頁字型與字型指紋追蹤。從 secure.fanboy.co.nz 遠端連線。"
+    }
+}
