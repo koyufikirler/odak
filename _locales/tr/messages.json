@@ -454,5 +454,14 @@
   },
   "filterFanboyAntiFacebookDesc": {
     "message": "Facebook, Instagram ve Messenger izleyicileri. secure.fanboy.co.nz adresinden uzaktan bağlanır."
+  },
+  "categorySocial": {
+    "message": "Sosyal araçlar"
+  },
+  "filterFanboySocialName": {
+    "message": "Fanboy'un Sosyal Engelleme Listesi"
+  },
+  "filterFanboySocialDesc": {
+    "message": "Sosyal medya bileşenleri, paylaşım düğmeleri ve izleyiciler. easylist.to adresinden uzaktan bağlanır."
   }
 }

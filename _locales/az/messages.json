@@ -454,5 +454,14 @@
   },
   "filterFanboyAntiFacebookDesc": {
     "message": "Facebook, Instagram and Messenger trackers. Connected remotely from secure.fanboy.co.nz."
+  },
+  "categorySocial": {
+    "message": "Social tools"
+  },
+  "filterFanboySocialName": {
+    "message": "Fanboy's Social Blocking List"
+  },
+  "filterFanboySocialDesc": {
+    "message": "Social widgets, share buttons and trackers. Connected remotely from easylist.to."
   }
 }

@@ -258,6 +258,16 @@ const LISTS = [
     attribution: 'Fanboy',
   },
   {
+    id: 'fanboy-social',
+    remoteUrl: 'https://easylist.to/easylist/fanboy-social.txt',
+    category: 'social',
+    nameKey: 'filterFanboySocialName',
+    descKey: 'filterFanboySocialDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'Fanboy',
+  },
+  {
     id: 'mobile',
     file: 'mobile.json',
     category: 'ads',
@@ -282,6 +292,7 @@ const LISTS = [
 const CATEGORIES = [
   { id: 'ads', nameKey: 'categoryAds' },
   { id: 'privacy', nameKey: 'categoryPrivacy' },
+  { id: 'social', nameKey: 'categorySocial' },
   { id: 'security', nameKey: 'categorySecurity' },
   { id: 'regional', nameKey: 'categoryRegional' },
 ];
