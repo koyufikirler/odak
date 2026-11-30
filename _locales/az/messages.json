@@ -489,9 +489,9 @@
     "message": "Kuki razılıq və icazə pəncərələrini bloklayır. secure.fanboy.co.nz ünvanından uzaqdan qoşulub."
   },
   "filterUrlhausName": {
-    "message": "URLhaus Malicious URL Blocklist"
+    "message": "URLhaus zərərli URL bloklama siyahısı"
   },
   "filterUrlhausDesc": {
-    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+    "message": "Zərərli proqramların yayılması və zərərli URL-lər. malware-filter.gitlab.io ünvanından uzaqdan qoşulub."
   }
 }
