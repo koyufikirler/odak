@@ -489,9 +489,9 @@
     "message": "阻止 Cookie 同意和权限覆盖层。通过 secure.fanboy.co.nz 远程连接。"
   },
   "filterUrlhausName": {
-    "message": "URLhaus Malicious URL Blocklist"
+    "message": "URLhaus 恶意 URL 阻止列表"
   },
   "filterUrlhausDesc": {
-    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+    "message": "恶意软件分发和恶意 URL。从 malware-filter.gitlab.io 远程连接。"
   }
 }

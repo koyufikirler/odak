@@ -489,9 +489,9 @@
         "message": "쿠키 동의 및 권한 오버레이를 차단합니다. secure.fanboy.co.nz에서 원격으로 연결됩니다."
     },
     "filterUrlhausName": {
-        "message": "URLhaus Malicious URL Blocklist"
+        "message": "URLhaus 악성 URL 차단 목록"
     },
     "filterUrlhausDesc": {
-        "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+        "message": "악성코드 유포 및 악성 URL. malware-filter.gitlab.io에서 원격으로 연결됩니다."
     }
 }

@@ -489,9 +489,9 @@
     "message": "Cookie келісімі мен рұқсат қабаттарын бұғаттайды. secure.fanboy.co.nz сайтынан қашықтан қосылған."
   },
   "filterUrlhausName": {
-    "message": "URLhaus Malicious URL Blocklist"
+    "message": "URLhaus зиянды URL мекенжайларын бұғаттау тізімі"
   },
   "filterUrlhausDesc": {
-    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+    "message": "Зиянды бағдарламаларды тарату және зиянды URL мекенжайлары. malware-filter.gitlab.io сайтынан қашықтан қосылған."
   }
 }

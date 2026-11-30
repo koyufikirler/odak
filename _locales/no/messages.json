@@ -489,9 +489,9 @@
     "message": "Blokkerer overlegg for informasjonskapselsamtykke og tillatelser. Koblet til eksternt fra secure.fanboy.co.nz."
   },
   "filterUrlhausName": {
-    "message": "URLhaus Malicious URL Blocklist"
+    "message": "URLhaus-blokkeringsliste for skadelige nettadresser"
   },
   "filterUrlhausDesc": {
-    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+    "message": "Distribusjon av skadelig programvare og skadelige nettadresser. Eksternt tilkoblet fra malware-filter.gitlab.io."
   }
 }

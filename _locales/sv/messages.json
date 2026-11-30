@@ -489,9 +489,9 @@
     "message": "Blockerar överlägg för cookiesamtycke och behörigheter. Ansluten på distans från secure.fanboy.co.nz."
   },
   "filterUrlhausName": {
-    "message": "URLhaus Malicious URL Blocklist"
+    "message": "URLhaus-blockeringslista för skadliga webbadresser"
   },
   "filterUrlhausDesc": {
-    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+    "message": "Distribution av skadlig programvara och skadliga webbadresser. Ansluten på distans från malware-filter.gitlab.io."
   }
 }

@@ -489,9 +489,9 @@
     "message": "Bloquea superposiciones de consentimiento de cookies y permisos. Conectado de forma remota desde secure.fanboy.co.nz."
   },
   "filterUrlhausName": {
-    "message": "URLhaus Malicious URL Blocklist"
+    "message": "Lista de bloqueo de URL maliciosas de URLhaus"
   },
   "filterUrlhausDesc": {
-    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+    "message": "Distribución de malware y URL maliciosas. Conectado de forma remota desde malware-filter.gitlab.io."
   }
 }

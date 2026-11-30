@@ -489,9 +489,9 @@
     "message": "Estää evästesuostumus- ja lupapeittokuvat. Yhdistetty etänä osoitteesta secure.fanboy.co.nz."
   },
   "filterUrlhausName": {
-    "message": "URLhaus Malicious URL Blocklist"
+    "message": "URLhaus-haittaohjelma-URL-estolista"
   },
   "filterUrlhausDesc": {
-    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+    "message": "Haittaohjelmien levitys ja haitalliset URL-osoitteet. Yhdistetty etänä osoitteesta malware-filter.gitlab.io."
   }
 }

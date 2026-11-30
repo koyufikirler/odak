@@ -489,9 +489,9 @@
     "message": "Блокирует наложения с запросами согласия на использование cookie и разрешений. Удалённое подключение из secure.fanboy.co.nz."
   },
   "filterUrlhausName": {
-    "message": "URLhaus Malicious URL Blocklist"
+    "message": "Список блокировки вредоносных URL-адресов URLhaus"
   },
   "filterUrlhausDesc": {
-    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+    "message": "Распространение вредоносного ПО и вредоносные URL-адреса. Удалённое подключение из malware-filter.gitlab.io."
   }
 }

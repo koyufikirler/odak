@@ -489,9 +489,9 @@
     "message": "Cookie の同意や権限に関するオーバーレイをブロックします。secure.fanboy.co.nz からリモート接続されています。"
   },
   "filterUrlhausName": {
-    "message": "URLhaus Malicious URL Blocklist"
+    "message": "URLhaus 悪意のある URL ブロックリスト"
   },
   "filterUrlhausDesc": {
-    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+    "message": "マルウェアの配布および悪意のある URL。malware-filter.gitlab.io からリモート接続されています。"
   }
 }

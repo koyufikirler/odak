@@ -489,9 +489,9 @@
     "message": "Blockiert Cookie-Einwilligungs- und Berechtigungs-Overlays. Remote verbunden über secure.fanboy.co.nz."
   },
   "filterUrlhausName": {
-    "message": "URLhaus Malicious URL Blocklist"
+    "message": "URLhaus-Sperrliste für bösartige URLs"
   },
   "filterUrlhausDesc": {
-    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+    "message": "Malware-Verbreitung und bösartige URLs. Remote verbunden über malware-filter.gitlab.io."
   }
 }
