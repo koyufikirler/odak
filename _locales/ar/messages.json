@@ -489,9 +489,9 @@
     "message": "تحجب إشعارات الموافقة على ملفات تعريف الارتباط وطلبات الأذونات المتراكبة. متصلة عن بُعد من secure.fanboy.co.nz."
   },
   "filterUrlhausName": {
-    "message": "URLhaus Malicious URL Blocklist"
+    "message": "قائمة URLhaus لحظر الروابط الضارة"
   },
   "filterUrlhausDesc": {
-    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
+    "message": "توزيع البرمجيات الخبيثة والروابط الضارة. متصلة عن بُعد من malware-filter.gitlab.io."
   }
 }
