@@ -317,6 +317,16 @@ const LISTS = [
     defaultEnabled: true,
     recommended: false,
   },
+  {
+    id: 'urlhaus',
+    remoteUrl: 'https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-ag-online.txt',
+    category: 'security',
+    nameKey: 'filterUrlhausName',
+    descKey: 'filterUrlhausDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'URLhaus',
+  },
 ];
 
 const CATEGORIES = [

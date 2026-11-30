@@ -487,5 +487,11 @@
   },
   "filterFanboyCookieMonsterDesc": {
     "message": "Çerez onayı ve izin katmanlarını engeller. secure.fanboy.co.nz adresinden uzaktan bağlanır."
+  },
+  "filterUrlhausName": {
+    "message": "URLhaus Zararlı Adres Listesi"
+  },
+  "filterUrlhausDesc": {
+    "message": "Kötü amaçlı yazılım dağıtan ve zararlı adresler. malware-filter.gitlab.io adresinden uzaktan bağlanır."
   }
 }

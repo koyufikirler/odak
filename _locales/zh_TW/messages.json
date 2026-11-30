@@ -487,5 +487,11 @@
     },
     "filterFanboyCookieMonsterDesc": {
         "message": "封鎖 Cookie 同意與權限覆蓋層。從 secure.fanboy.co.nz 遠端連線。"
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
     }
 }

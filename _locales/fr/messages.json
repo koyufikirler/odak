@@ -487,5 +487,11 @@
   },
   "filterFanboyCookieMonsterDesc": {
     "message": "Bloque les superpositions de consentement aux cookies et d'autorisations. Connecté à distance depuis secure.fanboy.co.nz."
+  },
+  "filterUrlhausName": {
+    "message": "URLhaus Malicious URL Blocklist"
+  },
+  "filterUrlhausDesc": {
+    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
   }
 }

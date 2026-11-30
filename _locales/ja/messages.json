@@ -487,5 +487,11 @@
   },
   "filterFanboyCookieMonsterDesc": {
     "message": "Cookie の同意や権限に関するオーバーレイをブロックします。secure.fanboy.co.nz からリモート接続されています。"
+  },
+  "filterUrlhausName": {
+    "message": "URLhaus Malicious URL Blocklist"
+  },
+  "filterUrlhausDesc": {
+    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
   }
 }

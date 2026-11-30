@@ -487,5 +487,11 @@
   },
   "filterFanboyCookieMonsterDesc": {
     "message": "تحجب إشعارات الموافقة على ملفات تعريف الارتباط وطلبات الأذونات المتراكبة. متصلة عن بُعد من secure.fanboy.co.nz."
+  },
+  "filterUrlhausName": {
+    "message": "URLhaus Malicious URL Blocklist"
+  },
+  "filterUrlhausDesc": {
+    "message": "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io."
   }
 }

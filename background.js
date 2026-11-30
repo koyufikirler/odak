@@ -34,6 +34,9 @@ const ADBLOCK_FILTERS_KEY = 'dh_filterLists';
 const ADBLOCK_REMOTE_META_KEY = 'dh_remoteFilterMeta';
 const ADBLOCK_REMOTE_RULES_PREFIX = 'dh_remoteFilterRules_';
 const ADBLOCK_REMOTE_TTL_MS = 24 * 60 * 60 * 1000;
+// Bump when the remote-list parser learns new syntax so cached conversions are
+// rebuilt instead of being reused for a full TTL.
+const ADBLOCK_REMOTE_PARSER_VERSION = 2;
 const ADBLOCK_ALLOW_RULE_BASE = 10000;
 const ADBLOCK_MAX_PAUSED_SITES = 100;
 const ADBLOCK_REMOTE_RULE_BASE = 20000;
@@ -166,7 +169,7 @@ const REMOTE_SKIP_OPTIONS = new Set([
   'permissions', 'urltransform', 'method', 'header', 'badfilter',
   'generichide', 'elemhide', 'specifichide', 'genericblock', 'document',
   'doc', 'popup', 'popunder', 'match-case', 'sitekey', 'denyallow', 'to',
-  'from', 'all',
+  'from',
 ]);
 
 const REMOTE_HOST_RE = /^[a-z0-9]([a-z0-9.-]*[a-z0-9])?$/i;
@@ -238,6 +241,13 @@ function parseRemoteOptions(raw) {
     }
     if (key === 'important') {
       opts.important = true;
+      continue;
+    }
+    // AdGuard's `$all` simply means "every resource type". Leaving
+    // `resourceTypes` unset gives the same behaviour in DNR, so it is a no-op
+    // rather than an unsupported option.
+    if (key === 'all') {
+      if (neg) return null;
       continue;
     }
     if (REMOTE_SKIP_OPTIONS.has(key)) return null;
@@ -442,7 +452,9 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
     const isFresh =
       cached &&
       cached.url === list.remoteUrl &&
+      cached.parserVersion === ADBLOCK_REMOTE_PARSER_VERSION &&
       Array.isArray(cached.rules) &&
+      cached.rules.length > 0 &&
       typeof cached.updatedAt === 'number' &&
       Date.now() - cached.updatedAt < ADBLOCK_REMOTE_TTL_MS &&
       !forceIds.has(list.id);
@@ -470,7 +482,12 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
       const updatedAt = Date.now();
 
       await _browser.storage.local.set({
-        [cacheKey]: { url: list.remoteUrl, updatedAt, rules },
+        [cacheKey]: {
+          url: list.remoteUrl,
+          updatedAt,
+          rules,
+          parserVersion: ADBLOCK_REMOTE_PARSER_VERSION,
+        },
       }).catch(() => {});
 
       await setRemoteMetaEntry(list.id, {

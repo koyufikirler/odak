@@ -154,6 +154,8 @@ const locales = {
     filterMobileDesc: { message: "Uygulama içi reklam SDK'ları ve aracı ağlar." },
     filterRiskyName: { message: "Açılır pencereler ve riskli reklamlar" },
     filterRiskyDesc: { message: "Agresif pop-under, bildirim ve düşük kaliteli reklam ağları." },
+    filterUrlhausName: { message: "URLhaus Zararlı Adres Listesi" },
+    filterUrlhausDesc: { message: "Kötü amaçlı yazılım dağıtan ve zararlı adresler. malware-filter.gitlab.io adresinden uzaktan bağlanır." },
     aboutVersion: { message: "Sürüm" },
     donateTitle: { message: "Bize Destek Olun" },
     donateSubtitle: { message: "Ücretsiz ve reklamsız kalmasına destek olun" },
@@ -909,6 +911,8 @@ const sharedMessages = {
   filterMobileDesc: { message: "In-app ad SDKs and mediation networks." },
   filterRiskyName: { message: "Pop-ups & risky ads" },
   filterRiskyDesc: { message: "Aggressive pop-under, push and low-quality ad networks." },
+  filterUrlhausName: { message: "URLhaus Malicious URL Blocklist" },
+  filterUrlhausDesc: { message: "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io." },
   filterRegionalDesc: { message: "Regional ad and tracker list for $1." }
 };
 
