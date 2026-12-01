@@ -39,7 +39,7 @@
     "message": "Ripristina tutto"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "Bloccante di annunci ODAK"
   },
   "extDesc": {
     "message": "Nascondi gli elementi che ti distraggono in qualsiasi pagina web con un fantastico effetto di dissoluzione a particelle."
@@ -249,7 +249,7 @@
     "message": "Le modifiche si applicano all'istante. Disattivare un elenco interrompe le sue regole di rete; nient'altro cambia."
   },
   "panelFiltersSummary": {
-    "message": "$1 su $2 elenchi · $3 domini"
+    "message": "$1 su $2 elenchi · $3 domini · $4 regola"
   },
   "panelDomains": {
     "message": "$1 domini"
@@ -297,7 +297,7 @@
     "message": "Regioni e lingue"
   },
   "filterAdsName": {
-    "message": "ODAK Ads"
+    "message": "Annunci pubblicitari di ODAK"
   },
   "filterAdsDesc": {
     "message": "Reti pubblicitarie display, video e native."

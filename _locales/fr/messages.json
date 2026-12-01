@@ -39,7 +39,7 @@
     "message": "Restaurer toutes les actions"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "Bloqueur de publicités ODAK"
   },
   "extDesc": {
     "message": "Masquez les éléments distrayants de n'importe quelle page web avec un effet de dissolution de particules époustouflant."
@@ -249,7 +249,7 @@
     "message": "Les modifications s'appliquent instantanément. Désactiver une liste stoppe ses règles réseau ; rien d'autre ne change."
   },
   "panelFiltersSummary": {
-    "message": "$1 sur $2 listes · $3 domaines"
+    "message": "$1 sur $2 listes · $3 domaines · $4 règle"
   },
   "panelDomains": {
     "message": "$1 domaines"
@@ -297,7 +297,7 @@
     "message": "Régions et langues"
   },
   "filterAdsName": {
-    "message": "ODAK Ads"
+    "message": "Publicités ODAK"
   },
   "filterAdsDesc": {
     "message": "Régies publicitaires display, vidéo et natives."

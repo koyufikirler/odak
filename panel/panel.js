@@ -919,12 +919,16 @@ function renderFilters() {
     const remote = list.remoteUrl ? state.remoteMeta[list.id] : null;
     return sum + (remote?.domainCount ?? list.domainCount ?? 0);
   }, 0);
+  const rules = enabled.reduce((sum, list) => {
+    const remote = list.remoteUrl ? state.remoteMeta[list.id] : null;
+    return sum + (Number(remote?.ruleCount ?? list.ruleCount ?? 0) || 0);
+  }, 0);
   const query = state.query.trim().toLowerCase();
 
   els.filtersSummary.textContent = message(
     'panelFiltersSummary',
-    '$1 of $2 lists · $3 domains',
-    [String(enabled.length), String(meta.lists.length), formatNumber(domains)]
+    '$1 of $2 lists · $3 domains · $4 rules',
+    [String(enabled.length), String(meta.lists.length), formatNumber(domains), formatNumber(rules)]
   );
 
   els.filterCategories.textContent = '';

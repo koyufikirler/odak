@@ -39,7 +39,7 @@
     "message": "Hamısını Bərpa Et"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "ODAK Reklam Bloklayıcısı"
   },
   "extDesc": {
     "message": "Möhtəşəm bir hissəcik həllolma effekti ilə hər hansı bir veb səhifədəki diqqət yayındıran elementləri gizlədin."
@@ -249,7 +249,7 @@
     "message": "Dəyişikliklər dərhal tətbiq olunur. Siyahını söndürmək onun şəbəkə qaydalarını dayandırır; başqa heç nə dəyişmir."
   },
   "panelFiltersSummary": {
-    "message": "$2 siyahıdan $1 · $3 domen"
+    "message": "$2 siyahıdan $1 · $3 domen · $4 qayda"
   },
   "panelDomains": {
     "message": "$1 domen"

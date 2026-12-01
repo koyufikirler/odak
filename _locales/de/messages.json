@@ -39,7 +39,7 @@
     "message": "Alle wiederherstellen"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "ODAK Werbeblocker"
   },
   "extDesc": {
     "message": "Verbergen Sie ablenkende Elemente auf jeder Webseite mit einem atemberaubenden Partikelauflösungseffekt."
@@ -249,7 +249,7 @@
     "message": "Änderungen werden sofort wirksam. Das Deaktivieren einer Liste stoppt deren Netzwerkregeln; sonst ändert sich nichts."
   },
   "panelFiltersSummary": {
-    "message": "$1 von $2 Listen · $3 Domains"
+    "message": "$1 von $2 Listen · $3 Domains · $4 Regeln"
   },
   "panelDomains": {
     "message": "$1 Domains"

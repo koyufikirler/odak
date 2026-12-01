@@ -833,7 +833,7 @@ const sharedMessages = {
   panelResume: { message: "Resume" },
   panelFiltersDesc: { message: "Filter rules applied natively by the browser. Nothing is downloaded." },
   panelFiltersNote: { message: "Changes apply instantly. Disabling a list stops its network rules; nothing else changes." },
-  panelFiltersSummary: { message: "$1 of $2 lists · $3 domains" },
+  panelFiltersSummary: { message: "$1 of $2 lists · $3 domains · $4 rules" },
   panelDomains: { message: "$1 domains" },
   panelRules: { message: "$1 rules" },
   panelSearchPlaceholder: { message: "Search lists…" },

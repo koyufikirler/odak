@@ -39,7 +39,7 @@
     "message": "Tümünü Geri Yükle"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "ODAK Reklam Engelleyici"
   },
   "extDesc": {
     "message": "Çarpıcı bir parçacık çözünme efektiyle herhangi bir web sayfasındaki dikkat dağıtıcı öğeleri gizleyin."
@@ -249,7 +249,7 @@
     "message": "Değişiklikler anında uygulanır. Bir listeyi kapatmak yalnızca ağ kurallarını durdurur."
   },
   "panelFiltersSummary": {
-    "message": "$1 / $2 liste · $3 alan adı"
+    "message": "$1 / $2 liste · $3 alan adı · $4 kural"
   },
   "panelDomains": {
     "message": "$1 alan adı"

@@ -39,7 +39,7 @@
     "message": "すべて元に戻す"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "ODAK広告ブロッカー"
   },
   "extDesc": {
     "message": "見事なパーティクル消滅エフェクトで、ウェブページ上の邪魔な要素を隠します。"
@@ -249,7 +249,7 @@
     "message": "変更はすぐに反映されます。リストを無効にするとそのネットワークルールが停止しますが、それ以外に変化はありません。"
   },
   "panelFiltersSummary": {
-    "message": "$2件中 $1件のリスト · $3ドメイン"
+    "message": "$2件中 $1件のリスト · $3ドメイン · $4 ルール"
   },
   "panelDomains": {
     "message": "$1ドメイン"
@@ -297,7 +297,7 @@
     "message": "地域と言語"
   },
   "filterAdsName": {
-    "message": "ODAK Ads"
+    "message": "ODAKの広告"
   },
   "filterAdsDesc": {
     "message": "ディスプレイ、動画、ネイティブ広告ネットワーク。"

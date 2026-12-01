@@ -39,7 +39,7 @@
     "message": "Restaurar todo"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "Bloqueador de anuncios ODAK"
   },
   "extDesc": {
     "message": "Oculta elementos que distraen en cualquier página web con un impresionante efecto de disolución de partículas."
@@ -249,7 +249,7 @@
     "message": "Los cambios se aplican al instante. Desactivar una lista detiene sus reglas de red; nada más cambia."
   },
   "panelFiltersSummary": {
-    "message": "$1 de $2 listas · $3 dominios"
+    "message": "$1 de $2 listas · $3 dominios · $4 regla"
   },
   "panelDomains": {
     "message": "$1 dominios"
@@ -297,7 +297,7 @@
     "message": "Regiones e idiomas"
   },
   "filterAdsName": {
-    "message": "ODAK Ads"
+    "message": "Anuncios Odak"
   },
   "filterAdsDesc": {
     "message": "Redes de anuncios gráficos, de video y nativos."

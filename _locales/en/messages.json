@@ -39,7 +39,7 @@
     "message": "Restore All"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "ODAK Ad Blocker"
   },
   "extDesc": {
     "message": "Hide distracting elements on any webpage with a stunning particle dissolution effect. Click to pick, watch it dissolve."
@@ -249,7 +249,7 @@
     "message": "Changes apply instantly. Disabling a list stops its network rules; nothing else changes."
   },
   "panelFiltersSummary": {
-    "message": "$1 of $2 lists · $3 domains"
+    "message": "$1 of $2 lists · $3 domains · $4 rules"
   },
   "panelDomains": {
     "message": "$1 domains"

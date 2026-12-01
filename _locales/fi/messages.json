@@ -39,7 +39,7 @@
     "message": "Palauta kaikki"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "Focus-mainostenesto"
   },
   "extDesc": {
     "message": "Piilota häiritsevät elementit miltä tahansa verkkosivulta upealla hiukkasten liukenemisefektillä."
@@ -249,7 +249,7 @@
     "message": "Muutokset astuvat voimaan heti. Listan poistaminen käytöstä pysäyttää sen verkkosäännöt; mikään muu ei muutu."
   },
   "panelFiltersSummary": {
-    "message": "$1 / $2 listaa · $3 verkkotunnusta"
+    "message": "$1 / $2 listaa · $3 verkkotunnusta · $4 sääntö"
   },
   "panelDomains": {
     "message": "$1 verkkotunnusta"
@@ -297,7 +297,7 @@
     "message": "Alueet ja kielet"
   },
   "filterAdsName": {
-    "message": "ODAK Ads"
+    "message": "ODAK-mainokset"
   },
   "filterAdsDesc": {
     "message": "Display-, video- ja natiivimainosverkostot."

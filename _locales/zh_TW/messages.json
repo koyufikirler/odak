@@ -39,7 +39,7 @@
         "message": "全部還原"
     },
     "extName": {
-        "message": "ODAK"
+        "message": "ODAK廣告攔截器"
     },
     "extDesc": {
         "message": "透過驚豔的粒子消散效果隱藏任何網頁上的干擾元素。點擊選取，見證它隨之消散。"
@@ -249,7 +249,7 @@
         "message": "變更會立即生效。停用清單只會停止其網路規則；不會變更其他設定。"
     },
     "panelFiltersSummary": {
-        "message": "$1 / $2 個清單 · $3 個網域"
+        "message": "$1 / $2 個清單 · $3 個網域 · $4 規則"
     },
     "panelDomains": {
         "message": "$1 個網域"
@@ -297,7 +297,7 @@
         "message": "地區與語言"
     },
     "filterAdsName": {
-        "message": "ODAK Ads"
+        "message": "ODAK 廣告"
     },
     "filterAdsDesc": {
         "message": "多媒體廣告、影音廣告及原生廣告聯播網。"

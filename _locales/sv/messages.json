@@ -39,7 +39,7 @@
     "message": "Återställ allt"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "ODAK Annonsblockerare"
   },
   "extDesc": {
     "message": "Dölj distraherande element på vilken webbsida som helst med en fantastisk partikelupplösningseffekt."
@@ -249,7 +249,7 @@
     "message": "Ändringar träder i kraft omedelbart. Om du inaktiverar en lista stoppas dess nätverksregler; inget annat ändras."
   },
   "panelFiltersSummary": {
-    "message": "$1 av $2 listor · $3 domäner"
+    "message": "$1 av $2 listor · $3 domäner · $4 regel"
   },
   "panelDomains": {
     "message": "$1 domäner"
@@ -297,7 +297,7 @@
     "message": "Regioner och språk"
   },
   "filterAdsName": {
-    "message": "ODAK Ads"
+    "message": "ODAK-annonser"
   },
   "filterAdsDesc": {
     "message": "Display-, video- och inbyggda annonsnätverk."

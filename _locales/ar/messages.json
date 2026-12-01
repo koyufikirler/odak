@@ -12,10 +12,10 @@
     "message": "إعادة تعيين"
   },
   "keysNote": {
-    "message": "تعمل الاختصارات على صفحات الويب. لا يتم تشغيلها أثناء الكتابة في حقل."
+    "message": "تعمل الاختصارات على صفحات الويب، ولا تعمل أثناء الكتابة في حقل نصي."
   },
   "keysRecording": {
-    "message": "اضغط على المفاتيح."
+    "message": "اضغط على مجموعة مفاتيح…"
   },
   "keysConflict": {
     "message": "هذا الاختصار قيد الاستخدام بالفعل."
@@ -27,43 +27,43 @@
     "message": "تمت استعادة الاختصارات الافتراضية."
   },
   "shortcutTogglePickMode": {
-    "message": "تبديل وضع الاختيار"
+    "message": "تبديل وضع التحديد"
   },
   "shortcutExitPickMode": {
-    "message": "الخروج من وضع الاختيار"
+    "message": "الخروج من وضع التحديد"
   },
   "shortcutUndoLast": {
-    "message": "التراجع عن آخر إجراء"
+    "message": "التراجع عن الأخير"
   },
   "shortcutRestoreAll": {
     "message": "استعادة الكل"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "مانع الإعلانات ODAK"
   },
   "extDesc": {
-    "message": "أخفِ العناصر المشتتة للانتباه على أي صفحة ويب باستخدام تأثير تحلل الجزيئات المذهل."
+    "message": "أخفِ العناصر المشتتة للانتباه في أي صفحة ويب بتأثير تلاشي جزيئات مذهل. انقر للتحديد وشاهدها تتلاشى."
   },
   "tagline": {
-    "message": "ركز على ما يهم"
+    "message": "ركّز على ما يهم"
   },
   "pickModeTitle": {
-    "message": "وضع الاختيار"
+    "message": "وضع التحديد"
   },
   "pickModeInactive": {
-    "message": "مرر المؤشر فوق العناصر لإخفائها"
+    "message": "مرّر المؤشر فوق العناصر لإخفائها"
   },
   "pickModeActive": {
-    "message": "انقر على أي عنصر لتحليله"
+    "message": "انقر على أي عنصر لإخفائه بتأثير التلاشي"
   },
   "pickHintInactive": {
-    "message": "انقر فوق مفتاح التبديل للبدء في الإخفاء"
+    "message": "انقر على زر التبديل لبدء إخفاء المشتتات"
   },
   "pickHintActive": {
-    "message": "مرر للتحديد • انقر للتحليل • Esc للإيقاف"
+    "message": "مرّر للتحديد • انقر للتلاشي • اضغط Esc للإيقاف"
   },
   "pickHintRestricted": {
-    "message": "غير متوفر في هذه الصفحة"
+    "message": "غير متاح في هذه الصفحة"
   },
   "pickStatusRestricted": {
     "message": "انتقل إلى صفحة ويب عادية"
@@ -78,7 +78,7 @@
     "message": "نشط"
   },
   "btnUndo": {
-    "message": "تراجع"
+    "message": "التراجع عن الأخير"
   },
   "btnRestore": {
     "message": "استعادة الكل"
@@ -87,19 +87,19 @@
     "message": "تم (Esc)"
   },
   "footerText": {
-    "message": "اضغط على Esc للخروج من وضع الاختيار"
+    "message": "اضغط على Esc للخروج من وضع التحديد"
   },
   "footerTextShortcut": {
-    "message": "اضغط على $1 للخروج من وضع الاختيار"
+    "message": "اضغط على $1 للخروج من وضع التحديد"
   },
   "barHidden": {
-    "message": "مخفي:"
+    "message": "المخفي:"
   },
   "settings": {
     "message": "الإعدادات"
   },
   "menuHome": {
-    "message": "التحكم"
+    "message": "عناصر التحكم"
   },
   "menuAboutUs": {
     "message": "من نحن"
@@ -111,19 +111,19 @@
     "message": "من نحن"
   },
   "aboutTagline": {
-    "message": "تركيز خالص، بدون مشتتات"
+    "message": "تركيز تام، بلا مشتتات"
   },
   "aboutDesc": {
-    "message": "يساعدك ODAK على إزالة الفوضى البصرية من أي صفحة ويب بسهولة."
+    "message": "يمكّنك Distraction Hider من تنظيف أي صفحة ويب بسهولة بضغطة زر مع تأثير تلاشي جزيئي."
   },
   "aboutFeature1": {
-    "message": "تحلل فوري للجزيئات"
+    "message": "تلاشي فوري للعناصر"
   },
   "aboutFeature2": {
-    "message": "100% خصوصية، بدون تتبع"
+    "message": "خصوصية 100%، بدون أي تتبع"
   },
   "aboutFeature3": {
-    "message": "خفيف جدا وسريع للغاية"
+    "message": "فائق السرعة وخفيف الوزن"
   },
   "aboutVersion": {
     "message": "الإصدار"
@@ -132,13 +132,13 @@
     "message": "ادعمنا"
   },
   "donateSubtitle": {
-    "message": "ساعد في الحفاظ على الأداة مجانية وبدون إعلانات"
+    "message": "ساهم في إبقاء هذه الأداة مجانية وخالية من الإعلانات"
   },
   "donateDesc": {
-    "message": "إذا كنت تستمتع باستخدام هذا الامتداد، يرجى النظر في دعم تطويره المستمر."
+    "message": "إذا كنت تستمتع باستخدام Distraction Hider، فكّر في دعم تطويره المستقبلي. كل مساهمة تساعدنا على الاستمرار!"
   },
   "donateCoffee": {
-    "message": "اشترِ لي قهوة"
+    "message": "اشترِ لي قهوة (Buy Me a Coffee)"
   },
   "donateSponsors": {
     "message": "GitHub Sponsors"
@@ -150,7 +150,7 @@
     "message": "Open Collective"
   },
   "donateReview": {
-    "message": "تقييم ومراجعة"
+    "message": "قيّم الإضافة واكتب مراجعة"
   },
   "btnBack": {
     "message": "رجوع"
@@ -174,157 +174,157 @@
     "message": "مسح $1"
   },
   "adblockTitle": {
-    "message": "Ad Blocking"
+    "message": "حظر الإعلانات"
   },
   "adblockActive": {
-    "message": "Ads & trackers blocked"
+    "message": "الإعلانات وأدوات التتبع محظورة"
   },
   "adblockInactive": {
-    "message": "Off — ads and trackers are allowed"
+    "message": "متوقف — يُسمح بالإعلانات وأدوات التتبع"
   },
   "adblockPaused": {
-    "message": "Paused on this site"
+    "message": "متوقف مؤقتاً على هذا الموقع"
   },
   "adblockPause": {
-    "message": "Pause on this site"
+    "message": "إيقاف مؤقت على هذا الموقع"
   },
   "adblockResume": {
-    "message": "Resume on this site"
+    "message": "استئناف على هذا الموقع"
   },
   "aboutFeature4": {
-    "message": "Ads & trackers blocked by default"
+    "message": "حظر الإعلانات وأدوات التتبع افتراضياً"
   },
   "adblockManage": {
-    "message": "Manage filters"
+    "message": "إدارة الفلاتر"
   },
   "panelTitle": {
-    "message": "Control Panel"
+    "message": "لوحة التحكم"
   },
   "panelGeneral": {
-    "message": "General"
+    "message": "عام"
   },
   "panelFilters": {
-    "message": "Filters"
+    "message": "الفلاتر"
   },
   "panelAbout": {
-    "message": "About"
+    "message": "حول"
   },
   "panelOn": {
-    "message": "Protection on"
+    "message": "الحماية مفعّلة"
   },
   "panelOff": {
-    "message": "Protection off"
+    "message": "الحماية متوقفة"
   },
   "panelProtectionTitle": {
-    "message": "Ad Blocking"
+    "message": "حظر الإعلانات"
   },
   "panelProtectionDesc": {
-    "message": "Blocks ads and trackers across every site."
+    "message": "يحظر الإعلانات وأدوات التتبع في جميع المواقع."
   },
   "panelActiveLists": {
-    "message": "Active lists"
+    "message": "القوائم النشطة"
   },
   "panelPausedCount": {
-    "message": "Paused sites"
+    "message": "المواقع المتوقفة مؤقتاً"
   },
   "panelPausedSites": {
-    "message": "Paused sites"
+    "message": "المواقع المتوقفة مؤقتاً"
   },
   "panelPausedDesc": {
-    "message": "Ad blocking is off on these sites. Everything else stays protected."
+    "message": "تم إيقاف حظر الإعلانات على هذه المواقع. وتظل بقية المواقع محمية."
   },
   "panelNoPaused": {
-    "message": "No paused sites"
+    "message": "لا توجد مواقع متوقفة مؤقتاً"
   },
   "panelResumeAll": {
-    "message": "Resume all"
+    "message": "استئناف الكل"
   },
   "panelResume": {
-    "message": "Resume"
+    "message": "استئناف"
   },
   "panelFiltersDesc": {
-    "message": "Filter rules applied natively by the browser. Nothing is downloaded."
+    "message": "قواعد تصفية يطبقها المتصفح مباشرةً. لا يتم تنزيل أي شيء."
   },
   "panelFiltersNote": {
-    "message": "Changes apply instantly. Disabling a list stops its network rules; nothing else changes."
+    "message": "تُطبق التغييرات فوراً. تعطيل أي قائمة يوقف قواعد الشبكة الخاصة بها ولا يغيّر أي شيء آخر."
   },
   "panelFiltersSummary": {
-    "message": "$1 of $2 lists · $3 domains"
+    "message": "$1 من $2 قوائم · $3 نطاقات · $4 قواعد"
   },
   "panelDomains": {
-    "message": "$1 domains"
+    "message": "$1 نطاقات"
   },
   "panelRecommended": {
-    "message": "Recommended"
+    "message": "موصى به"
   },
   "panelVersion": {
-    "message": "Version"
+    "message": "الإصدار"
   },
   "panelAboutDesc": {
-    "message": "A quieter web. Pick Mode hides distractions; Ad Blocking removes ads and trackers."
+    "message": "تصفح أكثر هدوءاً. وضع التحديد يخفي المشتتات؛ وحظر الإعلانات يزيل الإعلانات وأدوات التتبع."
   },
   "panelFeature1Title": {
-    "message": "Native blocking"
+    "message": "حظر مدمج في المتصفح"
   },
   "panelFeature1Desc": {
-    "message": "Rules run inside the browser, not in a script on every page."
+    "message": "تعمل القواعد داخل المتصفح نفسه، وليس عبر سكربت في كل صفحة."
   },
   "panelFeature2Title": {
-    "message": "Nothing downloaded"
+    "message": "بدون أي تنزيلات"
   },
   "panelFeature2Desc": {
-    "message": "Lists ship with the extension. No accounts, no subscriptions."
+    "message": "تأتي القوائم مدمجة مع الإضافة. لا حاجة لحسابات أو اشتراكات."
   },
   "panelFeature3Title": {
-    "message": "Private by design"
+    "message": "الخصوصية أولاً"
   },
   "panelFeature3Desc": {
-    "message": "No telemetry. Nothing about your browsing is reported."
+    "message": "لا يوجد أي تتبع للبيانات. لا يتم إرسال أي معلومات عن تصفحك."
   },
   "panelAttributionTitle": {
-    "message": "Filter data"
+    "message": "بيانات الفلاتر"
   },
   "panelAttributionBody": {
-    "message": "EasyPrivacy is maintained by the EasyList authors and bundled in a browser-native format. Licensed under CC BY-SA 3.0 / GPLv3."
+    "message": "تتم صيانة EasyPrivacy بواسطة مطوري EasyList وهي مدمجة بتنسيق متوافق مع المتصفح. مرخصة بموجب CC BY-SA 3.0 / GPLv3."
   },
   "categoryAds": {
-    "message": "Ads"
+    "message": "الإعلانات"
   },
   "categorySecurity": {
-    "message": "Security"
+    "message": "الأمان"
   },
   "categoryRegional": {
-    "message": "Regions & languages"
+    "message": "المناطق واللغات"
   },
   "filterAdsName": {
-    "message": "ODAK Ads"
+    "message": "إعلانات ODAK"
   },
   "filterAdsDesc": {
-    "message": "Display, video and native ad networks."
+    "message": "شبكات الإعلانات المصورة والفيديو والإعلانات المدمجة."
   },
   "filterEasyPrivacyName": {
     "message": "EasyPrivacy"
   },
   "filterEasyPrivacyDesc": {
-    "message": "Trackers, analytics and session recording. Maintained by the EasyList authors."
+    "message": "أدوات التتبع والتحليلات وتسجيل الجلسات. تتم صيانتها بواسطة مطوري EasyList."
   },
   "filterMobileName": {
-    "message": "Mobile ads"
+    "message": "إعلانات الهواتف"
   },
   "filterMobileDesc": {
-    "message": "In-app ad SDKs and mediation networks."
+    "message": "حزم الإعلانات داخل التطبيقات وشبكات الوساطة الإعلانية."
   },
   "filterRiskyName": {
-    "message": "Pop-ups & risky ads"
+    "message": "النوافذ المنبثقة والإعلانات الخطرة"
   },
   "filterRiskyDesc": {
-    "message": "Aggressive pop-under, push and low-quality ad networks."
+    "message": "النوافذ المنبثقة المزعجة والإشعارات الترويجية وشبكات الإعلانات منخفضة الجودة."
   },
   "categoryPrivacy": {
-    "message": "Privacy"
+    "message": "الخصوصية"
   },
   "panelRules": {
-    "message": "$1 قاعدة"
+    "message": "$1 قواعد"
   },
   "panelSearchPlaceholder": {
     "message": "البحث في القوائم…"
@@ -336,13 +336,13 @@
     "message": "للغتك"
   },
   "filterRegionalDesc": {
-    "message": "قائمة إعلانات ومتتبعات إقليمية لـ $1."
+    "message": "قائمة إعلانات وأدوات تتبع إقليمية لـ $1."
   },
   "panelRegionalAttribution": {
-    "message": "تم تحويل القوائم الإقليمية من مجموعة المناطق في uBlock Origin."
+    "message": "تم تحويل القوائم الإقليمية من مجموعة مناطق uBlock Origin."
   },
   "panelStatistics": {
-    "message": "الإحصاءات"
+    "message": "الإحصائيات"
   },
   "statsLede": {
     "message": "سجل هادئ لما قمت بتنظيفه."
@@ -360,19 +360,19 @@
     "message": "آخر $1 أيام"
   },
   "statsPeriodTotal": {
-    "message": "$1 إجمالًا"
+    "message": "الإجمالي $1"
   },
   "statsDailyAverage": {
-    "message": "$1 يوميًا"
+    "message": "$1 في اليوم"
   },
   "statsTopSites": {
-    "message": "أبرز المواقع"
+    "message": "أكثر المواقع"
   },
   "statsNoActivity": {
     "message": "لا يوجد نشاط بعد"
   },
   "statsNoActivityHint": {
-    "message": "أخفِ عنصرًا باستخدام وضع التحديد وسيظهر هنا."
+    "message": "تصفح مع تفعيل الحماية، أو أخفِ عنصراً باستخدام وضع التحديد."
   },
   "statsNoSites": {
     "message": "لا توجد عناصر مخفية بعد"
@@ -381,10 +381,10 @@
     "message": "منذ $1"
   },
   "statsBaselineNote": {
-    "message": "كان $1 عنصرًا مخفيًا بالفعل عند بدء التتبّع."
+    "message": "كان هناك $1 عنصراً مخفياً بالفعل عند بدء التتبع."
   },
   "statsPrivacyNote": {
-    "message": "تبقى الإحصاءات على هذا الجهاز."
+    "message": "تبقى الإحصائيات محفوظة على هذا الجهاز فقط."
   },
   "statsToday": {
     "message": "اليوم"
@@ -393,52 +393,52 @@
     "message": "نطاق الرسم البياني"
   },
   "statsInsightMore": {
-    "message": "أكثر بنسبة $1٪ من الأيام $2 السابقة"
+    "message": "أكثر بنسبة $1% مقارنة بـ $2 أيام السابقة"
   },
   "statsInsightFewer": {
-    "message": "أقل بنسبة $1٪ من الأيام $2 السابقة"
+    "message": "أقل بنسبة $1% مقارنة بـ $2 أيام السابقة"
   },
   "statsInsightSame": {
-    "message": "تقريبًا مثل الأيام $1 السابقة"
+    "message": "نفس المعدل تقريباً مقارنة بـ $1 أيام السابقة"
   },
   "statsNoActivityPeriod": {
     "message": "لا يوجد نشاط في هذه الفترة"
   },
   "statsRemovedTotal": {
-    "message": "العناصر التي أُزيلت"
+    "message": "العناصر المُزالة"
   },
   "statsSeriesHidden": {
-    "message": "ما أخفيته"
+    "message": "أخفيتها بنفسك"
   },
   "statsSeriesCleaned": {
-    "message": "تم تنظيفه تلقائيًا"
+    "message": "أُزيلت تلقائياً"
   },
   "statsBarAria": {
-    "message": "$1 — الإجمالي $2 ($3 مخفي، $4 تلقائي)"
+    "message": "$1 — الإجمالي $2 ($3 مخفي، $4 مُزال)"
   },
   "filterEasyListName": {
     "message": "EasyList"
   },
   "filterEasyListDesc": {
-    "message": "يحجب الإعلانات عبر مواقع الويب. يتم الاتصال عن بُعد بموقع easylist.to."
+    "message": "تحظر الإعلانات عبر مواقع الويب. تُشغّل من نسخة محلية يتم التحقق منها مقابل easylist.to."
   },
   "panelRemoteBadge": {
-    "message": "بعيد"
+    "message": "عن بُعد"
   },
   "panelRemoteLoading": {
-    "message": "جاري جلب القائمة البعيدة…"
+    "message": "جارٍ جلب القائمة البعيدة…"
   },
   "panelRemoteError": {
-    "message": "تعذّر تحميل القائمة البعيدة ($1)"
+    "message": "فشل تحميل القائمة البعيدة ($1)"
   },
   "panelRemoteSource": {
-    "message": "عن بُعد · 1 دولار"
+    "message": "عن بُعد · $1"
   },
   "panelRemoteRefresh": {
-    "message": "ينعش"
+    "message": "تحديث"
   },
   "filterPeterLoweName": {
-    "message": "قائمة الحظر الخاصة ببيتر لو (Peter Lowe)"
+    "message": "قائمة حظر Peter Lowe"
   },
   "filterPeterLoweDesc": {
     "message": "خوادم الإعلانات والتتبع. متصلة عن بُعد من pgl.yoyo.org."
@@ -450,43 +450,43 @@
     "message": "السماح بالوصول"
   },
   "filterFanboyAntiFacebookName": {
-    "message": "Fanboy's Anti-Facebook List"
+    "message": "قائمة Fanboy لمكافحة فيسبوك"
   },
   "filterFanboyAntiFacebookDesc": {
-    "message": "أدوات التتبع الخاصة بـ Facebook وInstagram وMessenger. يتم الاتصال بها عن بُعد من secure.fanboy.co.nz."
+    "message": "أدوات تتبع فيسبوك وإنستغرام وماسنجر. متصلة عن بُعد من secure.fanboy.co.nz."
   },
   "categorySocial": {
-    "message": "أدوات اجتماعية"
+    "message": "أدوات التواصل الاجتماعي"
   },
   "filterFanboySocialName": {
-    "message": "قائمة 'Fanboy' للحجب الاجتماعي"
+    "message": "قائمة Fanboy لحظر وسائل التواصل الاجتماعي"
   },
   "filterFanboySocialDesc": {
-    "message": "أدوات التواصل الاجتماعي، وأزرار المشاركة، وأدوات التتبع. يتم الاتصال بها عن بُعد من موقع easylist.to."
+    "message": "إضافات التواصل الاجتماعي وأزرار المشاركة وأدوات التتبع. متصلة عن بُعد من easylist.to."
   },
   "categoryOther": {
-    "message": "آخر"
+    "message": "أخرى"
   },
   "filterFanboyAntiFontsName": {
-    "message": "Fanboy's Anti-Fonts List"
+    "message": "قائمة Fanboy لمكافحة الخطوط"
   },
   "filterFanboyAntiFontsDesc": {
     "message": "خطوط الويب التابعة لجهات خارجية وبصمة الخطوط. متصلة عن بُعد من secure.fanboy.co.nz."
   },
   "categoryVisual": {
-    "message": "التشويش البصري"
+    "message": "الإزعاج البصري"
   },
   "filterFanboyAnnoyanceName": {
-    "message": "قائمة Fanboy لحجب الإزعاج"
+    "message": "قائمة Fanboy للإزعاجات"
   },
   "filterFanboyAnnoyanceDesc": {
-    "message": "تُخفي بهدوء إشعارات ملفات تعريف الارتباط والنوافذ المنبثقة والعناصر المتراكبة غير الضرورية التي تُسبب فوضى في الصفحة وتعترض طريقك."
+    "message": "تخفي بهدوء إشعارات ملفات تعريف الارتباط والنوافذ المنبثقة والطبقات غير الضرورية التي تزدحم بها الصفحة وتعيق التصفح."
   },
   "filterFanboyCookieMonsterName": {
-    "message": "قائمة Fanboy لحجب إشعارات ملفات تعريف الارتباط"
+    "message": "قائمة Fanboy Cookie Monster"
   },
   "filterFanboyCookieMonsterDesc": {
-    "message": "تحجب إشعارات الموافقة على ملفات تعريف الارتباط وطلبات الأذونات المتراكبة. متصلة عن بُعد من secure.fanboy.co.nz."
+    "message": "تحظر نوافذ الموافقة على ملفات تعريف الارتباط وطلبات الأذونات. متصلة عن بُعد من secure.fanboy.co.nz."
   },
   "filterUrlhausName": {
     "message": "قائمة URLhaus لحظر الروابط الضارة"
@@ -498,7 +498,7 @@
     "message": "التحقق من وجود تحديثات"
   },
   "panelCheckUpdatesChecking": {
-    "message": "جارٍ التحقق من وجود تحديثات…"
+    "message": "جارٍ التحقق من التحديثات…"
   },
   "panelCheckUpdatesUpToDate": {
     "message": "لديك أحدث إصدار"

@@ -39,7 +39,7 @@
     "message": "全部恢复"
   },
   "extName": {
-    "message": "ODAK"
+    "message": "ODAK广告拦截器"
   },
   "extDesc": {
     "message": "使用惊艳的粒子消散效果隐藏网页上的任何干扰元素。点击选择，看着它消散。"
@@ -249,7 +249,7 @@
     "message": "更改立即生效。禁用列表会停止其网络规则；其他内容不会发生变化。"
   },
   "panelFiltersSummary": {
-    "message": "共 $2 个列表，已启用 $1 个 · $3 个域名"
+    "message": "共 $2 个列表，已启用 $1 个 · $3 个域名 · $4 规则"
   },
   "panelDomains": {
     "message": "$1 个域名"
@@ -297,7 +297,7 @@
     "message": "地区与语言"
   },
   "filterAdsName": {
-    "message": "ODAK Ads"
+    "message": "ODAK 广告"
   },
   "filterAdsDesc": {
     "message": "展示广告、视频广告和原生广告网络。"
