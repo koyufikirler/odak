@@ -233,6 +233,10 @@ const LISTS = [
   },
   {
     id: 'privacy',
+    // The EasyPrivacy text is bundled as a local file inside the extension
+    // (rules/easyprivacy.txt) and served from there; the remote URL is only
+    // polled for upstream changes.
+    localFile: 'rules/easyprivacy.txt',
     remoteUrl: 'https://easylist.to/easylist/easyprivacy.txt',
     category: 'privacy',
     nameKey: 'filterEasyPrivacyName',

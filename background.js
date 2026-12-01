@@ -40,11 +40,11 @@ const ADBLOCK_REMOTE_PARSER_VERSION = 2;
 const ADBLOCK_ALLOW_RULE_BASE = 10000;
 const ADBLOCK_MAX_PAUSED_SITES = 100;
 const ADBLOCK_REMOTE_RULE_BASE = 20000;
-// Local filter copies. Lists that ship a local file (currently the EasyList:
-// rules/easylist.txt) treat that copy as the source of truth — the remote URL
-// is only polled to notice upstream changes. The local copy is what actually
-// feeds the DNR conversion, so no ad-blocking request ever depends on a remote
-// connection for content that has already been downloaded.
+// Local filter copies. Lists that ship a local file treat that copy as the
+// source of truth — the remote URL is only polled to notice upstream changes.
+// The local copy is what actually feeds the DNR conversion, so no ad-blocking
+// request ever depends on a remote connection for content that has already been
+// downloaded.
 const ADBLOCK_LOCAL_TEXT_PREFIX = 'dh_localFilterText_';
 const ADBLOCK_REMOTE_UPDATE_CHECK_KEY = 'dh_remoteUpdateCheckAt';
 // How often the automatic update check runs when the user has not refreshed

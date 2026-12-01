@@ -55,7 +55,7 @@
     {
       "id": "privacy",
       "remoteUrl": "https://easylist.to/easylist/easyprivacy.txt",
-      "localFile": null,
+      "localFile": "rules/easyprivacy.txt",
       "category": "privacy",
       "nameKey": "filterEasyPrivacyName",
       "descKey": "filterEasyPrivacyDesc",

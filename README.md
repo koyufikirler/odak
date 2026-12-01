@@ -89,23 +89,25 @@ the lists in [uBlock Origin's regions collection](https://github.com/gorhill/uBl
 Each list keeps its upstream license; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the full source list.
 
-## Upstream filter updates (EasyList)
+## Upstream filter updates (EasyList & EasyPrivacy)
 
-The EasyList text is bundled as a **local file** inside the extension:
+The upstream ad-blocking lists are bundled as **local files** inside the
+extension and served from there — the remote URLs are only polled to detect
+upstream changes:
 
 ```
-rules/easylist.txt
+rules/easylist.txt      # EasyList        (https://easylist.to/easylist/easylist.txt)
+rules/easyprivacy.txt   # EasyPrivacy     (https://easylist.to/easylist/easyprivacy.txt)
 ```
 
-The background service worker serves ad-blocking rules from that local copy, so
-no ad-blocking decision ever depends on a remote connection for content that has
-already been downloaded.
+The background service worker serves ad-blocking rules from those local copies,
+so no ad-blocking decision ever depends on a remote connection for content that
+has already been downloaded.
 
-- **Refresh** (Filters tab → EasyList row): runs a conditional check against the
-  remote source (`https://easylist.to/easylist/easylist.txt`). If a new version is
-  available, the new text replaces the local copy and the blocking rules are
-  rebuilt. If the source is unchanged, the local copy is kept and the remote file
-  is not downloaded again.
+- **Refresh** (Filters tab → list row): runs a conditional check against the
+  remote source. If a new version is available, the new text replaces the local
+  copy and the blocking rules are rebuilt. If the source is unchanged, the local
+  copy is kept and the remote file is not downloaded again.
 - **Check for updates** (Filters tab): runs the same update check on demand and
   reports the outcome.
 - **Automatic check**: the service worker polls enabled local-file lists every
