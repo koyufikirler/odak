@@ -247,6 +247,9 @@ const LISTS = [
   },
   {
     id: 'pgl',
+    // Peter Lowe's blocklist ships as a local file inside the extension
+    // (rules/pgl.txt); the remote URL is only polled for upstream changes.
+    localFile: 'rules/pgl.txt',
     remoteUrl: 'https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0&mimetype=plaintext',
     category: 'privacy',
     nameKey: 'filterPeterLoweName',

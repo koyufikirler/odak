@@ -98,6 +98,7 @@ upstream changes:
 ```
 rules/easylist.txt      # EasyList        (https://easylist.to/easylist/easylist.txt)
 rules/easyprivacy.txt   # EasyPrivacy     (https://easylist.to/easylist/easyprivacy.txt)
+rules/pgl.txt            # Peter Lowe's Blocklist (https://pgl.yoyo.org/adservers/)
 ```
 
 The background service worker serves ad-blocking rules from those local copies,

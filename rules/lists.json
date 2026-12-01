@@ -66,7 +66,7 @@
     {
       "id": "pgl",
       "remoteUrl": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0&mimetype=plaintext",
-      "localFile": null,
+      "localFile": "rules/pgl.txt",
       "category": "privacy",
       "nameKey": "filterPeterLoweName",
       "descKey": "filterPeterLoweDesc",
