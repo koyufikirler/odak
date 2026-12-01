@@ -84,6 +84,11 @@ function loadAdBlockLists() {
           defaultEnabled: list.defaultEnabled === true,
           autoLangs: Array.isArray(list.autoLangs) ? list.autoLangs : [],
           remoteUrl: typeof list.remoteUrl === 'string' && list.remoteUrl ? list.remoteUrl : null,
+          // Lists that ship a bundled copy keep it as their local source; the
+          // remote URL is only polled for changes. Dropping this field made the
+          // whole local-copy path unreachable, so every check re-downloaded the
+          // list while the update check skipped it entirely.
+          localFile: typeof list.localFile === 'string' && list.localFile ? list.localFile : null,
         }));
     } catch (e) {
       return ADBLOCK_FALLBACK_LISTS;
@@ -481,6 +486,7 @@ async function fetchRemoteFilterText(list, etag) {
   if (response.status === 304) {
     return { status: 304, text: null, etag: normalizedEtag };
   }
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const text = await response.text();
   const nextEtag = response.headers.get('etag') || normalizedEtag || null;
   return { status: 200, text, etag: nextEtag };
@@ -768,31 +774,42 @@ _browser.storage.onChanged.addListener((changes, areaName) => {
 let remoteUpdateCheckPromise = null;
 let remoteUpdateTimer = null;
 
+// Shared by the automatic timer and the panel's "check for updates" button.
+// Only lists with a bundled local copy can be checked cheaply: the remote
+// source answers 304 (If-None-Match) when nothing changed upstream, so an
+// up-to-date list costs one conditional request and no download.
+async function checkRemoteFilterUpdates(requestedListId = '') {
+  const state = await getAdBlockState();
+  const lists = await loadAdBlockLists();
+  const results = [];
+  const changedIds = new Set();
+
+  for (const list of lists) {
+    if (!list.remoteUrl || !list.localFile) continue;
+    if (requestedListId && list.id !== requestedListId) continue;
+    if (!state.enabled || !state.filters[list.id]) continue;
+    try {
+      const check = await checkRemoteFilterUpdate(list);
+      results.push({ listId: list.id, updated: check.updated, noUpdate: check.noUpdate });
+      if (check.updated) changedIds.add(list.id);
+    } catch (err) {
+      results.push({ listId: list.id, updated: false, noUpdate: false, error: err?.message || 'Failed to check' });
+    }
+  }
+
+  await _browser.storage.local.set({ [ADBLOCK_REMOTE_UPDATE_CHECK_KEY]: Date.now() }).catch(() => {});
+  if (changedIds.size > 0) {
+    await scheduleAdBlockSync({ forceRemoteIds: changedIds });
+  }
+  return results;
+}
+
 async function runRemoteUpdateCheck() {
   if (remoteUpdateCheckPromise) return remoteUpdateCheckPromise;
 
   remoteUpdateCheckPromise = (async () => {
     try {
-      const state = await getAdBlockState();
-      const lists = await loadAdBlockLists();
-      const changedIds = new Set();
-      const results = [];
-      for (const list of lists) {
-        if (!list.remoteUrl || !list.localFile) continue;
-        if (!state.enabled || !state.filters[list.id]) continue;
-        try {
-          const check = await checkRemoteFilterUpdate(list);
-          results.push({ listId: list.id, updated: check.updated, noUpdate: check.noUpdate });
-          if (check.updated) changedIds.add(list.id);
-        } catch (err) {
-          results.push({ listId: list.id, updated: false, noUpdate: false, error: err?.message || 'Failed to check' });
-        }
-      }
-      await _browser.storage.local.set({ [ADBLOCK_REMOTE_UPDATE_CHECK_KEY]: Date.now() }).catch(() => {});
-      if (changedIds.size > 0) {
-        await scheduleAdBlockSync({ forceRemoteIds: changedIds });
-      }
-      return results;
+      return await checkRemoteFilterUpdates();
     } catch (err) {
       return [];
     } finally {
@@ -1189,26 +1206,7 @@ _browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
 
       } else if (message.action === 'checkRemoteUpdates') {
         const requestedListId = typeof message.listId === 'string' ? message.listId : '';
-        const state = await getAdBlockState();
-        const lists = await loadAdBlockLists();
-        const results = [];
-        const changedIds = new Set();
-        for (const list of lists) {
-          if (!list.remoteUrl || !list.localFile) continue;
-          if (requestedListId && list.id !== requestedListId) continue;
-          if (!state.enabled || !state.filters[list.id]) continue;
-          try {
-            const check = await checkRemoteFilterUpdate(list);
-            results.push({ listId: list.id, updated: check.updated, noUpdate: check.noUpdate });
-            if (check.updated) changedIds.add(list.id);
-          } catch (err) {
-            results.push({ listId: list.id, updated: false, noUpdate: false, error: err?.message || 'Failed to check' });
-          }
-        }
-        await _browser.storage.local.set({ [ADBLOCK_REMOTE_UPDATE_CHECK_KEY]: Date.now() }).catch(() => {});
-        if (changedIds.size > 0) {
-          await scheduleAdBlockSync({ forceRemoteIds: changedIds });
-        }
+        const results = await checkRemoteFilterUpdates(requestedListId);
         sendResponse({ ok: true, results });
 
       } else if (message.action === 'clearAllSites') {
