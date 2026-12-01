@@ -229,8 +229,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 5904,
-      "domainCount": 6149,
+      "ruleCount": 5908,
+      "domainCount": 6232,
       "langs": [
         "cn",
         "tw"
@@ -270,7 +270,7 @@
       "defaultEnabled": false,
       "recommended": false,
       "ruleCount": 1840,
-      "domainCount": 377,
+      "domainCount": 376,
       "langs": [
         "de",
         "ch",
@@ -325,8 +325,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 4089,
-      "domainCount": 6509,
+      "ruleCount": 4091,
+      "domainCount": 6547,
       "langs": [
         "fr",
         "be",
@@ -345,7 +345,7 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 443,
+      "ruleCount": 450,
       "domainCount": 30,
       "langs": [
         "gr",
@@ -403,8 +403,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 3302,
-      "domainCount": 397,
+      "ruleCount": 3304,
+      "domainCount": 405,
       "langs": [
         "id",
         "my"
@@ -423,7 +423,7 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 5403,
+      "ruleCount": 5429,
       "domainCount": 71,
       "langs": [
         "in",
@@ -529,8 +529,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 1579,
-      "domainCount": 417,
+      "ruleCount": 1584,
+      "domainCount": 418,
       "langs": [
         "jp"
       ],
@@ -547,8 +547,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 1036,
-      "domainCount": 404,
+      "ruleCount": 1039,
+      "domainCount": 405,
       "langs": [
         "kr"
       ],
@@ -601,8 +601,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 160,
-      "domainCount": 138,
+      "ruleCount": 162,
+      "domainCount": 139,
       "langs": [
         "mk"
       ],
@@ -640,8 +640,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 586,
-      "domainCount": 80,
+      "ruleCount": 587,
+      "domainCount": 81,
       "langs": [
         "no",
         "dk",
@@ -664,7 +664,7 @@
       "defaultEnabled": false,
       "recommended": false,
       "ruleCount": 846,
-      "domainCount": 342,
+      "domainCount": 343,
       "langs": [
         "pl"
       ],
@@ -682,7 +682,7 @@
       "defaultEnabled": false,
       "recommended": false,
       "ruleCount": 114,
-      "domainCount": 22755,
+      "domainCount": 22666,
       "langs": [
         "pl"
       ],
@@ -718,8 +718,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 6031,
-      "domainCount": 11487,
+      "ruleCount": 6034,
+      "domainCount": 11491,
       "langs": [
         "ru",
         "ua",
@@ -743,8 +743,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 637,
-      "domainCount": 544,
+      "ruleCount": 636,
+      "domainCount": 545,
       "langs": [
         "ru",
         "ua",
@@ -833,8 +833,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 1447,
-      "domainCount": 392,
+      "ruleCount": 1451,
+      "domainCount": 394,
       "langs": [
         "se"
       ],
@@ -869,8 +869,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 1388,
-      "domainCount": 235,
+      "ruleCount": 1391,
+      "domainCount": 236,
       "langs": [
         "tr"
       ],
@@ -887,7 +887,7 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 1499,
+      "ruleCount": 1502,
       "domainCount": 1831,
       "langs": [
         "ua"
@@ -905,8 +905,8 @@
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,
-      "ruleCount": 300,
-      "domainCount": 91,
+      "ruleCount": 301,
+      "domainCount": 90,
       "langs": [
         "vn"
       ],
