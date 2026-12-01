@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "Зиянды бағдарламаларды тарату және зиянды URL мекенжайлары. malware-filter.gitlab.io сайтынан қашықтан қосылған."
+  },
+  "panelCheckUpdates": {
+    "message": "Жаңартуларды тексеру"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "Жаңартулар тексерілуде…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "Соңғы нұсқа орнатылған"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "Жаңарту қолжетімді — сүзгілер жаңартылды"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "Жаңартуларды тексеру сәтсіз аяқталды"
   }
 }

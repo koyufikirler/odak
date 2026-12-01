@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "恶意软件分发和恶意 URL。从 malware-filter.gitlab.io 远程连接。"
+  },
+  "panelCheckUpdates": {
+    "message": "检查更新"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "正在检查更新…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "已是最新版本"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "有可用更新 — 过滤规则已刷新"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "检查更新失败"
   }
 }

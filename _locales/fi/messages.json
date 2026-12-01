@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "Haittaohjelmien levitys ja haitalliset URL-osoitteet. Yhdistetty etänä osoitteesta malware-filter.gitlab.io."
+  },
+  "panelCheckUpdates": {
+    "message": "Tarkista päivitykset"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "Tarkistetaan päivityksiä…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "Ohjelma on ajan tasalla"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "Päivitys saatavilla — suodattimet päivitetty"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "Päivitysten tarkistus epäonnistui"
   }
 }

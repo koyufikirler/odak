@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "Distribución de malware y URL maliciosas. Conectado de forma remota desde malware-filter.gitlab.io."
+  },
+  "panelCheckUpdates": {
+    "message": "Buscar actualizaciones"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "Buscando actualizaciones…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "Estás al día"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "Actualización disponible — filtros actualizados"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "Error al buscar actualizaciones"
   }
 }

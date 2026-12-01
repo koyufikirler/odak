@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "Malware-Verbreitung und bösartige URLs. Remote verbunden über malware-filter.gitlab.io."
+  },
+  "panelCheckUpdates": {
+    "message": "Nach Updates suchen"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "Suche nach Updates…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "Sie sind auf dem neuesten Stand"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "Update verfügbar – Filter aktualisiert"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "Update-Prüfung fehlgeschlagen"
   }
 }

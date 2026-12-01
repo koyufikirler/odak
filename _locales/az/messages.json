@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "Zərərli proqramların yayılması və zərərli URL-lər. malware-filter.gitlab.io ünvanından uzaqdan qoşulub."
+  },
+  "panelCheckUpdates": {
+    "message": "Yeniləmələri yoxlayın"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "Yeniləmələr yoxlanılır…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "Ən son versiyadan istifadə edirsiniz"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "Yeniləmə mövcuddur — filtrlər yeniləndi"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "Yeniləmə yoxlanışı uğursuz oldu"
   }
 }

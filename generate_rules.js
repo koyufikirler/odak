@@ -219,6 +219,10 @@ const LISTS = [
   },
   {
     id: 'easylist',
+    // The EasyList text is bundled as a local file inside the extension
+    // (rules/easylist.txt) and served from there. The remote URL is only polled
+    // to detect upstream changes; the local copy is what feeds the DNR engine.
+    localFile: 'rules/easylist.txt',
     remoteUrl: 'https://easylist.to/easylist/easylist.txt',
     category: 'ads',
     nameKey: 'filterEasyListName',
@@ -429,6 +433,7 @@ for (const list of LISTS) {
     metadata.push({
       id: list.id,
       remoteUrl: list.remoteUrl,
+      localFile: list.localFile || null,
       category: list.category,
       nameKey: list.nameKey,
       descKey: list.descKey,
@@ -438,7 +443,7 @@ for (const list of LISTS) {
     });
 
     console.log(
-      `${list.id.padEnd(8)} → ${list.remoteUrl} (remote)`
+      `${list.id.padEnd(8)} → ${list.remoteUrl} (remote${list.localFile ? ', local ' + list.localFile : ''})`
     );
     continue;
   }

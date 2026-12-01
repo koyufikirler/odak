@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "Distribution de logiciels malveillants et URL malveillantes. Connecté à distance depuis malware-filter.gitlab.io."
+  },
+  "panelCheckUpdates": {
+    "message": "Rechercher des mises à jour"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "Recherche de mises à jour…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "Vous êtes à jour"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "Mise à jour disponible — filtres actualisés"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "Échec de la recherche de mises à jour"
   }
 }

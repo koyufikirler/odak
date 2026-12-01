@@ -40,6 +40,16 @@ const ADBLOCK_REMOTE_PARSER_VERSION = 2;
 const ADBLOCK_ALLOW_RULE_BASE = 10000;
 const ADBLOCK_MAX_PAUSED_SITES = 100;
 const ADBLOCK_REMOTE_RULE_BASE = 20000;
+// Local filter copies. Lists that ship a local file (currently the EasyList:
+// rules/easylist.txt) treat that copy as the source of truth — the remote URL
+// is only polled to notice upstream changes. The local copy is what actually
+// feeds the DNR conversion, so no ad-blocking request ever depends on a remote
+// connection for content that has already been downloaded.
+const ADBLOCK_LOCAL_TEXT_PREFIX = 'dh_localFilterText_';
+const ADBLOCK_REMOTE_UPDATE_CHECK_KEY = 'dh_remoteUpdateCheckAt';
+// How often the automatic update check runs when the user has not refreshed
+// manually. Matches the remote rules cache TTL.
+const ADBLOCK_UPDATE_CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
 
 // Used only when rules/lists.json cannot be read. The catalogue is the source
 // of truth: it carries the core lists plus the 38 regional rulesets.
@@ -417,6 +427,81 @@ async function setRemoteMetaEntry(listId, entry) {
   await _browser.storage.local.set({ [ADBLOCK_REMOTE_META_KEY]: next }).catch(() => {});
 }
 
+// ── Local filter text & update checks ────────────────────────────────────────
+
+function localTextStorageKey(listId) {
+  return `${ADBLOCK_LOCAL_TEXT_PREFIX}${listId}`;
+}
+
+function localFileForList(list) {
+  if (list && typeof list.localFile === 'string' && list.localFile) return list.localFile;
+  return `rules/${(list && list.id) || ''}.txt`;
+}
+
+async function hashFilterText(text) {
+  const data = new TextEncoder().encode(String(text || ''));
+  const digest = await crypto.subtle.digest('SHA-256', data);
+  return Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
+}
+
+// Returns the local copy of a list's text, seeding it from the file bundled in
+// the extension on first use. The stored entry is the "local file" content.
+async function getLocalFilterText(list) {
+  const key = localTextStorageKey(list.id);
+  const stored = await _browser.storage.local.get(key).catch(() => ({}));
+  const entry = stored[key];
+  if (entry && typeof entry.text === 'string') {
+    return { ...entry };
+  }
+  const localFile = localFileForList(list);
+  const response = await fetch(_browser.runtime.getURL(localFile)).catch(() => null);
+  const text = response && response.ok ? await response.text() : '';
+  const seeded = {
+    text,
+    sha256: await hashFilterText(text),
+    updatedAt: Date.now(),
+    sourceUrl: list.remoteUrl,
+    etag: null,
+  };
+  await _browser.storage.local.set({ [key]: seeded }).catch(() => {});
+  return seeded;
+}
+
+async function storeLocalFilterText(list, entry) {
+  await _browser.storage.local.set({ [localTextStorageKey(list.id)]: entry }).catch(() => {});
+}
+
+// Conditional fetch: an unchanged upstream list answers 304 and the body is
+// never transferred, so an up-to-date local file is not re-downloaded.
+async function fetchRemoteFilterText(list, etag) {
+  const headers = {};
+  const normalizedEtag = typeof etag === 'string' ? etag : '';
+  if (normalizedEtag) headers['If-None-Match'] = normalizedEtag;
+  const response = await fetch(list.remoteUrl, { cache: 'no-cache', headers });
+  if (response.status === 304) {
+    return { status: 304, text: null, etag: normalizedEtag };
+  }
+  const text = await response.text();
+  const nextEtag = response.headers.get('etag') || normalizedEtag || null;
+  return { status: 200, text, etag: nextEtag };
+}
+
+// Compares the local filter copy against the remote source. Returns whether an
+// upstream update was found; when it was, the new text replaces the local copy.
+async function checkRemoteFilterUpdate(list, local) {
+  const entry = local || await getLocalFilterText(list);
+  const result = await fetchRemoteFilterText(list, entry.etag);
+  if (result.status === 304) {
+    return { updated: false, noUpdate: true, text: entry.text, etag: entry.etag || null, sha256: entry.sha256, updatedAt: entry.updatedAt };
+  }
+  const text = result.text;
+  const sha256 = await hashFilterText(text);
+  const nextEtag = result.etag;
+  const updated = sha256 !== (entry.sha256 || '');
+  await storeLocalFilterText(list, { text, sha256, updatedAt: updated ? Date.now() : entry.updatedAt, sourceUrl: list.remoteUrl, etag: nextEtag });
+  return { updated, noUpdate: !updated, text, etag: nextEtag, sha256, updatedAt: updated ? Date.now() : entry.updatedAt };
+}
+
 async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamicRules, forceIds = new Set() }) {
   const remoteLists = lists.filter(list => Boolean(list.remoteUrl));
   if (remoteLists.length === 0) return;
@@ -475,16 +560,39 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
     });
 
     try {
-      const response = await fetch(list.remoteUrl, { cache: 'no-cache' });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const text = await response.text();
+      let text = null;
+      let etag = null;
+      let updatedAt = 0;
+      if (list.localFile) {
+        // Local-file lists serve from the bundled copy and only re-download
+        // when the remote source reports a change (HTTP 304 or hash mismatch).
+        const local = await getLocalFilterText(list);
+        const check = await checkRemoteFilterUpdate(list, local);
+        if (check.updated) {
+          text = check.text;
+          etag = check.etag;
+          updatedAt = check.updatedAt;
+        } else {
+          // Up to date: keep serving the local copy, no download happened.
+          text = local.text;
+          etag = local.etag;
+          updatedAt = local.updatedAt;
+        }
+      } else {
+        const response = await fetch(list.remoteUrl, { cache: 'no-cache' });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        text = await response.text();
+        etag = response.headers.get('etag') || null;
+        updatedAt = Date.now();
+      }
+
       const { rules, domainCount } = buildRemoteDnrRules(text, perListBudget);
-      const updatedAt = Date.now();
+      const resolvedUpdatedAt = updatedAt || Date.now();
 
       await _browser.storage.local.set({
         [cacheKey]: {
           url: list.remoteUrl,
-          updatedAt,
+          updatedAt: resolvedUpdatedAt,
           rules,
           parserVersion: ADBLOCK_REMOTE_PARSER_VERSION,
         },
@@ -492,15 +600,15 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
 
       await setRemoteMetaEntry(list.id, {
         url: list.remoteUrl,
-        updatedAt,
+        updatedAt: resolvedUpdatedAt,
         ruleCount: rules.length,
         domainCount,
         status: 'ready',
         error: null,
       });
 
-      collected.push({ id: list.id, rules, updatedAt });
-      activeSignatureParts.push(`${list.id}:${updatedAt}`);
+      collected.push({ id: list.id, rules, updatedAt: resolvedUpdatedAt });
+      activeSignatureParts.push(`${list.id}:${resolvedUpdatedAt}`);
     } catch (err) {
       // Servers without CORS headers only work while the extension holds host
       // access for their origin. Say so, instead of surfacing Firefox's opaque
@@ -650,6 +758,57 @@ _browser.storage.onChanged.addListener((changes, areaName) => {
   if (areaName !== 'local') return;
   if (changes[ADBLOCK_KEY] || changes[ADBLOCK_PAUSED_KEY] || changes[ADBLOCK_FILTERS_KEY]) scheduleAdBlockSync();
 });
+
+
+// ── Automatic remote update checks ──────────────────────────────────────────
+// Periodically poll the local-file lists for upstream changes. The check is
+// conditional (If-None-Match), so an unchanged source answers 304 and nothing
+// is re-downloaded. Manual refreshes reuse the same code path via
+// `refreshRemoteFilter`.
+let remoteUpdateCheckPromise = null;
+let remoteUpdateTimer = null;
+
+async function runRemoteUpdateCheck() {
+  if (remoteUpdateCheckPromise) return remoteUpdateCheckPromise;
+
+  remoteUpdateCheckPromise = (async () => {
+    try {
+      const state = await getAdBlockState();
+      const lists = await loadAdBlockLists();
+      const changedIds = new Set();
+      const results = [];
+      for (const list of lists) {
+        if (!list.remoteUrl || !list.localFile) continue;
+        if (!state.enabled || !state.filters[list.id]) continue;
+        try {
+          const check = await checkRemoteFilterUpdate(list);
+          results.push({ listId: list.id, updated: check.updated, noUpdate: check.noUpdate });
+          if (check.updated) changedIds.add(list.id);
+        } catch (err) {
+          results.push({ listId: list.id, updated: false, noUpdate: false, error: err?.message || 'Failed to check' });
+        }
+      }
+      await _browser.storage.local.set({ [ADBLOCK_REMOTE_UPDATE_CHECK_KEY]: Date.now() }).catch(() => {});
+      if (changedIds.size > 0) {
+        await scheduleAdBlockSync({ forceRemoteIds: changedIds });
+      }
+      return results;
+    } catch (err) {
+      return [];
+    } finally {
+      remoteUpdateCheckPromise = null;
+    }
+  })();
+
+  return remoteUpdateCheckPromise;
+}
+
+function startRemoteUpdateSchedule() {
+  if (remoteUpdateTimer) return;
+  remoteUpdateTimer = setInterval(() => {
+    runRemoteUpdateCheck().catch(() => {});
+  }, ADBLOCK_UPDATE_CHECK_INTERVAL_MS);
+}
 
 
 // ── Statistics ──────────────────────────────────────────────────────────────
@@ -1003,8 +1162,54 @@ _browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
           sendResponse({ ok: false, error: 'Missing listId' });
           return;
         }
+        const lists = await loadAdBlockLists();
+        const list = lists.find(item => item.id === listId);
+        if (!list) {
+          sendResponse({ ok: false, error: 'Unknown list' });
+          return;
+        }
+
+        if (!list.localFile) {
+          // Lists without a bundled local copy simply re-fetch from their source.
+          await scheduleAdBlockSync({ forceRemoteIds: new Set([listId]) });
+          sendResponse({ ok: true, updated: true });
+          return;
+        }
+
+        const check = await checkRemoteFilterUpdate(list);
+        if (check.noUpdate) {
+          // Upstream is unchanged: the local file stays as it is and the remote
+          // content is not downloaded at all.
+          sendResponse({ ok: true, updated: false });
+          return;
+        }
+
         await scheduleAdBlockSync({ forceRemoteIds: new Set([listId]) });
-        sendResponse({ ok: true });
+        sendResponse({ ok: true, updated: true });
+
+      } else if (message.action === 'checkRemoteUpdates') {
+        const requestedListId = typeof message.listId === 'string' ? message.listId : '';
+        const state = await getAdBlockState();
+        const lists = await loadAdBlockLists();
+        const results = [];
+        const changedIds = new Set();
+        for (const list of lists) {
+          if (!list.remoteUrl || !list.localFile) continue;
+          if (requestedListId && list.id !== requestedListId) continue;
+          if (!state.enabled || !state.filters[list.id]) continue;
+          try {
+            const check = await checkRemoteFilterUpdate(list);
+            results.push({ listId: list.id, updated: check.updated, noUpdate: check.noUpdate });
+            if (check.updated) changedIds.add(list.id);
+          } catch (err) {
+            results.push({ listId: list.id, updated: false, noUpdate: false, error: err?.message || 'Failed to check' });
+          }
+        }
+        await _browser.storage.local.set({ [ADBLOCK_REMOTE_UPDATE_CHECK_KEY]: Date.now() }).catch(() => {});
+        if (changedIds.size > 0) {
+          await scheduleAdBlockSync({ forceRemoteIds: changedIds });
+        }
+        sendResponse({ ok: true, results });
 
       } else if (message.action === 'clearAllSites') {
         // Remove all hidden element data across all sites
@@ -1072,11 +1277,15 @@ _browser.runtime.onInstalled.addListener(() => {
   injectContentScriptIntoOpenTabs();
   scheduleAdBlockSync();
   ensureStatsInitialized().catch(() => {});
+  startRemoteUpdateSchedule();
+  runRemoteUpdateCheck().catch(() => {});
 });
 
 _browser.runtime.onStartup.addListener(() => {
   scheduleAdBlockSync();
   ensureStatsInitialized().catch(() => {});
+  startRemoteUpdateSchedule();
+  runRemoteUpdateCheck().catch(() => {});
 });
 
 async function syncBadgeForTab(tabId) {

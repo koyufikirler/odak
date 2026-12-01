@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "Distribusjon av skadelig programvare og skadelige nettadresser. Eksternt tilkoblet fra malware-filter.gitlab.io."
+  },
+  "panelCheckUpdates": {
+    "message": "Se etter oppdateringer"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "Ser etter oppdateringer…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "Du er oppdatert"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "Oppdatering tilgjengelig — filtre oppdatert"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "Oppdateringssjekk mislyktes"
   }
 }

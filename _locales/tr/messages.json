@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "Kötü amaçlı yazılım dağıtan ve zararlı adresler. malware-filter.gitlab.io adresinden uzaktan bağlanır."
+  },
+  "panelCheckUpdates": {
+    "message": "Güncellemeleri denetle"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "Güncellemeler denetleniyor…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "Güncelsiniz"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "Güncelleme mevcut — filtreler yenilendi"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "Güncelleme denetimi başarısız oldu"
   }
 }

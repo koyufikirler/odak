@@ -88,3 +88,29 @@ dual-licensed under GPLv3 / CC BY-SA 3.0. The regional rulesets are conversions 
 the lists in [uBlock Origin's regions collection](https://github.com/gorhill/uBlock).
 Each list keeps its upstream license; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the full source list.
+
+## Upstream filter updates (EasyList)
+
+The EasyList text is bundled as a **local file** inside the extension:
+
+```
+rules/easylist.txt
+```
+
+The background service worker serves ad-blocking rules from that local copy, so
+no ad-blocking decision ever depends on a remote connection for content that has
+already been downloaded.
+
+- **Refresh** (Filters tab → EasyList row): runs a conditional check against the
+  remote source (`https://easylist.to/easylist/easylist.txt`). If a new version is
+  available, the new text replaces the local copy and the blocking rules are
+  rebuilt. If the source is unchanged, the local copy is kept and the remote file
+  is not downloaded again.
+- **Check for updates** (Filters tab): runs the same update check on demand and
+  reports the outcome.
+- **Automatic check**: the service worker polls enabled local-file lists every
+  24 hours (matching the remote rules cache TTL) and applies lists that changed.
+
+The check uses conditional requests (`If-None-Match`), so an unchanged upstream
+list answers with `304 Not Modified` and the filter body is never transferred.
+

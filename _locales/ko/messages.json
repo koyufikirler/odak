@@ -493,5 +493,20 @@
     },
     "filterUrlhausDesc": {
         "message": "악성코드 유포 및 악성 URL. malware-filter.gitlab.io에서 원격으로 연결됩니다."
+    },
+    "panelCheckUpdates": {
+        "message": "업데이트 확인"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "업데이트 확인 중…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "최신 버전입니다"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "업데이트 가능 — 필터 새로고침됨"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "업데이트 확인 실패"
     }
 }

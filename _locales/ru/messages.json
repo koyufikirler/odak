@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "Распространение вредоносного ПО и вредоносные URL-адреса. Удалённое подключение из malware-filter.gitlab.io."
+  },
+  "panelCheckUpdates": {
+    "message": "Проверить обновления"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "Проверка обновлений…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "Установлена последняя версия"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "Доступно обновление — фильтры обновлены"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "Ошибка проверки обновлений"
   }
 }

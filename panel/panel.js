@@ -77,6 +77,8 @@ const els = {
   filtersSummary: document.getElementById('filters-summary'),
   filterSearch: document.getElementById('filter-search'),
   filtersEmpty: document.getElementById('filters-empty'),
+  checkUpdatesBtn: document.getElementById('check-updates-btn'),
+  updateStatus: document.getElementById('filter-update-status'),
   navFilterCount: document.getElementById('nav-filter-count'),
   statsTotal: document.getElementById('stats-total'),
   statsDays: document.getElementById('stats-days'),
@@ -1128,6 +1130,14 @@ async function setEnabled(enabled) {
   } catch (e) {}
 }
 
+function setFilterUpdateStatus(text, isError = false) {
+  const el = els.updateStatus;
+  if (!el) return;
+  el.textContent = text;
+  el.classList.toggle('is-error', Boolean(isError));
+  el.hidden = !text;
+}
+
 // ── Events ────────────────────────────────────────────────────────────────
 
 function setupEvents() {
@@ -1138,6 +1148,28 @@ function setupEvents() {
   els.filterSearch?.addEventListener('input', () => {
     state.query = els.filterSearch.value;
     renderFilters();
+  });
+
+  els.checkUpdatesBtn?.addEventListener('click', async () => {
+    els.checkUpdatesBtn.disabled = true;
+    setFilterUpdateStatus(message('panelCheckUpdatesChecking', 'Checking for updates…'));
+    try {
+      const resp = await _browser.runtime.sendMessage({ action: 'checkRemoteUpdates' });
+      const results = (resp && Array.isArray(resp.results) ? resp.results : []);
+      const failed = results.some(item => item && item.error);
+      const updated = results.some(item => item && item.updated);
+      if (failed) {
+        setFilterUpdateStatus(message('panelCheckUpdatesFailed', 'Update check failed.'), true);
+      } else if (updated) {
+        setFilterUpdateStatus(message('panelCheckUpdatesUpdate', 'Update available — filters refreshed.'));
+      } else {
+        setFilterUpdateStatus(message('panelCheckUpdatesUpToDate', "You're up to date"));
+      }
+    } catch (e) {
+      setFilterUpdateStatus(message('panelCheckUpdatesFailed', 'Update check failed.'), true);
+    } finally {
+      els.checkUpdatesBtn.disabled = false;
+    }
   });
 
   els.statsRange?.addEventListener('click', event => {

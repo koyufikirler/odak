@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "マルウェアの配布および悪意のある URL。malware-filter.gitlab.io からリモート接続されています。"
+  },
+  "panelCheckUpdates": {
+    "message": "アップデートを確認"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "アップデートを確認中…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "最新の状態です"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "アップデートが利用可能 — フィルターを更新しました"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "アップデートの確認に失敗しました"
   }
 }

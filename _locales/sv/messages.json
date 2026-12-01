@@ -493,5 +493,20 @@
   },
   "filterUrlhausDesc": {
     "message": "Distribution av skadlig programvara och skadliga webbadresser. Ansluten på distans från malware-filter.gitlab.io."
+  },
+  "panelCheckUpdates": {
+    "message": "Sök efter uppdateringar"
+  },
+  "panelCheckUpdatesChecking": {
+    "message": "Söker efter uppdateringar…"
+  },
+  "panelCheckUpdatesUpToDate": {
+    "message": "Du har den senaste versionen"
+  },
+  "panelCheckUpdatesUpdate": {
+    "message": "Uppdatering tillgänglig — filter uppdaterade"
+  },
+  "panelCheckUpdatesFailed": {
+    "message": "Uppdateringskontrollen misslyckades"
   }
 }
