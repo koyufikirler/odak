@@ -490,7 +490,7 @@ async function loadAdBlockState() {
     if (tab?.url && /^https?:/i.test(tab.url)) {
       host = normalizeHost(new URL(tab.url).hostname);
     }
-  } catch (e) {}
+  } catch (e) { }
 
   adBlockEnabled = data[ADBLOCK_STORAGE_KEY] !== false;
   adBlockPausedSites = Array.isArray(data[ADBLOCK_PAUSED_KEY])
@@ -529,7 +529,7 @@ adBlockCheckbox.addEventListener('change', async () => {
   renderAdBlockUI();
   try {
     await _browser.storage.local.set({ [ADBLOCK_STORAGE_KEY]: adBlockEnabled });
-  } catch (e) {}
+  } catch (e) { }
 });
 
 adBlockSiteBtn.addEventListener('click', async () => {
@@ -547,14 +547,14 @@ adBlockSiteBtn.addEventListener('click', async () => {
   renderAdBlockUI();
   try {
     await _browser.storage.local.set({ [ADBLOCK_PAUSED_KEY]: adBlockPausedSites });
-  } catch (e) {}
+  } catch (e) { }
 });
 
 adBlockManageBtn.addEventListener('click', () => {
   try {
-    _browser.tabs.create({ url: _browser.runtime.getURL('panel/panel.html#filters') });
+    _browser.tabs.create({ url: _browser.runtime.getURL('panel/panel.html') });
     window.close();
-  } catch (e) {}
+  } catch (e) { }
 });
 
 // ── Toggle Pick Mode ──────────────────────────────────────────────────────
