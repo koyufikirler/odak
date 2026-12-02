@@ -59,7 +59,7 @@
       "category": "privacy",
       "nameKey": "filterEasyPrivacyName",
       "descKey": "filterEasyPrivacyDesc",
-      "defaultEnabled": true,
+      "defaultEnabled": false,
       "recommended": true,
       "attribution": "EasyPrivacy"
     },
@@ -135,8 +135,8 @@
       "category": "ads",
       "nameKey": "filterMobileName",
       "descKey": "filterMobileDesc",
-      "defaultEnabled": true,
-      "recommended": false,
+      "defaultEnabled": false,
+      "recommended": true,
       "ruleCount": 1,
       "domainCount": 18
     },
@@ -146,7 +146,7 @@
       "category": "security",
       "nameKey": "filterRiskyName",
       "descKey": "filterRiskyDesc",
-      "defaultEnabled": true,
+      "defaultEnabled": false,
       "recommended": false,
       "ruleCount": 1,
       "domainCount": 19
