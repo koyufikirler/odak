@@ -47,6 +47,7 @@ const ADBLOCK_REMOTE_RULE_BASE = 20000;
 // downloaded.
 const ADBLOCK_LOCAL_TEXT_PREFIX = 'dh_localFilterText_';
 const ADBLOCK_REMOTE_UPDATE_CHECK_KEY = 'dh_remoteUpdateCheckAt';
+const ADBLOCK_AUTO_UPDATE_INTERVAL_KEY = 'dh_autoUpdateInterval';
 // How often the automatic update check runs when the user has not refreshed
 // manually. Matches the remote rules cache TTL.
 const ADBLOCK_UPDATE_CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
@@ -820,11 +821,11 @@ async function runRemoteUpdateCheck() {
   return remoteUpdateCheckPromise;
 }
 
-function startRemoteUpdateSchedule() {
-  if (remoteUpdateTimer) return;
+function startRemoteUpdateSchedule(intervalMs = ADBLOCK_UPDATE_CHECK_INTERVAL_MS) {
+  if (remoteUpdateTimer) clearInterval(remoteUpdateTimer);
   remoteUpdateTimer = setInterval(() => {
     runRemoteUpdateCheck().catch(() => {});
-  }, ADBLOCK_UPDATE_CHECK_INTERVAL_MS);
+  }, intervalMs);
 }
 
 
@@ -1209,6 +1210,17 @@ _browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
         const results = await checkRemoteFilterUpdates(requestedListId);
         sendResponse({ ok: true, results });
 
+      } else if (message.action === 'setAutoUpdateInterval') {
+        const intervalMs = Number(message.intervalMs);
+        const nextMs = Number.isFinite(intervalMs) && intervalMs > 0 ? intervalMs : 0;
+        await _browser.storage.local.set({ [ADBLOCK_AUTO_UPDATE_INTERVAL_KEY]: nextMs }).catch(() => {});
+        if (nextMs > 0) startRemoteUpdateSchedule(nextMs);
+        else if (remoteUpdateTimer) {
+          clearInterval(remoteUpdateTimer);
+          remoteUpdateTimer = null;
+        }
+        sendResponse({ ok: true, intervalMs: nextMs });
+
       } else if (message.action === 'clearAllSites') {
         // Remove all hidden element data across all sites
         const all = await _browser.storage.local.get(null).catch(() => ({}));
@@ -1275,14 +1287,22 @@ _browser.runtime.onInstalled.addListener(() => {
   injectContentScriptIntoOpenTabs();
   scheduleAdBlockSync();
   ensureStatsInitialized().catch(() => {});
-  startRemoteUpdateSchedule();
+  (async () => {
+    const stored = await _browser.storage.local.get(ADBLOCK_AUTO_UPDATE_INTERVAL_KEY).catch(() => ({}));
+    const ms = Number(stored[ADBLOCK_AUTO_UPDATE_INTERVAL_KEY]);
+    startRemoteUpdateSchedule(Number.isFinite(ms) && ms > 0 ? ms : ADBLOCK_UPDATE_CHECK_INTERVAL_MS);
+  })().catch(() => {});
   runRemoteUpdateCheck().catch(() => {});
 });
 
 _browser.runtime.onStartup.addListener(() => {
   scheduleAdBlockSync();
   ensureStatsInitialized().catch(() => {});
-  startRemoteUpdateSchedule();
+  (async () => {
+    const stored = await _browser.storage.local.get(ADBLOCK_AUTO_UPDATE_INTERVAL_KEY).catch(() => ({}));
+    const ms = Number(stored[ADBLOCK_AUTO_UPDATE_INTERVAL_KEY]);
+    startRemoteUpdateSchedule(Number.isFinite(ms) && ms > 0 ? ms : ADBLOCK_UPDATE_CHECK_INTERVAL_MS);
+  })().catch(() => {});
   runRemoteUpdateCheck().catch(() => {});
 });
 

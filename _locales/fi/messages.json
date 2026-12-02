@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "Päivitysten tarkistus epäonnistui"
+  },
+  "panelAutoUpdates": {
+    "message": "Päivitä suodatin"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "Pitää suojaus- ja suodatinlistat ajan tasalla taustalla."
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "Oletus"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 tuntia"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 tuntia"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 tuntia"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 tuntia"
+  },
+  "panelAutoUpdates1": {
+    "message": "1 tunti"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "Pois"
   }
 }

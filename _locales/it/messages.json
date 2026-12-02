@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "Verifica degli aggiornamenti non riuscita"
+  },
+  "panelAutoUpdates": {
+    "message": "Aggiorna filtro"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "Mantiene aggiornate le regole di protezione e le liste dei filtri in background."
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "Predefinito"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 ore"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 ore"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 ore"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 ore"
+  },
+  "panelAutoUpdates1": {
+    "message": "1 ora"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "Disattivato"
   }
 }

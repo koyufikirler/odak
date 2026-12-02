@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "アップデートの確認に失敗しました"
+  },
+  "panelAutoUpdates": {
+    "message": "フィルターを更新"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "保護ルールとフィルターリストをバックグラウンドで最新の状態に保ちます。"
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "デフォルト"
+  },
+  "panelAutoUpdates48": {
+    "message": "48時間"
+  },
+  "panelAutoUpdates24": {
+    "message": "24時間"
+  },
+  "panelAutoUpdates12": {
+    "message": "12時間"
+  },
+  "panelAutoUpdates6": {
+    "message": "6時間"
+  },
+  "panelAutoUpdates1": {
+    "message": "1時間"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "オフ"
   }
 }

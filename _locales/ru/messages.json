@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "Ошибка проверки обновлений"
+  },
+  "panelAutoUpdates": {
+    "message": "Обновить фильтр"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "Поддерживает правила защиты и списки фильтров в актуальном состоянии в фоновом режиме."
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "По умолчанию"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 часов"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 часа"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 часов"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 часов"
+  },
+  "panelAutoUpdates1": {
+    "message": "1 час"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "Выкл."
   }
 }

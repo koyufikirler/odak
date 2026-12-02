@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "Échec de la recherche de mises à jour"
+  },
+  "panelAutoUpdates": {
+    "message": "Mettre à jour le filtre"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "Maintient les règles de protection et les listes de filtres à jour en arrière-plan."
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "Par défaut"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 heures"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 heures"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 heures"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 heures"
+  },
+  "panelAutoUpdates1": {
+    "message": "1 heure"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "Désactivé"
   }
 }

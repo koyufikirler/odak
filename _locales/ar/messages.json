@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "فشل التحقق من التحديثات"
+  },
+  "panelAutoUpdates": {
+    "message": "تحديث الفلتر"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "يحافظ على تحديث قواعد الحماية وقوائم الفلاتر في الخلفية."
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "افتراضي"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 ساعة"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 ساعة"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 ساعة"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 ساعات"
+  },
+  "panelAutoUpdates1": {
+    "message": "ساعة واحدة"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "إيقاف"
   }
 }

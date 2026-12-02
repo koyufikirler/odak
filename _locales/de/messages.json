@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "Update-Prüfung fehlgeschlagen"
+  },
+  "panelAutoUpdates": {
+    "message": "Filter aktualisieren"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "Hält Schutzregeln und Filterlisten im Hintergrund auf dem neuesten Stand."
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "Standard"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 Stunden"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 Stunden"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 Stunden"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 Stunden"
+  },
+  "panelAutoUpdates1": {
+    "message": "1 Stunde"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "Aus"
   }
 }

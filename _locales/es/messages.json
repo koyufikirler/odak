@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "Error al buscar actualizaciones"
+  },
+  "panelAutoUpdates": {
+    "message": "Actualizar filtro"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "Mantiene actualizadas las reglas de protección y las listas de filtros en segundo plano."
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "Predeterminado"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 horas"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 horas"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 horas"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 horas"
+  },
+  "panelAutoUpdates1": {
+    "message": "1 hora"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "Desactivado"
   }
 }

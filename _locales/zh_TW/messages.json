@@ -508,5 +508,32 @@
     },
     "panelCheckUpdatesFailed": {
         "message": "檢查更新失敗"
+    },
+    "panelAutoUpdates": {
+        "message": "更新篩選器"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "在背景維持防護規則與篩選清單為最新狀態。"
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "預設"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 小時"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 小時"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 小時"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 小時"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 小時"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "關閉"
     }
 }

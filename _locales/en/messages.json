@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "Update check failed"
+  },
+  "panelAutoUpdates": {
+    "message": "Update filter"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "Keeps protection rules and filter lists up to date in the background."
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "Default"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 hours"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 hours"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 hours"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 hours"
+  },
+  "panelAutoUpdates1": {
+    "message": "1 hour"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "Off"
   }
 }

@@ -14,6 +14,8 @@ const PAUSED_KEY = 'dh_adBlockSites';
 const FILTERS_KEY = 'dh_filterLists';
 const REMOTE_META_KEY = 'dh_remoteFilterMeta';
 const STATS_RANGE_KEY = 'odak.statsRange';
+const ADBLOCK_AUTO_UPDATE_INTERVAL_KEY = 'dh_autoUpdateInterval';
+const ADBLOCK_UPDATE_CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
 
 const ICONS = {
   globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><line x1="3" y1="12" x2="21" y2="12"></line><path d="M12 3a14 14 0 0 1 3.6 9 14 14 0 0 1-3.6 9 14 14 0 0 1-3.6-9A14 14 0 0 1 12 3z"></path></svg>',
@@ -31,6 +33,7 @@ const state = {
   stats: null,
   statsCurrent: null,
   statsDays: readStoredStatsRange(),
+  autoUpdateInterval: 'default',
 };
 
 const UI_LANG = (() => {
@@ -79,6 +82,7 @@ const els = {
   filtersEmpty: document.getElementById('filters-empty'),
   checkUpdatesBtn: document.getElementById('check-updates-btn'),
   updateStatus: document.getElementById('filter-update-status'),
+  autoUpdateInterval: document.getElementById('auto-update-interval'),
   navFilterCount: document.getElementById('nav-filter-count'),
   statsTotal: document.getElementById('stats-total'),
   statsDays: document.getElementById('stats-days'),
@@ -832,6 +836,61 @@ function setStatsRange(days) {
   renderStatsRangeControl();
 }
 
+// ── Automatic filter update schedule ────────────────────────────────────────
+
+const AUTO_UPDATE_OPTIONS = [
+  { value: 'default', ms: ADBLOCK_UPDATE_CHECK_INTERVAL_MS, labelKey: 'panelAutoUpdatesDefault', fallback: 'Default' },
+  { value: '48h', ms: 48 * 60 * 60 * 1000, labelKey: 'panelAutoUpdates48', fallback: '48 hours' },
+  { value: '24h', ms: ADBLOCK_UPDATE_CHECK_INTERVAL_MS, labelKey: 'panelAutoUpdates24', fallback: '24 hours' },
+  { value: '12h', ms: 12 * 60 * 60 * 1000, labelKey: 'panelAutoUpdates12', fallback: '12 hours' },
+  { value: '6h', ms: 6 * 60 * 60 * 1000, labelKey: 'panelAutoUpdates6', fallback: '6 hours' },
+  { value: '1h', ms: 60 * 60 * 1000, labelKey: 'panelAutoUpdates1', fallback: '1 hour' },
+  { value: 'off', ms: 0, labelKey: 'panelAutoUpdatesOff', fallback: 'Off' },
+];
+
+function intervalToMs(value) {
+  const found = AUTO_UPDATE_OPTIONS.find(option => option.value === value);
+  return found ? found.ms : AUTO_UPDATE_OPTIONS[0].ms;
+}
+
+function msToValue(ms) {
+  if (!Number.isFinite(ms) || ms <= 0) return 'off';
+  const found = AUTO_UPDATE_OPTIONS.find(option => option.ms === ms);
+  return found ? found.value : 'default';
+}
+
+async function loadAutoUpdateInterval() {
+  try {
+    const stored = await _browser.storage.local.get(ADBLOCK_AUTO_UPDATE_INTERVAL_KEY);
+    const ms = Number(stored[ADBLOCK_AUTO_UPDATE_INTERVAL_KEY]);
+    if (Number.isFinite(ms) && ms > 0) {
+      state.autoUpdateInterval = msToValue(ms);
+      return ms;
+    }
+  } catch (e) {}
+  return ADBLOCK_UPDATE_CHECK_INTERVAL_MS;
+}
+
+async function saveAutoUpdateInterval(ms) {
+  try {
+    await _browser.storage.local.set({ [ADBLOCK_AUTO_UPDATE_INTERVAL_KEY]: ms });
+  } catch (e) {}
+}
+
+function renderAutoUpdateInterval() {
+  const select = els.autoUpdateInterval;
+  if (!select) return;
+  select.innerHTML = '';
+  for (const option of AUTO_UPDATE_OPTIONS) {
+    const el = document.createElement('option');
+    el.value = option.value;
+    el.textContent = message(option.labelKey, option.fallback);
+    select.appendChild(el);
+  }
+  select.value = state.autoUpdateInterval;
+}
+
+
 // ── Rendering ─────────────────────────────────────────────────────────────
 
 function render() {
@@ -1182,6 +1241,14 @@ function setupEvents() {
     setStatsRange(Number(button.dataset.days));
   });
 
+  els.autoUpdateInterval?.addEventListener('change', async () => {
+    const value = els.autoUpdateInterval.value;
+    const ms = intervalToMs(value);
+    state.autoUpdateInterval = value;
+    await saveAutoUpdateInterval(ms);
+    await _browser.runtime.sendMessage({ action: 'setAutoUpdateInterval', intervalMs: ms }).catch(() => {});
+  });
+
   els.statsBars?.addEventListener('keydown', event => {
     const bars = statsBarElements();
     const index = bars.indexOf(document.activeElement);
@@ -1344,6 +1411,8 @@ async function boot() {
   } catch (e) {}
 
   await loadState();
+  await loadAutoUpdateInterval();
+  renderAutoUpdateInterval();
   switchTab(currentHashTab(), false);
   loadStats();
 }

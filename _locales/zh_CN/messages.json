@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "检查更新失败"
+  },
+  "panelAutoUpdates": {
+    "message": "更新过滤器"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "在后台保持防护规则和过滤列表处于最新状态。"
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "默认"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 小时"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 小时"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 小时"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 小时"
+  },
+  "panelAutoUpdates1": {
+    "message": "1 小时"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "关闭"
   }
 }

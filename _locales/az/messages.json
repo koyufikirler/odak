@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "Yeniləmə yoxlanışı uğursuz oldu"
+  },
+  "panelAutoUpdates": {
+    "message": "Filtri yenilə"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "Mühafizə qaydalarını və filtr siyahılarını arxa planda aktual saxlayır."
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "Standart"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 saat"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 saat"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 saat"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 saat"
+  },
+  "panelAutoUpdates1": {
+    "message": "1 saat"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "Söndürülüb"
   }
 }

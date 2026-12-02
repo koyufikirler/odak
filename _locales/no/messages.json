@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "Oppdateringssjekk mislyktes"
+  },
+  "panelAutoUpdates": {
+    "message": "Oppdater filter"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "Holder beskyttelsesregler og filterlister oppdatert i bakgrunnen."
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "Standard"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 timer"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 timer"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 timer"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 timer"
+  },
+  "panelAutoUpdates1": {
+    "message": "1 time"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "Av"
   }
 }

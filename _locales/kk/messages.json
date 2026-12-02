@@ -508,5 +508,32 @@
   },
   "panelCheckUpdatesFailed": {
     "message": "Жаңартуларды тексеру сәтсіз аяқталды"
+  },
+  "panelAutoUpdates": {
+    "message": "Сүзгіні жаңарту"
+  },
+  "panelAutoUpdatesDesc": {
+    "message": "Қорғау ережелері мен сүзгі тізімдерін фонда өзекті күйде ұстайды."
+  },
+  "panelAutoUpdatesDefault": {
+    "message": "Әдепкі"
+  },
+  "panelAutoUpdates48": {
+    "message": "48 сағат"
+  },
+  "panelAutoUpdates24": {
+    "message": "24 сағат"
+  },
+  "panelAutoUpdates12": {
+    "message": "12 сағат"
+  },
+  "panelAutoUpdates6": {
+    "message": "6 сағат"
+  },
+  "panelAutoUpdates1": {
+    "message": "1 сағат"
+  },
+  "panelAutoUpdatesOff": {
+    "message": "Өшірулі"
   }
 }

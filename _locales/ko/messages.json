@@ -508,5 +508,32 @@
     },
     "panelCheckUpdatesFailed": {
         "message": "업데이트 확인 실패"
+    },
+    "panelAutoUpdates": {
+        "message": "필터 업데이트"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "백그라운드에서 보호 규칙과 필터 목록을 최신 상태로 유지합니다."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "기본값"
+    },
+    "panelAutoUpdates48": {
+        "message": "48시간"
+    },
+    "panelAutoUpdates24": {
+        "message": "24시간"
+    },
+    "panelAutoUpdates12": {
+        "message": "12시간"
+    },
+    "panelAutoUpdates6": {
+        "message": "6시간"
+    },
+    "panelAutoUpdates1": {
+        "message": "1시간"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "끔"
     }
 }
