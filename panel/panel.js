@@ -1204,11 +1204,12 @@ function setupEvents() {
     const id = input.dataset.listId;
     if (!(id in state.filters)) return;
 
-    // A remote list can only be fetched when the extension holds host access
-    // for its origin. Ask while the toggle click still counts as a gesture.
+    // A remote list only needs host access when it is fetched remotely. Lists
+    // that ship a local copy (EasyList, EasyPrivacy, Peter Lowe's) are served
+    // from the bundled file, so enabling them must not ask for permission.
     if (input.checked) {
       const list = (state.meta?.lists || []).find(item => item.id === id);
-      if (list?.remoteUrl) await requestListAccess(list);
+      if (list?.remoteUrl && !list.localFile) await requestListAccess(list);
     }
 
     state.filters = { ...state.filters, [id]: input.checked };
