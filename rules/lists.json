@@ -48,7 +48,7 @@
       "category": "ads",
       "nameKey": "filterEasyListName",
       "descKey": "filterEasyListDesc",
-      "defaultEnabled": false,
+      "defaultEnabled": true,
       "recommended": false,
       "attribution": "EasyList"
     },
@@ -59,7 +59,7 @@
       "category": "privacy",
       "nameKey": "filterEasyPrivacyName",
       "descKey": "filterEasyPrivacyDesc",
-      "defaultEnabled": false,
+      "defaultEnabled": true,
       "recommended": true,
       "attribution": "EasyPrivacy"
     },
@@ -70,7 +70,7 @@
       "category": "privacy",
       "nameKey": "filterPeterLoweName",
       "descKey": "filterPeterLoweDesc",
-      "defaultEnabled": false,
+      "defaultEnabled": true,
       "recommended": false,
       "attribution": "Peter Lowe"
     },
