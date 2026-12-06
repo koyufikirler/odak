@@ -1,0 +1,539 @@
+{
+    "menuKeys": {
+        "message": "Teclas"
+    },
+    "keysTitle": {
+        "message": "Atalhos de teclado"
+    },
+    "keysDescription": {
+        "message": "Clique em um atalho e pressione as teclas que deseja usar."
+    },
+    "keysReset": {
+        "message": "Redefinir"
+    },
+    "keysNote": {
+        "message": "Os atalhos funcionam nas páginas da web. Eles não são ativados enquanto você digita em um campo."
+    },
+    "keysRecording": {
+        "message": "Pressione uma combinação de teclas…"
+    },
+    "keysConflict": {
+        "message": "Esse atalho já está em uso."
+    },
+    "keysSaved": {
+        "message": "Atalho salvo."
+    },
+    "keysResetSuccess": {
+        "message": "Atalhos padrão restaurados."
+    },
+    "shortcutTogglePickMode": {
+        "message": "Alternar Modo de Seleção"
+    },
+    "shortcutExitPickMode": {
+        "message": "Sair do Modo de Seleção"
+    },
+    "shortcutUndoLast": {
+        "message": "Desfazer último"
+    },
+    "shortcutRestoreAll": {
+        "message": "Restaurar tudo"
+    },
+    "extName": {
+        "message": "Bloqueador de anúncios ODAK"
+    },
+    "extDesc": {
+        "message": "Bloqueie anúncios, rastreadores e ameaças online. Oculte elementos que causam distração para desfrutar de uma experiência web mais limpa, segura e tranquila."
+    },
+    "tagline": {
+        "message": "Foque no que importa"
+    },
+    "pickModeTitle": {
+        "message": "Modo de Seleção"
+    },
+    "pickModeInactive": {
+        "message": "Passe o cursor sobre os elementos para ocultá-los"
+    },
+    "pickModeActive": {
+        "message": "Clique em qualquer elemento para dissolvê-lo"
+    },
+    "pickHintInactive": {
+        "message": "Clique no botão para começar a ocultar distrações"
+    },
+    "pickHintActive": {
+        "message": "Passe o cursor para selecionar • Clique para dissolver • Esc para parar"
+    },
+    "pickHintRestricted": {
+        "message": "Não disponível nesta página"
+    },
+    "pickStatusRestricted": {
+        "message": "Navegue até uma página da web comum"
+    },
+    "statsLabel": {
+        "message": "Ocultos na página"
+    },
+    "badgeInactive": {
+        "message": "Inativo"
+    },
+    "badgeActive": {
+        "message": "Ativo"
+    },
+    "btnUndo": {
+        "message": "Desfazer último"
+    },
+    "btnRestore": {
+        "message": "Restaurar tudo"
+    },
+    "btnDone": {
+        "message": "Concluído (Esc)"
+    },
+    "footerText": {
+        "message": "Pressione Esc para sair do Modo de Seleção"
+    },
+    "footerTextShortcut": {
+        "message": "Pressione $1 para sair do Modo de Seleção"
+    },
+    "barHidden": {
+        "message": "Ocultos:"
+    },
+    "settings": {
+        "message": "Configurações"
+    },
+    "menuHome": {
+        "message": "Controles"
+    },
+    "menuAboutUs": {
+        "message": "Sobre nós"
+    },
+    "menuDonate": {
+        "message": "Doar"
+    },
+    "aboutTitle": {
+        "message": "Sobre nós"
+    },
+    "aboutTagline": {
+        "message": "Foco puro, zero distrações"
+    },
+    "aboutDesc": {
+        "message": "Bloqueie anúncios, rastreadores e ameaças online. Oculte elementos que causam distração para desfrutar de uma experiência web mais limpa, segura e tranquila."
+    },
+    "aboutFeature1": {
+        "message": "Dissolução instantânea de elementos"
+    },
+    "aboutFeature2": {
+        "message": "100% privado, zero rastreamento"
+    },
+    "aboutFeature3": {
+        "message": "Ultrarrápido e leve"
+    },
+    "aboutVersion": {
+        "message": "Versão"
+    },
+    "donateTitle": {
+        "message": "Apoie-nos"
+    },
+    "donateSubtitle": {
+        "message": "Ajude a manter esta ferramenta gratuita e sem anúncios"
+    },
+    "donateDesc": {
+        "message": "Se você adora usar o Distraction Hider, considere apoiar o desenvolvimento futuro. Cada contribuição ajuda a mantê-lo ativo!"
+    },
+    "donateCoffee": {
+        "message": "Buy Me a Coffee"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "Avaliar e comentar"
+    },
+    "btnBack": {
+        "message": "Voltar"
+    },
+    "menuSites": {
+        "message": "Sites"
+    },
+    "sitesTotalHidden": {
+        "message": "Total oculto"
+    },
+    "clearAll": {
+        "message": "Limpar tudo"
+    },
+    "sitesEmpty": {
+        "message": "Nenhum item oculto em nenhum site"
+    },
+    "siteHiddenCount": {
+        "message": "$1 ocultos"
+    },
+    "clearSite": {
+        "message": "Limpar $1"
+    },
+    "adblockTitle": {
+        "message": "Bloqueio de anúncios"
+    },
+    "adblockActive": {
+        "message": "Anúncios e rastreadores bloqueados"
+    },
+    "adblockInactive": {
+        "message": "Desativado — anúncios e rastreadores permitidos"
+    },
+    "adblockPaused": {
+        "message": "Pausado neste site"
+    },
+    "adblockPause": {
+        "message": "Pausar neste site"
+    },
+    "adblockResume": {
+        "message": "Retomar neste site"
+    },
+    "aboutFeature4": {
+        "message": "Anúncios e rastreadores bloqueados por padrão"
+    },
+    "adblockManage": {
+        "message": "Gerenciar filtros"
+    },
+    "panelTitle": {
+        "message": "Painel de Controle"
+    },
+    "panelGeneral": {
+        "message": "Geral"
+    },
+    "panelFilters": {
+        "message": "Filtros"
+    },
+    "panelAbout": {
+        "message": "Sobre"
+    },
+    "panelOn": {
+        "message": "Proteção ativada"
+    },
+    "panelOff": {
+        "message": "Proteção desativada"
+    },
+    "panelProtectionTitle": {
+        "message": "Bloqueio de anúncios"
+    },
+    "panelProtectionDesc": {
+        "message": "Bloqueia anúncios e rastreadores em todos os sites."
+    },
+    "panelActiveLists": {
+        "message": "Listas ativas"
+    },
+    "panelPausedCount": {
+        "message": "Sites pausados"
+    },
+    "panelPausedSites": {
+        "message": "Sites pausados"
+    },
+    "panelPausedDesc": {
+        "message": "O bloqueio de anúncios está desativado nestes sites. Todo o resto permanece protegido."
+    },
+    "panelNoPaused": {
+        "message": "Nenhum site pausado"
+    },
+    "panelResumeAll": {
+        "message": "Retomar todos"
+    },
+    "panelResume": {
+        "message": "Retomar"
+    },
+    "panelFiltersDesc": {
+        "message": "Regras de filtro aplicadas nativamente pelo navegador. Nada é baixado."
+    },
+    "panelFiltersNote": {
+        "message": "As alterações são aplicadas instantaneamente. Desativar uma lista interrompe suas regras de rede; nada mais muda."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 de $2 listas · $3 domínios · $4 regras"
+    },
+    "panelDomains": {
+        "message": "$1 domínios"
+    },
+    "panelRecommended": {
+        "message": "Recomendado"
+    },
+    "panelVersion": {
+        "message": "Versão"
+    },
+    "panelAboutDesc": {
+        "message": "Uma web mais tranquila. O Modo de Seleção oculta distrações; o Bloqueio de Anúncios remove anúncios e rastreadores."
+    },
+    "panelFeature1Title": {
+        "message": "Bloqueio nativo"
+    },
+    "panelFeature1Desc": {
+        "message": "As regras são executadas dentro do navegador, não em um script em cada página."
+    },
+    "panelFeature2Title": {
+        "message": "Nada é baixado"
+    },
+    "panelFeature2Desc": {
+        "message": "As listas já vêm com a extensão. Sem contas, sem assinaturas."
+    },
+    "panelFeature3Title": {
+        "message": "Privado por padrão"
+    },
+    "panelFeature3Desc": {
+        "message": "Sem telemetria. Nada sobre sua navegação é reportado."
+    },
+    "panelAttributionTitle": {
+        "message": "Dados de filtro"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy é mantido pelos autores do EasyList e empacotado em um formato nativo do navegador. Licenciado sob CC BY-SA 3.0 / GPLv3."
+    },
+    "categoryAds": {
+        "message": "Anúncios"
+    },
+    "categorySecurity": {
+        "message": "Segurança"
+    },
+    "categoryRegional": {
+        "message": "Regiões e idiomas"
+    },
+    "filterAdsName": {
+        "message": "Anúncios ODAK"
+    },
+    "filterAdsDesc": {
+        "message": "Redes de anúncios gráficos, em vídeo e nativos."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "Rastreadores, análises e gravação de sessão. Mantido pelos autores do EasyList."
+    },
+    "filterMobileName": {
+        "message": "Anúncios móveis"
+    },
+    "filterMobileDesc": {
+        "message": "SDKs de anúncios no aplicativo e redes de mediação."
+    },
+    "filterRiskyName": {
+        "message": "Pop-ups e anúncios arriscados"
+    },
+    "filterRiskyDesc": {
+        "message": "Redes agressivas de pop-under, notificações push e anúncios de baixa qualidade."
+    },
+    "categoryPrivacy": {
+        "message": "Privacidade"
+    },
+    "panelRules": {
+        "message": "$1 regras"
+    },
+    "panelSearchPlaceholder": {
+        "message": "Pesquisar listas…"
+    },
+    "panelNoMatches": {
+        "message": "Nenhuma lista corresponde à sua pesquisa."
+    },
+    "panelForYourLanguage": {
+        "message": "Para o seu idioma"
+    },
+    "filterRegionalDesc": {
+        "message": "Lista regional de anúncios e rastreadores para $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "As listas regionais são convertidas da coleção de regiões do uBlock Origin."
+    },
+    "panelStatistics": {
+        "message": "Estatísticas"
+    },
+    "statsLede": {
+        "message": "Um registro discreto do que você limpou."
+    },
+    "statsHiddenTotal": {
+        "message": "Elementos ocultos"
+    },
+    "statsActiveDays": {
+        "message": "Dias ativos"
+    },
+    "statsSites": {
+        "message": "Sites limpos"
+    },
+    "statsRange": {
+        "message": "Últimos $1 dias"
+    },
+    "statsPeriodTotal": {
+        "message": "$1 no total"
+    },
+    "statsDailyAverage": {
+        "message": "$1 por dia"
+    },
+    "statsTopSites": {
+        "message": "Principais sites"
+    },
+    "statsNoActivity": {
+        "message": "Nenhuma atividade ainda"
+    },
+    "statsNoActivityHint": {
+        "message": "Navegue com a proteção ativada ou oculte um elemento com o Modo de Seleção."
+    },
+    "statsNoSites": {
+        "message": "Nenhum elemento oculto ainda"
+    },
+    "statsSince": {
+        "message": "Desde $1"
+    },
+    "statsBaselineNote": {
+        "message": "$1 elementos já estavam ocultos quando o rastreamento começou."
+    },
+    "statsPrivacyNote": {
+        "message": "As estatísticas permanecem neste dispositivo."
+    },
+    "statsToday": {
+        "message": "Hoje"
+    },
+    "statsChartRange": {
+        "message": "Intervalo do gráfico"
+    },
+    "statsInsightMore": {
+        "message": "$1% a mais do que nos $2 dias anteriores"
+    },
+    "statsInsightFewer": {
+        "message": "$1% a menos do que nos $2 dias anteriores"
+    },
+    "statsInsightSame": {
+        "message": "Quase o mesmo que nos $1 dias anteriores"
+    },
+    "statsNoActivityPeriod": {
+        "message": "Nenhuma atividade neste período"
+    },
+    "statsRemovedTotal": {
+        "message": "Elementos removidos"
+    },
+    "statsSeriesHidden": {
+        "message": "Ocultos por você"
+    },
+    "statsSeriesCleaned": {
+        "message": "Limpos automaticamente"
+    },
+    "statsBarAria": {
+        "message": "$1 — $2 no total ($3 ocultos, $4 limpos)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "Bloqueia anúncios em sites. Fornecido a partir de uma cópia local verificada com easylist.to."
+    },
+    "panelRemoteBadge": {
+        "message": "Remota"
+    },
+    "panelRemoteLoading": {
+        "message": "Buscando lista remota…"
+    },
+    "panelRemoteError": {
+        "message": "Falha ao carregar a lista remota ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "Remota · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "Atualizar"
+    },
+    "filterPeterLoweName": {
+        "message": "Lista de bloqueio de Peter Lowe"
+    },
+    "filterPeterLoweDesc": {
+        "message": "Servidores de anúncios e rastreamento. Conectado remotamente de pgl.yoyo.org."
+    },
+    "panelRemotePermission": {
+        "message": "Permitir acesso a $1 para carregar esta lista"
+    },
+    "panelRemoteGrant": {
+        "message": "Permitir acesso"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Lista Anti-Facebook do Fanboy"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Rastreadores do Facebook, Instagram e Messenger. Conectado remotamente de secure.fanboy.co.nz."
+    },
+    "categorySocial": {
+        "message": "Ferramentas sociais"
+    },
+    "filterFanboySocialName": {
+        "message": "Lista de Bloqueio Social do Fanboy"
+    },
+    "filterFanboySocialDesc": {
+        "message": "Widgets sociais, botões de compartilhamento e rastreadores. Conectado remotamente de easylist.to."
+    },
+    "categoryOther": {
+        "message": "Outros"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Lista Anti-Fontes do Fanboy"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "Fontes da web de terceiros e impressão digital de fontes. Conectado remotamente de secure.fanboy.co.nz."
+    },
+    "categoryVisual": {
+        "message": "Ruído visual"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Lista de Incômodos do Fanboy"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "Oculta discretamente avisos de cookies, pop-ups e outras sobreposições desnecessárias que poluem a página e atrapalham."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Lista Cookie Monster do Fanboy"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "Bloqueia sobreposições de consentimento de cookies e permissões. Conectado remotamente de secure.fanboy.co.nz."
+    },
+    "filterUrlhausName": {
+        "message": "Lista de bloqueio de URLs maliciosas URLhaus"
+    },
+    "filterUrlhausDesc": {
+        "message": "Distribuição de malware e URLs maliciosas. Conectado remotamente de malware-filter.gitlab.io."
+    },
+    "panelCheckUpdates": {
+        "message": "Verificar atualizações"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "Verificando atualizações…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "Você está atualizado"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "Atualização disponível — filtros atualizados"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "Falha ao verificar atualizações"
+    },
+    "panelAutoUpdates": {
+        "message": "Atualizar filtro"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "Mantém as regras de proteção e listas de filtros atualizadas em segundo plano."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "Padrão"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 horas"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 horas"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 horas"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 horas"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 hora"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "Desativado"
+    }
+}
