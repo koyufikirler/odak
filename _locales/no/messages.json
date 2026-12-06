@@ -535,5 +535,11 @@
   },
   "panelAutoUpdatesOff": {
     "message": "Av"
+  },
+  "filterBadwareName": {
+    "message": "uBlock Origin – Risiko for skadelig programvare"
+  },
+  "filterBadwareDesc": {
+    "message": "Nettsteder med skadelige nedlastinger og farlige nettsteder. Leveres fra en lokal kopi som kontrolleres eksternt av uBlock Origin."
   }
 }

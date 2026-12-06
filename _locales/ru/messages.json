@@ -535,5 +535,11 @@
   },
   "panelAutoUpdatesOff": {
     "message": "Выкл."
+  },
+  "filterBadwareName": {
+    "message": "uBlock Origin – Угрозы вредоносного ПО"
+  },
+  "filterBadwareDesc": {
+    "message": "Сайты с вредоносными загрузками и опасные сайты. Предоставляется из локальной копии, которая удалённо проверяется с помощью uBlock Origin."
   }
 }

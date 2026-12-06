@@ -535,5 +535,11 @@
   },
   "panelAutoUpdatesOff": {
     "message": "Aus"
+  },
+  "filterBadwareName": {
+    "message": "uBlock Origin – Risiken durch Schadsoftware"
+  },
+  "filterBadwareDesc": {
+    "message": "Websites mit schädlichen Downloads und gefährlichen Inhalten. Wird aus einer lokalen Kopie bereitgestellt, die regelmäßig aus der Ferne mit uBlock Origin abgeglichen wird."
   }
 }

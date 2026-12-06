@@ -535,5 +535,11 @@
   },
   "panelAutoUpdatesOff": {
     "message": "关闭"
+  },
+  "filterBadwareName": {
+    "message": "uBlock Origin – 恶意软件风险"
+  },
+  "filterBadwareDesc": {
+    "message": "包含恶意下载内容的网站和危险网站。数据来自本地副本，并由 uBlock Origin 远程检查。"
   }
 }

@@ -156,6 +156,8 @@ const locales = {
     filterRiskyDesc: { message: "Agresif pop-under, bildirim ve düşük kaliteli reklam ağları." },
     filterUrlhausName: { message: "URLhaus Zararlı Adres Listesi" },
     filterUrlhausDesc: { message: "Kötü amaçlı yazılım dağıtan ve zararlı adresler. malware-filter.gitlab.io adresinden uzaktan bağlanır." },
+    filterBadwareName: { message: "uBlock Origin – Kötü amaçlı riskler" },
+    filterBadwareDesc: { message: "Kötü amaçlı yazılım dağıtan ve zararlı indirilen siteler. uBlock Origin üzerinden uzaktan kontrol edilen yerel kopyadan yüklenir." },
     aboutVersion: { message: "Sürüm" },
     donateTitle: { message: "Bize Destek Olun" },
     donateSubtitle: { message: "Ücretsiz ve reklamsız kalmasına destek olun" },
@@ -927,6 +929,8 @@ const sharedMessages = {
   filterRiskyDesc: { message: "Aggressive pop-under, push and low-quality ad networks." },
   filterUrlhausName: { message: "URLhaus Malicious URL Blocklist" },
   filterUrlhausDesc: { message: "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io." },
+  filterBadwareName: { message: "uBlock Origin – Badware risks" },
+  filterBadwareDesc: { message: "Malicious download and risk sites. Served from a local copy that is checked against uBlock Origin remotely." },
   filterRegionalDesc: { message: "Regional ad and tracker list for $1." }
 };
 

@@ -535,5 +535,11 @@
     },
     "panelAutoUpdatesOff": {
         "message": "끔"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – 악성 소프트웨어 위험"
+    },
+    "filterBadwareDesc": {
+        "message": "악성 다운로드 및 위험한 사이트입니다. uBlock Origin에서 원격으로 확인하는 로컬 사본을 통해 제공됩니다."
     }
 }

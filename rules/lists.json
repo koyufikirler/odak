@@ -163,6 +163,17 @@
       "attribution": "URLhaus"
     },
     {
+      "id": "badware",
+      "remoteUrl": "https://raw.githubusercontent.com/uBlockOrigin/uAssetsCDN/master/filters/badware.txt",
+      "localFile": "rules/badware.txt",
+      "category": "security",
+      "nameKey": "filterBadwareName",
+      "descKey": "filterBadwareDesc",
+      "defaultEnabled": false,
+      "recommended": false,
+      "attribution": "uBlock Origin"
+    },
+    {
       "id": "reg_alb_0",
       "file": "rules/reg_alb_0.json",
       "category": "regional",

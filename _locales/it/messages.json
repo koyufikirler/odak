@@ -535,5 +535,11 @@
   },
   "panelAutoUpdatesOff": {
     "message": "Disattivato"
+  },
+  "filterBadwareName": {
+    "message": "uBlock Origin – Rischi legati ai software dannosi"
+  },
+  "filterBadwareDesc": {
+    "message": "Siti web con download dannosi e siti pericolosi. Fornito da una copia locale verificata in remoto con uBlock Origin."
   }
 }

@@ -99,6 +99,7 @@ upstream changes:
 rules/easylist.txt      # EasyList        (https://easylist.to/easylist/easylist.txt)
 rules/easyprivacy.txt   # EasyPrivacy     (https://easylist.to/easylist/easyprivacy.txt)
 rules/pgl.txt            # Peter Lowe's Blocklist (https://pgl.yoyo.org/adservers/)
+rules/badware.txt        # uBlock Origin – Badware risks (https://github.com/uBlockOrigin/uAssets)
 ```
 
 The background service worker serves ad-blocking rules from those local copies,
@@ -108,7 +109,10 @@ has already been downloaded.
 - **Refresh** (Filters tab → list row): runs a conditional check against the
   remote source. If a new version is available, the new text replaces the local
   copy and the blocking rules are rebuilt. If the source is unchanged, the local
-  copy is kept and the remote file is not downloaded again.
+  copy is kept and the remote file is not downloaded again. The same holds for the
+  uBlock Origin – Badware risks list: it is served from its bundled local copy
+  (`rules/badware.txt`) and only re-downloaded when the remote source reports a
+  newer version.
 - **Check for updates** (Filters tab): runs the same update check on demand and
   reports the outcome.
 - **Automatic check**: the service worker polls enabled local-file lists every

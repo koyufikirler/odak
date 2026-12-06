@@ -535,5 +535,11 @@
   },
   "panelAutoUpdatesOff": {
     "message": "Өшірулі"
+  },
+  "filterBadwareName": {
+    "message": "uBlock Origin – Зиянды бағдарламалар қаупі"
+  },
+  "filterBadwareDesc": {
+    "message": "Зиянды жүктеулер мен қауіпті сайттар. uBlock Origin арқылы қашықтан тексерілетін жергілікті көшірмеден ұсынылады."
   }
 }

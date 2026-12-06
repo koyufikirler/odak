@@ -535,5 +535,11 @@
   },
   "panelAutoUpdatesOff": {
     "message": "オフ"
+  },
+  "filterBadwareName": {
+    "message": "uBlock Origin – マルウェアのリスク"
+  },
+  "filterBadwareDesc": {
+    "message": "悪意のあるダウンロードや危険なサイト。uBlock Originによってリモートで照合されるローカルコピーから提供されます。"
   }
 }

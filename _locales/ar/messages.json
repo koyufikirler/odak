@@ -535,5 +535,11 @@
   },
   "panelAutoUpdatesOff": {
     "message": "إيقاف"
+  },
+  "filterBadwareName": {
+    "message": "مخاطر المواقع والبرمجيات الضارة – uBlock Origin"
+  },
+  "filterBadwareDesc": {
+    "message": "مواقع التنزيلات الضارة والمواقع الخطيرة. يتم تقديمها من نسخة محلية تُفحص وتُحدّث بالرجوع إلى uBlock Origin عن بُعد."
   }
 }

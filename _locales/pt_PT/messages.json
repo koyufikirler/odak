@@ -535,5 +535,11 @@
     },
     "panelAutoUpdatesOff": {
         "message": "Desativado"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Riscos de malware"
+    },
+    "filterBadwareDesc": {
+        "message": "Sites com downloads maliciosos e sites perigosos. Fornecido a partir de uma cópia local verificada remotamente pelo uBlock Origin."
     }
 }

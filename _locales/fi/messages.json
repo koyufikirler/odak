@@ -535,5 +535,11 @@
   },
   "panelAutoUpdatesOff": {
     "message": "Pois"
+  },
+  "filterBadwareName": {
+    "message": "uBlock Origin – Haittaohjelmariskit"
+  },
+  "filterBadwareDesc": {
+    "message": "Haitallisia latauksia sisältävät ja vaaralliset sivustot. Tarjotaan paikallisesta kopiosta, joka tarkistetaan etäyhteyden kautta uBlock Originin avulla."
   }
 }

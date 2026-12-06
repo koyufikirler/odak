@@ -535,5 +535,11 @@
   },
   "panelAutoUpdatesOff": {
     "message": "Söndürülüb"
+  },
+  "filterBadwareName": {
+    "message": "uBlock Origin – Zərərli proqram təhlükələri"
+  },
+  "filterBadwareDesc": {
+    "message": "Zərərli yükləmələr və təhlükəli saytlar. uBlock Origin tərəfindən uzaqdan yoxlanılan yerli nüsxədən təqdim edilir."
   }
 }

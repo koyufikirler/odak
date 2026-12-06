@@ -535,5 +535,11 @@
   },
   "panelAutoUpdatesOff": {
     "message": "Off"
+  },
+  "filterBadwareName": {
+    "message": "uBlock Origin – Badware risks"
+  },
+  "filterBadwareDesc": {
+    "message": "Malicious download and risk sites. Served from a local copy that is checked against uBlock Origin remotely."
   }
 }

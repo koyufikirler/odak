@@ -338,6 +338,20 @@ const LISTS = [
     recommended: false,
     attribution: 'URLhaus',
   },
+  {
+    id: 'badware',
+    // The uBlock Origin – Badware risks list ships as a local file inside the
+    // extension (rules/badware.txt) and is served from there; the remote URL is
+    // only polled (If-None-Match + content hash) to notice upstream changes.
+    localFile: 'rules/badware.txt',
+    remoteUrl: 'https://raw.githubusercontent.com/uBlockOrigin/uAssetsCDN/master/filters/badware.txt',
+    category: 'security',
+    nameKey: 'filterBadwareName',
+    descKey: 'filterBadwareDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'uBlock Origin',
+  },
 ];
 
 const CATEGORIES = [
