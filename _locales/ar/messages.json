@@ -386,6 +386,18 @@
   "statsPrivacyNote": {
     "message": "تبقى الإحصائيات محفوظة على هذا الجهاز فقط."
   },
+  "statsClear": {
+    "message": "مسح الإحصائيات"
+  },
+  "statsClearConfirmTitle": {
+    "message": "مسح الإحصائيات؟"
+  },
+  "statsClearConfirm": {
+    "message": "ستتم إعادة تعيين جميع الإحصائيات والمخططات. ستظل الإعلانات والعناصر المشتتة التي أخفيتها مخفية. لا يمكن التراجع عن هذا الإجراء."
+  },
+  "statsClearCancel": {
+    "message": "إلغاء"
+  },
   "statsToday": {
     "message": "اليوم"
   },

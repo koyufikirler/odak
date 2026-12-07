@@ -386,6 +386,18 @@
   "statsPrivacyNote": {
     "message": "Statistikken forblir på denne enheten."
   },
+  "statsClear": {
+    "message": "Slett statistikk"
+  },
+  "statsClearConfirmTitle": {
+    "message": "Slette statistikk?"
+  },
+  "statsClearConfirm": {
+    "message": "All statistikk og diagrammer tilbakestilles. Annonser og forstyrrende elementer du har skjult, forblir skjult. Denne handlingen kan ikke angres."
+  },
+  "statsClearCancel": {
+    "message": "Avbryt"
+  },
   "statsToday": {
     "message": "I dag"
   },

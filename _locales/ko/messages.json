@@ -386,6 +386,18 @@
     "statsPrivacyNote": {
         "message": "통계는 이 기기에만 저장됩니다."
     },
+    "statsClear": {
+        "message": "통계 지우기"
+    },
+    "statsClearConfirmTitle": {
+        "message": "통계를 지우시겠습니까?"
+    },
+    "statsClearConfirm": {
+        "message": "모든 통계와 차트가 초기화됩니다. 숨긴 광고와 주의를 산만하게 하는 요소는 계속 숨겨진 상태로 유지됩니다. 이 작업은 취소할 수 없습니다."
+    },
+    "statsClearCancel": {
+        "message": "취소"
+    },
     "statsToday": {
         "message": "오늘"
     },

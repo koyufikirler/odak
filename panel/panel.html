@@ -238,7 +238,10 @@
           <div class="group-card list-card" id="stats-site-list"></div>
         </div>
 
-        <p class="note" data-i18n="statsPrivacyNote">Statistics stay on this device.</p>
+        <div class="stats-footer">
+          <p class="note" data-i18n="statsPrivacyNote">Statistics stay on this device.</p>
+          <button id="stats-clear-btn" type="button" data-i18n="statsClear" disabled>Clear Statistics</button>
+        </div>
       </section>
 
       <!-- Filters -->
@@ -341,6 +344,36 @@
       </section>
     </main>
   </div>
+
+  <dialog class="confirm-dialog" id="stats-clear-dialog" aria-labelledby="stats-clear-dialog-title"
+    aria-describedby="stats-clear-dialog-desc">
+    <form method="dialog" class="confirm-dialog-form">
+      <div class="confirm-dialog-body">
+        <span class="confirm-dialog-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M4 19V5"></path>
+            <path d="M4 19h16"></path>
+            <path d="M8 15v-4"></path>
+            <path d="M12 15V8"></path>
+            <path d="M16 15v-6"></path>
+          </svg>
+        </span>
+        <h2 class="confirm-dialog-title" id="stats-clear-dialog-title" data-i18n="statsClearConfirmTitle">
+          Clear Statistics?
+        </h2>
+        <p class="confirm-dialog-message" id="stats-clear-dialog-desc" data-i18n="statsClearConfirm">
+          This resets all activity counters and charts. Hidden elements will stay hidden. This cannot be undone.
+        </p>
+      </div>
+      <div class="confirm-dialog-actions">
+        <button type="submit" value="cancel" class="confirm-dialog-btn" id="stats-clear-dialog-cancel"
+          data-i18n="statsClearCancel">Cancel</button>
+        <button type="submit" value="confirm" class="confirm-dialog-btn confirm-dialog-btn-danger"
+          id="stats-clear-dialog-confirm" data-i18n="statsClear">Clear Statistics</button>
+      </div>
+    </form>
+  </dialog>
 
   <script src="panel.js"></script>
 </body>

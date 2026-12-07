@@ -386,6 +386,18 @@
     "statsPrivacyNote": {
         "message": "統計資料僅儲存在此裝置上。"
     },
+    "statsClear": {
+        "message": "清除統計"
+    },
+    "statsClearConfirmTitle": {
+        "message": "清除統計？"
+    },
+    "statsClearConfirm": {
+        "message": "所有統計資料和圖表都將重設。您隱藏的廣告和干擾元素仍會保持隱藏狀態。此操作無法復原。"
+    },
+    "statsClearCancel": {
+        "message": "取消"
+    },
     "statsToday": {
         "message": "今天"
     },

@@ -1054,6 +1054,37 @@ function flushCleanEvents() {
   return statsWriteQueue;
 }
 
+// Resets all counters without touching the hidden elements themselves. Buffered
+// cosmetic counts are dropped so they cannot repopulate the new statistics.
+async function clearStatistics() {
+  pendingClean = new Map();
+  if (cleanFlushTimer) {
+    clearTimeout(cleanFlushTimer);
+    cleanFlushTimer = null;
+  }
+
+  if (statsInitPromise) await statsInitPromise.catch(() => {});
+
+  const today = localDayKey();
+  const fresh = {
+    version: STATS_VERSION,
+    since: today,
+    updated: today,
+    baseline: 0,
+    totalHidden: 0,
+    totalCleaned: 0,
+    daily: {},
+    cleanedDaily: {},
+  };
+
+  statsWriteQueue = statsWriteQueue.then(async () => {
+    await _browser.storage.local.set({ [STATS_KEY]: fresh }).catch(() => {});
+  }).catch(() => {});
+
+  await statsWriteQueue;
+  return fresh;
+}
+
 
 // ── Message handler ──────────────────────────────────────────────────────────
 _browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
@@ -1173,6 +1204,10 @@ _browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
         const stats = await ensureStatsInitialized();
         const { sites, totalHidden } = await readHiddenSites();
         sendResponse({ stats, current: { sites, totalHidden } });
+
+      } else if (message.action === 'clearStatistics') {
+        const stats = await clearStatistics();
+        sendResponse({ ok: true, stats });
 
       } else if (message.action === 'refreshRemoteFilter') {
         const listId = typeof message.listId === 'string' ? message.listId : '';

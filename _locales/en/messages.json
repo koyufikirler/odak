@@ -386,6 +386,18 @@
   "statsPrivacyNote": {
     "message": "Statistics stay on this device."
   },
+  "statsClear": {
+    "message": "Clear Statistics"
+  },
+  "statsClearConfirmTitle": {
+    "message": "Clear Statistics?"
+  },
+  "statsClearConfirm": {
+    "message": "All statistics and charts will be reset. Ads and distracting elements you've hidden will remain hidden. This action cannot be undone."
+  },
+  "statsClearCancel": {
+    "message": "Cancel"
+  },
   "statsToday": {
     "message": "Today"
   },

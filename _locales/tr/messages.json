@@ -386,6 +386,18 @@
   "statsPrivacyNote": {
     "message": "İstatistikler bu cihazda kalır."
   },
+  "statsClear": {
+    "message": "İstatistikleri temizle"
+  },
+  "statsClearConfirmTitle": {
+    "message": "İstatistikler temizlensin mi?"
+  },
+  "statsClearConfirm": {
+    "message": "Tüm istatistikler ve grafikler sıfırlanacak. Gizlediğiniz reklamlar ve dikkat dağıtıcı öğeler gizli kalmaya devam edecek. Bu işlem geri alınamaz."
+  },
+  "statsClearCancel": {
+    "message": "İptal"
+  },
   "statsToday": {
     "message": "Bugün"
   },

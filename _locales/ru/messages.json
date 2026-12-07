@@ -386,6 +386,18 @@
   "statsPrivacyNote": {
     "message": "Статистика хранится на этом устройстве."
   },
+  "statsClear": {
+    "message": "Очистить статистику"
+  },
+  "statsClearConfirmTitle": {
+    "message": "Очистить статистику?"
+  },
+  "statsClearConfirm": {
+    "message": "Вся статистика и графики будут сброшены. Скрытые вами объявления и отвлекающие элементы останутся скрытыми. Это действие нельзя отменить."
+  },
+  "statsClearCancel": {
+    "message": "Отмена"
+  },
   "statsToday": {
     "message": "Сегодня"
   },

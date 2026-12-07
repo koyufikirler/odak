@@ -386,6 +386,18 @@
   "statsPrivacyNote": {
     "message": "Tilastot pysyvät tällä laitteella."
   },
+  "statsClear": {
+    "message": "Tyhjennä tilastot"
+  },
+  "statsClearConfirmTitle": {
+    "message": "Tyhjennetäänkö tilastot?"
+  },
+  "statsClearConfirm": {
+    "message": "Kaikki tilastot ja kaaviot nollataan. Piilottamasi mainokset ja häiritsevät elementit pysyvät piilotettuina. Tätä toimintoa ei voi kumota."
+  },
+  "statsClearCancel": {
+    "message": "Peruuta"
+  },
   "statsToday": {
     "message": "Tänään"
   },

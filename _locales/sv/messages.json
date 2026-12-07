@@ -386,6 +386,18 @@
   "statsPrivacyNote": {
     "message": "Statistiken stannar på denna enhet."
   },
+  "statsClear": {
+    "message": "Rensa statistik"
+  },
+  "statsClearConfirmTitle": {
+    "message": "Rensa statistik?"
+  },
+  "statsClearConfirm": {
+    "message": "All statistik och alla diagram återställs. Annonser och störande element som du har dolt förblir dolda. Den här åtgärden kan inte ångras."
+  },
+  "statsClearCancel": {
+    "message": "Avbryt"
+  },
   "statsToday": {
     "message": "Idag"
   },

@@ -386,6 +386,18 @@
   "statsPrivacyNote": {
     "message": "Statistiken bleiben auf diesem Gerät."
   },
+  "statsClear": {
+    "message": "Statistiken löschen"
+  },
+  "statsClearConfirmTitle": {
+    "message": "Statistiken löschen?"
+  },
+  "statsClearConfirm": {
+    "message": "Alle Statistiken und Diagramme werden zurückgesetzt. Anzeigen und störende Elemente, die du ausgeblendet hast, bleiben ausgeblendet. Diese Aktion kann nicht rückgängig gemacht werden."
+  },
+  "statsClearCancel": {
+    "message": "Abbrechen"
+  },
   "statsToday": {
     "message": "Heute"
   },

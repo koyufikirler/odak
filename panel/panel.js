@@ -104,6 +104,9 @@ const els = {
   statsBaselineNote: document.getElementById('stats-baseline-note'),
   statsSiteCount: document.getElementById('stats-site-count'),
   statsSiteList: document.getElementById('stats-site-list'),
+  statsClear: document.getElementById('stats-clear-btn'),
+  statsClearDialog: document.getElementById('stats-clear-dialog'),
+  statsClearDialogCancel: document.getElementById('stats-clear-dialog-cancel'),
   sidebarVersion: document.getElementById('sidebar-version'),
   aboutVersion: document.getElementById('about-version'),
 };
@@ -114,7 +117,7 @@ function message(key, fallback, substitutions) {
   let value = '';
   try {
     value = _browser.i18n.getMessage(key, substitutions) || '';
-  } catch (e) {}
+  } catch (e) { }
   if (!value) value = fallback;
   if (value && substitutions) {
     const list = Array.isArray(substitutions) ? substitutions : [substitutions];
@@ -254,14 +257,14 @@ function readStoredStatsRange() {
   try {
     const value = Number(localStorage.getItem(STATS_RANGE_KEY));
     if ([7, 14, 30].includes(value)) return value;
-  } catch (e) {}
+  } catch (e) { }
   return 14;
 }
 
 function storeStatsRange(days) {
   try {
     localStorage.setItem(STATS_RANGE_KEY, String(days));
-  } catch (e) {}
+  } catch (e) { }
 }
 
 function parseDayKey(key) {
@@ -479,6 +482,53 @@ async function loadStats() {
   }
 }
 
+function confirmClearStatistics() {
+  const dialog = els.statsClearDialog;
+  if (!dialog || typeof dialog.showModal !== 'function') {
+    return Promise.resolve(
+      window.confirm(
+        `${message('statsClearConfirmTitle', 'Clear Statistics?')}\n\n${message(
+          'statsClearConfirm',
+          'This resets all activity counters and charts. Hidden elements will stay hidden. This cannot be undone.'
+        )}`
+      )
+    );
+  }
+
+  dialog.returnValue = 'cancel';
+  dialog.showModal();
+  els.statsClearDialogCancel?.focus();
+
+  return new Promise(resolve => {
+    const onClose = () => {
+      dialog.removeEventListener('close', onClose);
+      const confirmed = dialog.returnValue === 'confirm';
+      // Return keyboard users to the trigger when they back out. The browser
+      // handles this too, but an explicit focus keeps programmatic opens sane.
+      if (!confirmed) els.statsClear?.focus({ preventScroll: true });
+      resolve(confirmed);
+    };
+    dialog.addEventListener('close', onClose);
+  });
+}
+
+async function clearStatistics() {
+  if (!els.statsClear || els.statsClear.disabled) return;
+  if (!(await confirmClearStatistics())) return;
+
+  els.statsClear.disabled = true;
+  try {
+    const response = await _browser.runtime.sendMessage({ action: 'clearStatistics' });
+    if (!response || !response.stats) throw new Error('Statistics unavailable');
+    state.stats = response.stats;
+    renderStats();
+  } catch (e) {
+    // Keep the previous numbers visible and let renderStats restore the
+    // button's enabled state.
+    renderStats();
+  }
+}
+
 // ── Statistics rendering ──────────────────────────────────────────────────
 
 function renderStats() {
@@ -499,6 +549,8 @@ function renderStats() {
     els.statsSince.hidden = true;
     els.statsSince.textContent = '';
   }
+
+  if (els.statsClear) els.statsClear.disabled = total === 0;
 
   renderStatsRangeControl();
 
@@ -867,14 +919,14 @@ async function loadAutoUpdateInterval() {
       state.autoUpdateInterval = msToValue(ms);
       return ms;
     }
-  } catch (e) {}
+  } catch (e) { }
   return ADBLOCK_UPDATE_CHECK_INTERVAL_MS;
 }
 
 async function saveAutoUpdateInterval(ms) {
   try {
     await _browser.storage.local.set({ [ADBLOCK_AUTO_UPDATE_INTERVAL_KEY]: ms });
-  } catch (e) {}
+  } catch (e) { }
 }
 
 function renderAutoUpdateInterval() {
@@ -1117,7 +1169,7 @@ function renderFilterRow(list) {
       let host = list.remoteUrl;
       try {
         host = new URL(list.remoteUrl).hostname;
-      } catch (e) {}
+      } catch (e) { }
       meta.textContent = message('panelRemoteSource', 'Remote · $1', [host]);
     }
   } else {
@@ -1175,13 +1227,13 @@ function renderFilterRow(list) {
 async function saveFilters() {
   try {
     await _browser.storage.local.set({ [FILTERS_KEY]: { ...state.filters } });
-  } catch (e) {}
+  } catch (e) { }
 }
 
 async function savePausedSites() {
   try {
     await _browser.storage.local.set({ [PAUSED_KEY]: state.pausedSites });
-  } catch (e) {}
+  } catch (e) { }
 }
 
 async function setEnabled(enabled) {
@@ -1190,7 +1242,7 @@ async function setEnabled(enabled) {
   renderMetrics();
   try {
     await _browser.storage.local.set({ [ADBLOCK_KEY]: enabled });
-  } catch (e) {}
+  } catch (e) { }
 }
 
 function setFilterUpdateStatus(text, isError = false) {
@@ -1241,12 +1293,22 @@ function setupEvents() {
     setStatsRange(Number(button.dataset.days));
   });
 
+  els.statsClear?.addEventListener('click', clearStatistics);
+
+
+  els.statsClearDialog?.addEventListener('click', (event) => {
+    if (event.target === els.statsClearDialog) {
+      els.statsClearDialog.close('cancel');
+    }
+  });
+
+
   els.autoUpdateInterval?.addEventListener('change', async () => {
     const value = els.autoUpdateInterval.value;
     const ms = intervalToMs(value);
     state.autoUpdateInterval = value;
     await saveAutoUpdateInterval(ms);
-    await _browser.runtime.sendMessage({ action: 'setAutoUpdateInterval', intervalMs: ms }).catch(() => {});
+    await _browser.runtime.sendMessage({ action: 'setAutoUpdateInterval', intervalMs: ms }).catch(() => { });
   });
 
   els.statsBars?.addEventListener('keydown', event => {
@@ -1294,7 +1356,7 @@ function setupEvents() {
       const list = (state.meta?.lists || []).find(item => item.id === listId);
       if (!list) return;
       if (await requestListAccess(list)) {
-        await _browser.runtime.sendMessage({ action: 'refreshRemoteFilter', listId }).catch(() => {});
+        await _browser.runtime.sendMessage({ action: 'refreshRemoteFilter', listId }).catch(() => { });
       }
       return;
     }
@@ -1303,7 +1365,7 @@ function setupEvents() {
     if (!button) return;
     const listId = button.dataset.refreshList;
     if (!listId) return;
-    _browser.runtime.sendMessage({ action: 'refreshRemoteFilter', listId }).catch(() => {});
+    _browser.runtime.sendMessage({ action: 'refreshRemoteFilter', listId }).catch(() => { });
   });
 
   els.pausedList.addEventListener('click', event => {
@@ -1354,7 +1416,7 @@ function setupEvents() {
       if (isLocalEcho(changes)) return;
       loadState();
     });
-  } catch (e) {}
+  } catch (e) { }
 }
 
 // ── Tabs ──────────────────────────────────────────────────────────────────
@@ -1408,7 +1470,7 @@ async function boot() {
     const version = _browser.runtime.getManifest().version;
     if (els.sidebarVersion) els.sidebarVersion.textContent = `ODAK v${version}`;
     if (els.aboutVersion) els.aboutVersion.textContent = version;
-  } catch (e) {}
+  } catch (e) { }
 
   await loadState();
   await loadAutoUpdateInterval();

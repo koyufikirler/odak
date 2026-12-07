@@ -386,6 +386,18 @@
     "statsPrivacyNote": {
         "message": "As estatísticas ficam salvas neste dispositivo."
     },
+    "statsClear": {
+        "message": "Limpar estatísticas"
+    },
+    "statsClearConfirmTitle": {
+        "message": "Limpar estatísticas?"
+    },
+    "statsClearConfirm": {
+        "message": "Todas as estatísticas e os gráficos serão redefinidos. Os anúncios e elementos que distraem que você ocultou continuarão ocultos. Esta ação não pode ser desfeita."
+    },
+    "statsClearCancel": {
+        "message": "Cancelar"
+    },
     "statsToday": {
         "message": "Hoje"
     },

@@ -386,6 +386,18 @@
   "statsPrivacyNote": {
     "message": "統計データはこのデバイス内に保存されます。"
   },
+  "statsClear": {
+    "message": "統計を消去"
+  },
+  "statsClearConfirmTitle": {
+    "message": "統計を消去しますか？"
+  },
+  "statsClearConfirm": {
+    "message": "すべての統計情報とグラフがリセットされます。非表示にした広告や気が散る要素は、引き続き非表示のままです。この操作は取り消せません。"
+  },
+  "statsClearCancel": {
+    "message": "キャンセル"
+  },
   "statsToday": {
     "message": "今日"
   },
