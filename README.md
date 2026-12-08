@@ -2,6 +2,15 @@
 
 ODAK is a browser extension that helps you focus by allowing you to easily hide distracting elements on any web page.
 
+## Support the Project
+
+ODAK is free and ad-free. If it helped you focus, consider supporting its development:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&labelColor=222222)](https://www.buymeacoffee.com/medyabumedk)
+[![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&labelColor=052D49)](https://patreon.com/koyufikirler)
+[![Open Collective](https://img.shields.io/badge/Open%20Collective-1F87FF?style=for-the-badge&logo=opencollective&labelColor=FFFFFF)](https://opencollective.com/koyufikirler)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-111?style=for-the-badge&logo=githubsponsors&labelColor=111)](https://github.com/sponsors/bgr8)
+
 ## Features
 
 - **Ad & Tracker Blocking:** Blocks ad networks and tracking beacons at the browser level, on by default. No filter subscriptions, no background scanning, and almost no CPU or memory cost. Includes 38 optional regional and language lists.
