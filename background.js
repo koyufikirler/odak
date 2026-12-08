@@ -687,9 +687,269 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
   }
 }
 
+// ── MV2 webRequest blocking fallback (Firefox MV2) ──────────────────────────
+// Firefox MV2 uses webRequestBlocking instead of declarativeNetRequest so that
+// <all_urls> is a required install-time permission rather than an optional one.
+const MV2_RESOURCE_TYPE_MAP = {
+  beacon: 'ping',
+  imageset: 'image',
+  object_subrequest: 'object',
+  speculative: 'other',
+  xslt: 'other',
+  web_manifest: 'other',
+};
+
+function mv2UrlHost(url) {
+  if (!url) return '';
+  try {
+    return new URL(url).hostname.toLowerCase();
+  } catch {
+    return '';
+  }
+}
+
+function mv2SiteBase(host) {
+  if (!host) return '';
+  const parts = host.split('.');
+  if (parts.length <= 2) return host;
+  return parts.slice(-2).join('.');
+}
+
+function mv2HostMatches(host, domainSet) {
+  let cur = host;
+  while (cur) {
+    if (domainSet.has(cur)) return true;
+    const dot = cur.indexOf('.');
+    if (dot === -1) break;
+    cur = cur.slice(dot + 1);
+  }
+  return false;
+}
+
+function mv2CompileUrlFilter(filter) {
+  if (!filter || typeof filter !== 'string') return null;
+  let body = filter;
+  let prefix = '';
+  let suffix = '';
+  if (body.startsWith('||')) {
+    prefix = '^[a-zA-Z][a-zA-Z0-9+.-]*://(?:[^/]+\\.)?';
+    body = body.slice(2);
+  } else if (body.startsWith('|')) {
+    prefix = '^';
+    body = body.slice(1);
+  }
+  if (body.endsWith('|')) {
+    suffix = '$';
+    body = body.slice(0, -1);
+  }
+  const escaped = body
+    .replace(/[.+?${}()|[\]\\]/g, '\\$&')
+    .replace(/\*/g, '.*')
+    .replace(/\^/g, '(?:[^\\w.%-]|$)');
+  try {
+    return new RegExp(`${prefix}${escaped}${suffix}`, 'i');
+  } catch {
+    return null;
+  }
+}
+
+function mv2CompileRule(rule) {
+  if (!rule || !rule.action || !rule.condition) return null;
+  const type = rule.action.type;
+  if (type !== 'block' && type !== 'allow') return null;
+  const cond = rule.condition;
+  const compiled = {
+    priority: Number(rule.priority) || 1,
+    actionType: type,
+    resourceTypes: Array.isArray(cond.resourceTypes) && cond.resourceTypes.length > 0 ? new Set(cond.resourceTypes) : null,
+    domainType: cond.domainType || null,
+    initiatorDomains: Array.isArray(cond.initiatorDomains) && cond.initiatorDomains.length > 0 ? new Set(cond.initiatorDomains) : null,
+    excludedInitiatorDomains: Array.isArray(cond.excludedInitiatorDomains) && cond.excludedInitiatorDomains.length > 0 ? new Set(cond.excludedInitiatorDomains) : null,
+    urlRegex: cond.urlFilter ? mv2CompileUrlFilter(cond.urlFilter) : null,
+    requestDomains: Array.isArray(cond.requestDomains) && cond.requestDomains.length > 0 ? cond.requestDomains : null,
+  };
+  if (cond.urlFilter && !compiled.urlRegex) return null;
+  if (!compiled.requestDomains && !compiled.urlRegex) return null;
+  return compiled;
+}
+
+function mv2RuleMatches(rule, url, reqHost, initHost, resourceType, isThirdParty) {
+  if (rule.resourceTypes && !rule.resourceTypes.has(resourceType)) return false;
+  if (rule.domainType === 'thirdParty' && !isThirdParty) return false;
+  if (rule.domainType === 'firstParty' && isThirdParty) return false;
+  if (rule.initiatorDomains && (!initHost || !mv2HostMatches(initHost, rule.initiatorDomains))) return false;
+  if (rule.excludedInitiatorDomains && initHost && mv2HostMatches(initHost, rule.excludedInitiatorDomains)) return false;
+  if (rule.urlRegex && !rule.urlRegex.test(url)) return false;
+  return true;
+}
+
+const mv2Engine = {
+  enabled: false,
+  pausedSites: new Set(),
+  domainRules: new Map(),
+  urlRules: [],
+  staticCache: new Map(),
+  dynamicRules: [],
+  listenerAttached: false,
+
+  setRules(staticRuleArrays, dynamicRuleArray, enabled, pausedList) {
+    this.enabled = Boolean(enabled);
+    this.pausedSites = new Set(Array.isArray(pausedList) ? pausedList : []);
+    this.domainRules = new Map();
+    this.urlRules = [];
+    if (!this.enabled) return;
+
+    const addCompiled = (rawRule) => {
+      const compiled = mv2CompileRule(rawRule);
+      if (!compiled) return;
+      if (compiled.requestDomains) {
+        for (const domain of compiled.requestDomains) {
+          let list = this.domainRules.get(domain);
+          if (!list) {
+            list = [];
+            this.domainRules.set(domain, list);
+          }
+          list.push(compiled);
+        }
+      } else {
+        this.urlRules.push(compiled);
+      }
+    };
+
+    for (const arr of staticRuleArrays) {
+      if (!Array.isArray(arr)) continue;
+      for (const rule of arr) addCompiled(rule);
+    }
+    for (const rule of dynamicRuleArray) {
+      addCompiled(rule);
+    }
+  },
+
+  handleRequest(details) {
+    if (!this.enabled || !details || !details.url) return {};
+    if (!details.url.startsWith('http://') && !details.url.startsWith('https://')) return {};
+
+    const reqHost = mv2UrlHost(details.url);
+    if (!reqHost) return {};
+
+    const initUrl = details.documentUrl || details.originUrl || '';
+    const initHost = mv2UrlHost(initUrl);
+
+    if (this.pausedSites.size > 0) {
+      if (details.type === 'main_frame' && mv2HostMatches(reqHost, this.pausedSites)) return {};
+      if (initHost && mv2HostMatches(initHost, this.pausedSites)) return {};
+    }
+
+    const resourceType = MV2_RESOURCE_TYPE_MAP[details.type] || details.type || 'other';
+    const isThirdParty = Boolean(initHost && mv2SiteBase(initHost) !== mv2SiteBase(reqHost));
+
+    let bestPriority = -1;
+    let bestAction = null;
+
+    const consider = (rule) => {
+      if (rule.priority < bestPriority) return;
+      if (rule.priority === bestPriority && bestAction === 'allow') return;
+      if (!mv2RuleMatches(rule, details.url, reqHost, initHost, resourceType, isThirdParty)) return;
+      bestPriority = rule.priority;
+      bestAction = rule.actionType;
+    };
+
+    let cur = reqHost;
+    while (cur) {
+      const bucket = this.domainRules.get(cur);
+      if (bucket) {
+        for (let i = 0; i < bucket.length; i++) consider(bucket[i]);
+      }
+      const dot = cur.indexOf('.');
+      if (dot === -1) break;
+      cur = cur.slice(dot + 1);
+    }
+
+    for (let i = 0; i < this.urlRules.length; i++) {
+      consider(this.urlRules[i]);
+    }
+
+    return bestAction === 'block' ? { cancel: true } : {};
+  },
+
+  ensureListener() {
+    if (this.listenerAttached || !_browser.webRequest || !_browser.webRequest.onBeforeRequest) return;
+    _browser.webRequest.onBeforeRequest.addListener(
+      (details) => this.handleRequest(details),
+      { urls: ['<all_urls>'] },
+      ['blocking']
+    );
+    this.listenerAttached = true;
+  },
+};
+
+function createMv2DnrAdapter() {
+  return {
+    MAX_NUMBER_OF_DYNAMIC_RULES: 50000,
+    async getDynamicRules() {
+      return mv2Engine.dynamicRules;
+    },
+    async updateDynamicRules({ removeRuleIds = [], addRules = [] } = {}) {
+      const removeSet = new Set(removeRuleIds);
+      mv2Engine.dynamicRules = mv2Engine.dynamicRules
+        .filter(rule => !removeSet.has(rule.id))
+        .concat(addRules);
+    },
+  };
+}
+
+async function loadMv2StaticRules(list) {
+  if (!list || !list.file) return [];
+  if (mv2Engine.staticCache.has(list.id)) return mv2Engine.staticCache.get(list.id);
+  try {
+    const response = await fetch(_browser.runtime.getURL(list.file));
+    if (!response.ok) return [];
+    const rules = await response.json();
+    if (Array.isArray(rules)) {
+      mv2Engine.staticCache.set(list.id, rules);
+      return rules;
+    }
+  } catch (e) {}
+  return [];
+}
+
+async function syncMv2AdBlockState(options = {}) {
+  mv2Engine.ensureListener();
+  const { enabled, pausedSites, filters } = await getAdBlockState();
+  const lists = await loadAdBlockLists();
+  const staticLists = lists.filter(list => !list.remoteUrl);
+  const mv2Api = createMv2DnrAdapter();
+
+  const staticRuleArrays = [];
+  if (enabled) {
+    for (const list of staticLists) {
+      if (filters[list.id]) {
+        staticRuleArrays.push(await loadMv2StaticRules(list));
+      }
+    }
+  }
+
+  try {
+    await syncRemoteFilters(mv2Api, {
+      enabled,
+      filters,
+      lists,
+      existingDynamicRules: mv2Engine.dynamicRules,
+      forceIds: options.forceRemoteIds instanceof Set ? options.forceRemoteIds : new Set(),
+    });
+  } catch (e) {}
+
+  mv2Engine.setRules(staticRuleArrays, mv2Engine.dynamicRules, enabled, pausedSites);
+}
+
 async function syncAdBlockState(options = {}) {
   const api = _browser.declarativeNetRequest;
-  if (!api) return;
+  if (!api) {
+    if (_browser.webRequest && _browser.webRequest.onBeforeRequest) {
+      await syncMv2AdBlockState(options);
+    }
+    return;
+  }
   const { enabled, pausedSites, filters } = await getAdBlockState();
   const lists = await loadAdBlockLists();
   const staticLists = lists.filter(list => !list.remoteUrl);
@@ -1426,14 +1686,23 @@ async function ensureContentScript(tabId) {
     await _browser.tabs.sendMessage(tabId, { action: 'getStatus' });
   } catch {
     // Not loaded yet — inject now
-    await _browser.scripting.executeScript({
-      target: { tabId },
-      files: ['cosmetic.js', 'content.js'],
-    });
-    await _browser.scripting.insertCSS({
-      target: { tabId },
-      files: ['adblock.css', 'content.css'],
-    });
+    if (_browser.scripting) {
+      await _browser.scripting.executeScript({
+        target: { tabId },
+        files: ['cosmetic.js', 'content.js'],
+      });
+      await _browser.scripting.insertCSS({
+        target: { tabId },
+        files: ['adblock.css', 'content.css'],
+      });
+    } else {
+      for (const file of ['cosmetic.js', 'content.js']) {
+        await _browser.tabs.executeScript(tabId, { file });
+      }
+      for (const file of ['adblock.css', 'content.css']) {
+        await _browser.tabs.insertCSS(tabId, { file });
+      }
+    }
   }
 }
 
@@ -1467,11 +1736,13 @@ function getSiteKey(url) {
 
 async function updateBadge(tabId, count) {
   if (!tabId) return;
+  const actionApi = _browser.action || _browser.browserAction;
+  if (!actionApi) return;
   try {
     const text = count > 0 ? count.toString() : '';
-    await _browser.action.setBadgeText({ tabId, text });
+    await actionApi.setBadgeText({ tabId, text });
     if (count > 0) {
-      await _browser.action.setBadgeBackgroundColor({ tabId, color: '#9333ea' });
+      await actionApi.setBadgeBackgroundColor({ tabId, color: '#9333ea' });
     }
   } catch (e) {}
 }
