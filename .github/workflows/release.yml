@@ -57,8 +57,14 @@ jobs:
           name: "s${{ steps.version.outputs.VERSION }}"
           body: |
             ## Yenilikler ve Güncellemeler
-            * Yeni sürüm 2.0 yayınlandı.
-            * ODAK Reklam Engelleyici.
+            * 2.1
+            * Firefox için manifest.json MV2 sürümü eklendi.
+            * İstatistikleri temizle özelliği eklendi.
+            * legitimate URL Kısaltıcı eklendi.
+            * uBlock Origin – Badware risks eklendi
+            * pt_PT ve pt_BR için çeviriler güncellendi.
+            * Kazakça dil kodu sorunu düzeltildi.
+            * Hata düzeltmeleri.
           files: |
             release/odak-chrome-${{ steps.version.outputs.VERSION }}.zip
             release/odak-firefox-${{ steps.version.outputs.VERSION }}.zip
