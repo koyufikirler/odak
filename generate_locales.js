@@ -158,6 +158,8 @@ const locales = {
     filterUrlhausDesc: { message: "Kötü amaçlı yazılım dağıtan ve zararlı adresler. malware-filter.gitlab.io adresinden uzaktan bağlanır." },
     filterBadwareName: { message: "uBlock Origin – Kötü amaçlı riskler" },
     filterBadwareDesc: { message: "Kötü amaçlı yazılım dağıtan ve zararlı indirilen siteler. uBlock Origin üzerinden uzaktan kontrol edilen yerel kopyadan yüklenir." },
+    filterLegitimateUrlShortenerName: { message: "Legitimate URL Shortener" },
+    filterLegitimateUrlShortenerDesc: { message: "Kısa bağlantılara eklenen izleyici parametrelerini temizler. Kaynakla karşılaştırılarak yerel kopyadan yüklenir." },
     aboutVersion: { message: "Sürüm" },
     donateTitle: { message: "Bize Destek Olun" },
     donateSubtitle: { message: "Ücretsiz ve reklamsız kalmasına destek olun" },
@@ -173,7 +175,8 @@ const locales = {
     clearAll: { message: "Tümünü Temizle" },
     sitesEmpty: { message: "Hiçbir sitede gizlenmiş öğe yok" },
     siteHiddenCount: { message: "$1 gizlenen" },
-    clearSite: { message: "$1 temizle" }
+    clearSite: { message: "$1 temizle" },
+    panelDandelionAttribution: { message: "Legitimate URL Shortener gibi filtre listeleri adfilt deposunda sürdürülür." }
   },
   az: {
     extName: { message: "ODAK" },
@@ -931,6 +934,9 @@ const sharedMessages = {
   filterUrlhausDesc: { message: "Malware distribution and malicious URLs. Connected remotely from malware-filter.gitlab.io." },
   filterBadwareName: { message: "uBlock Origin – Badware risks" },
   filterBadwareDesc: { message: "Malicious download and risk sites. Served from a local copy that is checked against uBlock Origin remotely." },
+  filterLegitimateUrlShortenerName: { message: "Legitimate URL Shortener" },
+  filterLegitimateUrlShortenerDesc: { message: "Cleans tracking parameters that URL shorteners append to shortened links. Served from a local copy that is checked against the source remotely." },
+  panelDandelionAttribution: { message: "Filter lists such as the Legitimate URL Shortener are maintained in the adfilt repository." },
   filterRegionalDesc: { message: "Regional ad and tracker list for $1." }
 };
 

@@ -553,5 +553,14 @@
   },
   "filterBadwareDesc": {
     "message": "Haitallisia latauksia sisältävät ja vaaralliset sivustot. Tarjotaan paikallisesta kopiosta, joka tarkistetaan etäyhteyden kautta uBlock Originin avulla."
+  },
+  "filterLegitimateUrlShortenerName": {
+    "message": "Legitimate URL Shortener"
+  },
+  "filterLegitimateUrlShortenerDesc": {
+    "message": "Puhdistaa tarpeettomat URL-parametrit automaattisesti tehden linkeistä yksinkertaisempia, luettavampia ja helpommin jaettavia. Ei uudelleenohjaa eikä piilota linkkejä. Tarjoaa selkeämmän verkkokokemuksen poistamalla vain tarpeettomat ?- ja &-parametrit. Vähemmän sotkua. Siistimmät linkit. Läpinäkyvämpi verkko."
+  },
+  "panelDandelionAttribution": {
+    "message": "Suodatinlistoja, kuten Legitimate URL Shortener, ylläpidetään adfilt-tietovarastossa."
   }
 }

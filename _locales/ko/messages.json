@@ -553,5 +553,14 @@
     },
     "filterBadwareDesc": {
         "message": "악성 다운로드 및 위험한 사이트입니다. uBlock Origin에서 원격으로 확인하는 로컬 사본을 통해 제공됩니다."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "불필요한 URL 매개변수를 자동으로 정리하여 링크를 더 간결하고 읽기 쉬우며 공유하기 좋게 만듭니다. 리디렉션하거나 링크를 숨기지 않습니다. 불필요한 ? 및 & 매개변수만 제거하여 더 깔끔한 웹 환경을 제공합니다. 복잡함은 줄이고, 링크는 더 깔끔하게, 웹은 더 투명하게."
+    },
+    "panelDandelionAttribution": {
+        "message": "Legitimate URL Shortener와 같은 필터 목록은 adfilt 저장소에서 유지 관리됩니다."
     }
 }

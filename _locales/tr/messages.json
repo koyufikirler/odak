@@ -553,5 +553,14 @@
   },
   "filterBadwareDesc": {
     "message": "Kötü amaçlı yazılım dağıtan ve zararlı indirilen siteler. uBlock Origin üzerinden uzaktan kontrol edilen yerel kopyadan yüklenir."
+  },
+  "filterLegitimateUrlShortenerName": {
+    "message": "Legitimate URL Shortener"
+  },
+  "filterLegitimateUrlShortenerDesc": {
+    "message": "Gereksiz URL parametrelerini otomatik olarak temizler, bağlantıları daha sade, okunabilir ve paylaşılabilir hâle getirir. Yönlendirme yapmaz, bağlantıları gizlemez. Yalnızca ihtiyaç duyulmayan ? ve & parametrelerini kaldırarak daha temiz bir web deneyimi sunar. Daha az karmaşa. Daha temiz bağlantılar. Daha şeffaf bir web."
+  },
+  "panelDandelionAttribution": {
+    "message": "Legitimate URL Shortener gibi filtre listeleri adfilt deposunda sürdürülür."
   }
 }

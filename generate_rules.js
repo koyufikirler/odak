@@ -259,6 +259,21 @@ const LISTS = [
     attribution: 'Peter Lowe',
   },
   {
+    id: 'legitimate-url-shortener',
+    // The Legitimate URL Shortener list (Dandelion Sprout's adfilt repo) ships
+    // as a local file inside the extension (rules/legitimate-url-shortener.txt)
+    // and is served from there; the remote URL is only polled for upstream
+    // changes, so an up-to-date local copy is never re-downloaded.
+    localFile: 'rules/legitimate-url-shortener.txt',
+    remoteUrl: 'https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt',
+    category: 'privacy',
+    nameKey: 'filterLegitimateUrlShortenerName',
+    descKey: 'filterLegitimateUrlShortenerDesc',
+    defaultEnabled: true,
+    recommended: false,
+    attribution: 'Dandelion Sprout',
+  },
+  {
     id: 'fanboy-antifacebook',
     remoteUrl: 'https://secure.fanboy.co.nz/fanboy-antifacebook.txt',
     category: 'privacy',

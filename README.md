@@ -100,6 +100,7 @@ rules/easylist.txt      # EasyList        (https://easylist.to/easylist/easylist
 rules/easyprivacy.txt   # EasyPrivacy     (https://easylist.to/easylist/easyprivacy.txt)
 rules/pgl.txt            # Peter Lowe's Blocklist (https://pgl.yoyo.org/adservers/)
 rules/badware.txt        # uBlock Origin – Badware risks (https://github.com/uBlockOrigin/uAssets)
+rules/legitimate-url-shortener.txt  # Legitimate URL Shortener (https://github.com/DandelionSprout/adfilt)
 ```
 
 The background service worker serves ad-blocking rules from those local copies,
@@ -112,7 +113,9 @@ has already been downloaded.
   copy is kept and the remote file is not downloaded again. The same holds for the
   uBlock Origin – Badware risks list: it is served from its bundled local copy
   (`rules/badware.txt`) and only re-downloaded when the remote source reports a
-  newer version.
+  newer version. The same holds for the Legitimate URL Shortener list: it is served
+  from its bundled local copy (`rules/legitimate-url-shortener.txt`) and only
+  re-downloaded when the remote source reports a newer version.
 - **Check for updates** (Filters tab): runs the same update check on demand and
   reports the outcome.
 - **Automatic check**: the service worker polls enabled local-file lists every
@@ -121,3 +124,12 @@ has already been downloaded.
 The check uses conditional requests (`If-None-Match`), so an unchanged upstream
 list answers with `304 Not Modified` and the filter body is never transferred.
 
+### Legitimate URL Shortener
+
+The Legitimate URL Shortener list is maintained in the
+[Dandelion Sprout's adfilt repository](https://github.com/DandelionSprout/adfilt)
+and ships as a local file (`rules/legitimate-url-shortener.txt`) inside the
+extension. The remote URL is only polled to detect upstream changes; the local
+copy is what feeds the blocking engine, and it is replaced only when the remote
+source reports a newer version (via the conditional `If-None-Match` check behind
+the **Refresh** button).

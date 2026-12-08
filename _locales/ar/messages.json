@@ -553,5 +553,14 @@
   },
   "filterBadwareDesc": {
     "message": "مواقع التنزيلات الضارة والمواقع الخطيرة. يتم تقديمها من نسخة محلية تُفحص وتُحدّث بالرجوع إلى uBlock Origin عن بُعد."
+  },
+  "filterLegitimateUrlShortenerName": {
+    "message": "Legitimate URL Shortener"
+  },
+  "filterLegitimateUrlShortenerDesc": {
+    "message": "يزيل معلمات URL غير الضرورية تلقائياً، مما يجعل الروابط أبسط وأسهل في القراءة والمشاركة. لا يقوم بإعادة التوجيه ولا يخفي الروابط. يوفر تجربة ويب أنظف من خلال إزالة معلمات ? و & غير المطلوبة فقط. فوضى أقل. روابط أنظف. ويب أكثر شفافية."
+  },
+  "panelDandelionAttribution": {
+    "message": "تتم صيانة قوائم الفلاتر مثل Legitimate URL Shortener في مستودع adfilt."
   }
 }

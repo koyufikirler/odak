@@ -553,5 +553,14 @@
     },
     "filterBadwareDesc": {
         "message": "包含惡意下載內容的網站及危險網站。資料來自本機副本，並由 uBlock Origin 遠端檢查。"
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "自動清除不必要的 URL 參數，使連結更簡潔、更易讀且更便於分享。不進行重新導向，也不隱藏連結。僅移除多餘的 ? 和 & 參數，提供更清爽的網頁體驗。減少雜亂，連結更乾淨，網路更透明。"
+    },
+    "panelDandelionAttribution": {
+        "message": "Legitimate URL Shortener 等過濾清單由 adfilt 存放庫維護。"
     }
 }

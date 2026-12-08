@@ -75,6 +75,17 @@
       "attribution": "Peter Lowe"
     },
     {
+      "id": "legitimate-url-shortener",
+      "remoteUrl": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt",
+      "localFile": "rules/legitimate-url-shortener.txt",
+      "category": "privacy",
+      "nameKey": "filterLegitimateUrlShortenerName",
+      "descKey": "filterLegitimateUrlShortenerDesc",
+      "defaultEnabled": false,
+      "recommended": false,
+      "attribution": "Dandelion Sprout"
+    },
+    {
       "id": "fanboy-antifacebook",
       "remoteUrl": "https://secure.fanboy.co.nz/fanboy-antifacebook.txt",
       "localFile": null,

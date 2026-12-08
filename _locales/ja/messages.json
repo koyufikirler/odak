@@ -553,5 +553,14 @@
   },
   "filterBadwareDesc": {
     "message": "悪意のあるダウンロードや危険なサイト。uBlock Originによってリモートで照合されるローカルコピーから提供されます。"
+  },
+  "filterLegitimateUrlShortenerName": {
+    "message": "Legitimate URL Shortener"
+  },
+  "filterLegitimateUrlShortenerDesc": {
+    "message": "不要なURLパラメータを自動的に削除し、リンクをよりシンプルで読みやすく、共有しやすいものにします。リダイレクトやリンクの隠蔽は行いません。不要な ? や & パラメータのみを削除することで、より快適なウェブ体験を提供します。煩雑さを減らし、よりクリーンなリンク、より透明性の高いウェブを実現します。"
+  },
+  "panelDandelionAttribution": {
+    "message": "Legitimate URL Shortener などのフィルターリストは、adfilt リポジトリで管理されています。"
   }
 }

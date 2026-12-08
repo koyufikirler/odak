@@ -553,5 +553,14 @@
   },
   "filterBadwareDesc": {
     "message": "Websites mit schädlichen Downloads und gefährlichen Inhalten. Wird aus einer lokalen Kopie bereitgestellt, die regelmäßig aus der Ferne mit uBlock Origin abgeglichen wird."
+  },
+  "filterLegitimateUrlShortenerName": {
+    "message": "Legitimate URL Shortener"
+  },
+  "filterLegitimateUrlShortenerDesc": {
+    "message": "Entfernt automatisch unnötige URL-Parameter und macht Links einfacher, lesbarer und leichter teilbar. Leitet nicht um und verbirgt keine Links. Bietet ein übersichtlicheres Web-Erlebnis, indem nur überflüssige ?- und &-Parameter entfernt werden. Weniger Chaos. Sauberere Links. Ein transparenteres Web."
+  },
+  "panelDandelionAttribution": {
+    "message": "Filterlisten wie Legitimate URL Shortener werden im adfilt-Repository gepflegt."
   }
 }

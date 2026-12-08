@@ -553,5 +553,14 @@
   },
   "filterBadwareDesc": {
     "message": "Nettsteder med skadelige nedlastinger og farlige nettsteder. Leveres fra en lokal kopi som kontrolleres eksternt av uBlock Origin."
+  },
+  "filterLegitimateUrlShortenerName": {
+    "message": "Legitimate URL Shortener"
+  },
+  "filterLegitimateUrlShortenerDesc": {
+    "message": "Fjerner automatisk unødvendige URL-parametere, slik at lenker blir enklere, mer lesbare og lettere å dele. Omdirigerer ikke og skjuler ikke lenker. Gir en ryddigere nettopplevelse ved å fjerne kun overflødige ?- og &-parametere. Mindre rot. Renere lenker. Et mer gjennomsiktig nett."
+  },
+  "panelDandelionAttribution": {
+    "message": "Filterlister som Legitimate URL Shortener vedlikeholdes i adfilt-repositoriet."
   }
 }

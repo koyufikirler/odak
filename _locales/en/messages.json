@@ -553,5 +553,14 @@
   },
   "filterBadwareDesc": {
     "message": "Malicious download and risk sites. Served from a local copy that is checked against uBlock Origin remotely."
+  },
+  "filterLegitimateUrlShortenerName": {
+    "message": "Legitimate URL Shortener"
+  },
+  "filterLegitimateUrlShortenerDesc": {
+    "message": "Automatically cleans unnecessary URL parameters, making links simpler, more readable, and shareable. Does not redirect or hide links. Provides a cleaner web experience by removing only unneeded ? and & parameters. Less clutter. Cleaner links. A more transparent web."
+  },
+  "panelDandelionAttribution": {
+    "message": "Filter lists such as Legitimate URL Shortener are maintained in the adfilt repository."
   }
 }

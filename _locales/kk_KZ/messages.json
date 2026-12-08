@@ -553,5 +553,14 @@
   },
   "filterBadwareDesc": {
     "message": "Зиянды жүктеулер мен қауіпті сайттар. uBlock Origin арқылы қашықтан тексерілетін жергілікті көшірмеден ұсынылады."
+  },
+  "filterLegitimateUrlShortenerName": {
+    "message": "Legitimate URL Shortener"
+  },
+  "filterLegitimateUrlShortenerDesc": {
+    "message": "Қажетсіз URL параметрлерін автоматты түрде тазалап, сілтемелерді қарапайым, оқуға ыңғайлы және бөлісуге қолайлы етеді. Қайта бағыттамайды және сілтемелерді жасырмайды. Тек қажет емес ? және & параметрлерін жою арқылы таза веб-тәжірибе ұсынады. Азырақ ретсіздік. Таза сілтемелер. Ашық веб."
+  },
+  "panelDandelionAttribution": {
+    "message": "Legitimate URL Shortener сияқты сүзгі тізімдері adfilt репозиторийінде жүргізіледі."
   }
 }

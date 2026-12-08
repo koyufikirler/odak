@@ -553,5 +553,14 @@
   },
   "filterBadwareDesc": {
     "message": "Zərərli yükləmələr və təhlükəli saytlar. uBlock Origin tərəfindən uzaqdan yoxlanılan yerli nüsxədən təqdim edilir."
+  },
+  "filterLegitimateUrlShortenerName": {
+    "message": "Legitimate URL Shortener"
+  },
+  "filterLegitimateUrlShortenerDesc": {
+    "message": "Lazımsız URL parametrlərini avtomatik olaraq təmizləyir, keçidləri daha sadə, oxunaqlı və paylaşıla bilən edir. Yönləndirmə etmir, keçidləri gizlətmir. Yalnız ehtiyac olmayan ? və & parametrlərini silərək daha təmiz veb təcrübəsi təqdim edir. Daha az qarışıqlıq. Daha təmiz keçidlər. Daha şəffaf veb."
+  },
+  "panelDandelionAttribution": {
+    "message": "Legitimate URL Shortener kimi filtr siyahıları adfilt deposunda saxlanılır."
   }
 }
