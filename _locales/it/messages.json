@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "Gli elenchi di filtri come «Blocca le intrusioni esterne nella rete locale (LAN)» sono gestiti nel repository uAssets di uBlock Origin."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "Protezione dal tracciamento di AdGuard"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "Elenco completo di vari contatori online e strumenti di analisi web. Usalo per nascondere le tue attività online ed evitare il tracciamento. Viene fornito da una copia locale verificata da remoto da AdGuard."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "Gli elenchi di filtri come AdGuard Tracking Protection sono gestiti nel Registro dei filtri AdGuard."
   }
 }

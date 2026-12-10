@@ -179,6 +179,9 @@ const locales = {
     panelDandelionAttribution: { message: "Legitimate URL Shortener gibi filtre listeleri adfilt deposunda sürdürülür." },
     filterLanBlockName: { message: "Block Outsider Intrusion into LAN" },
     filterLanBlockDesc: { message: "Herkese açık sitelerin yerel LAN dosyalarınıza erişmesini önler. uBlock Origin üzerinden uzaktan kontrol edilen yerel kopyadan yüklenir." },
+    filterAdguardTrackingProtectionName: { message: "AdGuard Tracking Protection" },
+    filterAdguardTrackingProtectionDesc: { message: "Çevrimiçi sayaç ve web analitiği araçlarının kapsamlı bir listesi. Online eylemlerinizi gizlemek ve izlenmekten kaçmak için kullanın. AdGuard üzerinden uzaktan kontrol edilen yerel kopyadan yüklenir." },
+    panelAdguardTrackingProtectionAttribution: { message: "AdGuard Tracking Protection gibi filtre listeleri AdGuard Filters Registry'de sürdürülür." },
     panelUboAssetsAttribution: { message: "Block Outsider Intrusion into LAN gibi filtre listeleri uBlock Origin uAssets deposunda sürdürülür." }
   },
   az: {
@@ -941,6 +944,9 @@ const sharedMessages = {
   filterLegitimateUrlShortenerDesc: { message: "Cleans tracking parameters that URL shorteners append to shortened links. Served from a local copy that is checked against the source remotely." },
   filterLanBlockName: { message: "Block Outsider Intrusion into LAN" },
   filterLanBlockDesc: { message: "Prevents public internet sites from digging into your local LAN files. Served from a local copy that is checked against uBlock Origin remotely." },
+  filterAdguardTrackingProtectionName: { message: "AdGuard Tracking Protection" },
+  filterAdguardTrackingProtectionDesc: { message: "Comprehensive list of various online counters and web analytics tools. Use it to hide your actions online and avoid tracking. Served from a local copy that is checked against AdGuard remotely." },
+  panelAdguardTrackingProtectionAttribution: { message: "Filter lists such as AdGuard Tracking Protection are maintained in the AdGuard Filters Registry." },
   panelDandelionAttribution: { message: "Filter lists such as the Legitimate URL Shortener are maintained in the adfilt repository." },
   panelUboAssetsAttribution: { message: "Filter lists such as Block Outsider Intrusion into LAN are maintained in the uBlock Origin uAssets repository." },
   filterRegionalDesc: { message: "Regional ad and tracker list for $1." }

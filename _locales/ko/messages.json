@@ -571,5 +571,14 @@
     },
     "panelUboAssetsAttribution": {
         "message": "'외부인의 LAN 침입 차단'과 같은 필터 목록은 uBlock Origin uAssets 저장소에서 관리됩니다."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard 추적 방지"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "다양한 온라인 카운터 및 웹 분석 도구를 포함하는 종합 목록입니다. 온라인 활동을 숨기고 추적을 방지하는 데 사용하세요. AdGuard에서 원격으로 확인하는 로컬 사본을 통해 제공됩니다."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "AdGuard Tracking Protection과 같은 필터 목록은 AdGuard Filters Registry에서 관리됩니다."
     }
 }

@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "Filterlister som «Blokker inntrenging utenfra i lokalnettet (LAN)» vedlikeholdes i uBlock Origins uAssets-depot."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "AdGuard sporingsbeskyttelse"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "Omfattende liste over ulike nettbaserte tellere og webanalyseverktøy. Bruk den til å skjule aktivitetene dine på nettet og unngå sporing. Leveres fra en lokal kopi som kontrolleres eksternt av AdGuard."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "Filterlister som AdGuard Tracking Protection vedlikeholdes i AdGuard Filters Registry."
   }
 }

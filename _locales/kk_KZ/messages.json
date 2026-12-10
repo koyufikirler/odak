@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "«Сырттан жергілікті желіге (LAN) енуді бұғаттау» сияқты сүзгі тізімдері uBlock Origin uAssets репозиторийінде жүргізіледі."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "AdGuard бақылаудан қорғау"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "Әртүрлі онлайн есептегіштер мен веб-аналитика құралдарының толық тізімі. Оны интернеттегі әрекеттеріңізді жасыру және бақылаудан аулақ болу үшін пайдаланыңыз. AdGuard қашықтан тексеретін жергілікті көшірмеден ұсынылады."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "AdGuard Tracking Protection сияқты сүзгі тізімдері AdGuard Filters Registry тізілімінде жүргізіледі."
   }
 }

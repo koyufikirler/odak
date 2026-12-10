@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "Filter lists such as Block Outsider Intrusion into LAN are maintained in the uBlock Origin uAssets repository."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "AdGuard Tracking Protection"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "Comprehensive list of various online counters and web analytics tools. Use it to hide your actions online and avoid tracking. Served from a local copy that is checked against AdGuard remotely."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "Filter lists such as AdGuard Tracking Protection are maintained in the AdGuard Filters Registry."
   }
 }

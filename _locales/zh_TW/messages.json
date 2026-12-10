@@ -571,5 +571,14 @@
     },
     "panelUboAssetsAttribution": {
         "message": "「阻擋外部入侵區域網路 (LAN)」等過濾器清單維護於 uBlock Origin uAssets 存放庫中。"
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard 追蹤防護"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "包含各種線上計數器和網頁分析工具的完整清單。使用此清單可隱藏您的線上活動並避免遭到追蹤。此清單由本機副本提供，並由 AdGuard 遠端驗證。"
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "AdGuard Tracking Protection 等篩選清單由 AdGuard Filters Registry 維護。"
     }
 }

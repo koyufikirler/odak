@@ -35,6 +35,18 @@ The list is served from its bundled local copy; the remote URL is only polled to
 detect upstream changes, and the local copy is replaced only when a newer
 version is reported.
 
+## AdGuard Tracking Protection
+
+`rules/adguard-tracking-protection.txt` is the bundled local copy of the
+[AdGuard Tracking Protection](https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
+filter list, maintained in the
+[AdGuard Filters Registry](https://github.com/AdguardTeam/AdguardFilters) and
+licensed under GPLv3.
+
+The list is served from its bundled local copy; the remote URL is only polled to
+detect upstream changes, and the local copy is replaced only when a newer
+version is reported.
+
 ## Regional filter lists
 
 The regional rulesets in `rules/reg_*.json` are declarativeNetRequest conversions

@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "Filterlistor som ”Blockera intrång utifrån i det lokala nätverket (LAN)” underhålls i uBlock Origins uAssets-förråd."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "AdGuard spårningsskydd"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "Omfattande lista över olika online-räknare och webbanalysverktyg. Använd den för att dölja dina aktiviteter online och undvika spårning. Tillhandahålls från en lokal kopia som kontrolleras på distans av AdGuard."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "Filterlistor som AdGuard Tracking Protection underhålls i AdGuard Filters Registry."
   }
 }

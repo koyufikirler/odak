@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "Списки фильтров, такие как «Блокировать вторжение извне в локальную сеть (LAN)», поддерживаются в репозитории uAssets проекта uBlock Origin."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "Защита от отслеживания AdGuard"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "Обширный список различных онлайн-счётчиков и инструментов веб-аналитики. Используйте его, чтобы скрыть свои действия в интернете и избежать отслеживания. Список предоставляется из локальной копии, которая удалённо проверяется AdGuard."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "Списки фильтров, такие как AdGuard Tracking Protection, поддерживаются в реестре фильтров AdGuard."
   }
 }

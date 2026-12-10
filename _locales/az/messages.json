@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "«Kənar müdaxilələrin LAN şəbəkəsinə girişini blokla» kimi filtr siyahıları uBlock Origin uAssets deposunda saxlanılır."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "AdGuard izləmə qoruması"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "Müxtəlif onlayn sayğacların və veb-analitika alətlərinin geniş siyahısı. Onlayn fəaliyyətlərinizi gizlətmək və izlənmədən qorunmaq üçün istifadə edin. AdGuard tərəfindən uzaqdan yoxlanılan yerli nüsxədən təqdim olunur."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "AdGuard Tracking Protection kimi filtr siyahıları AdGuard Filters Registry-də saxlanılır."
   }
 }

@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "Las listas de filtros como «Bloquear intrusiones externas en la red local (LAN)» se mantienen en el repositorio uAssets de uBlock Origin."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "Protección contra el rastreo de AdGuard"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "Lista completa de diversos contadores en línea y herramientas de análisis web. Úsala para ocultar tus actividades en línea y evitar el rastreo. Se ofrece desde una copia local que AdGuard verifica de forma remota."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "Las listas de filtros como AdGuard Tracking Protection se mantienen en el Registro de filtros de AdGuard."
   }
 }

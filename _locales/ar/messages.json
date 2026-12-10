@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "تتم صيانة قوائم التصفية مثل «حظر تطفل المتسللين الخارجيين إلى الشبكة المحلية (LAN)» في مستودع uAssets الخاص بـ uBlock Origin."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "حماية AdGuard من التتبع"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "قائمة شاملة بمختلف أدوات عدّ الزوار وتحليلات الويب. استخدمها لإخفاء أنشطتك على الإنترنت وتجنب التتبع. يتم تقديمها من نسخة محلية يتم التحقق منها عن بُعد بواسطة AdGuard."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "تتم صيانة قوائم التصفية مثل AdGuard Tracking Protection ضمن سجل فلاتر AdGuard."
   }
 }

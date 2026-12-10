@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "Filterlisten wie „Eindringen von außen in das LAN blockieren“ werden im uAssets-Repository von uBlock Origin gepflegt."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "AdGuard Tracking-Schutz"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "Umfassende Liste verschiedener Online-Zähler und Webanalyse-Tools. Verwenden Sie diese, um Ihre Aktivitäten im Internet zu verbergen und Tracking zu vermeiden. Wird aus einer lokalen Kopie bereitgestellt, die remote von AdGuard überprüft wird."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "Filterlisten wie AdGuard Tracking Protection werden im AdGuard Filters Registry gepflegt."
   }
 }

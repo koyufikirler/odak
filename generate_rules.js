@@ -289,6 +289,21 @@ const LISTS = [
     attribution: 'uBlock Origin',
   },
   {
+    id: 'adguard-tracking-protection',
+    // The AdGuard Tracking Protection filter list ships as a local file inside
+    // the extension (rules/adguard-tracking-protection.txt) and is served from
+    // there; the remote URL is only polled for upstream changes, so an
+    // up-to-date local copy is never re-downloaded.
+    localFile: 'rules/adguard-tracking-protection.txt',
+    remoteUrl: 'https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt',
+    category: 'privacy',
+    nameKey: 'filterAdguardTrackingProtectionName',
+    descKey: 'filterAdguardTrackingProtectionDesc',
+    defaultEnabled: true,
+    recommended: false,
+    attribution: 'AdGuard',
+  },
+  {
     id: 'fanboy-antifacebook',
     remoteUrl: 'https://secure.fanboy.co.nz/fanboy-antifacebook.txt',
     category: 'privacy',

@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "Block Outsider Intrusion into LAN gibi filtre listeleri uBlock Origin uAssets deposunda sürdürülür."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "AdGuard İzleme Koruması"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "Çevrimiçi sayaç ve web analitiği araçlarının kapsamlı bir listesi. Çevrimiçi eylemlerinizi gizlemek ve izlenmekten kaçmak için kullanın. AdGuard üzerinden uzaktan kontrol edilen yerel kopyadan yüklenir."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "AdGuard Tracking Protection gibi filtre listeleri AdGuard Filters Registry'de sürdürülür."
   }
 }

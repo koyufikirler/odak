@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "「外部からの LAN への侵入をブロック」などのフィルターリストは、uBlock Origin の uAssets リポジトリで管理されています。"
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "AdGuard トラッキング保護"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "さまざまなオンラインカウンターやウェブ解析ツールを網羅したリストです。オンラインでの行動を隠し、追跡を防ぐために使用します。AdGuardによってリモートで確認されるローカルコピーから提供されます。"
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "AdGuard Tracking Protection などのフィルターリストは、AdGuard Filters Registry で管理されています。"
   }
 }

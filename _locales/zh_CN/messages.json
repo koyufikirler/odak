@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "“阻止外部入侵局域网 (LAN)”等过滤列表由 uBlock Origin uAssets 仓库维护。"
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "AdGuard 跟踪保护"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "包含各种在线计数器和网站分析工具的综合列表。使用它来隐藏您的在线活动并避免被跟踪。该列表由本地副本提供，并由 AdGuard 远程检查。"
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "AdGuard Tracking Protection 等过滤列表由 AdGuard Filters Registry 维护。"
   }
 }

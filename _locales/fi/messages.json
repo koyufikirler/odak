@@ -571,5 +571,14 @@
   },
   "panelUboAssetsAttribution": {
     "message": "Suodatinlistoja, kuten ”Estä ulkopuolisten tunkeutuminen lähiverkkoon (LAN)”, ylläpidetään uBlock Originin uAssets-tietovarastossa."
+  },
+  "filterAdguardTrackingProtectionName": {
+    "message": "AdGuard-seurantasuoja"
+  },
+  "filterAdguardTrackingProtectionDesc": {
+    "message": "Kattava luettelo erilaisista verkkolaskureista ja verkkoanalytiikkatyökaluista. Käytä sitä piilottaaksesi verkkotoimintasi ja välttääksesi seurannan. Luettelo toimitetaan paikallisesta kopiosta, jonka AdGuard tarkistaa etänä."
+  },
+  "panelAdguardTrackingProtectionAttribution": {
+    "message": "AdGuard Tracking Protectionin kaltaisia suodatinluetteloita ylläpidetään AdGuard Filters Registryssä."
   }
 }

@@ -97,6 +97,17 @@
       "attribution": "uBlock Origin"
     },
     {
+      "id": "adguard-tracking-protection",
+      "remoteUrl": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt",
+      "localFile": "rules/adguard-tracking-protection.txt",
+      "category": "privacy",
+      "nameKey": "filterAdguardTrackingProtectionName",
+      "descKey": "filterAdguardTrackingProtectionDesc",
+      "defaultEnabled": true,
+      "recommended": false,
+      "attribution": "AdGuard"
+    },
+    {
       "id": "fanboy-antifacebook",
       "remoteUrl": "https://secure.fanboy.co.nz/fanboy-antifacebook.txt",
       "localFile": null,
