@@ -1468,7 +1468,7 @@ async function boot() {
 
   try {
     const version = _browser.runtime.getManifest().version;
-    if (els.sidebarVersion) els.sidebarVersion.textContent = `ODAK v${version}`;
+    if (els.sidebarVersion) els.sidebarVersion.textContent = `ODAK s${version}`;
     if (els.aboutVersion) els.aboutVersion.textContent = version;
   } catch (e) { }
 
