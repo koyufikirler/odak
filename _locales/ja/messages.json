@@ -562,5 +562,14 @@
   },
   "panelDandelionAttribution": {
     "message": "Legitimate URL Shortener などのフィルターリストは、adfilt リポジトリで管理されています。"
+  },
+  "filterLanBlockName": {
+    "message": "外部からの LAN への侵入をブロック"
+  },
+  "filterLanBlockDesc": {
+    "message": "一般のインターネットサイトがローカルの LAN ファイルを探索するのを防ぎます。"
+  },
+  "panelUboAssetsAttribution": {
+    "message": "「外部からの LAN への侵入をブロック」などのフィルターリストは、uBlock Origin の uAssets リポジトリで管理されています。"
   }
 }

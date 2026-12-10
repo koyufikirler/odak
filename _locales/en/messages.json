@@ -562,5 +562,14 @@
   },
   "panelDandelionAttribution": {
     "message": "Filter lists such as Legitimate URL Shortener are maintained in the adfilt repository."
+  },
+  "filterLanBlockName": {
+    "message": "Block Outsider Intrusion into LAN"
+  },
+  "filterLanBlockDesc": {
+    "message": "Prevents public internet sites from digging into your local LAN files."
+  },
+  "panelUboAssetsAttribution": {
+    "message": "Filter lists such as Block Outsider Intrusion into LAN are maintained in the uBlock Origin uAssets repository."
   }
 }

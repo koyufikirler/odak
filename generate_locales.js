@@ -176,7 +176,10 @@ const locales = {
     sitesEmpty: { message: "Hiçbir sitede gizlenmiş öğe yok" },
     siteHiddenCount: { message: "$1 gizlenen" },
     clearSite: { message: "$1 temizle" },
-    panelDandelionAttribution: { message: "Legitimate URL Shortener gibi filtre listeleri adfilt deposunda sürdürülür." }
+    panelDandelionAttribution: { message: "Legitimate URL Shortener gibi filtre listeleri adfilt deposunda sürdürülür." },
+    filterLanBlockName: { message: "Block Outsider Intrusion into LAN" },
+    filterLanBlockDesc: { message: "Herkese açık sitelerin yerel LAN dosyalarınıza erişmesini önler. uBlock Origin üzerinden uzaktan kontrol edilen yerel kopyadan yüklenir." },
+    panelUboAssetsAttribution: { message: "Block Outsider Intrusion into LAN gibi filtre listeleri uBlock Origin uAssets deposunda sürdürülür." }
   },
   az: {
     extName: { message: "ODAK" },
@@ -936,7 +939,10 @@ const sharedMessages = {
   filterBadwareDesc: { message: "Malicious download and risk sites. Served from a local copy that is checked against uBlock Origin remotely." },
   filterLegitimateUrlShortenerName: { message: "Legitimate URL Shortener" },
   filterLegitimateUrlShortenerDesc: { message: "Cleans tracking parameters that URL shorteners append to shortened links. Served from a local copy that is checked against the source remotely." },
+  filterLanBlockName: { message: "Block Outsider Intrusion into LAN" },
+  filterLanBlockDesc: { message: "Prevents public internet sites from digging into your local LAN files. Served from a local copy that is checked against uBlock Origin remotely." },
   panelDandelionAttribution: { message: "Filter lists such as the Legitimate URL Shortener are maintained in the adfilt repository." },
+  panelUboAssetsAttribution: { message: "Filter lists such as Block Outsider Intrusion into LAN are maintained in the uBlock Origin uAssets repository." },
   filterRegionalDesc: { message: "Regional ad and tracker list for $1." }
 };
 

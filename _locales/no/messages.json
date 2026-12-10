@@ -562,5 +562,14 @@
   },
   "panelDandelionAttribution": {
     "message": "Filterlister som Legitimate URL Shortener vedlikeholdes i adfilt-repositoriet."
+  },
+  "filterLanBlockName": {
+    "message": "Blokker inntrenging utenfra i lokalnettet (LAN)"
+  },
+  "filterLanBlockDesc": {
+    "message": "Hindrer offentlige nettsteder i å snoke i de lokale LAN-filene dine."
+  },
+  "panelUboAssetsAttribution": {
+    "message": "Filterlister som «Blokker inntrenging utenfra i lokalnettet (LAN)» vedlikeholdes i uBlock Origins uAssets-depot."
   }
 }

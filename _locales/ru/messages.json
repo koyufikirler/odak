@@ -562,5 +562,14 @@
   },
   "panelDandelionAttribution": {
     "message": "Списки фильтров, такие как Legitimate URL Shortener, поддерживаются в репозитории adfilt."
+  },
+  "filterLanBlockName": {
+    "message": "Блокировать вторжение извне в локальную сеть (LAN)"
+  },
+  "filterLanBlockDesc": {
+    "message": "Не позволяет общедоступным интернет-сайтам копаться в ваших локальных файлах сети LAN."
+  },
+  "panelUboAssetsAttribution": {
+    "message": "Списки фильтров, такие как «Блокировать вторжение извне в локальную сеть (LAN)», поддерживаются в репозитории uAssets проекта uBlock Origin."
   }
 }

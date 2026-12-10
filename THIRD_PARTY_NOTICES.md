@@ -23,6 +23,18 @@ The list is served from its bundled local copy; the remote URL is only polled to
 detect upstream changes, and the local copy is replaced only when a newer
 version is reported.
 
+## Block Outsider Intrusion into LAN
+
+`rules/lan-block.txt` is the bundled local copy of the
+[Block Outsider Intrusion into LAN](https://github.com/uBlockOrigin/uAssets/blob/master/filters/lan-block.txt)
+filter list, maintained in the
+[uBlock Origin uAssets repository](https://github.com/uBlockOrigin/uAssets) and
+licensed under GPLv3.
+
+The list is served from its bundled local copy; the remote URL is only polled to
+detect upstream changes, and the local copy is replaced only when a newer
+version is reported.
+
 ## Regional filter lists
 
 The regional rulesets in `rules/reg_*.json` are declarativeNetRequest conversions

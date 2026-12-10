@@ -562,5 +562,14 @@
   },
   "panelDandelionAttribution": {
     "message": "تتم صيانة قوائم الفلاتر مثل Legitimate URL Shortener في مستودع adfilt."
+  },
+  "filterLanBlockName": {
+    "message": "حظر تطفل المتسللين الخارجيين إلى الشبكة المحلية (LAN)"
+  },
+  "filterLanBlockDesc": {
+    "message": "يمنع مواقع الإنترنت العامة من التطفل على ملفاتك المحلية في شبكة LAN."
+  },
+  "panelUboAssetsAttribution": {
+    "message": "تتم صيانة قوائم التصفية مثل «حظر تطفل المتسللين الخارجيين إلى الشبكة المحلية (LAN)» في مستودع uAssets الخاص بـ uBlock Origin."
   }
 }

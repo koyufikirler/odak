@@ -274,6 +274,21 @@ const LISTS = [
     attribution: 'Dandelion Sprout',
   },
   {
+    id: 'lan-block',
+    // The Block Outsider Intrusion into LAN list (uBlock Origin's uAssets repo)
+    // ships as a local file inside the extension (rules/lan-block.txt) and is
+    // served from there; the remote URL is only polled for upstream changes, so
+    // an up-to-date local copy is never re-downloaded.
+    localFile: 'rules/lan-block.txt',
+    remoteUrl: 'https://raw.githubusercontent.com/uBlockOrigin/uAssetsCDN/master/filters/lan-block.txt',
+    category: 'privacy',
+    nameKey: 'filterLanBlockName',
+    descKey: 'filterLanBlockDesc',
+    defaultEnabled: true,
+    recommended: false,
+    attribution: 'uBlock Origin',
+  },
+  {
     id: 'fanboy-antifacebook',
     remoteUrl: 'https://secure.fanboy.co.nz/fanboy-antifacebook.txt',
     category: 'privacy',

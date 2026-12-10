@@ -562,5 +562,14 @@
     },
     "panelDandelionAttribution": {
         "message": "Legitimate URL Shortener 等過濾清單由 adfilt 存放庫維護。"
+    },
+    "filterLanBlockName": {
+        "message": "阻擋外部入侵區域網路 (LAN)"
+    },
+    "filterLanBlockDesc": {
+        "message": "防止公開網際網路網站窺探您的本機區域網路檔案。"
+    },
+    "panelUboAssetsAttribution": {
+        "message": "「阻擋外部入侵區域網路 (LAN)」等過濾器清單維護於 uBlock Origin uAssets 存放庫中。"
     }
 }

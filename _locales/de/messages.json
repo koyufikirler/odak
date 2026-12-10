@@ -562,5 +562,14 @@
   },
   "panelDandelionAttribution": {
     "message": "Filterlisten wie Legitimate URL Shortener werden im adfilt-Repository gepflegt."
+  },
+  "filterLanBlockName": {
+    "message": "Eindringen von außen in das LAN blockieren"
+  },
+  "filterLanBlockDesc": {
+    "message": "Verhindert, dass öffentliche Websites Ihre lokalen LAN-Dateien durchsuchen."
+  },
+  "panelUboAssetsAttribution": {
+    "message": "Filterlisten wie „Eindringen von außen in das LAN blockieren“ werden im uAssets-Repository von uBlock Origin gepflegt."
   }
 }

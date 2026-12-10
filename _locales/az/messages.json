@@ -562,5 +562,14 @@
   },
   "panelDandelionAttribution": {
     "message": "Legitimate URL Shortener kimi filtr siyahıları adfilt deposunda saxlanılır."
+  },
+  "filterLanBlockName": {
+    "message": "Kənar müdaxilələrin LAN şəbəkəsinə girişini blokla"
+  },
+  "filterLanBlockDesc": {
+    "message": "İctimai internet saytlarının yerli LAN fayllarınızı qurcalamasının qarşısını alır."
+  },
+  "panelUboAssetsAttribution": {
+    "message": "«Kənar müdaxilələrin LAN şəbəkəsinə girişini blokla» kimi filtr siyahıları uBlock Origin uAssets deposunda saxlanılır."
   }
 }

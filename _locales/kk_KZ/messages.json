@@ -562,5 +562,14 @@
   },
   "panelDandelionAttribution": {
     "message": "Legitimate URL Shortener сияқты сүзгі тізімдері adfilt репозиторийінде жүргізіледі."
+  },
+  "filterLanBlockName": {
+    "message": "Сырттан жергілікті желіге (LAN) енуді бұғаттау"
+  },
+  "filterLanBlockDesc": {
+    "message": "Жалпыға ортақ интернет-сайттардың жергілікті LAN файлдарыңызды ақтаруына жол бермейді."
+  },
+  "panelUboAssetsAttribution": {
+    "message": "«Сырттан жергілікті желіге (LAN) енуді бұғаттау» сияқты сүзгі тізімдері uBlock Origin uAssets репозиторийінде жүргізіледі."
   }
 }

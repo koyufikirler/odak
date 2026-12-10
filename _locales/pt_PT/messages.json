@@ -562,5 +562,14 @@
     },
     "panelDandelionAttribution": {
         "message": "Listas de filtros como Legitimate URL Shortener são mantidas no repositório adfilt."
+    },
+    "filterLanBlockName": {
+        "message": "Bloquear intrusão externa na rede local (LAN)"
+    },
+    "filterLanBlockDesc": {
+        "message": "Impede que sites públicos da Internet vasculhem os seus ficheiros locais da rede LAN."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "As listas de filtros como «Bloquear intrusão externa na rede local (LAN)» são mantidas no repositório uAssets do uBlock Origin."
     }
 }

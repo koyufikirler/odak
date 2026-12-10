@@ -86,6 +86,17 @@
       "attribution": "Dandelion Sprout"
     },
     {
+      "id": "lan-block",
+      "remoteUrl": "https://raw.githubusercontent.com/uBlockOrigin/uAssetsCDN/master/filters/lan-block.txt",
+      "localFile": "rules/lan-block.txt",
+      "category": "privacy",
+      "nameKey": "filterLanBlockName",
+      "descKey": "filterLanBlockDesc",
+      "defaultEnabled": true,
+      "recommended": false,
+      "attribution": "uBlock Origin"
+    },
+    {
       "id": "fanboy-antifacebook",
       "remoteUrl": "https://secure.fanboy.co.nz/fanboy-antifacebook.txt",
       "localFile": null,

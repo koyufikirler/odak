@@ -562,5 +562,14 @@
   },
   "panelDandelionAttribution": {
     "message": "Legitimate URL Shortener 等过滤列表由 adfilt 仓库维护。"
+  },
+  "filterLanBlockName": {
+    "message": "阻止外部入侵局域网 (LAN)"
+  },
+  "filterLanBlockDesc": {
+    "message": "防止公共互联网网站窥探您的本地局域网文件。"
+  },
+  "panelUboAssetsAttribution": {
+    "message": "“阻止外部入侵局域网 (LAN)”等过滤列表由 uBlock Origin uAssets 仓库维护。"
   }
 }

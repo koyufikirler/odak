@@ -562,5 +562,14 @@
   },
   "panelDandelionAttribution": {
     "message": "Suodatinlistoja, kuten Legitimate URL Shortener, ylläpidetään adfilt-tietovarastossa."
+  },
+  "filterLanBlockName": {
+    "message": "Estä ulkopuolisten tunkeutuminen lähiverkkoon (LAN)"
+  },
+  "filterLanBlockDesc": {
+    "message": "Estää julkisia verkkosivustoja urkkimasta paikallisia LAN-tiedostojasi."
+  },
+  "panelUboAssetsAttribution": {
+    "message": "Suodatinlistoja, kuten ”Estä ulkopuolisten tunkeutuminen lähiverkkoon (LAN)”, ylläpidetään uBlock Originin uAssets-tietovarastossa."
   }
 }
