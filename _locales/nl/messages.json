@@ -1,0 +1,593 @@
+{
+    "menuKeys": {
+        "message": "Toetsen"
+    },
+    "keysTitle": {
+        "message": "Sneltoetsen"
+    },
+    "keysDescription": {
+        "message": "Klik op een sneltoets en druk vervolgens op de toetsen die je wilt gebruiken."
+    },
+    "keysReset": {
+        "message": "Opnieuw instellen"
+    },
+    "keysNote": {
+        "message": "Sneltoetsen werken op webpagina's. Ze worden niet geactiveerd terwijl je in een veld typt."
+    },
+    "keysRecording": {
+        "message": "Druk op een toetsencombinatie…"
+    },
+    "keysConflict": {
+        "message": "Die sneltoets is al in gebruik."
+    },
+    "keysSaved": {
+        "message": "Sneltoets opgeslagen."
+    },
+    "keysResetSuccess": {
+        "message": "Standaardsneltoetsen hersteld."
+    },
+    "shortcutTogglePickMode": {
+        "message": "Selectiemodus in-/uitschakelen"
+    },
+    "shortcutExitPickMode": {
+        "message": "Selectiemodus afsluiten"
+    },
+    "shortcutUndoLast": {
+        "message": "Laatste ongedaan maken"
+    },
+    "shortcutRestoreAll": {
+        "message": "Alles herstellen"
+    },
+    "extName": {
+        "message": "ODAK-advertentieblokkering"
+    },
+    "extDesc": {
+        "message": "Blokkeer advertenties, trackers en online bedreigingen. Verberg storende elementen voor een schonere, veiligere en rustigere webervaring."
+    },
+    "tagline": {
+        "message": "Focus op wat belangrijk is"
+    },
+    "pickModeTitle": {
+        "message": "Selectiemodus"
+    },
+    "pickModeInactive": {
+        "message": "Beweeg de muisaanwijzer over elementen om ze te verbergen"
+    },
+    "pickModeActive": {
+        "message": "Klik op een element om het te verwijderen"
+    },
+    "pickHintInactive": {
+        "message": "Klik op de schakelaar om afleidingen te verbergen"
+    },
+    "pickHintActive": {
+        "message": "Aanwijzen om te selecteren • Klikken om te verwijderen • Esc om te stoppen"
+    },
+    "pickHintRestricted": {
+        "message": "Niet beschikbaar op deze pagina"
+    },
+    "pickStatusRestricted": {
+        "message": "Ga naar een gewone webpagina"
+    },
+    "statsLabel": {
+        "message": "Verborgen op pagina"
+    },
+    "badgeInactive": {
+        "message": "Inactief"
+    },
+    "badgeActive": {
+        "message": "Actief"
+    },
+    "btnUndo": {
+        "message": "Laatste ongedaan maken"
+    },
+    "btnRestore": {
+        "message": "Alles herstellen"
+    },
+    "btnDone": {
+        "message": "Gereed (Esc)"
+    },
+    "footerText": {
+        "message": "Druk op Esc om de Selectiemodus af te sluiten"
+    },
+    "footerTextShortcut": {
+        "message": "Druk op $1 om de Selectiemodus af te sluiten"
+    },
+    "barHidden": {
+        "message": "Verborgen:"
+    },
+    "settings": {
+        "message": "Instellingen"
+    },
+    "menuHome": {
+        "message": "Bediening"
+    },
+    "menuAboutUs": {
+        "message": "Over ons"
+    },
+    "menuDonate": {
+        "message": "Doneren"
+    },
+    "aboutTitle": {
+        "message": "Over ons"
+    },
+    "aboutTagline": {
+        "message": "Pure focus, nul afleiding"
+    },
+    "aboutDesc": {
+        "message": "Blokkeer advertenties, trackers en online bedreigingen. Verberg storende elementen voor een schonere, veiligere en rustigere webervaring."
+    },
+    "aboutFeature1": {
+        "message": "Directe verwijdering van elementen"
+    },
+    "aboutFeature2": {
+        "message": "100% privé, nul tracking"
+    },
+    "aboutFeature3": {
+        "message": "Supersnel en lichtgewicht"
+    },
+    "aboutVersion": {
+        "message": "Versie"
+    },
+    "donateTitle": {
+        "message": "Steun ons"
+    },
+    "donateSubtitle": {
+        "message": "Help deze tool gratis en advertentievrij te houden"
+    },
+    "donateDesc": {
+        "message": "Als je Distraction Hider graag gebruikt, overweeg dan om de verdere ontwikkeling te steunen. Elke bijdrage helpt om het project draaiende te houden!"
+    },
+    "donateCoffee": {
+        "message": "Buy Me a Coffee"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "Beoordelen en recenseren"
+    },
+    "btnBack": {
+        "message": "Terug"
+    },
+    "menuSites": {
+        "message": "Websites"
+    },
+    "sitesTotalHidden": {
+        "message": "Totaal verborgen"
+    },
+    "clearAll": {
+        "message": "Alles wissen"
+    },
+    "sitesEmpty": {
+        "message": "Geen verborgen items op enige website"
+    },
+    "siteHiddenCount": {
+        "message": "$1 verborgen"
+    },
+    "clearSite": {
+        "message": "$1 wissen"
+    },
+    "adblockTitle": {
+        "message": "Advertentieblokkering"
+    },
+    "adblockActive": {
+        "message": "Advertenties en trackers geblokkeerd"
+    },
+    "adblockInactive": {
+        "message": "Uit — advertenties en trackers zijn toegestaan"
+    },
+    "adblockPaused": {
+        "message": "Gepauzeerd op deze website"
+    },
+    "adblockPause": {
+        "message": "Pauzeren op deze website"
+    },
+    "adblockResume": {
+        "message": "Hervatten op deze website"
+    },
+    "aboutFeature4": {
+        "message": "Advertenties en trackers standaard geblokkeerd"
+    },
+    "adblockManage": {
+        "message": "Filters beheren"
+    },
+    "panelTitle": {
+        "message": "Configuratiescherm"
+    },
+    "panelGeneral": {
+        "message": "Algemeen"
+    },
+    "panelFilters": {
+        "message": "Filters"
+    },
+    "panelAbout": {
+        "message": "Over"
+    },
+    "panelOn": {
+        "message": "Bescherming aan"
+    },
+    "panelOff": {
+        "message": "Bescherming uit"
+    },
+    "panelProtectionTitle": {
+        "message": "Advertentieblokkering"
+    },
+    "panelProtectionDesc": {
+        "message": "Blokkeert advertenties en trackers op elke website."
+    },
+    "panelActiveLists": {
+        "message": "Actieve lijsten"
+    },
+    "panelPausedCount": {
+        "message": "Gepauzeerde websites"
+    },
+    "panelPausedSites": {
+        "message": "Gepauzeerde websites"
+    },
+    "panelPausedDesc": {
+        "message": "Advertentieblokkering is uitgeschakeld op deze websites. Al het andere blijft beschermd."
+    },
+    "panelNoPaused": {
+        "message": "Geen gepauzeerde websites"
+    },
+    "panelResumeAll": {
+        "message": "Alles hervatten"
+    },
+    "panelResume": {
+        "message": "Hervatten"
+    },
+    "panelFiltersDesc": {
+        "message": "Filterregels worden rechtstreeks door de browser toegepast. Er wordt niets gedownload."
+    },
+    "panelFiltersNote": {
+        "message": "Wijzigingen zijn direct van kracht. Als je een lijst uitschakelt, stoppen de netwerkregels ervan; verder verandert er niets."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 van $2 lijsten · $3 domeinen · $4 regels"
+    },
+    "panelDomains": {
+        "message": "$1 domeinen"
+    },
+    "panelRecommended": {
+        "message": "Aanbevolen"
+    },
+    "panelVersion": {
+        "message": "Versie"
+    },
+    "panelAboutDesc": {
+        "message": "Een rustiger web. Selectiemodus verbergt afleidingen; Advertentieblokkering verwijdert advertenties en trackers."
+    },
+    "panelFeature1Title": {
+        "message": "Systeemeigen blokkering"
+    },
+    "panelFeature1Desc": {
+        "message": "Regels draaien in de browser zelf, niet via een script op elke pagina."
+    },
+    "panelFeature2Title": {
+        "message": "Niets gedownload"
+    },
+    "panelFeature2Desc": {
+        "message": "Lijsten worden meegeleverd met de extensie. Geen accounts, geen abonnementen."
+    },
+    "panelFeature3Title": {
+        "message": "Privacy als uitgangspunt"
+    },
+    "panelFeature3Desc": {
+        "message": "Geen telemetrie. Er wordt niets over je surfgedrag gerapporteerd."
+    },
+    "panelAttributionTitle": {
+        "message": "Filtergegevens"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy wordt onderhouden door de auteurs van EasyList en gebundeld in een browser-eigen formaat. Gelicentieerd onder CC BY-SA 3.0 / GPLv3."
+    },
+    "categoryAds": {
+        "message": "Advertenties"
+    },
+    "categorySecurity": {
+        "message": "Beveiliging"
+    },
+    "categoryRegional": {
+        "message": "Regio's en talen"
+    },
+    "filterAdsName": {
+        "message": "ODAK-advertenties"
+    },
+    "filterAdsDesc": {
+        "message": "Display-, video- en native advertentienetwerken."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "Trackers, webanalyse en sessie-opnamen. Onderhouden door de auteurs van EasyList."
+    },
+    "filterMobileName": {
+        "message": "Mobiele advertenties"
+    },
+    "filterMobileDesc": {
+        "message": "In-app advertentie-SDK's en bemiddelingsnetwerken."
+    },
+    "filterRiskyName": {
+        "message": "Pop-ups en risicovolle advertenties"
+    },
+    "filterRiskyDesc": {
+        "message": "Agressieve pop-under-, push- en advertentienetwerken van lage kwaliteit."
+    },
+    "categoryPrivacy": {
+        "message": "Privacy"
+    },
+    "panelRules": {
+        "message": "$1 regels"
+    },
+    "panelSearchPlaceholder": {
+        "message": "Lijsten doorzoeken…"
+    },
+    "panelNoMatches": {
+        "message": "Geen lijsten gevonden die overeenkomen met je zoekopdracht."
+    },
+    "panelForYourLanguage": {
+        "message": "Voor jouw taal"
+    },
+    "filterRegionalDesc": {
+        "message": "Regionale advertentie- en trackerlijst voor $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "Regionale lijsten zijn geconverteerd vanuit de regioverzameling van uBlock Origin."
+    },
+    "panelStatistics": {
+        "message": "Statistieken"
+    },
+    "statsLede": {
+        "message": "Een overzicht van wat je hebt opgeruimd."
+    },
+    "statsHiddenTotal": {
+        "message": "Verborgen elementen"
+    },
+    "statsActiveDays": {
+        "message": "Actieve dagen"
+    },
+    "statsSites": {
+        "message": "Opgeschoonde websites"
+    },
+    "statsRange": {
+        "message": "Laatste $1 dagen"
+    },
+    "statsPeriodTotal": {
+        "message": "$1 totaal"
+    },
+    "statsDailyAverage": {
+        "message": "$1 per dag"
+    },
+    "statsTopSites": {
+        "message": "Meest opgeschoonde websites"
+    },
+    "statsNoActivity": {
+        "message": "Nog geen activiteit"
+    },
+    "statsNoActivityHint": {
+        "message": "Surf met ingeschakelde bescherming of verberg een element met de Selectiemodus."
+    },
+    "statsNoSites": {
+        "message": "Nog geen verborgen elementen"
+    },
+    "statsSince": {
+        "message": "Sinds $1"
+    },
+    "statsBaselineNote": {
+        "message": "$1 elementen waren al verborgen toen het bijhouden begon."
+    },
+    "statsPrivacyNote": {
+        "message": "Statistieken blijven op dit apparaat."
+    },
+    "statsClear": {
+        "message": "Statistieken wissen"
+    },
+    "statsClearConfirmTitle": {
+        "message": "Statistieken wissen?"
+    },
+    "statsClearConfirm": {
+        "message": "Alle statistieken en grafieken worden gereset. Advertenties en storende elementen die je hebt verborgen, blijven verborgen. Deze actie kan niet ongedaan worden gemaakt."
+    },
+    "statsClearCancel": {
+        "message": "Annuleren"
+    },
+    "statsToday": {
+        "message": "Vandaag"
+    },
+    "statsChartRange": {
+        "message": "Grafiekbereik"
+    },
+    "statsInsightMore": {
+        "message": "$1% meer dan de voorgaande $2 dagen"
+    },
+    "statsInsightFewer": {
+        "message": "$1% minder dan de voorgaande $2 dagen"
+    },
+    "statsInsightSame": {
+        "message": "Ongeveer hetzelfde als de voorgaande $1 dagen"
+    },
+    "statsNoActivityPeriod": {
+        "message": "Geen activiteit in deze periode"
+    },
+    "statsRemovedTotal": {
+        "message": "Verwijderde elementen"
+    },
+    "statsSeriesHidden": {
+        "message": "Door jou verborgen"
+    },
+    "statsSeriesCleaned": {
+        "message": "Automatisch opgeruimd"
+    },
+    "statsBarAria": {
+        "message": "$1 — $2 totaal ($3 verborgen, $4 opgeruimd)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "Blokkeert advertenties op websites. Geleverd vanuit een lokale kopie die wordt gecontroleerd met easylist.to."
+    },
+    "panelRemoteBadge": {
+        "message": "Extern"
+    },
+    "panelRemoteLoading": {
+        "message": "Externe lijst ophalen…"
+    },
+    "panelRemoteError": {
+        "message": "Kan externe lijst niet laden ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "Extern · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "Vernieuwen"
+    },
+    "filterPeterLoweName": {
+        "message": "Peter Lowe's Blocklist"
+    },
+    "filterPeterLoweDesc": {
+        "message": "Advertentie- en trackingservers. Extern verbonden via pgl.yoyo.org."
+    },
+    "panelRemotePermission": {
+        "message": "Sta toegang tot $1 toe om deze lijst te laden"
+    },
+    "panelRemoteGrant": {
+        "message": "Toegang toestaan"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Facebook-, Instagram- en Messenger-trackers. Extern verbonden via secure.fanboy.co.nz."
+    },
+    "categorySocial": {
+        "message": "Sociale tools"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "Sociale widgets, deelknoppen en trackers. Extern verbonden via easylist.to."
+    },
+    "categoryOther": {
+        "message": "Overig"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "Weblettertypen van derden en lettertype-fingerprinting. Extern verbonden via secure.fanboy.co.nz."
+    },
+    "categoryVisual": {
+        "message": "Visuele ruis"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy's Annoyance List"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "Verbergt onopvallend cookiemeldingen, pop-ups en andere onnodige overlays die de pagina vervuilen en in de weg zitten."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy's Cookie Monster List"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "Blokkeert cookietoestemmings- en machtigingsoverlays. Extern verbonden via secure.fanboy.co.nz."
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "Malwaredistributie en schadelijke URL's. Extern verbonden via malware-filter.gitlab.io."
+    },
+    "panelCheckUpdates": {
+        "message": "Controleren op updates"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "Controleren op updates…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "Je bent up-to-date"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "Update beschikbaar — filters vernieuwd"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "Controleren op updates mislukt"
+    },
+    "panelAutoUpdates": {
+        "message": "Filter bijwerken"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "Houdt beschermingsregels en filterlijsten op de achtergrond up-to-date."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "Standaard"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 uur"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 uur"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 uur"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 uur"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 uur"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "Uit"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Badware-risico's"
+    },
+    "filterBadwareDesc": {
+        "message": "Schadelijke download- en risicowebsites. Geleverd vanuit een lokale kopie die extern wordt gecontroleerd met uBlock Origin."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "Schoont automatisch onnodige URL-parameters op, waardoor links eenvoudiger, leesbaarder en beter deelbaar worden. Leidt links niet om en verbergt ze niet. Biedt een schonere webervaring door alleen onnodige ?- en &-parameters te verwijderen. Minder rommel. Schonere links. Een transparanter web."
+    },
+    "panelDandelionAttribution": {
+        "message": "Filterlijsten zoals Legitimate URL Shortener worden onderhouden in de adfilt-repository."
+    },
+    "filterLanBlockName": {
+        "message": "Indringing van buitenaf in LAN blokkeren"
+    },
+    "filterLanBlockDesc": {
+        "message": "Voorkomt dat openbare internetwebsites in je lokale LAN-bestanden snuffelen."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "Filterlijsten zoals Indringing van buitenaf in LAN blokkeren worden onderhouden in de uAssets-repository van uBlock Origin."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard Tracking Protection"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "Uitgebreide lijst met diverse online tellers en webanalysetools. Gebruik deze om je online activiteiten te verbergen en tracking te voorkomen. Geleverd vanuit een lokale kopie die extern wordt gecontroleerd met AdGuard."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "Filterlijsten zoals AdGuard Tracking Protection worden onderhouden in het AdGuard Filters Registry."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL-trackingfilter"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "Verbetert de privacy door trackingparameters uit URL's te verwijderen. Geleverd vanuit een lokale kopie die extern wordt gecontroleerd met AdGuard."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "Filterlijsten zoals URL Tracking Filter worden onderhouden in het AdGuard Filters Registry."
+    }
+}
