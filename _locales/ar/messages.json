@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "تتم صيانة قوائم التصفية مثل AdGuard Tracking Protection ضمن سجل فلاتر AdGuard."
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "مرشح تتبع عناوين URL"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "يعزز الخصوصية عن طريق إزالة معاملات التتبع من عناوين URL. يتم تقديمه من نسخة محلية يتم التحقق منها عن بُعد مقابل AdGuard."
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "تتم صيانة قوائم المرشحات مثل مرشح تتبع عناوين URL في سجل مرشحات AdGuard."
   }
 }

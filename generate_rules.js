@@ -304,6 +304,21 @@ const LISTS = [
     attribution: 'AdGuard',
   },
   {
+    id: 'url-tracking-filter',
+    // The AdGuard URL Tracking filter list ships as a local file inside the
+    // extension (rules/url-tracking-filter.txt) and is served from there; the
+    // remote URL is only polled for upstream changes, so an up-to-date local
+    // copy is never re-downloaded.
+    localFile: 'rules/url-tracking-filter.txt',
+    remoteUrl: 'https://filters.adtidy.org/extension/ublock/filters/17.txt',
+    category: 'privacy',
+    nameKey: 'filterUrlTrackingFilterName',
+    descKey: 'filterUrlTrackingFilterDesc',
+    defaultEnabled: true,
+    recommended: false,
+    attribution: 'AdGuard',
+  },
+  {
     id: 'fanboy-antifacebook',
     remoteUrl: 'https://secure.fanboy.co.nz/fanboy-antifacebook.txt',
     category: 'privacy',

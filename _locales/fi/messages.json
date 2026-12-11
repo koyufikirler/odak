@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "AdGuard Tracking Protectionin kaltaisia suodatinluetteloita ylläpidetään AdGuard Filters Registryssä."
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "URL-seurantasuodatin"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "Parantaa yksityisyyttä poistamalla seurantaparametrit URL-osoitteista. Tarjotaan paikallisesta kopiosta, joka tarkistetaan etänä AdGuardia vasten."
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "Suodatinlistoja, kuten URL-seurantasuodatinta, ylläpidetään AdGuardin suodatinrekisterissä."
   }
 }

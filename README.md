@@ -112,6 +112,7 @@ rules/badware.txt        # uBlock Origin – Badware risks (https://github.com/u
 rules/legitimate-url-shortener.txt  # Legitimate URL Shortener (https://github.com/DandelionSprout/adfilt)
 rules/lan-block.txt      # Block Outsider Intrusion into LAN (https://github.com/uBlockOrigin/uAssets)
 rules/adguard-tracking-protection.txt  # AdGuard Tracking Protection (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
+rules/url-tracking-filter.txt      # URL Tracking Filter (https://filters.adtidy.org/extension/ublock/filters/17.txt)
 ```
 
 The background service worker serves ad-blocking rules from those local copies,
@@ -131,7 +132,10 @@ has already been downloaded.
   copy (`rules/lan-block.txt`) and only re-downloaded when the remote source
   reports a newer version. The same holds for AdGuard Tracking Protection: it is
   served from its bundled local copy (`rules/adguard-tracking-protection.txt`)
-  and only re-downloaded when the remote source reports a newer version.
+  and only re-downloaded when the remote source reports a newer version. The same
+  holds for URL Tracking Filter: it is served from its bundled local copy
+  (`rules/url-tracking-filter.txt`) and only re-downloaded when the remote source
+  reports a newer version.
 - **Check for updates** (Filters tab): runs the same update check on demand and
   reports the outcome.
 - **Automatic check**: the service worker polls enabled local-file lists every
@@ -165,6 +169,16 @@ button).
 The AdGuard Tracking Protection list is maintained in the
 [AdGuard Filters Registry](https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
 and ships as a local file (`rules/adguard-tracking-protection.txt`) inside the
+extension. The remote URL is only polled to detect upstream changes; the local
+copy is what feeds the blocking engine, and it is replaced only when the remote
+source reports a newer version (via the conditional `If-None-Match` check behind
+the **Refresh** button).
+
+### URL Tracking Filter
+
+The URL Tracking Filter list is maintained in the
+[AdGuard Filters Registry](https://filters.adtidy.org/extension/ublock/filters/17.txt)
+and ships as a local file (`rules/url-tracking-filter.txt`) inside the
 extension. The remote URL is only polled to detect upstream changes; the local
 copy is what feeds the blocking engine, and it is replaced only when the remote
 source reports a newer version (via the conditional `If-None-Match` check behind

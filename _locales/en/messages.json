@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "Filter lists such as AdGuard Tracking Protection are maintained in the AdGuard Filters Registry."
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "URL Tracking Filter"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "Enhances privacy by removing tracking parameters from URLs. Served from a local copy that is checked against AdGuard remotely."
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "Filter lists such as URL Tracking Filter are maintained in the AdGuard Filters Registry."
   }
 }

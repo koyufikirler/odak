@@ -180,7 +180,7 @@ const REMOTE_TYPE_MAP = {
 };
 
 const REMOTE_SKIP_OPTIONS = new Set([
-  'redirect', 'redirect-rule', 'csp', 'removeparam', 'replace', 'rewrite',
+  'redirect', 'redirect-rule', 'csp', 'replace', 'rewrite',
   'empty', 'mp4', 'inline-script', 'inline-font', 'webrtc', 'cookie',
   'permissions', 'urltransform', 'method', 'header', 'badfilter',
   'generichide', 'elemhide', 'specifichide', 'genericblock', 'document',
@@ -266,6 +266,11 @@ function parseRemoteOptions(raw) {
       if (neg) return null;
       continue;
     }
+    // AdGuard's `$removeparam` strips query parameters. DNR has no equivalent
+    // action, so ignore this option and convert the rest of the rule instead.
+    if (key === 'removeparam') {
+      continue;
+    }
     if (REMOTE_SKIP_OPTIONS.has(key)) return null;
     if (REMOTE_TYPE_MAP[key]) {
       if (neg) opts.negTypes.push(REMOTE_TYPE_MAP[key]);
@@ -308,6 +313,8 @@ function convertRemoteLine(line, isException, bareHost) {
   }
 
   if (!condition.requestDomains) {
+    // A bare "*" pattern would match every request — skip it for safety.
+    if (effectivePattern === '*') return null;
     if (!REMOTE_ASCII_RE.test(effectivePattern)) return null;
     if (effectivePattern.startsWith('||*')) return null;
     if (effectivePattern.indexOf('||', 2) !== -1) return null;

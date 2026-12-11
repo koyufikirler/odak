@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "Списки фильтров, такие как AdGuard Tracking Protection, поддерживаются в реестре фильтров AdGuard."
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "Фильтр отслеживания URL"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "Повышает конфиденциальность, удаляя параметры отслеживания из URL-адресов. Предоставляется из локальной копии, удалённо сверяемой с AdGuard."
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "Списки фильтров, такие как Фильтр отслеживания URL, поддерживаются в реестре фильтров AdGuard."
   }
 }

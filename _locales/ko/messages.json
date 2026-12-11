@@ -580,5 +580,14 @@
     },
     "panelAdguardTrackingProtectionAttribution": {
         "message": "AdGuard Tracking Protection과 같은 필터 목록은 AdGuard Filters Registry에서 관리됩니다."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL 추적 필터"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "URL에서 추적 매개변수를 제거하여 개인정보 보호를 강화합니다. AdGuard와 원격으로 대조 확인되는 로컬 사본에서 제공됩니다."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "URL 추적 필터와 같은 필터 목록은 AdGuard 필터 레지스트리에서 관리됩니다."
     }
 }

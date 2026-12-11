@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "Gli elenchi di filtri come AdGuard Tracking Protection sono gestiti nel Registro dei filtri AdGuard."
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "Filtro di tracciamento URL"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "Migliora la privacy rimuovendo i parametri di tracciamento dagli URL. Fornito da una copia locale verificata da remoto con AdGuard."
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "Gli elenchi di filtri come il Filtro di tracciamento URL sono gestiti nel Registro dei filtri di AdGuard."
   }
 }

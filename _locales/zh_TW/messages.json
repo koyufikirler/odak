@@ -580,5 +580,14 @@
     },
     "panelAdguardTrackingProtectionAttribution": {
         "message": "AdGuard Tracking Protection 等篩選清單由 AdGuard Filters Registry 維護。"
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL 追蹤過濾器"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "透過移除 URL 中的追蹤參數來增強隱私保護。由本地副本提供，並與 AdGuard 進行遠端核對。"
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "諸如「URL 追蹤過濾器」之類的過濾器清單由 AdGuard 過濾器登錄檔維護。"
     }
 }

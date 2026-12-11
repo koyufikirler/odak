@@ -108,6 +108,17 @@
       "attribution": "AdGuard"
     },
     {
+      "id": "url-tracking-filter",
+      "remoteUrl": "https://filters.adtidy.org/extension/ublock/filters/17.txt",
+      "localFile": "rules/url-tracking-filter.txt",
+      "category": "privacy",
+      "nameKey": "filterUrlTrackingFilterName",
+      "descKey": "filterUrlTrackingFilterDesc",
+      "defaultEnabled": false,
+      "recommended": false,
+      "attribution": "AdGuard"
+    },
+    {
       "id": "fanboy-antifacebook",
       "remoteUrl": "https://secure.fanboy.co.nz/fanboy-antifacebook.txt",
       "localFile": null,

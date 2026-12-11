@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "Filterlister som AdGuard Tracking Protection vedlikeholdes i AdGuard Filters Registry."
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "URL-sporingsfilter"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "Forbedrer personvernet ved å fjerne sporingsparametere fra URL-er. Leveres fra en lokal kopi som sjekkes eksternt mot AdGuard."
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "Filterlister som URL-sporingsfilter vedlikeholdes i AdGuard-filterregisteret."
   }
 }

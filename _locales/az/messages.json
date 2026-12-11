@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "AdGuard Tracking Protection kimi filtr siyahıları AdGuard Filters Registry-də saxlanılır."
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "URL İzləmə Süzgəci"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "URL-lərdən izləmə parametrlərini silməklə məxfiliyi artırır. Uzaqdan AdGuard ilə yoxlanılan yerli nüsxədən təqdim olunur."
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "URL İzləmə Süzgəci kimi süzgəc siyahıları AdGuard Süzgəclər Reyestrində saxlanılır."
   }
 }

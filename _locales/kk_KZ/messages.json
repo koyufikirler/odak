@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "AdGuard Tracking Protection сияқты сүзгі тізімдері AdGuard Filters Registry тізілімінде жүргізіледі."
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "URL бақылау сүзгісі"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "URL мекенжайларынан бақылау параметрлерін жою арқылы құпиялылықты арттырады. AdGuard арқылы қашықтан тексерілетін жергілікті көшірмеден ұсынылады."
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "URL бақылау сүзгісі сияқты сүзгі тізімдері AdGuard сүзгілер тізілімінде жүргізіледі."
   }
 }

@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "Les listes de filtres telles qu'AdGuard Tracking Protection sont gérées dans le registre des filtres AdGuard."
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "Filtre de suivi des URL"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "Renforce la confidentialité en supprimant les paramètres de suivi des URL. Servi à partir d'une copie locale vérifiée à distance auprès d'AdGuard."
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "Les listes de filtres telles que le Filtre de suivi des URL sont maintenues dans le registre des filtres AdGuard."
   }
 }

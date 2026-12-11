@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "Filterlistor som AdGuard Tracking Protection underhålls i AdGuard Filters Registry."
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "URL-spårningsfilter"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "Förbättrar integriteten genom att ta bort spårningsparametrar från webbadresser. Levereras från en lokal kopia som kontrolleras på distans mot AdGuard."
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "Filterlistor som URL-spårningsfilter underhålls i AdGuards filterregister."
   }
 }

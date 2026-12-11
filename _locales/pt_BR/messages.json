@@ -580,5 +580,14 @@
     },
     "panelAdguardTrackingProtectionAttribution": {
         "message": "Listas de filtros como a AdGuard Tracking Protection são mantidas no Registro de Filtros do AdGuard."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "Filtro de Rastreamento de URL"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "Aumenta a privacidade removendo parâmetros de rastreamento das URLs. Fornecido a partir de uma cópia local verificada remotamente com o AdGuard."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "Listas de filtros como o Filtro de Rastreamento de URL são mantidas no Registro de Filtros do AdGuard."
     }
 }

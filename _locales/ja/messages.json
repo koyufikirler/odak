@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "AdGuard Tracking Protection などのフィルターリストは、AdGuard Filters Registry で管理されています。"
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "URLトラッキングフィルター"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "URLからトラッキングパラメーターを削除してプライバシーを強化します。AdGuardとリモートで照合されるローカルコピーから提供されます。"
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "URLトラッキングフィルターなどのフィルターリストは、AdGuardフィルターレジストリで管理されています。"
   }
 }

@@ -47,6 +47,18 @@ The list is served from its bundled local copy; the remote URL is only polled to
 detect upstream changes, and the local copy is replaced only when a newer
 version is reported.
 
+## URL Tracking Filter
+
+`rules/url-tracking-filter.txt` is the bundled local copy of the
+[URL Tracking Filter](https://filters.adtidy.org/extension/ublock/filters/17.txt)
+filter list, maintained in the
+[AdGuard Filters Registry](https://github.com/AdguardTeam/AdguardFilters) and
+licensed under GPLv3.
+
+The list is served from its bundled local copy; the remote URL is only polled to
+detect upstream changes, and the local copy is replaced only when a newer
+version is reported.
+
 ## Regional filter lists
 
 The regional rulesets in `rules/reg_*.json` are declarativeNetRequest conversions

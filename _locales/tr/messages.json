@@ -580,5 +580,14 @@
   },
   "panelAdguardTrackingProtectionAttribution": {
     "message": "AdGuard Tracking Protection gibi filtre listeleri AdGuard Filters Registry'de sürdürülür."
+  },
+  "filterUrlTrackingFilterName": {
+    "message": "URL İzleme Filtresi"
+  },
+  "filterUrlTrackingFilterDesc": {
+    "message": "URL'lerden izleme parametrelerini kaldırarak gizliliği artırır. AdGuard ile uzaktan doğrulanan yerel bir kopyadan sunulur."
+  },
+  "panelUrlTrackingFilterAttribution": {
+    "message": "URL İzleme Filtresi gibi filtre listeleri AdGuard Filtre Kayıt Defteri'nde tutulur."
   }
 }
