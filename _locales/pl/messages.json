@@ -1,0 +1,593 @@
+{
+    "menuKeys": {
+        "message": "Skróty"
+    },
+    "keysTitle": {
+        "message": "Skróty klawiszowe"
+    },
+    "keysDescription": {
+        "message": "Kliknij skrót, a następnie naciśnij klawisze, których chcesz użyć."
+    },
+    "keysReset": {
+        "message": "Resetuj"
+    },
+    "keysNote": {
+        "message": "Skróty działają na stronach internetowych. Nie są aktywne podczas pisania w polach tekstowych."
+    },
+    "keysRecording": {
+        "message": "Naciśnij kombinację klawiszy…"
+    },
+    "keysConflict": {
+        "message": "Ten skrót jest już używany."
+    },
+    "keysSaved": {
+        "message": "Zapisano skrót."
+    },
+    "keysResetSuccess": {
+        "message": "Przywrócono domyślne skróty."
+    },
+    "shortcutTogglePickMode": {
+        "message": "Przełącz tryb wyboru"
+    },
+    "shortcutExitPickMode": {
+        "message": "Wyjdź z trybu wyboru"
+    },
+    "shortcutUndoLast": {
+        "message": "Cofnij ostatni"
+    },
+    "shortcutRestoreAll": {
+        "message": "Przywróć wszystkie"
+    },
+    "extName": {
+        "message": "ODAK Ad Blocker"
+    },
+    "extDesc": {
+        "message": "Blokuj reklamy, elementy śledzące i zagrożenia online. Ukrywaj rozpraszające elementy, aby cieszyć się czystszym, bezpieczniejszym i spokojniejszym internetem."
+    },
+    "tagline": {
+        "message": "Skup się na tym, co ważne"
+    },
+    "pickModeTitle": {
+        "message": "Tryb wyboru"
+    },
+    "pickModeInactive": {
+        "message": "Najedź na elementy, aby je ukryć"
+    },
+    "pickModeActive": {
+        "message": "Kliknij dowolny element, aby go usunąć"
+    },
+    "pickHintInactive": {
+        "message": "Kliknij przełącznik, aby zacząć ukrywać rozpraszacze"
+    },
+    "pickHintActive": {
+        "message": "Najedź, aby wybrać • Kliknij, aby usunąć • Esc, aby zakończyć"
+    },
+    "pickHintRestricted": {
+        "message": "Niedostępne na tej stronie"
+    },
+    "pickStatusRestricted": {
+        "message": "Przejdź do zwykłej strony internetowej"
+    },
+    "statsLabel": {
+        "message": "Ukryte na stronie"
+    },
+    "badgeInactive": {
+        "message": "Nieaktywny"
+    },
+    "badgeActive": {
+        "message": "Aktywny"
+    },
+    "btnUndo": {
+        "message": "Cofnij ostatni"
+    },
+    "btnRestore": {
+        "message": "Przywróć wszystkie"
+    },
+    "btnDone": {
+        "message": "Gotowe (Esc)"
+    },
+    "footerText": {
+        "message": "Naciśnij Esc, aby wyjść z trybu wyboru"
+    },
+    "footerTextShortcut": {
+        "message": "Naciśnij $1, aby wyjść z trybu wyboru"
+    },
+    "barHidden": {
+        "message": "Ukryte:"
+    },
+    "settings": {
+        "message": "Ustawienia"
+    },
+    "menuHome": {
+        "message": "Sterowanie"
+    },
+    "menuAboutUs": {
+        "message": "O nas"
+    },
+    "menuDonate": {
+        "message": "Wesprzyj"
+    },
+    "aboutTitle": {
+        "message": "O nas"
+    },
+    "aboutTagline": {
+        "message": "Pełne skupienie, zero rozpraszaczy"
+    },
+    "aboutDesc": {
+        "message": "Blokuj reklamy, elementy śledzące i zagrożenia online. Ukrywaj rozpraszające elementy, aby cieszyć się czystszym, bezpieczniejszym i spokojniejszym internetem."
+    },
+    "aboutFeature1": {
+        "message": "Natychmiastowe usuwanie elementów"
+    },
+    "aboutFeature2": {
+        "message": "100% prywatności, zero śledzenia"
+    },
+    "aboutFeature3": {
+        "message": "Niezwykle szybki i lekki"
+    },
+    "aboutVersion": {
+        "message": "Wersja"
+    },
+    "donateTitle": {
+        "message": "Wesprzyj nas"
+    },
+    "donateSubtitle": {
+        "message": "Pomóż utrzymać to narzędzie darmowym i wolnym od reklam"
+    },
+    "donateDesc": {
+        "message": "Jeśli lubisz korzystać z Distraction Hider, rozważ wsparcie jego dalszego rozwoju. Każda wpłata pomaga nam działać dalej!"
+    },
+    "donateCoffee": {
+        "message": "Buy Me a Coffee"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "Oceń i napisz opinię"
+    },
+    "btnBack": {
+        "message": "Wstecz"
+    },
+    "menuSites": {
+        "message": "Strony"
+    },
+    "sitesTotalHidden": {
+        "message": "Łącznie ukrytych"
+    },
+    "clearAll": {
+        "message": "Wyczyść wszystkie"
+    },
+    "sitesEmpty": {
+        "message": "Brak ukrytych elementów na żadnej stronie"
+    },
+    "siteHiddenCount": {
+        "message": "Ukrytych: $1"
+    },
+    "clearSite": {
+        "message": "Wyczyść $1"
+    },
+    "adblockTitle": {
+        "message": "Blokowanie reklam"
+    },
+    "adblockActive": {
+        "message": "Reklamy i elementy śledzące są blokowane"
+    },
+    "adblockInactive": {
+        "message": "Wyłączone — reklamy i elementy śledzące są dozwolone"
+    },
+    "adblockPaused": {
+        "message": "Wstrzymano na tej stronie"
+    },
+    "adblockPause": {
+        "message": "Wstrzymaj na tej stronie"
+    },
+    "adblockResume": {
+        "message": "Wznów na tej stronie"
+    },
+    "aboutFeature4": {
+        "message": "Domyślne blokowanie reklam i elementów śledzących"
+    },
+    "adblockManage": {
+        "message": "Zarządzaj filtrami"
+    },
+    "panelTitle": {
+        "message": "Panel sterowania"
+    },
+    "panelGeneral": {
+        "message": "Ogólne"
+    },
+    "panelFilters": {
+        "message": "Filtry"
+    },
+    "panelAbout": {
+        "message": "Informacje"
+    },
+    "panelOn": {
+        "message": "Ochrona włączona"
+    },
+    "panelOff": {
+        "message": "Ochrona wyłączona"
+    },
+    "panelProtectionTitle": {
+        "message": "Blokowanie reklam"
+    },
+    "panelProtectionDesc": {
+        "message": "Blokuje reklamy i elementy śledzące na każdej stronie."
+    },
+    "panelActiveLists": {
+        "message": "Aktywne listy"
+    },
+    "panelPausedCount": {
+        "message": "Wstrzymane strony"
+    },
+    "panelPausedSites": {
+        "message": "Wstrzymane strony"
+    },
+    "panelPausedDesc": {
+        "message": "Blokowanie reklam jest wyłączone na tych stronach. Wszystkie inne pozostają chronione."
+    },
+    "panelNoPaused": {
+        "message": "Brak wstrzymanych stron"
+    },
+    "panelResumeAll": {
+        "message": "Wznów wszystkie"
+    },
+    "panelResume": {
+        "message": "Wznów"
+    },
+    "panelFiltersDesc": {
+        "message": "Reguły filtrowania stosowane natywnie przez przeglądarkę. Nic nie jest pobierane."
+    },
+    "panelFiltersNote": {
+        "message": "Zmiany działają natychmiast. Wyłączenie listy zatrzymuje jej reguły sieciowe; nic poza tym się nie zmienia."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 z $2 list · $3 domen · $4 reguł"
+    },
+    "panelDomains": {
+        "message": "$1 domen"
+    },
+    "panelRecommended": {
+        "message": "Zalecane"
+    },
+    "panelVersion": {
+        "message": "Wersja"
+    },
+    "panelAboutDesc": {
+        "message": "Spokojniejszy internet. Tryb wyboru ukrywa rozpraszacze; Blokowanie reklam usuwa reklamy i elementy śledzące."
+    },
+    "panelFeature1Title": {
+        "message": "Natywne blokowanie"
+    },
+    "panelFeature1Desc": {
+        "message": "Reguły działają wewnątrz przeglądarki, a nie w skrypcie na każdej stronie."
+    },
+    "panelFeature2Title": {
+        "message": "Bez pobierania"
+    },
+    "panelFeature2Desc": {
+        "message": "Listy są wbudowane w rozszerzenie. Bez kont, bez subskrypcji."
+    },
+    "panelFeature3Title": {
+        "message": "Prywatność w standardzie"
+    },
+    "panelFeature3Desc": {
+        "message": "Brak telemetrii. Żadne dane o Twoim przeglądaniu nie są wysyłane."
+    },
+    "panelAttributionTitle": {
+        "message": "Dane filtrów"
+    },
+    "panelAttributionBody": {
+        "message": "Lista EasyPrivacy jest utrzymywana przez autorów EasyList i dostarczana w formacie natywnym dla przeglądarki. Licencja: CC BY-SA 3.0 / GPLv3."
+    },
+    "categoryAds": {
+        "message": "Reklamy"
+    },
+    "categorySecurity": {
+        "message": "Bezpieczeństwo"
+    },
+    "categoryRegional": {
+        "message": "Regiony i języki"
+    },
+    "filterAdsName": {
+        "message": "ODAK Ads"
+    },
+    "filterAdsDesc": {
+        "message": "Sieci reklam displayowych, wideo i natywnych."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "Elementy śledzące, analityka i nagrywanie sesji. Utrzymywana przez autorów EasyList."
+    },
+    "filterMobileName": {
+        "message": "Reklamy mobilne"
+    },
+    "filterMobileDesc": {
+        "message": "Pakiety SDK reklam w aplikacjach i sieci pośredniczące."
+    },
+    "filterRiskyName": {
+        "message": "Wyskakujące okna i ryzykowne reklamy"
+    },
+    "filterRiskyDesc": {
+        "message": "Agresywne okna pop-under, powiadomienia push i sieci reklamowe niskiej jakości."
+    },
+    "categoryPrivacy": {
+        "message": "Prywatność"
+    },
+    "panelRules": {
+        "message": "$1 reguł"
+    },
+    "panelSearchPlaceholder": {
+        "message": "Szukaj list…"
+    },
+    "panelNoMatches": {
+        "message": "Brak list pasujących do wyszukiwania."
+    },
+    "panelForYourLanguage": {
+        "message": "Dla Twojego języka"
+    },
+    "filterRegionalDesc": {
+        "message": "Regionalna lista reklam i elementów śledzących dla: $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "Listy regionalne są konwertowane ze zbioru regionów uBlock Origin."
+    },
+    "panelStatistics": {
+        "message": "Statystyki"
+    },
+    "statsLede": {
+        "message": "Cichy zapis tego, co udało Ci się uporządkować."
+    },
+    "statsHiddenTotal": {
+        "message": "Ukryte elementy"
+    },
+    "statsActiveDays": {
+        "message": "Aktywne dni"
+    },
+    "statsSites": {
+        "message": "Oczyszczone strony"
+    },
+    "statsRange": {
+        "message": "Ostatnie $1 dni"
+    },
+    "statsPeriodTotal": {
+        "message": "Łącznie: $1"
+    },
+    "statsDailyAverage": {
+        "message": "$1 dziennie"
+    },
+    "statsTopSites": {
+        "message": "Najczęstsze strony"
+    },
+    "statsNoActivity": {
+        "message": "Brak aktywności"
+    },
+    "statsNoActivityHint": {
+        "message": "Przeglądaj z włączoną ochroną lub ukryj element w trybie wyboru."
+    },
+    "statsNoSites": {
+        "message": "Brak ukrytych elementów"
+    },
+    "statsSince": {
+        "message": "Od $1"
+    },
+    "statsBaselineNote": {
+        "message": "Liczba elementów ukrytych przed rozpoczęciem śledzenia statystyk: $1."
+    },
+    "statsPrivacyNote": {
+        "message": "Statystyki pozostają na tym urządzeniu."
+    },
+    "statsClear": {
+        "message": "Wyczyść statystyki"
+    },
+    "statsClearConfirmTitle": {
+        "message": "Wyczyścić statystyki?"
+    },
+    "statsClearConfirm": {
+        "message": "Wszystkie statystyki i wykresy zostaną zresetowane. Ukryte wcześniej reklamy i elementy rozpraszające pozostaną ukryte. Tej operacji nie można cofnąć."
+    },
+    "statsClearCancel": {
+        "message": "Anuluj"
+    },
+    "statsToday": {
+        "message": "Dzisiaj"
+    },
+    "statsChartRange": {
+        "message": "Zakres wykresu"
+    },
+    "statsInsightMore": {
+        "message": "O $1% więcej niż w poprzednich $2 dniach"
+    },
+    "statsInsightFewer": {
+        "message": "O $1% mniej niż w poprzednich $2 dniach"
+    },
+    "statsInsightSame": {
+        "message": "Mniej więcej tyle samo, co w poprzednich $1 dniach"
+    },
+    "statsNoActivityPeriod": {
+        "message": "Brak aktywności w tym okresie"
+    },
+    "statsRemovedTotal": {
+        "message": "Usunięte elementy"
+    },
+    "statsSeriesHidden": {
+        "message": "Ukryte przez Ciebie"
+    },
+    "statsSeriesCleaned": {
+        "message": "Oczyszczone automatycznie"
+    },
+    "statsBarAria": {
+        "message": "$1 — łącznie $2 ($3 ukrytych, $4 oczyszczonych)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "Blokuje reklamy na stronach internetowych. Udostępniana z kopii lokalnej weryfikowanej z easylist.to."
+    },
+    "panelRemoteBadge": {
+        "message": "Zdalna"
+    },
+    "panelRemoteLoading": {
+        "message": "Pobieranie listy zdalnej…"
+    },
+    "panelRemoteError": {
+        "message": "Nie udało się wczytać listy zdalnej ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "Zdalna · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "Odśwież"
+    },
+    "filterPeterLoweName": {
+        "message": "Lista blokowania Petera Lowe'a"
+    },
+    "filterPeterLoweDesc": {
+        "message": "Serwery reklam i śledzenia. Pobierana zdalnie z pgl.yoyo.org."
+    },
+    "panelRemotePermission": {
+        "message": "Zezwól na dostęp do $1, aby wczytać tę listę"
+    },
+    "panelRemoteGrant": {
+        "message": "Zezwól na dostęp"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Lista Fanboy's Anti-Facebook"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Elementy śledzące Facebooka, Instagrama i Messengera. Pobierana zdalnie z secure.fanboy.co.nz."
+    },
+    "categorySocial": {
+        "message": "Narzędzia społecznościowe"
+    },
+    "filterFanboySocialName": {
+        "message": "Lista blokowania społecznościowego Fanboy"
+    },
+    "filterFanboySocialDesc": {
+        "message": "Widżety społecznościowe, przyciski udostępniania i elementy śledzące. Pobierana zdalnie z easylist.to."
+    },
+    "categoryOther": {
+        "message": "Inne"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Lista Fanboy's Anti-Fonts"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "Czcionki internetowe stron trzecich i pobieranie odcisku palca czcionek. Pobierana zdalnie z secure.fanboy.co.nz."
+    },
+    "categoryVisual": {
+        "message": "Szum wizualny"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Lista irytujących elementów Fanboy"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "Dyskretnie ukrywa powiadomienia o plikach cookie, wyskakujące okna i inne zbędne nakładki, które zaśmiecają stronę i przeszkadzają."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Lista Fanboy's Cookie Monster"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "Blokuje nakładki zgody na pliki cookie i uprawnienia. Pobierana zdalnie z secure.fanboy.co.nz."
+    },
+    "filterUrlhausName": {
+        "message": "Lista złośliwych adresów URL URLhaus"
+    },
+    "filterUrlhausDesc": {
+        "message": "Dystrybucja złośliwego oprogramowania i złośliwe adresy URL. Pobierana zdalnie z malware-filter.gitlab.io."
+    },
+    "panelCheckUpdates": {
+        "message": "Sprawdź aktualizacje"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "Sprawdzanie aktualizacji…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "Wszystko jest aktualne"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "Dostępna aktualizacja — filtry zostały odświeżone"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "Nie udało się sprawdzić aktualizacji"
+    },
+    "panelAutoUpdates": {
+        "message": "Aktualizuj filtry"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "Utrzymuje reguły ochrony i listy filtrów w aktualności w tle."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "Domyślnie"
+    },
+    "panelAutoUpdates48": {
+        "message": "Co 48 godzin"
+    },
+    "panelAutoUpdates24": {
+        "message": "Co 24 godziny"
+    },
+    "panelAutoUpdates12": {
+        "message": "Co 12 godzin"
+    },
+    "panelAutoUpdates6": {
+        "message": "Co 6 godzin"
+    },
+    "panelAutoUpdates1": {
+        "message": "Co 1 godzinę"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "Wyłączone"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – zagrożenia złośliwym oprogramowaniem"
+    },
+    "filterBadwareDesc": {
+        "message": "Strony ze złośliwym pobieraniem i zagrożeniami. Udostępniana z kopii lokalnej weryfikowanej zdalnie z uBlock Origin."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "Automatycznie oczyszcza zbędne parametry adresów URL, czyniąc linki prostszymi, bardziej czytelnymi i łatwiejszymi do udostępniania. Nie przekierowuje ani nie ukrywa linków. Zapewnia czystsze korzystanie z sieci, usuwając tylko niepotrzebne parametry ? i &. Mniej bałaganu. Czystsze linki. Bardziej przejrzysty internet."
+    },
+    "panelDandelionAttribution": {
+        "message": "Listy filtrów, takie jak Legitimate URL Shortener, są utrzymywane w repozytorium adfilt."
+    },
+    "filterLanBlockName": {
+        "message": "Blokuj dostęp z zewnątrz do sieci LAN"
+    },
+    "filterLanBlockDesc": {
+        "message": "Uniemożliwia publicznym witrynom internetowym przeszukiwanie lokalnych plików w sieci LAN."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "Listy filtrów, takie jak Blokuj dostęp z zewnątrz do sieci LAN, są utrzymywane w repozytorium uAssets projektu uBlock Origin."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "Ochrona przed śledzeniem AdGuard"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "Obszerna lista różnych liczników online i narzędzi analityki internetowej. Użyj jej, aby ukryć swoje działania w sieci i uniknąć śledzenia. Udostępniana z kopii lokalnej weryfikowanej zdalnie z AdGuard."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "Listy filtrów, takie jak Ochrona przed śledzeniem AdGuard, są utrzymywane w Rejestrze filtrów AdGuard."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "Filtr śledzenia URL"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "Zwiększa prywatność, usuwając parametry śledzące z adresów URL. Udostępniana z kopii lokalnej weryfikowanej zdalnie z AdGuard."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "Listy filtrów, takie jak Filtr śledzenia URL, są utrzymywane w Rejestrze filtrów AdGuard."
+    }
+}
