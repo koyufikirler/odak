@@ -39,7 +39,7 @@
         "message": "Przywróć wszystkie"
     },
     "extName": {
-        "message": "ODAK Ad Blocker"
+        "message": "Bloker reklam ODAK"
     },
     "extDesc": {
         "message": "Blokuj reklamy, elementy śledzące i zagrożenia online. Ukrywaj rozpraszające elementy, aby cieszyć się czystszym, bezpieczniejszym i spokojniejszym internetem."
@@ -297,7 +297,7 @@
         "message": "Regiony i języki"
     },
     "filterAdsName": {
-        "message": "ODAK Ads"
+        "message": "Reklamy ODAK"
     },
     "filterAdsDesc": {
         "message": "Sieci reklam displayowych, wideo i natywnych."
