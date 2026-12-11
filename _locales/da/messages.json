@@ -1,0 +1,593 @@
+{
+    "menuKeys": {
+        "message": "Taster"
+    },
+    "keysTitle": {
+        "message": "Tastaturgenveje"
+    },
+    "keysDescription": {
+        "message": "Klik på en genvej, og tryk derefter på de taster, du vil bruge."
+    },
+    "keysReset": {
+        "message": "Nulstil"
+    },
+    "keysNote": {
+        "message": "Genveje fungerer på websider. De kører ikke, mens du skriver i et felt."
+    },
+    "keysRecording": {
+        "message": "Tryk på en tastekombination…"
+    },
+    "keysConflict": {
+        "message": "Den genvej er allerede i brug."
+    },
+    "keysSaved": {
+        "message": "Genvej gemt."
+    },
+    "keysResetSuccess": {
+        "message": "Standardgenveje gendannet."
+    },
+    "shortcutTogglePickMode": {
+        "message": "Slå Vælg-tilstand til/fra"
+    },
+    "shortcutExitPickMode": {
+        "message": "Afslut Vælg-tilstand"
+    },
+    "shortcutUndoLast": {
+        "message": "Fortryd seneste"
+    },
+    "shortcutRestoreAll": {
+        "message": "Gendan alle"
+    },
+    "extName": {
+        "message": "ODAK-annonceblokering"
+    },
+    "extDesc": {
+        "message": "Bloker reklamer, trackere og onlinetrusler. Skjul forstyrrende elementer for at få en renere, sikrere og roligere weboplevelse."
+    },
+    "tagline": {
+        "message": "Fokuser på det, der betyder noget"
+    },
+    "pickModeTitle": {
+        "message": "Vælg-tilstand"
+    },
+    "pickModeInactive": {
+        "message": "Hold markøren over elementer for at skjule dem"
+    },
+    "pickModeActive": {
+        "message": "Klik på et hvilket som helst element for at fjerne det"
+    },
+    "pickHintInactive": {
+        "message": "Klik på kontakten for at begynde at skjule forstyrrelser"
+    },
+    "pickHintActive": {
+        "message": "Hold over for at vælge • Klik for at fjerne • Esc for at stoppe"
+    },
+    "pickHintRestricted": {
+        "message": "Ikke tilgængelig på denne side"
+    },
+    "pickStatusRestricted": {
+        "message": "Gå til en almindelig webside"
+    },
+    "statsLabel": {
+        "message": "Skjult på siden"
+    },
+    "badgeInactive": {
+        "message": "Inaktiv"
+    },
+    "badgeActive": {
+        "message": "Aktiv"
+    },
+    "btnUndo": {
+        "message": "Fortryd seneste"
+    },
+    "btnRestore": {
+        "message": "Gendan alle"
+    },
+    "btnDone": {
+        "message": "Færdig (Esc)"
+    },
+    "footerText": {
+        "message": "Tryk på Esc for at afslutte Vælg-tilstand"
+    },
+    "footerTextShortcut": {
+        "message": "Tryk på $1 for at afslutte Vælg-tilstand"
+    },
+    "barHidden": {
+        "message": "Skjult:"
+    },
+    "settings": {
+        "message": "Indstillinger"
+    },
+    "menuHome": {
+        "message": "Kontrolelementer"
+    },
+    "menuAboutUs": {
+        "message": "Om os"
+    },
+    "menuDonate": {
+        "message": "Donér"
+    },
+    "aboutTitle": {
+        "message": "Om os"
+    },
+    "aboutTagline": {
+        "message": "Rent fokus, nul forstyrrelser"
+    },
+    "aboutDesc": {
+        "message": "Bloker reklamer, trackere og onlinetrusler. Skjul forstyrrende elementer for at få en renere, sikrere og roligere weboplevelse."
+    },
+    "aboutFeature1": {
+        "message": "Øjeblikkelig fjernelse af elementer"
+    },
+    "aboutFeature2": {
+        "message": "100 % privat, nul sporing"
+    },
+    "aboutFeature3": {
+        "message": "Ultrahurtig og let"
+    },
+    "aboutVersion": {
+        "message": "Version"
+    },
+    "donateTitle": {
+        "message": "Støt os"
+    },
+    "donateSubtitle": {
+        "message": "Hjælp med at holde dette værktøj gratis og reklamefrit"
+    },
+    "donateDesc": {
+        "message": "Hvis du er glad for at bruge Distraction Hider, kan du overveje at støtte den fremtidige udvikling. Ethvert bidrag holder projektet i gang!"
+    },
+    "donateCoffee": {
+        "message": "Buy Me a Coffee"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "Bedøm og anmeld"
+    },
+    "btnBack": {
+        "message": "Tilbage"
+    },
+    "menuSites": {
+        "message": "Websteder"
+    },
+    "sitesTotalHidden": {
+        "message": "Skjult i alt"
+    },
+    "clearAll": {
+        "message": "Ryd alle"
+    },
+    "sitesEmpty": {
+        "message": "Ingen skjulte elementer på nogen websteder"
+    },
+    "siteHiddenCount": {
+        "message": "$1 skjult"
+    },
+    "clearSite": {
+        "message": "Ryd $1"
+    },
+    "adblockTitle": {
+        "message": "Reklameblokering"
+    },
+    "adblockActive": {
+        "message": "Reklamer og trackere blokeret"
+    },
+    "adblockInactive": {
+        "message": "Fra — reklamer og trackere er tilladt"
+    },
+    "adblockPaused": {
+        "message": "Sat på pause på dette websted"
+    },
+    "adblockPause": {
+        "message": "Sæt på pause på dette websted"
+    },
+    "adblockResume": {
+        "message": "Genoptag på dette websted"
+    },
+    "aboutFeature4": {
+        "message": "Reklamer og trackere blokeres som standard"
+    },
+    "adblockManage": {
+        "message": "Administrer filtre"
+    },
+    "panelTitle": {
+        "message": "Kontrolpanel"
+    },
+    "panelGeneral": {
+        "message": "Generelt"
+    },
+    "panelFilters": {
+        "message": "Filtre"
+    },
+    "panelAbout": {
+        "message": "Om"
+    },
+    "panelOn": {
+        "message": "Beskyttelse til"
+    },
+    "panelOff": {
+        "message": "Beskyttelse fra"
+    },
+    "panelProtectionTitle": {
+        "message": "Reklameblokering"
+    },
+    "panelProtectionDesc": {
+        "message": "Blokerer reklamer og trackere på alle websteder."
+    },
+    "panelActiveLists": {
+        "message": "Aktive lister"
+    },
+    "panelPausedCount": {
+        "message": "Websteder på pause"
+    },
+    "panelPausedSites": {
+        "message": "Websteder på pause"
+    },
+    "panelPausedDesc": {
+        "message": "Reklameblokering er slået fra på disse websteder. Alt andet forbliver beskyttet."
+    },
+    "panelNoPaused": {
+        "message": "Ingen websteder på pause"
+    },
+    "panelResumeAll": {
+        "message": "Genoptag alle"
+    },
+    "panelResume": {
+        "message": "Genoptag"
+    },
+    "panelFiltersDesc": {
+        "message": "Filterregler anvendes direkte af browseren. Intet downloades."
+    },
+    "panelFiltersNote": {
+        "message": "Ændringer træder i kraft med det samme. Deaktivering af en liste stopper dens netværksregler; intet andet ændres."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 af $2 lister · $3 domæner · $4 regler"
+    },
+    "panelDomains": {
+        "message": "$1 domæner"
+    },
+    "panelRecommended": {
+        "message": "Anbefalet"
+    },
+    "panelVersion": {
+        "message": "Version"
+    },
+    "panelAboutDesc": {
+        "message": "Et roligere web. Vælg-tilstand skjuler forstyrrelser; Reklameblokering fjerner reklamer og trackere."
+    },
+    "panelFeature1Title": {
+        "message": "Indbygget blokering"
+    },
+    "panelFeature1Desc": {
+        "message": "Reglerne kører inde i browseren, ikke i et script på hver side."
+    },
+    "panelFeature2Title": {
+        "message": "Intet downloades"
+    },
+    "panelFeature2Desc": {
+        "message": "Listerne følger med udvidelsen. Ingen konti, ingen abonnementer."
+    },
+    "panelFeature3Title": {
+        "message": "Privat som standard"
+    },
+    "panelFeature3Desc": {
+        "message": "Ingen telemetri. Intet om din browsing rapporteres."
+    },
+    "panelAttributionTitle": {
+        "message": "Filterdata"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy vedligeholdes af EasyList-forfatterne og leveres i et browser-indbygget format. Licenseret under CC BY-SA 3.0 / GPLv3."
+    },
+    "categoryAds": {
+        "message": "Reklamer"
+    },
+    "categorySecurity": {
+        "message": "Sikkerhed"
+    },
+    "categoryRegional": {
+        "message": "Regioner og sprog"
+    },
+    "filterAdsName": {
+        "message": "ODAK-annoncer"
+    },
+    "filterAdsDesc": {
+        "message": "Display-, video- og native-reklamenetværk."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "Trackere, analyseværktøjer og sessionsoptagelse. Vedligeholdes af EasyList-forfatterne."
+    },
+    "filterMobileName": {
+        "message": "Mobilreklamer"
+    },
+    "filterMobileDesc": {
+        "message": "In-app-reklame-SDK'er og medieringsnetværk."
+    },
+    "filterRiskyName": {
+        "message": "Pop-ups og risikable reklamer"
+    },
+    "filterRiskyDesc": {
+        "message": "Aggressive pop-under-, push- og reklamenetværk af lav kvalitet."
+    },
+    "categoryPrivacy": {
+        "message": "Privatliv"
+    },
+    "panelRules": {
+        "message": "$1 regler"
+    },
+    "panelSearchPlaceholder": {
+        "message": "Søg i lister…"
+    },
+    "panelNoMatches": {
+        "message": "Ingen lister matcher din søgning."
+    },
+    "panelForYourLanguage": {
+        "message": "Til dit sprog"
+    },
+    "filterRegionalDesc": {
+        "message": "Regional reklame- og trackerliste for $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "Regionale lister er konverteret fra uBlock Origins regionssamling."
+    },
+    "panelStatistics": {
+        "message": "Statistik"
+    },
+    "statsLede": {
+        "message": "En stille oversigt over, hvad du har ryddet op i."
+    },
+    "statsHiddenTotal": {
+        "message": "Skjulte elementer"
+    },
+    "statsActiveDays": {
+        "message": "Aktive dage"
+    },
+    "statsSites": {
+        "message": "Ryddede websteder"
+    },
+    "statsRange": {
+        "message": "Sidste $1 dage"
+    },
+    "statsPeriodTotal": {
+        "message": "$1 i alt"
+    },
+    "statsDailyAverage": {
+        "message": "$1 pr. dag"
+    },
+    "statsTopSites": {
+        "message": "Mest ryddede websteder"
+    },
+    "statsNoActivity": {
+        "message": "Ingen aktivitet endnu"
+    },
+    "statsNoActivityHint": {
+        "message": "Surf med beskyttelsen slået til, eller skjul et element med Vælg-tilstand."
+    },
+    "statsNoSites": {
+        "message": "Ingen skjulte elementer endnu"
+    },
+    "statsSince": {
+        "message": "Siden $1"
+    },
+    "statsBaselineNote": {
+        "message": "$1 elementer var allerede skjult, da sporingen begyndte."
+    },
+    "statsPrivacyNote": {
+        "message": "Statistik forbliver på denne enhed."
+    },
+    "statsClear": {
+        "message": "Ryd statistik"
+    },
+    "statsClearConfirmTitle": {
+        "message": "Ryd statistik?"
+    },
+    "statsClearConfirm": {
+        "message": "Al statistik og alle diagrammer nulstilles. Reklamer og forstyrrende elementer, du har skjult, forbliver skjult. Denne handling kan ikke fortrydes."
+    },
+    "statsClearCancel": {
+        "message": "Annuller"
+    },
+    "statsToday": {
+        "message": "I dag"
+    },
+    "statsChartRange": {
+        "message": "Diagraminterval"
+    },
+    "statsInsightMore": {
+        "message": "$1 % mere end de foregående $2 dage"
+    },
+    "statsInsightFewer": {
+        "message": "$1 % færre end de foregående $2 dage"
+    },
+    "statsInsightSame": {
+        "message": "Omtrent det samme som de foregående $1 dage"
+    },
+    "statsNoActivityPeriod": {
+        "message": "Ingen aktivitet i denne periode"
+    },
+    "statsRemovedTotal": {
+        "message": "Fjernede elementer"
+    },
+    "statsSeriesHidden": {
+        "message": "Skjult af dig"
+    },
+    "statsSeriesCleaned": {
+        "message": "Ryddet automatisk"
+    },
+    "statsBarAria": {
+        "message": "$1 — $2 i alt ($3 skjult, $4 ryddet)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "Blokerer reklamer på tværs af websteder. Leveres fra en lokal kopi, der kontrolleres mod easylist.to."
+    },
+    "panelRemoteBadge": {
+        "message": "Ekstern"
+    },
+    "panelRemoteLoading": {
+        "message": "Henter ekstern liste…"
+    },
+    "panelRemoteError": {
+        "message": "Kunne ikke indlæse ekstern liste ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "Ekstern · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "Opdater"
+    },
+    "filterPeterLoweName": {
+        "message": "Peter Lowe's Blocklist"
+    },
+    "filterPeterLoweDesc": {
+        "message": "Reklame- og sporingsservere. Forbundet eksternt fra pgl.yoyo.org."
+    },
+    "panelRemotePermission": {
+        "message": "Tillad adgang til $1 for at indlæse denne liste"
+    },
+    "panelRemoteGrant": {
+        "message": "Tillad adgang"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Facebook-, Instagram- og Messenger-trackere. Forbundet eksternt fra secure.fanboy.co.nz."
+    },
+    "categorySocial": {
+        "message": "Sociale værktøjer"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "Sociale widgets, delingsknapper og trackere. Forbundet eksternt fra easylist.to."
+    },
+    "categoryOther": {
+        "message": "Andet"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "Tredjeparts-webskrifttyper og skrifttype-fingerprinting. Forbundet eksternt fra secure.fanboy.co.nz."
+    },
+    "categoryVisual": {
+        "message": "Visuel støj"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy's Annoyance List"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "Skjuler diskret cookiemeddelelser, pop-ups og andre unødvendige overlejringer, der roder på siden og er i vejen."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy's Cookie Monster List"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "Blokerer cookiesamtykke- og tilladelsesoverlejringer. Forbundet eksternt fra secure.fanboy.co.nz."
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "Malwaredistribution og ondsindede URL'er. Forbundet eksternt fra malware-filter.gitlab.io."
+    },
+    "panelCheckUpdates": {
+        "message": "Søg efter opdateringer"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "Søger efter opdateringer…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "Du er opdateret"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "Opdatering tilgængelig — filtre opdateret"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "Opdateringstjek mislykkedes"
+    },
+    "panelAutoUpdates": {
+        "message": "Opdater filter"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "Holder beskyttelsesregler og filterlister opdateret i baggrunden."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "Standard"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 timer"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 timer"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 timer"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 timer"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 time"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "Fra"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Badware-risici"
+    },
+    "filterBadwareDesc": {
+        "message": "Ondsindede download- og risikowebsteder. Leveres fra en lokal kopi, der kontrolleres eksternt mod uBlock Origin."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "Renser automatisk unødvendige URL-parametre, så links bliver enklere, mere læsbare og nemmere at dele. Omdirigerer eller skjuler ikke links. Giver en renere weboplevelse ved kun at fjerne unødvendige ?- og &-parametre. Mindre rod. Renere links. Et mere gennemsigtigt web."
+    },
+    "panelDandelionAttribution": {
+        "message": "Filterlister som Legitimate URL Shortener vedligeholdes i adfilt-repositoriet."
+    },
+    "filterLanBlockName": {
+        "message": "Bloker udefrakommende indtrængen i LAN"
+    },
+    "filterLanBlockDesc": {
+        "message": "Forhindrer offentlige internetwebsteder i at snage i dine lokale LAN-filer."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "Filterlister som Bloker udefrakommende indtrængen i LAN vedligeholdes i uBlock Origins uAssets-repositorie."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard Tracking Protection"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "Omfattende liste over forskellige onlinetællere og webanalyseværktøjer. Brug den til at skjule dine handlinger online og undgå sporing. Leveres fra en lokal kopi, der kontrolleres eksternt mod AdGuard."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "Filterlister som AdGuard Tracking Protection vedligeholdes i AdGuard Filters Registry."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL-sporingsfilter"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "Forbedrer privatlivets fred ved at fjerne sporingsparametre fra URL'er. Leveres fra en lokal kopi, der kontrolleres eksternt mod AdGuard."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "Filterlister som URL Tracking Filter vedligeholdes i AdGuard Filters Registry."
+    }
+}
