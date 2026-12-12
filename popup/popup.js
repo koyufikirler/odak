@@ -630,9 +630,10 @@ function updatePickUI(active) {
 }
 
 function updateCount(count) {
+  const safeCount = Number.isFinite(count) ? count : 0;
   const prev = parseInt(hiddenCount.textContent, 10) || 0;
-  hiddenCount.textContent = count;
-  if (count !== prev) {
+  hiddenCount.textContent = safeCount;
+  if (safeCount !== prev) {
     hiddenCount.classList.remove('count-animate');
     // Trigger reflow to restart animation
     void hiddenCount.offsetWidth;
@@ -641,8 +642,12 @@ function updateCount(count) {
 }
 
 function updateButtons(count) {
-  undoBtn.disabled = count === 0;
-  restoreBtn.disabled = count === 0;
+  // An error response from background has no count. Treat anything that is not
+  // a real number as "nothing hidden" so the buttons never stay enabled on an
+  // empty page just because the request failed.
+  const safeCount = Number.isFinite(count) ? count : 0;
+  undoBtn.disabled = safeCount === 0;
+  restoreBtn.disabled = safeCount === 0;
 }
 
 function setRestrictedUI() {

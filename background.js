@@ -6,22 +6,29 @@
 const _browser = typeof browser !== 'undefined' ? browser : chrome;
 
 // ── Pick-mode state per tab ──────────────────────────────────────────────────
-// Prefer storage.session (Chrome) — fallback to storage.local (Firefox / older Chrome)
-const _sessionStorage = (() => {
-  if (typeof chrome !== 'undefined' && chrome.storage?.session) return chrome.storage.session;
-  if (typeof browser !== 'undefined' && browser.storage?.session) return browser.storage.session;
-  return _browser.storage.local; // fallback
-})();
+// Prefer storage.session (Chrome MV3 / Firefox 115+) — fallback to storage.local.
+// Resolve through `_browser` rather than probing `chrome` first: in Firefox both
+// namespaces exist, but `chrome.*` is callback-only, so `chrome.storage.session
+// .get()` returns undefined and the promise chain below would throw. `_browser`
+// points at the promise-based `browser` namespace on Firefox and at `chrome` on
+// Chrome, where MV3 storage methods return promises.
+const _sessionStorage = _browser.storage?.session || _browser.storage.local;
 
 async function getPickMode(tabId) {
   const key = `pickMode_${tabId}`;
-  const result = await _sessionStorage.get(key).catch(() => ({}));
-  return result[key] || false;
+  try {
+    const result = await _sessionStorage.get(key);
+    return result?.[key] || false;
+  } catch (e) {
+    return false;
+  }
 }
 
 async function setPickMode(tabId, active) {
   const key = `pickMode_${tabId}`;
-  await _sessionStorage.set({ [key]: active }).catch(() => {});
+  try {
+    await _sessionStorage.set({ [key]: active });
+  } catch (e) {}
 }
 
 // ── Ad blocking ─────────────────────────────────────────────────────────────
