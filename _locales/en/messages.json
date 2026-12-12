@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "Filter lists such as URL Tracking Filter are maintained in the AdGuard Filters Registry."
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "AdGuard Email Tracking Protection"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "Blocks tracking pixels and mail campaign trackers in emails. Served from a local copy; the remote source is only checked when you press Refresh."
   }
 }

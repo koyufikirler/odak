@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "Suodatinlistoja, kuten URL-seurantasuodatinta, ylläpidetään AdGuardin suodatinrekisterissä."
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "AdGuardin sähköpostiseurannan esto"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "Estää seurantapikselit ja sähköpostikampanjoiden seuraimet sähköposteissa. Tarjotaan paikallisesta kopiosta; etälähde tarkistetaan vain, kun painat Päivitä."
   }
 }

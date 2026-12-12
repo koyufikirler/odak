@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "URL İzleme Filtresi gibi filtre listeleri AdGuard Filtre Kayıt Defteri'nde tutulur."
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "AdGuard E-Posta İzleme Koruması"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "E-postalardaki izleme piksellerini ve kampanya takipçilerini engeller. Yerel kopyadan yüklenir; uzak kaynak yalnızca Yenile'ye bastığınızda kontrol edilir."
   }
 }

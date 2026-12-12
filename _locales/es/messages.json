@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "Las listas de filtros como el Filtro de rastreo de URL se mantienen en el Registro de filtros de AdGuard."
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "Protección de seguimiento de correo electrónico de AdGuard"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "Bloquea píxeles de seguimiento y rastreadores de campañas en los correos electrónicos. Se sirve desde una copia local; la fuente remota solo se comprueba al pulsar Actualizar."
   }
 }

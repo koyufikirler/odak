@@ -227,7 +227,7 @@ const LISTS = [
     category: 'ads',
     nameKey: 'filterEasyListName',
     descKey: 'filterEasyListDesc',
-    defaultEnabled: false,
+    defaultEnabled: true,
     recommended: false,
     attribution: 'EasyList',
   },
@@ -254,7 +254,7 @@ const LISTS = [
     category: 'privacy',
     nameKey: 'filterPeterLoweName',
     descKey: 'filterPeterLoweDesc',
-    defaultEnabled: false,
+    defaultEnabled: true,
     recommended: false,
     attribution: 'Peter Lowe',
   },
@@ -269,7 +269,7 @@ const LISTS = [
     category: 'privacy',
     nameKey: 'filterLegitimateUrlShortenerName',
     descKey: 'filterLegitimateUrlShortenerDesc',
-    defaultEnabled: true,
+    defaultEnabled: false,
     recommended: false,
     attribution: 'Dandelion Sprout',
   },
@@ -304,6 +304,23 @@ const LISTS = [
     attribution: 'AdGuard',
   },
   {
+    id: 'adguard-mail-tracking-protection',
+    // The AdGuard Email Tracking Protection filter ships as a local file
+    // (rules/adguard-mail-tracking-protection.txt) and is never polled in the
+    // background: remote access happens only when the user presses Refresh.
+    // A conditional request (If-None-Match) then avoids downloading an
+    // unchanged list.
+    localFile: 'rules/adguard-mail-tracking-protection.txt',
+    remoteUrl: 'https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_25_Mail_Tracking_Protection/filter.txt',
+    category: 'privacy',
+    nameKey: 'filterAdguardMailTrackingProtectionName',
+    descKey: 'filterAdguardMailTrackingProtectionDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'AdGuard',
+    manualUpdateOnly: true,
+  },
+  {
     id: 'url-tracking-filter',
     // The AdGuard URL Tracking filter list ships as a local file inside the
     // extension (rules/url-tracking-filter.txt) and is served from there; the
@@ -314,7 +331,7 @@ const LISTS = [
     category: 'privacy',
     nameKey: 'filterUrlTrackingFilterName',
     descKey: 'filterUrlTrackingFilterDesc',
-    defaultEnabled: true,
+    defaultEnabled: false,
     recommended: false,
     attribution: 'AdGuard',
   },
@@ -375,8 +392,8 @@ const LISTS = [
     nameKey: 'filterMobileName',
     descKey: 'filterMobileDesc',
     hosts: MOBILE_AD_HOSTS,
-    defaultEnabled: true,
-    recommended: false,
+    defaultEnabled: false,
+    recommended: true,
   },
   {
     id: 'risky',
@@ -385,7 +402,7 @@ const LISTS = [
     nameKey: 'filterRiskyName',
     descKey: 'filterRiskyDesc',
     hosts: RISKY_AD_HOSTS,
-    defaultEnabled: true,
+    defaultEnabled: false,
     recommended: false,
   },
   {
@@ -455,6 +472,21 @@ if (!fs.existsSync(outDir)) fs.mkdirSync(outDir);
 const metadata = [];
 const allHosts = new Set();
 
+// The downloader stores the HTTP validator next to a bundled list. Seeding it
+// means the first manual refresh can be conditional too: an unchanged list
+// answers 304 and no body is transferred.
+function readLocalSeedEtag(localFile) {
+  if (!localFile) return null;
+  const metaPath = path.join(__dirname, `${localFile.replace(/\.[^./]+$/, '')}.meta.json`);
+  if (!fs.existsSync(metaPath)) return null;
+  try {
+    const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+    return typeof meta.etag === 'string' && meta.etag ? meta.etag : null;
+  } catch (e) {
+    return null;
+  }
+}
+
 function readRegionalMetadata() {
   const result = [];
   const missing = [];
@@ -511,6 +543,7 @@ function readRegionalMetadata() {
 
 for (const list of LISTS) {
   if (list.remoteUrl) {
+    const seedEtag = readLocalSeedEtag(list.localFile);
     metadata.push({
       id: list.id,
       remoteUrl: list.remoteUrl,
@@ -521,6 +554,8 @@ for (const list of LISTS) {
       defaultEnabled: list.defaultEnabled,
       recommended: list.recommended,
       attribution: list.attribution,
+      ...(list.manualUpdateOnly === true ? { manualUpdateOnly: true } : {}),
+      ...(seedEtag ? { seedEtag } : {}),
     });
 
     console.log(

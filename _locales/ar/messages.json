@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "تتم صيانة قوائم المرشحات مثل مرشح تتبع عناوين URL في سجل مرشحات AdGuard."
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "حماية AdGuard من تتبع البريد الإلكتروني"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "يحظر بكسلات التتبع ومتعقبات حملات البريد في رسائل البريد الإلكتروني. يُقدَّم من نسخة محلية؛ ولا يتم التحقق من المصدر البعيد إلا عند الضغط على «تحديث»."
   }
 }

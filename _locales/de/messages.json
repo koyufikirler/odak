@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "Filterlisten wie der URL-Tracking-Filter werden in der AdGuard-Filterregistrierung gepflegt."
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "AdGuard E-Mail-Tracking-Schutz"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "Blockiert Zählpixel und E-Mail-Kampagnen-Tracker in E-Mails. Wird aus einer lokalen Kopie bereitgestellt; die Remote-Quelle wird nur überprüft, wenn Sie auf „Aktualisieren“ drücken."
   }
 }

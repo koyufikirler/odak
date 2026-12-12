@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "URLトラッキングフィルターなどのフィルターリストは、AdGuardフィルターレジストリで管理されています。"
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "AdGuard メールトラッキング保護"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "メール内のトラッキングピクセルやメールキャンペーントラッカーをブロックします。ローカルコピーから提供され、リモートソースは「更新」を押したときにのみ確認されます。"
   }
 }

@@ -589,5 +589,11 @@
     },
     "panelUrlTrackingFilterAttribution": {
         "message": "URL 추적 필터와 같은 필터 목록은 AdGuard 필터 레지스트리에서 관리됩니다."
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard 이메일 추적 보호"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "이메일의 추적 픽셀 및 메일 캠페인 추적기를 차단합니다. 로컬 사본에서 제공되며, 새로 고침을 누를 때만 원격 소스를 확인합니다."
     }
 }

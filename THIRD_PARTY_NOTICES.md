@@ -47,6 +47,18 @@ The list is served from its bundled local copy; the remote URL is only polled to
 detect upstream changes, and the local copy is replaced only when a newer
 version is reported.
 
+## AdGuard Email Tracking Protection
+
+`rules/adguard-mail-tracking-protection.txt` is the bundled local copy of the
+[AdGuard Email Tracking Protection](https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_25_Mail_Tracking_Protection/filter.txt)
+filter list, maintained in the
+[AdGuard Filters Registry](https://github.com/AdguardTeam/AdguardFilters) and
+licensed under GPLv3.
+
+The list is always served from its bundled local copy. The remote source is not
+contacted in the background; it is checked only when the user presses Refresh,
+and the local copy is replaced only when an upstream change is reported.
+
 ## URL Tracking Filter
 
 `rules/url-tracking-filter.txt` is the bundled local copy of the

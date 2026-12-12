@@ -589,5 +589,11 @@
     },
     "panelUrlTrackingFilterAttribution": {
         "message": "Listy filtrów, takie jak Filtr śledzenia URL, są utrzymywane w Rejestrze filtrów AdGuard."
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "Ochrona przed śledzeniem poczty AdGuard"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "Blokuje piksele śledzące i elementy śledzące kampanii w wiadomościach e-mail. Udostępniane z kopii lokalnej; źródło zdalne jest sprawdzane tylko po naciśnięciu Odśwież."
     }
 }

@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "Списки фильтров, такие как Фильтр отслеживания URL, поддерживаются в реестре фильтров AdGuard."
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "Защита от трекинга в почте AdGuard"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "Блокирует пиксели отслеживания и трекеры почтовых рассылок в электронных письмах. Предоставляется из локальной копии; удалённый источник проверяется только при нажатии кнопки «Обновить»."
   }
 }

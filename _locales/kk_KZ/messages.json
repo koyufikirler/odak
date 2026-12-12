@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "URL бақылау сүзгісі сияқты сүзгі тізімдері AdGuard сүзгілер тізілімінде жүргізіледі."
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "AdGuard электрондық поштаны бақылаудан қорғау"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "Электрондық хаттардағы бақылау пиксельдері мен пошталық науқан трекерлерін бұғаттайды. Жергілікті көшірмеден беріледі; қашықтағы дереккөз тек «Жаңарту» түймесін басқанда тексеріледі."
   }
 }

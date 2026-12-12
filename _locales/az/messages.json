@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "URL İzləmə Süzgəci kimi süzgəc siyahıları AdGuard Süzgəclər Reyestrində saxlanılır."
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "AdGuard E-poçt İzləmə Qorunması"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "E-poçtlarda izləmə piksellərini və poçt kampaniyası izləyicilərini bloklayır. Lokal nüsxədən təqdim olunur; uzaq mənbə yalnız «Yenilə» düyməsini basdığınız zaman yoxlanılır."
   }
 }

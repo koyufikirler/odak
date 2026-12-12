@@ -589,5 +589,11 @@
     },
     "panelUrlTrackingFilterAttribution": {
         "message": "Filterlister som URL Tracking Filter vedligeholdes i AdGuard Filters Registry."
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard-beskyttelse mod e-mailsporing"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "Blokerer sporingspixels og mailkampagnesporere i e-mails. Leveres fra en lokal kopi; fjernkilden kontrolleres kun, når du trykker på Opdater."
     }
 }

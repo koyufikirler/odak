@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "诸如“URL 跟踪过滤器”之类的过滤列表由 AdGuard 过滤器注册表维护。"
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "AdGuard 电子邮件跟踪防护"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "拦截电子邮件中的跟踪像素和邮件营销跟踪器。由本地副本提供；仅在您按下“刷新”时才会检查远程源。"
   }
 }

@@ -589,5 +589,11 @@
   },
   "panelUrlTrackingFilterAttribution": {
     "message": "Gli elenchi di filtri come il Filtro di tracciamento URL sono gestiti nel Registro dei filtri di AdGuard."
+  },
+  "filterAdguardMailTrackingProtectionName": {
+    "message": "Protezione dal tracciamento e-mail di AdGuard"
+  },
+  "filterAdguardMailTrackingProtectionDesc": {
+    "message": "Blocca i pixel di tracciamento e i tracker delle campagne nelle e-mail. Fornito da una copia locale; l'origine remota viene controllata solo quando premi Aggiorna."
   }
 }

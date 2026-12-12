@@ -108,6 +108,19 @@
       "attribution": "AdGuard"
     },
     {
+      "id": "adguard-mail-tracking-protection",
+      "remoteUrl": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_25_Mail_Tracking_Protection/filter.txt",
+      "localFile": "rules/adguard-mail-tracking-protection.txt",
+      "category": "privacy",
+      "nameKey": "filterAdguardMailTrackingProtectionName",
+      "descKey": "filterAdguardMailTrackingProtectionDesc",
+      "defaultEnabled": false,
+      "recommended": false,
+      "attribution": "AdGuard",
+      "manualUpdateOnly": true,
+      "seedEtag": "\"b1aae78bc4ecbae59485a2b2fc7ad48bc932654ff07afb2cde02a31333df6ade\", W/\"5d60e5e83b19fd6cff2813cc83293670d1c2afef18d419cc6848d07a06b877f7\""
+    },
+    {
       "id": "url-tracking-filter",
       "remoteUrl": "https://filters.adtidy.org/extension/ublock/filters/17.txt",
       "localFile": "rules/url-tracking-filter.txt",
@@ -920,7 +933,7 @@
       "id": "reg_tur_0",
       "file": "rules/reg_tur_0.json",
       "category": "regional",
-      "name": "AdGuard Turkish",
+      "name": "AdGuard Türkçe",
       "descKey": "filterRegionalDesc",
       "defaultEnabled": false,
       "recommended": false,

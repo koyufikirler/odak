@@ -97,6 +97,12 @@ function loadAdBlockLists() {
           // whole local-copy path unreachable, so every check re-downloaded the
           // list while the update check skipped it entirely.
           localFile: typeof list.localFile === 'string' && list.localFile ? list.localFile : null,
+          // Privacy-sensitive lists opt out of background polling entirely:
+          // the bundled copy is used until the user presses Refresh.
+          manualUpdateOnly: list.manualUpdateOnly === true,
+          // Optional HTTP validator generated at build time so even the first
+          // manual refresh can be a conditional request.
+          seedEtag: typeof list.seedEtag === 'string' && list.seedEtag ? list.seedEtag : null,
         }));
     } catch (e) {
       return ADBLOCK_FALLBACK_LISTS;
@@ -481,7 +487,7 @@ async function getLocalFilterText(list) {
     sha256: await hashFilterText(text),
     updatedAt: Date.now(),
     sourceUrl: list.remoteUrl,
-    etag: null,
+    etag: list.seedEtag || null,
   };
   await _browser.storage.local.set({ [key]: seeded }).catch(() => {});
   return seeded;
@@ -585,19 +591,26 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
       let etag = null;
       let updatedAt = 0;
       if (list.localFile) {
-        // Local-file lists serve from the bundled copy and only re-download
-        // when the remote source reports a change (HTTP 304 or hash mismatch).
+        // Local-file lists serve from the bundled copy. Lists marked
+        // manualUpdateOnly never touch the network here: only the user's
+        // Refresh action performs the conditional remote check.
         const local = await getLocalFilterText(list);
-        const check = await checkRemoteFilterUpdate(list, local);
-        if (check.updated) {
-          text = check.text;
-          etag = check.etag;
-          updatedAt = check.updatedAt;
-        } else {
-          // Up to date: keep serving the local copy, no download happened.
+        if (list.manualUpdateOnly) {
           text = local.text;
           etag = local.etag;
           updatedAt = local.updatedAt;
+        } else {
+          const check = await checkRemoteFilterUpdate(list, local);
+          if (check.updated) {
+            text = check.text;
+            etag = check.etag;
+            updatedAt = check.updatedAt;
+          } else {
+            // Up to date: keep serving the local copy, no download happened.
+            text = local.text;
+            etag = local.etag;
+            updatedAt = local.updatedAt;
+          }
         }
       } else {
         const response = await fetch(list.remoteUrl, { cache: 'no-cache' });
@@ -1061,6 +1074,9 @@ async function checkRemoteFilterUpdates(requestedListId = '') {
 
   for (const list of lists) {
     if (!list.remoteUrl || !list.localFile) continue;
+    // Manual-only lists are deliberately left alone by background/global
+    // checks; their remote source is contacted only via refreshRemoteFilter.
+    if (list.manualUpdateOnly) continue;
     if (requestedListId && list.id !== requestedListId) continue;
     if (!state.enabled || !state.filters[list.id]) continue;
     try {

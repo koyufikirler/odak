@@ -589,5 +589,11 @@
     },
     "panelUrlTrackingFilterAttribution": {
         "message": "諸如「URL 追蹤過濾器」之類的過濾器清單由 AdGuard 過濾器登錄檔維護。"
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard 電子郵件追蹤防護"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "封鎖電子郵件中的追蹤像素和郵件活動追蹤器。由本機副本提供；僅在您按下「重新整理」時才會檢查遠端來源。"
     }
 }

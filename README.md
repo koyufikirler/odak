@@ -112,6 +112,7 @@ rules/badware.txt        # uBlock Origin – Badware risks (https://github.com/u
 rules/legitimate-url-shortener.txt  # Legitimate URL Shortener (https://github.com/DandelionSprout/adfilt)
 rules/lan-block.txt      # Block Outsider Intrusion into LAN (https://github.com/uBlockOrigin/uAssets)
 rules/adguard-tracking-protection.txt  # AdGuard Tracking Protection (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
+rules/adguard-mail-tracking-protection.txt  # AdGuard Email Tracking Protection (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_25_Mail_Tracking_Protection/filter.txt)
 rules/url-tracking-filter.txt      # URL Tracking Filter (https://filters.adtidy.org/extension/ublock/filters/17.txt)
 ```
 
@@ -135,11 +136,15 @@ has already been downloaded.
   and only re-downloaded when the remote source reports a newer version. The same
   holds for URL Tracking Filter: it is served from its bundled local copy
   (`rules/url-tracking-filter.txt`) and only re-downloaded when the remote source
-  reports a newer version.
+  reports a newer version. AdGuard Email Tracking Protection is stricter: it is
+  always served from its bundled local copy (`rules/adguard-mail-tracking-protection.txt`)
+  and its remote source is never contacted in the background.
 - **Check for updates** (Filters tab): runs the same update check on demand and
-  reports the outcome.
+  reports the outcome. Lists marked as manual-update-only, such as AdGuard Email
+  Tracking Protection, are skipped here as well.
 - **Automatic check**: the service worker polls enabled local-file lists every
   24 hours (matching the remote rules cache TTL) and applies lists that changed.
+  Manual-update-only lists are never polled automatically.
 
 The check uses conditional requests (`If-None-Match`), so an unchanged upstream
 list answers with `304 Not Modified` and the filter body is never transferred.
@@ -173,6 +178,16 @@ extension. The remote URL is only polled to detect upstream changes; the local
 copy is what feeds the blocking engine, and it is replaced only when the remote
 source reports a newer version (via the conditional `If-None-Match` check behind
 the **Refresh** button).
+
+### AdGuard Email Tracking Protection
+
+The AdGuard Email Tracking Protection list is maintained in the
+[AdGuard Filters Registry](https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_25_Mail_Tracking_Protection/filter.txt)
+and ships as a local file (`rules/adguard-mail-tracking-protection.txt`) inside
+the extension. It is always served from that local copy and is never polled in
+the background. The remote source is contacted only when the user presses
+**Refresh**; a conditional `If-None-Match` request means an unchanged list
+answers `304 Not Modified` and no file body is downloaded.
 
 ### URL Tracking Filter
 
