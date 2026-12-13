@@ -37,6 +37,7 @@ async function setPickMode(tabId, active) {
 // one allow rule per site the user has paused — nothing runs per request.
 const ADBLOCK_KEY = 'dh_adBlocking';
 const ADBLOCK_PAUSED_KEY = 'dh_adBlockSites';
+const ADBLOCK_TRUSTED_KEY = 'dh_trustedSitesEnabled';
 const ADBLOCK_FILTERS_KEY = 'dh_filterLists';
 const ADBLOCK_REMOTE_META_KEY = 'dh_remoteFilterMeta';
 const ADBLOCK_REMOTE_RULES_PREFIX = 'dh_remoteFilterRules_';
@@ -47,6 +48,19 @@ const ADBLOCK_REMOTE_PARSER_VERSION = 3;
 const ADBLOCK_ALLOW_RULE_BASE = 10000;
 const ADBLOCK_MAX_PAUSED_SITES = 100;
 const ADBLOCK_REMOTE_RULE_BASE = 20000;
+// Toolbar artwork. The paused variant is the gray icon with a pause glyph; it
+// is shown whenever ad blocking is off globally or this site is trusted.
+const ACTION_ICON_ON = {
+  16: 'icons/icon-16.png',
+  48: 'icons/icon-48.png',
+  128: 'icons/icon-128.png',
+};
+const ACTION_ICON_OFF = {
+  16: 'icons/icon-paused-16.png',
+  32: 'icons/icon-paused-32.png',
+  48: 'icons/icon-paused-48.png',
+  128: 'icons/icon-paused-128.png',
+};
 // Local filter copies. Lists that ship a local file treat that copy as the
 // source of truth — the remote URL is only polled to notice upstream changes.
 // The local copy is what actually feeds the DNR conversion, so no ad-blocking
@@ -136,6 +150,55 @@ function normalizePausedSites(list) {
   return sites;
 }
 
+function hostMatchesSite(host, site) {
+  return host === site || host.endsWith(`.${site}`);
+}
+
+async function isProtectionOffForUrl(url) {
+  const data = await _browser.storage.local
+    .get([ADBLOCK_KEY, ADBLOCK_PAUSED_KEY, ADBLOCK_TRUSTED_KEY])
+    .catch(() => ({}));
+  if (data[ADBLOCK_KEY] === false) return true;
+  if (data[ADBLOCK_TRUSTED_KEY] === false) return false;
+
+  let host = '';
+  try {
+    host = normalizeHost(new URL(url).hostname);
+  } catch (e) {
+    host = '';
+  }
+  if (!host) return false;
+  return normalizePausedSites(data[ADBLOCK_PAUSED_KEY])
+    .some(site => hostMatchesSite(host, site));
+}
+
+// Keeps the toolbar icon honest per tab: gray with a pause glyph while the
+// site is trusted (or blocking is off), the normal purple icon otherwise.
+async function refreshActionIcon(tabId, url) {
+  if (!tabId) return;
+  const actionApi = _browser.action || _browser.browserAction;
+  if (!actionApi) return;
+
+  const off = await isProtectionOffForUrl(url);
+  try {
+    if (typeof actionApi.setIcon === 'function') {
+      await actionApi.setIcon({ tabId, path: off ? ACTION_ICON_OFF : ACTION_ICON_ON });
+    }
+    if (typeof actionApi.setBadgeBackgroundColor === 'function') {
+      await actionApi.setBadgeBackgroundColor({ tabId, color: off ? '#8e8e93' : '#9333ea' });
+    }
+  } catch (e) {}
+}
+
+async function refreshAllActionIcons() {
+  const tabs = await _browser.tabs.query({}).catch(() => []);
+  await Promise.all(
+    tabs
+      .filter(tab => tab && tab.id != null)
+      .map(tab => refreshActionIcon(tab.id, tab.url))
+  );
+}
+
 async function resolveFilterLists(saved) {
   const lists = await loadAdBlockLists();
   const map = saved && typeof saved === 'object' && !Array.isArray(saved) ? saved : {};
@@ -158,10 +221,11 @@ async function resolveFilterLists(saved) {
 
 async function getAdBlockState() {
   const data = await _browser.storage.local
-    .get([ADBLOCK_KEY, ADBLOCK_PAUSED_KEY, ADBLOCK_FILTERS_KEY])
+    .get([ADBLOCK_KEY, ADBLOCK_PAUSED_KEY, ADBLOCK_TRUSTED_KEY, ADBLOCK_FILTERS_KEY])
     .catch(() => ({}));
   return {
     enabled: data[ADBLOCK_KEY] !== false,
+    trustedEnabled: data[ADBLOCK_TRUSTED_KEY] !== false,
     pausedSites: normalizePausedSites(data[ADBLOCK_PAUSED_KEY]),
     filters: await resolveFilterLists(data[ADBLOCK_FILTERS_KEY]),
   };
@@ -953,7 +1017,7 @@ async function loadMv2StaticRules(list) {
 
 async function syncMv2AdBlockState(options = {}) {
   mv2Engine.ensureListener();
-  const { enabled, pausedSites, filters } = await getAdBlockState();
+  const { enabled, trustedEnabled, pausedSites, filters } = await getAdBlockState();
   const lists = await loadAdBlockLists();
   const staticLists = lists.filter(list => !list.remoteUrl);
   const mv2Api = createMv2DnrAdapter();
@@ -977,7 +1041,7 @@ async function syncMv2AdBlockState(options = {}) {
     });
   } catch (e) {}
 
-  mv2Engine.setRules(staticRuleArrays, mv2Engine.dynamicRules, enabled, pausedSites);
+  mv2Engine.setRules(staticRuleArrays, mv2Engine.dynamicRules, enabled, trustedEnabled ? pausedSites : []);
 }
 
 async function syncAdBlockState(options = {}) {
@@ -988,7 +1052,7 @@ async function syncAdBlockState(options = {}) {
     }
     return;
   }
-  const { enabled, pausedSites, filters } = await getAdBlockState();
+  const { enabled, trustedEnabled, pausedSites, filters } = await getAdBlockState();
   const lists = await loadAdBlockLists();
   const staticLists = lists.filter(list => !list.remoteUrl);
   const validStaticIds = new Set(staticLists.map(list => list.id));
@@ -1027,7 +1091,7 @@ async function syncAdBlockState(options = {}) {
     const removeRuleIds = existingDynamicRules
       .filter(rule => rule.id >= ADBLOCK_ALLOW_RULE_BASE && rule.id < ADBLOCK_REMOTE_RULE_BASE)
       .map(rule => rule.id);
-    const addRules = (enabled ? pausedSites : []).map((domain, index) => ({
+    const addRules = (enabled && trustedEnabled ? pausedSites : []).map((domain, index) => ({
       id: ADBLOCK_ALLOW_RULE_BASE + index,
       priority: 100,
       action: { type: 'allowAllRequests' },
@@ -1061,7 +1125,12 @@ function scheduleAdBlockSync(options = {}) {
 
 _browser.storage.onChanged.addListener((changes, areaName) => {
   if (areaName !== 'local') return;
-  if (changes[ADBLOCK_KEY] || changes[ADBLOCK_PAUSED_KEY] || changes[ADBLOCK_FILTERS_KEY]) scheduleAdBlockSync();
+  if (changes[ADBLOCK_KEY] || changes[ADBLOCK_PAUSED_KEY] || changes[ADBLOCK_TRUSTED_KEY] || changes[ADBLOCK_FILTERS_KEY]) {
+    scheduleAdBlockSync();
+  }
+  if (changes[ADBLOCK_KEY] || changes[ADBLOCK_PAUSED_KEY] || changes[ADBLOCK_TRUSTED_KEY]) {
+    refreshAllActionIcons();
+  }
 });
 
 
@@ -1622,6 +1691,7 @@ async function injectContentScriptIntoOpenTabs() {
 _browser.runtime.onInstalled.addListener(() => {
   injectContentScriptIntoOpenTabs();
   scheduleAdBlockSync();
+  refreshAllActionIcons();
   ensureStatsInitialized().catch(() => {});
   (async () => {
     const stored = await _browser.storage.local.get(ADBLOCK_AUTO_UPDATE_INTERVAL_KEY).catch(() => ({}));
@@ -1633,6 +1703,7 @@ _browser.runtime.onInstalled.addListener(() => {
 
 _browser.runtime.onStartup.addListener(() => {
   scheduleAdBlockSync();
+  refreshAllActionIcons();
   ensureStatsInitialized().catch(() => {});
   (async () => {
     const stored = await _browser.storage.local.get(ADBLOCK_AUTO_UPDATE_INTERVAL_KEY).catch(() => ({}));
@@ -1645,7 +1716,12 @@ _browser.runtime.onStartup.addListener(() => {
 async function syncBadgeForTab(tabId) {
   try {
     const tab = await _browser.tabs.get(tabId);
-    if (!tab?.url || !isInjectableTab(tab)) return;
+    if (!tab?.url) return;
+    await refreshActionIcon(tabId, tab.url);
+    if (!isInjectableTab(tab)) {
+      await updateBadge(tabId, 0);
+      return;
+    }
     const url = normalizeUrl(tab.url);
     const siteKey = getSiteKey(tab.url);
     const data = await _browser.storage.local.get([siteKey, url]).catch(() => ({}));
@@ -1694,6 +1770,8 @@ _browser.tabs.onActivated.addListener((activeInfo) => {
 _browser.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
   if (changeInfo.status === 'complete') {
     syncBadgeForTab(tabId);
+  } else if (changeInfo.url) {
+    refreshActionIcon(tabId, changeInfo.url);
   }
 });
 
@@ -1782,8 +1860,5 @@ async function updateBadge(tabId, count) {
   try {
     const text = count > 0 ? count.toString() : '';
     await actionApi.setBadgeText({ tabId, text });
-    if (count > 0) {
-      await actionApi.setBadgeBackgroundColor({ tabId, color: '#9333ea' });
-    }
   } catch (e) {}
 }

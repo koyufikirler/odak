@@ -11,20 +11,24 @@ const _browser = typeof browser !== 'undefined' ? browser : chrome;
 
 const ADBLOCK_KEY = 'dh_adBlocking';
 const PAUSED_KEY = 'dh_adBlockSites';
+const TRUSTED_ENABLED_KEY = 'dh_trustedSitesEnabled';
 const FILTERS_KEY = 'dh_filterLists';
 const REMOTE_META_KEY = 'dh_remoteFilterMeta';
 const STATS_RANGE_KEY = 'odak.statsRange';
 const ADBLOCK_AUTO_UPDATE_INTERVAL_KEY = 'dh_autoUpdateInterval';
 const ADBLOCK_UPDATE_CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
+const ADBLOCK_MAX_TRUSTED = 100;
 
 const ICONS = {
   globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><line x1="3" y1="12" x2="21" y2="12"></line><path d="M12 3a14 14 0 0 1 3.6 9 14 14 0 0 1-3.6 9 14 14 0 0 1-3.6-9A14 14 0 0 1 12 3z"></path></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>',
+  close: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="15" y1="5" x2="5" y2="15"></line><line x1="5" y1="5" x2="15" y2="15"></line></svg>',
   chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5"></path><path d="M4 19h16"></path><path d="M8 15v-4"></path><path d="M12 15V8"></path><path d="M16 15v-6"></path></svg>',
 };
 
 const state = {
   enabled: true,
+  trustedEnabled: true,
   pausedSites: [],
   filters: {},
   remoteMeta: {},
@@ -34,6 +38,7 @@ const state = {
   statsCurrent: null,
   statsDays: readStoredStatsRange(),
   autoUpdateInterval: 'default',
+  trustedMode: 'single',
 };
 
 const UI_LANG = (() => {
@@ -74,8 +79,22 @@ const els = {
   protectionDesc: document.getElementById('protection-desc'),
   activeLists: document.getElementById('active-lists'),
   pausedCount: document.getElementById('paused-count'),
-  pausedList: document.getElementById('paused-list'),
-  resumeAll: document.getElementById('resume-all'),
+  navTrustedCount: document.getElementById('nav-trusted-count'),
+  trustedMasterCard: document.getElementById('trusted-master-card'),
+  trustedToggle: document.getElementById('trusted-toggle'),
+  trustedToggleDesc: document.getElementById('trusted-toggle-desc'),
+  trustedAddCard: document.getElementById('trusted-add-card'),
+  trustedList: document.getElementById('trusted-list'),
+  trustedResumeAll: document.getElementById('trusted-resume-all'),
+  trustedMode: document.getElementById('trusted-add-mode'),
+  trustedAddForm: document.getElementById('trusted-add-form'),
+  trustedSingleWrap: document.getElementById('trusted-single-wrap'),
+  trustedBulkWrap: document.getElementById('trusted-bulk-wrap'),
+  trustedInput: document.getElementById('trusted-input'),
+  trustedTextarea: document.getElementById('trusted-textarea'),
+  trustedAddBtn: document.getElementById('trusted-add-btn'),
+  trustedAddHint: document.getElementById('trusted-add-hint'),
+  trustedStatus: document.getElementById('trusted-add-status'),
   filterCategories: document.getElementById('filter-categories'),
   filtersSummary: document.getElementById('filters-summary'),
   filterSearch: document.getElementById('filter-search'),
@@ -139,6 +158,10 @@ function applyI18n() {
   document.querySelectorAll('[data-i18n-aria-label]').forEach(el => {
     const value = message(el.getAttribute('data-i18n-aria-label'), '');
     if (value) el.setAttribute('aria-label', value);
+  });
+  document.querySelectorAll('[data-i18n-title]').forEach(el => {
+    const value = message(el.getAttribute('data-i18n-title'), '');
+    if (value) el.title = value;
   });
   document.title = `${message('panelTitle', 'Control Panel')} — ODAK`;
 }
@@ -388,10 +411,13 @@ function isLocalEcho(changes) {
   const pausedEcho =
     !(PAUSED_KEY in changes) ||
     sameSites(normalizePausedSites(changes[PAUSED_KEY].newValue), state.pausedSites);
+  const trustedEcho =
+    !(TRUSTED_ENABLED_KEY in changes) ||
+    (changes[TRUSTED_ENABLED_KEY].newValue !== false) === state.trustedEnabled;
   const filtersEcho =
     !(FILTERS_KEY in changes) ||
     sameFilters(changes[FILTERS_KEY].newValue, state.filters);
-  return masterEcho && pausedEcho && filtersEcho;
+  return masterEcho && pausedEcho && trustedEcho && filtersEcho;
 }
 
 // ── Data ──────────────────────────────────────────────────────────────────
@@ -422,13 +448,20 @@ async function loadState() {
   let stored = {};
 
   try {
-    stored = await _browser.storage.local.get([ADBLOCK_KEY, PAUSED_KEY, FILTERS_KEY, REMOTE_META_KEY]);
+    stored = await _browser.storage.local.get([
+      ADBLOCK_KEY,
+      PAUSED_KEY,
+      TRUSTED_ENABLED_KEY,
+      FILTERS_KEY,
+      REMOTE_META_KEY,
+    ]);
   } catch (e) {
     stored = {};
   }
 
   state.meta = meta;
   state.enabled = stored[ADBLOCK_KEY] !== false;
+  state.trustedEnabled = stored[TRUSTED_ENABLED_KEY] !== false;
   state.pausedSites = normalizePausedSites(stored[PAUSED_KEY]);
   state.filters = resolveFilters(meta, stored[FILTERS_KEY]);
   state.remoteMeta = stored[REMOTE_META_KEY] && typeof stored[REMOTE_META_KEY] === 'object'
@@ -950,7 +983,8 @@ function render() {
 
   renderStatus();
   renderMetrics();
-  renderPausedSites();
+  renderTrustedSites();
+  renderTrustedEnabled();
   renderFilters();
 }
 
@@ -972,6 +1006,7 @@ function renderMetrics() {
   const enabled = state.enabled ? enabledLists().length : 0;
   els.activeLists.textContent = `${enabled}/${total}`;
   els.pausedCount.textContent = String(state.pausedSites.length);
+  if (els.navTrustedCount) els.navTrustedCount.textContent = String(state.pausedSites.length);
   els.navFilterCount.textContent = String(total);
 }
 
@@ -979,10 +1014,61 @@ function enabledLists() {
   return state.meta.lists.filter(list => Boolean(state.filters[list.id]));
 }
 
-function renderPausedSites() {
-  els.pausedList.textContent = '';
+// ── Trusted sites ─────────────────────────────────────────────────────────
+
+function parseTrustedInput(raw) {
+  const hosts = [];
+  const invalid = [];
+  const seen = new Set();
+  const cleanedRaw = String(raw || '')
+    .split(/\r?\n/)
+    .map(line => line.replace(/(^|\s)[#!].*$/, '').trim())
+    .filter(Boolean)
+    .join('\n');
+
+  for (const token of cleanedRaw.split(/[\s,;]+/)) {
+    let value = token.trim().toLowerCase();
+    if (!value) continue;
+    value = value.replace(/^\*\./, '');
+    if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(value)) value = `http://${value}`;
+
+    let host = '';
+    try {
+      host = new URL(value).hostname;
+    } catch (e) {
+      host = '';
+    }
+    host = normalizeHost(host).replace(/\.+$/, '');
+
+    const valid = host && (
+      host === 'localhost' ||
+      /^\d{1,3}(\.\d{1,3}){3}$/.test(host) ||
+      /^(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}$/.test(host)
+    );
+    if (!valid) {
+      invalid.push(token.trim());
+      continue;
+    }
+    if (seen.has(host)) continue;
+    seen.add(host);
+    hosts.push(host);
+  }
+
+  return { hosts, invalid };
+}
+
+function setTrustedStatus(text, tone = '') {
+  if (!els.trustedStatus) return;
+  els.trustedStatus.textContent = text;
+  els.trustedStatus.classList.toggle('is-error', tone === 'error');
+  els.trustedStatus.classList.toggle('is-success', tone === 'success');
+}
+
+function renderTrustedSites() {
+  if (!els.trustedList) return;
+  els.trustedList.textContent = '';
   const sites = state.pausedSites;
-  els.resumeAll.hidden = sites.length === 0;
+  if (els.trustedResumeAll) els.trustedResumeAll.hidden = sites.length === 0;
 
   if (sites.length === 0) {
     const empty = document.createElement('div');
@@ -993,10 +1079,17 @@ function renderPausedSites() {
     icon.innerHTML = ICONS.check;
 
     const text = document.createElement('p');
-    text.textContent = message('panelNoPaused', 'No paused sites');
+    text.textContent = message('panelNoTrusted', 'No trusted sites');
 
-    empty.append(icon, text);
-    els.pausedList.appendChild(empty);
+    const hint = document.createElement('p');
+    hint.className = 'empty-hint';
+    hint.textContent = message(
+      'panelTrustedEmptyHint',
+      'Pause a site from the toolbar, or add one below.'
+    );
+
+    empty.append(icon, text, hint);
+    els.trustedList.appendChild(empty);
     return;
   }
 
@@ -1012,15 +1105,149 @@ function renderPausedSites() {
     name.className = 'host-name';
     name.textContent = site;
 
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.className = 'pill-btn';
-    button.dataset.site = site;
-    button.textContent = message('panelResume', 'Resume');
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.className = 'row-remove';
+    remove.dataset.site = site;
+    const label = message('panelTrustedRemove', 'Remove $1', [site]);
+    remove.setAttribute('aria-label', label);
+    remove.title = label;
+    remove.innerHTML = ICONS.close;
 
-    row.append(icon, name, button);
-    els.pausedList.appendChild(row);
+    row.append(icon, name, remove);
+    els.trustedList.appendChild(row);
   }
+}
+
+function renderTrustedEnabled() {
+  if (!els.trustedToggle) return;
+  const enabled = state.trustedEnabled;
+
+  els.trustedToggle.checked = enabled;
+  els.trustedMasterCard?.classList.toggle('is-off', !enabled);
+  els.navTrustedCount?.classList.toggle('is-off', !enabled);
+  if (els.trustedToggleDesc) {
+    els.trustedToggleDesc.textContent = enabled
+      ? message('panelTrustedToggleOn', 'Ads and trackers are allowed on the sites below.')
+      : message('panelTrustedToggleOff', 'Kept but not applied. Filtering runs everywhere.');
+  }
+
+  els.trustedAddCard?.classList.toggle('is-inactive', !enabled);
+  els.trustedList?.classList.toggle('is-inactive', !enabled);
+  if (!enabled) setTrustedStatus('');
+
+  if (els.trustedInput) els.trustedInput.disabled = !enabled;
+  if (els.trustedTextarea) els.trustedTextarea.disabled = !enabled;
+  if (els.trustedAddBtn) els.trustedAddBtn.disabled = !enabled;
+  if (els.trustedResumeAll) els.trustedResumeAll.disabled = !enabled;
+  els.trustedMode?.querySelectorAll('button[data-mode]').forEach(button => {
+    button.disabled = !enabled;
+  });
+  els.trustedList?.querySelectorAll('button').forEach(button => {
+    button.disabled = !enabled;
+  });
+}
+
+async function setTrustedEnabled(enabled) {
+  state.trustedEnabled = enabled;
+  renderTrustedEnabled();
+  try {
+    await _browser.storage.local.set({ [TRUSTED_ENABLED_KEY]: enabled });
+  } catch (e) { }
+}
+
+function setTrustedMode(mode) {
+  state.trustedMode = mode === 'bulk' ? 'bulk' : 'single';
+  const bulk = state.trustedMode === 'bulk';
+
+  if (els.trustedSingleWrap) els.trustedSingleWrap.hidden = bulk;
+  if (els.trustedBulkWrap) els.trustedBulkWrap.hidden = !bulk;
+
+  if (els.trustedMode) {
+    els.trustedMode.querySelectorAll('button[data-mode]').forEach(button => {
+      const active = button.dataset.mode === state.trustedMode;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  }
+
+  if (els.trustedAddBtn) {
+    els.trustedAddBtn.textContent = bulk
+      ? message('panelTrustedAddAll', 'Add all')
+      : message('panelTrustedAdd', 'Add');
+  }
+  if (els.trustedAddHint) {
+    els.trustedAddHint.textContent = bulk
+      ? message('panelTrustedBulkHint', 'One site per line. Commas also work.')
+      : message('panelTrustedSingleHint', 'Enter a domain. Filtering turns off there immediately.');
+  }
+
+  setTrustedStatus('');
+  (bulk ? els.trustedTextarea : els.trustedInput)?.focus();
+}
+
+async function addTrustedSites(raw) {
+  const { hosts, invalid } = parseTrustedInput(raw);
+  const notes = [];
+  let added = 0;
+
+  if (hosts.length > 0) {
+    const existing = new Set(state.pausedSites);
+    const fresh = hosts.filter(host => !existing.has(host));
+    const room = Math.max(0, ADBLOCK_MAX_TRUSTED - state.pausedSites.length);
+    const accepted = fresh.slice(0, room);
+
+    if (accepted.length > 0) {
+      added = accepted.length;
+      state.pausedSites = pruneTrustedSites([...state.pausedSites, ...accepted]);
+      await savePausedSites();
+      renderTrustedSites();
+      renderMetrics();
+      notes.push(message('panelTrustedAdded', '$1 added', [String(accepted.length)]));
+    }
+
+    if (fresh.length > accepted.length) {
+      notes.push(message(
+        'panelTrustedLimitReached',
+        'Limit of $1 trusted sites reached',
+        [String(ADBLOCK_MAX_TRUSTED)]
+      ));
+    } else if (fresh.length === 0) {
+      notes.push(message('panelTrustedAlready', 'Already trusted'));
+    }
+  }
+
+  if (invalid.length > 0) {
+    notes.push(message('panelTrustedInvalid', 'Enter a valid site like example.com'));
+  }
+
+  if (notes.length === 0) {
+    setTrustedStatus(message('panelTrustedInvalid', 'Enter a valid site like example.com'), 'error');
+    return;
+  }
+
+  const success = added > 0 && invalid.length === 0;
+  setTrustedStatus(notes.join(' · '), success ? 'success' : 'error');
+
+  if (added > 0) {
+    if (els.trustedInput) els.trustedInput.value = '';
+    if (els.trustedTextarea) els.trustedTextarea.value = '';
+    (state.trustedMode === 'bulk' ? els.trustedTextarea : els.trustedInput)?.focus();
+  }
+}
+
+function removeTrustedSite(site) {
+  state.pausedSites = state.pausedSites.filter(value => value !== site);
+  savePausedSites();
+  renderTrustedSites();
+  renderMetrics();
+}
+
+// A trusted parent already covers its subdomains, so keep only the shortest
+// entry when both end up in the list.
+function pruneTrustedSites(list) {
+  const sites = normalizePausedSites(list);
+  return sites.filter(site => !sites.some(other => other !== site && site.endsWith(`.${other}`)));
 }
 
 function renderFilters() {
@@ -1368,20 +1595,43 @@ function setupEvents() {
     _browser.runtime.sendMessage({ action: 'refreshRemoteFilter', listId }).catch(() => { });
   });
 
-  els.pausedList.addEventListener('click', event => {
-    const button = event.target.closest('button[data-site]');
-    if (!button) return;
-    const site = button.dataset.site;
-    state.pausedSites = state.pausedSites.filter(value => value !== site);
-    savePausedSites();
-    renderPausedSites();
-    renderMetrics();
+  els.trustedToggle?.addEventListener('change', () => {
+    setTrustedEnabled(els.trustedToggle.checked);
   });
 
-  els.resumeAll.addEventListener('click', () => {
+  els.trustedMode?.addEventListener('click', event => {
+    const button = event.target.closest('button[data-mode]');
+    if (!button) return;
+    setTrustedMode(button.dataset.mode);
+  });
+
+  els.trustedAddForm?.addEventListener('submit', event => {
+    event.preventDefault();
+    const raw = state.trustedMode === 'bulk'
+      ? els.trustedTextarea?.value
+      : els.trustedInput?.value;
+    addTrustedSites(raw);
+  });
+
+  els.trustedInput?.addEventListener('input', () => setTrustedStatus(''));
+  els.trustedTextarea?.addEventListener('input', () => setTrustedStatus(''));
+  els.trustedTextarea?.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && (event.metaKey || event.ctrlKey)) {
+      event.preventDefault();
+      els.trustedAddForm?.requestSubmit();
+    }
+  });
+
+  els.trustedList?.addEventListener('click', event => {
+    const button = event.target.closest('button[data-site]');
+    if (!button) return;
+    removeTrustedSite(button.dataset.site);
+  });
+
+  els.trustedResumeAll?.addEventListener('click', () => {
     state.pausedSites = [];
     savePausedSites();
-    renderPausedSites();
+    renderTrustedSites();
     renderMetrics();
   });
 
@@ -1412,7 +1662,7 @@ function setupEvents() {
         renderFilters();
       }
 
-      if (!changes[ADBLOCK_KEY] && !changes[PAUSED_KEY] && !changes[FILTERS_KEY]) return;
+      if (!changes[ADBLOCK_KEY] && !changes[PAUSED_KEY] && !changes[TRUSTED_ENABLED_KEY] && !changes[FILTERS_KEY]) return;
       if (isLocalEcho(changes)) return;
       loadState();
     });
@@ -1425,6 +1675,7 @@ const TAB_TITLE_KEYS = {
   general: ['panelGeneral', 'General'],
   stats: ['panelStatistics', 'Statistics'],
   filters: ['panelFilters', 'Filters'],
+  trusted: ['panelTrusted', 'Trusted Sites'],
   about: ['panelAbout', 'About'],
 };
 

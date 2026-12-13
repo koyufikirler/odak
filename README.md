@@ -50,7 +50,9 @@ ODAK is free and ad-free. If it helped you focus, consider supporting its develo
 
 Ad blocking is on out of the box. The popup shows one switch — no lists to choose,
 no levels to tune. If a site misbehaves, open the popup and use **Pause on this site**;
-everything returns to normal for that domain, and one click resumes blocking.
+everything returns to normal for that domain, the toolbar icon turns gray with a
+pause glyph, and one click resumes blocking. Paused domains are kept in the
+**Trusted Sites** list of the control panel.
 
 The blocklist is compiled by the browser (`declarativeNetRequest`), so blocked
 requests never reach a content script and cost effectively nothing per page.
@@ -60,7 +62,13 @@ requests never reach a content script and cost effectively nothing per page.
 Open the popup and choose **Manage filters** (or use the extension's Options page)
 to open the control panel:
 
-- **General** — the main protection switch and every site you have paused.
+- **General** — the main protection switch, active list and trusted site counts,
+  and the automatic update schedule.
+- **Trusted Sites** — every domain where ads and trackers are allowed, with a
+  master switch that temporarily disables the whole list without losing it. Add
+  a single site from the text field or paste a list into the text area, and
+  remove a site (or resume all) at any time. Sites paused from the toolbar
+  appear here automatically.
 - **Statistics** — a private, on-device record of what you have removed:
   lifetime totals, a daily chart with 7/14/30-day ranges that separates what
   you hid from what ODAK cleaned automatically, a period-over-period

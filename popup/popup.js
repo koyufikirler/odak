@@ -71,7 +71,9 @@ let currentView = 'main';
 const SHORTCUT_STORAGE_KEY = 'dh_keyboardShortcuts';
 const ADBLOCK_STORAGE_KEY = 'dh_adBlocking';
 const ADBLOCK_PAUSED_KEY = 'dh_adBlockSites';
+const ADBLOCK_TRUSTED_KEY = 'dh_trustedSitesEnabled';
 let adBlockEnabled = true;
+let adBlockTrustedEnabled = true;
 let adBlockPausedSites = [];
 let adBlockHost = '';
 // Use the platform's conventional modifier for the primary shortcuts:
@@ -482,7 +484,7 @@ async function loadAdBlockState() {
 
   try {
     const [stored, tabs] = await Promise.all([
-      _browser.storage.local.get([ADBLOCK_STORAGE_KEY, ADBLOCK_PAUSED_KEY]),
+      _browser.storage.local.get([ADBLOCK_STORAGE_KEY, ADBLOCK_PAUSED_KEY, ADBLOCK_TRUSTED_KEY]),
       _browser.tabs.query({ active: true, currentWindow: true }),
     ]);
     data = stored || {};
@@ -493,6 +495,7 @@ async function loadAdBlockState() {
   } catch (e) { }
 
   adBlockEnabled = data[ADBLOCK_STORAGE_KEY] !== false;
+  adBlockTrustedEnabled = data[ADBLOCK_TRUSTED_KEY] !== false;
   adBlockPausedSites = Array.isArray(data[ADBLOCK_PAUSED_KEY])
     ? data[ADBLOCK_PAUSED_KEY].map(normalizeHost).filter(Boolean)
     : [];
@@ -501,12 +504,14 @@ async function loadAdBlockState() {
 }
 
 function renderAdBlockUI() {
-  const paused = adBlockEnabled && isAdBlockPaused();
+  const paused = adBlockEnabled && adBlockTrustedEnabled && isAdBlockPaused();
   adBlockCheckbox.checked = adBlockEnabled;
-  adBlockCard.classList.toggle('is-muted', !adBlockEnabled || paused);
+  adBlockCard.classList.toggle('is-muted', !adBlockEnabled || !adBlockTrustedEnabled || paused);
 
   if (!adBlockEnabled) {
     adBlockStatus.textContent = message('adblockInactive', 'Off — ads and trackers are allowed');
+  } else if (!adBlockTrustedEnabled) {
+    adBlockStatus.textContent = message('adblockTrustedOff', 'Trusted sites are off');
   } else if (paused) {
     adBlockStatus.textContent = message('adblockPaused', 'Paused on this site');
   } else {
@@ -518,9 +523,11 @@ function renderAdBlockUI() {
   const canPause = Boolean(adBlockHost) && adBlockEnabled;
   adBlockSiteBtn.hidden = !canPause;
   if (canPause) {
-    adBlockSiteBtn.textContent = paused
-      ? message('adblockResume', 'Resume on this site')
-      : message('adblockPause', 'Pause on this site');
+    adBlockSiteBtn.textContent = !adBlockTrustedEnabled
+      ? message('adblockTrustedEnable', 'Enable trusted sites')
+      : paused
+        ? message('adblockResume', 'Resume on this site')
+        : message('adblockPause', 'Pause on this site');
   }
 }
 
@@ -534,6 +541,15 @@ adBlockCheckbox.addEventListener('change', async () => {
 
 adBlockSiteBtn.addEventListener('click', async () => {
   if (!adBlockHost) return;
+
+  if (!adBlockTrustedEnabled) {
+    adBlockTrustedEnabled = true;
+    renderAdBlockUI();
+    try {
+      await _browser.storage.local.set({ [ADBLOCK_TRUSTED_KEY]: true });
+    } catch (e) { }
+    return;
+  }
 
   if (isAdBlockPaused()) {
     adBlockPausedSites = adBlockPausedSites.filter(site => !siteMatchesHost(site, adBlockHost));

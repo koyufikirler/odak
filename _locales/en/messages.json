@@ -595,5 +595,92 @@
   },
   "filterAdguardMailTrackingProtectionDesc": {
     "message": "Blocks tracking pixels and mail campaign trackers in emails. Served from a local copy; the remote source is only checked when you press Refresh."
+  },
+  "panelTrusted": {
+    "message": "Trusted Sites"
+  },
+  "panelTrustedLede": {
+    "message": "Ads and trackers are allowed on these sites, exactly as the site intends."
+  },
+  "panelTrustedCount": {
+    "message": "Trusted sites"
+  },
+  "panelTrustedNote": {
+    "message": "Sites paused from the toolbar appear here automatically."
+  },
+  "panelNoTrusted": {
+    "message": "No trusted sites"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "Pause a site from the toolbar, or add one below."
+  },
+  "panelTrustedResumeAll": {
+    "message": "Resume all"
+  },
+  "panelTrustedRemove": {
+    "message": "Remove $1"
+  },
+  "panelAddTrustedTitle": {
+    "message": "Add a site"
+  },
+  "panelTrustedModeSingle": {
+    "message": "One at a time"
+  },
+  "panelTrustedModeBulk": {
+    "message": "Paste a list"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "Add"
+  },
+  "panelTrustedAddAll": {
+    "message": "Add all"
+  },
+  "panelTrustedAdded": {
+    "message": "$1 added"
+  },
+  "panelTrustedAlready": {
+    "message": "Already trusted"
+  },
+  "panelTrustedInvalid": {
+    "message": "Enter a valid site like example.com"
+  },
+  "panelTrustedLimitReached": {
+    "message": "Limit of $1 trusted sites reached"
+  },
+  "panelTrustedSingleHint": {
+    "message": "Enter a domain. Filtering turns off there immediately."
+  },
+  "panelTrustedBulkHint": {
+    "message": "One site per line. Commas also work."
+  },
+  "panelTrustedInputLabel": {
+    "message": "Site address"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "Site addresses, one per line"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "Trusted sites"
+  },
+  "panelTrustedToggleOn": {
+    "message": "Ads and trackers are allowed on the sites below."
+  },
+  "panelTrustedToggleOff": {
+    "message": "Kept but not applied. Filtering runs everywhere."
+  },
+  "panelTrustedListTitle": {
+    "message": "Site list"
+  },
+  "adblockTrustedOff": {
+    "message": "Trusted sites are off"
+  },
+  "adblockTrustedEnable": {
+    "message": "Enable trusted sites"
   }
 }

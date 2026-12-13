@@ -75,6 +75,7 @@
   const SHORTCUT_STORAGE_KEY = 'dh_keyboardShortcuts';
   const ADBLOCK_STORAGE_KEY = 'dh_adBlocking';
   const ADBLOCK_PAUSED_KEY = 'dh_adBlockSites';
+  const ADBLOCK_TRUSTED_KEY = 'dh_trustedSitesEnabled';
   const ADBLOCK_OFF_CLASS = 'dh-adblock-off';
   // Use the platform's conventional modifier for the primary shortcuts:
   //   macOS  -> Command (⌘ / Meta)
@@ -173,7 +174,7 @@
         };
         updateActionBarShortcutLabel();
       }
-      if (changes[ADBLOCK_STORAGE_KEY] || changes[ADBLOCK_PAUSED_KEY]) {
+      if (changes[ADBLOCK_STORAGE_KEY] || changes[ADBLOCK_PAUSED_KEY] || changes[ADBLOCK_TRUSTED_KEY]) {
         loadAdBlockState();
       }
     });
@@ -230,9 +231,9 @@
     return pausedSites.some(site => host === site || host.endsWith(`.${site}`));
   }
 
-  function applyAdBlockState(enabled, pausedSites) {
+  function applyAdBlockState(enabled, trustedEnabled, pausedSites) {
     let off = !enabled;
-    if (!off) off = isCurrentSitePaused(pausedSites);
+    if (!off && trustedEnabled) off = isCurrentSitePaused(pausedSites);
     const wasOff = !adBlockApplied;
     adBlockApplied = !off;
     try {
@@ -245,14 +246,15 @@
 
   async function loadAdBlockState() {
     const requestId = ++adBlockRequestId;
-    const data = await storageGet([ADBLOCK_STORAGE_KEY, ADBLOCK_PAUSED_KEY]);
+    const data = await storageGet([ADBLOCK_STORAGE_KEY, ADBLOCK_PAUSED_KEY, ADBLOCK_TRUSTED_KEY]);
     // A newer toggle may have landed while this read was in flight.
     if (requestId !== adBlockRequestId) return;
     const enabled = data[ADBLOCK_STORAGE_KEY] !== false;
+    const trustedEnabled = data[ADBLOCK_TRUSTED_KEY] !== false;
     const pausedSites = Array.isArray(data[ADBLOCK_PAUSED_KEY])
       ? data[ADBLOCK_PAUSED_KEY].map(normalizeHost).filter(Boolean)
       : [];
-    applyAdBlockState(enabled, pausedSites);
+    applyAdBlockState(enabled, trustedEnabled, pausedSites);
   }
 
   // Count what the cosmetic sheet collapsed. Ads often arrive after load on

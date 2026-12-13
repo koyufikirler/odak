@@ -14,6 +14,7 @@
   --line-strong: rgba(0, 0, 0, 0.12);
   --accent: #7c3aed;
   --accent-soft: rgba(124, 58, 237, 0.09);
+  --accent-contrast: #ffffff;
   --green: #34c759;
   --green-text: #248a3d;
   --green-soft: rgba(52, 199, 89, 0.13);
@@ -41,6 +42,7 @@
     --line-strong: rgba(255, 255, 255, 0.14);
     --accent: #c4a7ff;
     --accent-soft: rgba(196, 167, 255, 0.12);
+    --accent-contrast: #1d1d1f;
     --green: #30d158;
     --green-text: #6ee787;
     --green-soft: rgba(48, 209, 88, 0.14);
@@ -199,6 +201,10 @@ a:hover {
   font-size: 10.5px;
   font-weight: 600;
   line-height: 1.5;
+}
+
+.nav-badge.is-off {
+  opacity: 0.45;
 }
 
 .sidebar-foot {
@@ -600,7 +606,7 @@ a:hover {
   color: var(--text);
 }
 
-/* ── Paused sites ───────────────────────────────────────────────────────── */
+/* ── Host rows & trusted sites ──────────────────────────────────────────── */
 
 .text-btn {
   padding: 3px 4px;
@@ -703,6 +709,197 @@ a:hover {
   margin: 0;
   color: var(--text-3);
   font-size: 12.5px;
+}
+
+.empty .empty-hint {
+  margin-top: -3px;
+  color: var(--text-3);
+  font-size: 11.5px;
+  line-height: 1.4;
+  opacity: 0.85;
+}
+
+/* ── Trusted sites ─────────────────────────────────────────────────────── */
+
+.trusted-master-card.is-off .trusted-master-icon {
+  background: linear-gradient(135deg, #a1a1a6, #636366);
+  box-shadow: none;
+}
+
+.is-inactive {
+  opacity: 0.5;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.trusted-field:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.primary-btn:disabled,
+.segmented button:disabled,
+.row-remove:disabled,
+.text-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.row-remove {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-3);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+
+.row-remove:hover {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.row-remove:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.row-remove svg {
+  width: 14px;
+  height: 14px;
+}
+
+.trusted-add-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px 22px;
+}
+
+.trusted-mode {
+  display: flex;
+  align-self: stretch;
+}
+
+.trusted-mode button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  padding: 7px 12px;
+}
+
+.trusted-mode button svg {
+  width: 15px;
+  height: 15px;
+}
+
+.trusted-add-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.trusted-field-wrap[hidden] {
+  display: none;
+}
+
+.trusted-field {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 13.5px;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.trusted-field::placeholder {
+  color: var(--text-3);
+}
+
+.trusted-field:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: var(--card);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.trusted-textarea {
+  min-height: 112px;
+  resize: vertical;
+  line-height: 1.5;
+  font-family: inherit;
+}
+
+.trusted-add-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.trusted-status {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  min-height: 16px;
+  color: var(--text-3);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.trusted-status.is-error {
+  color: var(--danger);
+}
+
+.trusted-status.is-success {
+  color: var(--green-text);
+}
+
+.trusted-hint {
+  margin: 0;
+  color: var(--text-3);
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+.primary-btn {
+  flex-shrink: 0;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.16s ease, transform 0.12s ease;
+}
+
+.primary-btn:hover {
+  opacity: 0.9;
+}
+
+.primary-btn:active {
+  transform: scale(0.97);
+}
+
+.primary-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 /* ── Filters ────────────────────────────────────────────────────────────── */

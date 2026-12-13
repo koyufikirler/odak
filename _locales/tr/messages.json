@@ -595,5 +595,92 @@
   },
   "filterAdguardMailTrackingProtectionDesc": {
     "message": "E-postalardaki izleme piksellerini ve kampanya takipçilerini engeller. Yerel kopyadan yüklenir; uzak kaynak yalnızca Yenile'ye bastığınızda kontrol edilir."
+  },
+  "panelTrusted": {
+    "message": "Güvenilen Siteler"
+  },
+  "panelTrustedLede": {
+    "message": "Bu sitelerde reklamlar ve izleyiciler, sitenin kendi düzenine bırakılır."
+  },
+  "panelTrustedCount": {
+    "message": "Güvenilen siteler"
+  },
+  "panelTrustedNote": {
+    "message": "Araç çubuğundan duraklattığınız siteler burada otomatik görünür."
+  },
+  "panelNoTrusted": {
+    "message": "Güvenilen site yok"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "Araç çubuğundan bir siteyi duraklatın veya aşağıdan ekleyin."
+  },
+  "panelTrustedResumeAll": {
+    "message": "Tümünü sürdür"
+  },
+  "panelTrustedRemove": {
+    "message": "$1 sitesini kaldır"
+  },
+  "panelAddTrustedTitle": {
+    "message": "Site ekle"
+  },
+  "panelTrustedModeSingle": {
+    "message": "Tek tek"
+  },
+  "panelTrustedModeBulk": {
+    "message": "Liste olarak"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "ornek.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "ornek.com\nhaber.ornek.org\nmagaza.ornek.net"
+  },
+  "panelTrustedAdd": {
+    "message": "Ekle"
+  },
+  "panelTrustedAddAll": {
+    "message": "Tümünü ekle"
+  },
+  "panelTrustedAdded": {
+    "message": "$1 site eklendi"
+  },
+  "panelTrustedAlready": {
+    "message": "Zaten güvenilen sitelerde"
+  },
+  "panelTrustedInvalid": {
+    "message": "ornek.com gibi geçerli bir site girin"
+  },
+  "panelTrustedLimitReached": {
+    "message": "$1 güvenilen site sınırına ulaşıldı"
+  },
+  "panelTrustedSingleHint": {
+    "message": "Bir alan adı girin. Filtreleme o sitede hemen kapanır."
+  },
+  "panelTrustedBulkHint": {
+    "message": "Her satıra bir site. Virgülle de ayırabilirsiniz."
+  },
+  "panelTrustedInputLabel": {
+    "message": "Site adresi"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "Satır başına bir site adresi"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "Güvenilen siteler"
+  },
+  "panelTrustedToggleOn": {
+    "message": "Aşağıdaki sitelerde reklamlar ve izleyiciler engellenmez."
+  },
+  "panelTrustedToggleOff": {
+    "message": "Liste saklanır ama uygulanmaz. Filtreleme her sitede sürer."
+  },
+  "panelTrustedListTitle": {
+    "message": "Site listesi"
+  },
+  "adblockTrustedOff": {
+    "message": "Güvenilen siteler kapalı"
+  },
+  "adblockTrustedEnable": {
+    "message": "Güvenilen siteleri aç"
   }
 }

@@ -52,6 +52,16 @@
           <span class="nav-badge" id="nav-filter-count">0</span>
         </button>
 
+        <button class="nav-item" type="button" data-tab="trusted">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="M9 12l2 2 4-4"></path>
+          </svg>
+          <span data-i18n="panelTrusted">Trusted Sites</span>
+          <span class="nav-badge" id="nav-trusted-count">0</span>
+        </button>
+
         <button class="nav-item" type="button" data-tab="about">
           <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -106,7 +116,7 @@
           <div class="metric-divider"></div>
           <div class="metric">
             <span class="metric-value" id="paused-count">0</span>
-            <span class="metric-label" data-i18n="panelPausedCount">Paused sites</span>
+            <span class="metric-label" data-i18n="panelTrustedCount">Trusted sites</span>
           </div>
         </div>
 
@@ -137,17 +147,6 @@
               </div>
             </div>
           </div>
-        </div>
-
-        <div class="group">
-          <div class="group-head">
-            <h2 data-i18n="panelPausedSites">Paused sites</h2>
-            <button class="text-btn" id="resume-all" type="button" data-i18n="panelResumeAll" hidden>Resume all</button>
-          </div>
-          <div class="group-card list-card" id="paused-list"></div>
-          <p class="group-foot" data-i18n="panelPausedDesc">
-            Ad blocking is off on these sites. Everything else stays protected.
-          </p>
         </div>
       </section>
 
@@ -264,6 +263,99 @@
         <p class="note" data-i18n="panelFiltersNote">
           Changes apply instantly. Disabling a list stops its network rules; nothing else changes.
         </p>
+      </section>
+
+      <!-- Trusted Sites -->
+      <section class="tab-panel" id="tab-trusted">
+        <p class="lede" data-i18n="panelTrustedLede">
+          Ads and trackers are allowed on these sites, exactly as the site intends.
+        </p>
+
+        <div class="group">
+          <div class="group-card protection-card trusted-master-card" id="trusted-master-card">
+            <div class="protection-icon trusted-master-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <div class="protection-copy">
+              <h2 data-i18n="panelTrustedToggleTitle">Trusted sites</h2>
+              <p id="trusted-toggle-desc" data-i18n="panelTrustedToggleOn">
+                Ads and trackers are allowed on the sites below.</p>
+            </div>
+            <label class="switch" data-i18n-aria-label="panelTrustedToggleTitle" aria-label="Toggle trusted sites">
+              <input type="checkbox" id="trusted-toggle" checked />
+              <span class="switch-track"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="group">
+          <div class="group-head">
+            <h2 data-i18n="panelTrustedListTitle">Site list</h2>
+            <button class="text-btn" id="trusted-resume-all" type="button" data-i18n="panelTrustedResumeAll" hidden>
+              Resume all</button>
+          </div>
+          <div class="group-card list-card" id="trusted-list"></div>
+          <p class="group-foot" data-i18n="panelTrustedNote">
+            Sites paused from the toolbar appear here automatically.
+          </p>
+        </div>
+
+        <div class="group">
+          <div class="group-head">
+            <h2 data-i18n="panelAddTrustedTitle">Add a site</h2>
+          </div>
+          <div class="group-card trusted-add-card" id="trusted-add-card">
+            <div class="segmented trusted-mode" id="trusted-add-mode" role="group" aria-label="Add mode">
+              <button type="button" data-mode="single" class="active" aria-pressed="true"
+                data-i18n-aria-label="panelTrustedModeSingle" data-i18n-title="panelTrustedModeSingle"
+                aria-label="One at a time" title="One at a time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  aria-hidden="true">
+                  <path d="M12 5v14"></path>
+                  <path d="M5 12h14"></path>
+                </svg>
+              </button>
+              <button type="button" data-mode="bulk" aria-pressed="false"
+                data-i18n-aria-label="panelTrustedModeBulk" data-i18n-title="panelTrustedModeBulk"
+                aria-label="Paste a list" title="Paste a list">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  aria-hidden="true">
+                  <path d="M9 6h12"></path>
+                  <path d="M9 12h12"></path>
+                  <path d="M9 18h12"></path>
+                  <path d="M4 6h.01"></path>
+                  <path d="M4 12h.01"></path>
+                  <path d="M4 18h.01"></path>
+                </svg>
+              </button>
+            </div>
+            <form class="trusted-add-form" id="trusted-add-form">
+              <div class="trusted-field-wrap" id="trusted-single-wrap">
+                <input type="text" id="trusted-input" class="trusted-field"
+                  data-i18n-placeholder="panelTrustedInputPlaceholder"
+                  data-i18n-aria-label="panelTrustedInputLabel" aria-label="Site address" placeholder="example.com"
+                  autocomplete="off" autocapitalize="off" spellcheck="false" />
+              </div>
+              <div class="trusted-field-wrap" id="trusted-bulk-wrap" hidden>
+                <textarea id="trusted-textarea" class="trusted-field trusted-textarea" rows="5"
+                  data-i18n-placeholder="panelTrustedBulkPlaceholder"
+                  data-i18n-aria-label="panelTrustedBulkLabel" aria-label="Site addresses, one per line"
+                  placeholder="example.com&#10;news.example.org" spellcheck="false"></textarea>
+              </div>
+              <div class="trusted-add-foot">
+                <p class="trusted-status" id="trusted-add-status" role="status" aria-live="polite"></p>
+                <button type="submit" class="primary-btn" id="trusted-add-btn" data-i18n="panelTrustedAdd">Add</button>
+              </div>
+              <p class="trusted-hint" id="trusted-add-hint" data-i18n="panelTrustedSingleHint">
+                Enter a domain. Filtering turns off there immediately.
+              </p>
+            </form>
+          </div>
+        </div>
       </section>
 
       <!-- About -->
