@@ -43,7 +43,7 @@ const ADBLOCK_REMOTE_RULES_PREFIX = 'dh_remoteFilterRules_';
 const ADBLOCK_REMOTE_TTL_MS = 24 * 60 * 60 * 1000;
 // Bump when the remote-list parser learns new syntax so cached conversions are
 // rebuilt instead of being reused for a full TTL.
-const ADBLOCK_REMOTE_PARSER_VERSION = 2;
+const ADBLOCK_REMOTE_PARSER_VERSION = 3;
 const ADBLOCK_ALLOW_RULE_BASE = 10000;
 const ADBLOCK_MAX_PAUSED_SITES = 100;
 const ADBLOCK_REMOTE_RULE_BASE = 20000;
@@ -235,6 +235,7 @@ function parseRemoteOptions(raw) {
     thirdParty: false,
     firstParty: false,
     important: false,
+    hasRemoveparam: false,
   };
   if (!raw) return opts;
 
@@ -282,6 +283,7 @@ function parseRemoteOptions(raw) {
     // AdGuard's `$removeparam` strips query parameters. DNR has no equivalent
     // action, so ignore this option and convert the rest of the rule instead.
     if (key === 'removeparam') {
+      opts.hasRemoveparam = true;
       continue;
     }
     if (REMOTE_SKIP_OPTIONS.has(key)) return null;
@@ -315,6 +317,15 @@ function convertRemoteLine(line, isException, bareHost) {
 
   const opts = parseRemoteOptions(optionsRaw);
   if (!opts) return null;
+
+  // `$removeparam` is cosmetic (uBlock Origin / AdGuard only) and DNR has no
+  // param-removal action. A line whose only option is removeparam (with at
+  // most doc / type-scoping noise) has no DNR equivalent, so skip it.
+  // Converting it anyway turns its URL pattern into a block rule, which
+  // would block the matched hosts/URLs (e.g. google.com, gmail endpoints).
+  if (opts.hasRemoveparam && !opts.types.length && !opts.thirdParty && !opts.firstParty && !opts.important && !opts.initiators.length && !opts.excludedInitiators.length) {
+    return null;
+  }
 
   const condition = {};
   const effectivePattern = bareHost ? `||${pattern}^` : pattern;
