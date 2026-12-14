@@ -682,5 +682,11 @@
   },
   "adblockTrustedEnable": {
     "message": "Enable trusted sites"
+  },
+  "filterPhishingName": {
+    "message": "Phishing URL Blocklist"
+  },
+  "filterPhishingDesc": {
+    "message": "Blocks phishing and credential-stealing sites. Served from a local copy; the remote source is only checked when you press Refresh."
   }
 }

@@ -220,6 +220,19 @@
       "attribution": "URLhaus"
     },
     {
+      "id": "phishing",
+      "remoteUrl": "https://malware-filter.gitlab.io/malware-filter/phishing-filter.txt",
+      "localFile": "rules/phishing.txt",
+      "category": "security",
+      "nameKey": "filterPhishingName",
+      "descKey": "filterPhishingDesc",
+      "defaultEnabled": false,
+      "recommended": false,
+      "attribution": "malware-filter",
+      "manualUpdateOnly": true,
+      "seedEtag": "\"23f3aa3a32daac3e8d880e0f6ad29d5191827b08ca2f320c6e852095d1051cd9\""
+    },
+    {
       "id": "badware",
       "remoteUrl": "https://raw.githubusercontent.com/uBlockOrigin/uAssetsCDN/master/filters/badware.txt",
       "localFile": "rules/badware.txt",

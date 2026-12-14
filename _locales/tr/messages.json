@@ -682,5 +682,11 @@
   },
   "adblockTrustedEnable": {
     "message": "Güvenilen siteleri aç"
+  },
+  "filterPhishingName": {
+    "message": "Phishing URL Blocklist"
+  },
+  "filterPhishingDesc": {
+    "message": "Kimlik avı ve sahte giriş sayfalarını engeller. Yerel kopyadan yüklenir; uzak kaynak yalnızca Yenile'ye bastığınızda kontrol edilir."
   }
 }

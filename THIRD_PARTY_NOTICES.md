@@ -71,6 +71,18 @@ The list is served from its bundled local copy; the remote URL is only polled to
 detect upstream changes, and the local copy is replaced only when a newer
 version is reported.
 
+## Phishing URL Blocklist
+
+`rules/phishing.txt` is the bundled local copy of the
+[Phishing URL Blocklist](https://gitlab.com/malware-filter/phishing-filter)
+maintained by the malware-filter project. The filter data is licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); it aggregates
+data from OpenPhish, IPThreat and PhishTank, each under its own terms.
+
+The list is always served from its bundled local copy. The remote source is not
+contacted in the background; it is checked only when the user presses Refresh,
+and the local copy is replaced only when an upstream change is reported.
+
 ## Regional filter lists
 
 The regional rulesets in `rules/reg_*.json` are declarativeNetRequest conversions

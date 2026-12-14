@@ -117,6 +117,7 @@ rules/easylist.txt      # EasyList        (https://easylist.to/easylist/easylist
 rules/easyprivacy.txt   # EasyPrivacy     (https://easylist.to/easylist/easyprivacy.txt)
 rules/pgl.txt            # Peter Lowe's Blocklist (https://pgl.yoyo.org/adservers/)
 rules/badware.txt        # uBlock Origin – Badware risks (https://github.com/uBlockOrigin/uAssets)
+rules/phishing.txt       # Phishing URL Blocklist (https://gitlab.com/malware-filter/phishing-filter)
 rules/legitimate-url-shortener.txt  # Legitimate URL Shortener (https://github.com/DandelionSprout/adfilt)
 rules/lan-block.txt      # Block Outsider Intrusion into LAN (https://github.com/uBlockOrigin/uAssets)
 rules/adguard-tracking-protection.txt  # AdGuard Tracking Protection (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
@@ -144,12 +145,15 @@ has already been downloaded.
   and only re-downloaded when the remote source reports a newer version. The same
   holds for URL Tracking Filter: it is served from its bundled local copy
   (`rules/url-tracking-filter.txt`) and only re-downloaded when the remote source
-  reports a newer version. AdGuard Email Tracking Protection is stricter: it is
-  always served from its bundled local copy (`rules/adguard-mail-tracking-protection.txt`)
-  and its remote source is never contacted in the background.
+  reports a newer version. The same holds for the Phishing URL Blocklist: it is
+  served from its bundled local copy (`rules/phishing.txt`) and only re-downloaded
+  when the remote source reports a newer version. AdGuard Email Tracking Protection
+  is stricter: it is always served from its bundled local copy
+  (`rules/adguard-mail-tracking-protection.txt`) and its remote source is never
+  contacted in the background.
 - **Check for updates** (Filters tab): runs the same update check on demand and
   reports the outcome. Lists marked as manual-update-only, such as AdGuard Email
-  Tracking Protection, are skipped here as well.
+  Tracking Protection and the Phishing URL Blocklist, are skipped here as well.
 - **Automatic check**: the service worker polls enabled local-file lists every
   24 hours (matching the remote rules cache TTL) and applies lists that changed.
   Manual-update-only lists are never polled automatically.
@@ -206,3 +210,13 @@ extension. The remote URL is only polled to detect upstream changes; the local
 copy is what feeds the blocking engine, and it is replaced only when the remote
 source reports a newer version (via the conditional `If-None-Match` check behind
 the **Refresh** button).
+
+### Phishing URL Blocklist
+
+The Phishing URL Blocklist is maintained in the
+[malware-filter project](https://gitlab.com/malware-filter/phishing-filter) and
+ships as a local file (`rules/phishing.txt`) inside the extension. It is always
+served from that local copy and is never polled in the background. The remote
+source is contacted only when the user presses **Refresh**; a conditional
+`If-None-Match` request means an unchanged list answers `304 Not Modified` and
+no file body is downloaded.

@@ -416,6 +416,23 @@ const LISTS = [
     attribution: 'URLhaus',
   },
   {
+    id: 'phishing',
+    // The Phishing URL Blocklist ships as a local file inside the extension
+    // (rules/phishing.txt) and is served from there. It is manual-update-only:
+    // the remote source is contacted only when the user presses Refresh, and a
+    // conditional request (If-None-Match) avoids re-downloading an unchanged
+    // list.
+    localFile: 'rules/phishing.txt',
+    remoteUrl: 'https://malware-filter.gitlab.io/malware-filter/phishing-filter.txt',
+    category: 'security',
+    nameKey: 'filterPhishingName',
+    descKey: 'filterPhishingDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'malware-filter',
+    manualUpdateOnly: true,
+  },
+  {
     id: 'badware',
     // The uBlock Origin – Badware risks list ships as a local file inside the
     // extension (rules/badware.txt) and is served from there; the remote URL is
