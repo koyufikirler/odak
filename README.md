@@ -118,6 +118,7 @@ rules/easyprivacy.txt   # EasyPrivacy     (https://easylist.to/easylist/easypriv
 rules/pgl.txt            # Peter Lowe's Blocklist (https://pgl.yoyo.org/adservers/)
 rules/badware.txt        # uBlock Origin – Badware risks (https://github.com/uBlockOrigin/uAssets)
 rules/phishing.txt       # Phishing URL Blocklist (https://gitlab.com/malware-filter/phishing-filter)
+rules/scam-blocklist.txt # Scam Blocklist by DurableNapkin (https://github.com/durablenapkin/scamblocklist)
 rules/legitimate-url-shortener.txt  # Legitimate URL Shortener (https://github.com/DandelionSprout/adfilt)
 rules/lan-block.txt      # Block Outsider Intrusion into LAN (https://github.com/uBlockOrigin/uAssets)
 rules/adguard-tracking-protection.txt  # AdGuard Tracking Protection (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
@@ -147,13 +148,17 @@ has already been downloaded.
   (`rules/url-tracking-filter.txt`) and only re-downloaded when the remote source
   reports a newer version. The same holds for the Phishing URL Blocklist: it is
   served from its bundled local copy (`rules/phishing.txt`) and only re-downloaded
-  when the remote source reports a newer version. AdGuard Email Tracking Protection
+  when the remote source reports a newer version. The same holds for the Scam
+  Blocklist by DurableNapkin: it is served from its bundled local copy
+  (`rules/scam-blocklist.txt`) and only re-downloaded when the remote source
+  reports a newer version. AdGuard Email Tracking Protection
   is stricter: it is always served from its bundled local copy
   (`rules/adguard-mail-tracking-protection.txt`) and its remote source is never
   contacted in the background.
 - **Check for updates** (Filters tab): runs the same update check on demand and
   reports the outcome. Lists marked as manual-update-only, such as AdGuard Email
-  Tracking Protection and the Phishing URL Blocklist, are skipped here as well.
+  Tracking Protection, the Phishing URL Blocklist and the Scam Blocklist by
+  DurableNapkin, are skipped here as well.
 - **Automatic check**: the service worker polls enabled local-file lists every
   24 hours (matching the remote rules cache TTL) and applies lists that changed.
   Manual-update-only lists are never polled automatically.
@@ -218,5 +223,15 @@ The Phishing URL Blocklist is maintained in the
 ships as a local file (`rules/phishing.txt`) inside the extension. It is always
 served from that local copy and is never polled in the background. The remote
 source is contacted only when the user presses **Refresh**; a conditional
+`If-None-Match` request means an unchanged list answers `304 Not Modified` and
+no file body is downloaded.
+
+### Scam Blocklist by DurableNapkin
+
+The Scam Blocklist by DurableNapkin is maintained in the
+[scamblocklist repository](https://github.com/durablenapkin/scamblocklist) and
+ships as a local file (`rules/scam-blocklist.txt`) inside the extension. It is
+always served from that local copy and is never polled in the background. The
+remote source is contacted only when the user presses **Refresh**; a conditional
 `If-None-Match` request means an unchanged list answers `304 Not Modified` and
 no file body is downloaded.

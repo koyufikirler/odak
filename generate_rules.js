@@ -433,6 +433,23 @@ const LISTS = [
     manualUpdateOnly: true,
   },
   {
+    id: 'scam-blocklist',
+    // The Scam Blocklist by DurableNapkin ships as a local file inside the
+    // extension (rules/scam-blocklist.txt) and is served from there. It is
+    // manual-update-only: the remote source is contacted only when the user
+    // presses Refresh, and a conditional request (If-None-Match) avoids
+    // re-downloading an unchanged list.
+    localFile: 'rules/scam-blocklist.txt',
+    remoteUrl: 'https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt',
+    category: 'security',
+    nameKey: 'filterScamBlocklistName',
+    descKey: 'filterScamBlocklistDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'DurableNapkin',
+    manualUpdateOnly: true,
+  },
+  {
     id: 'badware',
     // The uBlock Origin – Badware risks list ships as a local file inside the
     // extension (rules/badware.txt) and is served from there; the remote URL is

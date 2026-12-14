@@ -688,5 +688,11 @@
   },
   "filterPhishingDesc": {
     "message": "Kimlik avı ve sahte giriş sayfalarını engeller. Yerel kopyadan yüklenir; uzak kaynak yalnızca Yenile'ye bastığınızda kontrol edilir."
+  },
+  "filterScamBlocklistName": {
+    "message": "Scam Blocklist by DurableNapkin"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "Dolandırıcılık yapan sahte alışveriş ve kimlik avı sitelerini engeller. Yerel kopyadan yüklenir; uzak kaynak yalnızca Yenile'ye bastığınızda kontrol edilir."
   }
 }

@@ -233,6 +233,19 @@
       "seedEtag": "\"23f3aa3a32daac3e8d880e0f6ad29d5191827b08ca2f320c6e852095d1051cd9\""
     },
     {
+      "id": "scam-blocklist",
+      "remoteUrl": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
+      "localFile": "rules/scam-blocklist.txt",
+      "category": "security",
+      "nameKey": "filterScamBlocklistName",
+      "descKey": "filterScamBlocklistDesc",
+      "defaultEnabled": false,
+      "recommended": false,
+      "attribution": "DurableNapkin",
+      "manualUpdateOnly": true,
+      "seedEtag": "\"f1c45525fe0fef33309634761c3fbbfe1b8377b3b1d96aa29fd93e35c879a6bf\""
+    },
+    {
       "id": "badware",
       "remoteUrl": "https://raw.githubusercontent.com/uBlockOrigin/uAssetsCDN/master/filters/badware.txt",
       "localFile": "rules/badware.txt",

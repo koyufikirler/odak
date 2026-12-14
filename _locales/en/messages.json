@@ -688,5 +688,11 @@
   },
   "filterPhishingDesc": {
     "message": "Blocks phishing and credential-stealing sites. Served from a local copy; the remote source is only checked when you press Refresh."
+  },
+  "filterScamBlocklistName": {
+    "message": "Scam Blocklist by DurableNapkin"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "Blocks scam shopping and phishing sites. Served from a local copy; the remote source is only checked when you press Refresh."
   }
 }
