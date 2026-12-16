@@ -356,6 +356,23 @@ const LISTS = [
     attribution: 'Fanboy',
   },
   {
+    id: 'adguard-social-media',
+    // The AdGuard Social Media filter ships as a local file inside the
+    // extension (rules/adguard-social-media.txt) and is served from there. It is
+    // manual-update-only: the remote source is contacted only when the user
+    // presses Refresh, and a conditional request (If-None-Match) avoids
+    // re-downloading an unchanged list.
+    localFile: 'rules/adguard-social-media.txt',
+    remoteUrl: 'https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_4_Social/filter.txt',
+    category: 'social',
+    nameKey: 'filterAdguardSocialName',
+    descKey: 'filterAdguardSocialDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'AdGuard',
+    manualUpdateOnly: true,
+  },
+  {
     id: 'fanboy-antifonts',
     remoteUrl: 'https://secure.fanboy.co.nz/fanboy-antifonts.txt',
     category: 'other',

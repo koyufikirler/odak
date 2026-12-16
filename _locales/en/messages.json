@@ -694,5 +694,11 @@
   },
   "filterScamBlocklistDesc": {
     "message": "Blocks scam shopping and phishing sites. Served from a local copy; the remote source is only checked when you press Refresh."
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard Social Media"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "Blocks social media widgets, share buttons and trackers. Served from a local copy; the remote source is only checked when you press Refresh."
   }
 }

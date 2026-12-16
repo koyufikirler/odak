@@ -694,5 +694,11 @@
   },
   "filterScamBlocklistDesc": {
     "message": "Dolandırıcılık yapan sahte alışveriş ve kimlik avı sitelerini engeller. Yerel kopyadan yüklenir; uzak kaynak yalnızca Yenile'ye bastığınızda kontrol edilir."
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard Sosyal Medya"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "Sosyal medya bileşenlerini, paylaşım düğmelerini ve izleyicileri engeller. Yerel kopyadan yüklenir; uzak kaynak yalnızca Yenile'ye bastığınızda kontrol edilir."
   }
 }

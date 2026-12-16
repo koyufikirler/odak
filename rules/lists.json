@@ -154,6 +154,19 @@
       "attribution": "Fanboy"
     },
     {
+      "id": "adguard-social-media",
+      "remoteUrl": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_4_Social/filter.txt",
+      "localFile": "rules/adguard-social-media.txt",
+      "category": "social",
+      "nameKey": "filterAdguardSocialName",
+      "descKey": "filterAdguardSocialDesc",
+      "defaultEnabled": false,
+      "recommended": false,
+      "attribution": "AdGuard",
+      "manualUpdateOnly": true,
+      "seedEtag": "\"26db3c8ebd8f520c9b833a8a548cf947ac8ed2a5ea52c1748bc3795871333031\""
+    },
+    {
       "id": "fanboy-antifonts",
       "remoteUrl": "https://secure.fanboy.co.nz/fanboy-antifonts.txt",
       "localFile": null,
