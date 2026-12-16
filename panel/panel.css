@@ -1914,6 +1914,150 @@ a:hover {
   text-align: center;
 }
 
+/* ── Donate ─────────────────────────────────────────────────────────────── */
+
+.donate-card {
+  margin-top: 16px;
+  padding: 20px 22px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+.donate-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.donate-heart {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(244, 63, 94, 0.12);
+  border: 1px solid rgba(244, 63, 94, 0.28);
+  color: #f43f5e;
+  flex-shrink: 0;
+}
+
+.donate-heart svg {
+  width: 18px;
+  height: 18px;
+}
+
+.donate-head-copy h3 {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.donate-head-copy p {
+  margin: 2px 0 0;
+  color: var(--text-2);
+  font-size: 12.5px;
+}
+
+.donate-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.donate-action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 11px;
+  border: 1px solid var(--line);
+  background: var(--card-hover);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.donate-action:hover {
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.donate-action svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.donate-action span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.donate-coffee {
+  color: #b45309;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(245, 158, 11, 0.05));
+  border-color: rgba(245, 158, 11, 0.32);
+}
+
+.donate-coffee:hover {
+  border-color: rgba(245, 158, 11, 0.65);
+  box-shadow: 0 8px 20px -12px rgba(245, 158, 11, 0.8);
+}
+
+.donate-github {
+  background: linear-gradient(135deg, var(--accent-soft), rgba(56, 189, 248, 0.08));
+  border-color: var(--line-strong);
+}
+
+.donate-github:hover {
+  border-color: var(--accent);
+  box-shadow: 0 8px 20px -12px var(--accent);
+}
+
+.donate-patreon {
+  color: #e11d48;
+  background: linear-gradient(135deg, rgba(255, 66, 77, 0.14), rgba(255, 66, 77, 0.05));
+  border-color: rgba(255, 66, 77, 0.32);
+}
+
+.donate-patreon:hover {
+  border-color: rgba(255, 66, 77, 0.65);
+  box-shadow: 0 8px 20px -12px rgba(255, 66, 77, 0.8);
+}
+
+.donate-opencollective {
+  color: #2563eb;
+  background: linear-gradient(135deg, rgba(41, 126, 255, 0.14), rgba(41, 126, 255, 0.05));
+  border-color: rgba(41, 126, 255, 0.32);
+}
+
+.donate-opencollective:hover {
+  border-color: rgba(41, 126, 255, 0.65);
+  box-shadow: 0 8px 20px -12px rgba(41, 126, 255, 0.8);
+}
+
+@media (prefers-color-scheme: dark) {
+  .donate-coffee {
+    color: #fbbf24;
+  }
+
+  .donate-patreon {
+    color: #ff7a82;
+  }
+
+  .donate-opencollective {
+    color: #70a6ff;
+  }
+}
+
 @media (max-width: 560px) {
   .support-card {
     flex-direction: column;
@@ -1922,6 +2066,10 @@ a:hover {
 
   .support-qr {
     align-self: flex-start;
+  }
+
+  .donate-actions {
+    grid-template-columns: 1fr;
   }
 }
 
