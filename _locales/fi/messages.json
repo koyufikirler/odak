@@ -595,5 +595,17 @@
   },
   "filterAdguardMailTrackingProtectionDesc": {
     "message": "Estää seurantapikselit ja sähköpostikampanjoiden seuraimet sähköposteissa. Tarjotaan paikallisesta kopiosta; etälähde tarkistetaan vain, kun painat Päivitä."
+  },
+  "supportTitle": {
+    "message": "Tarina tämän laajennuksen takana"
+  },
+  "supportDesc": {
+    "message": "Moi, olen Buğra! Rakennan tätä laajennusta yksin tehdäkseni netin käytöstäsi hieman selkeämpää ja keskittyneempää. Tällä hetkellä teen kovasti töitä jatkaakseni suurinta intohimoani: ohjelmistotekniikan opintoja Arizona State Universityssa. Jos tämä työkalu helpottaa arkeasi edes vähän, pieni tuki lukukausimaksuihini auttaa todella paljon projektin kehittämisessä ja tavoitteeni saavuttamisessa. Kiitos paljon tuestasi!"
+  },
+  "supportDonate": {
+    "message": "Tue projektia"
+  },
+  "supportScan": {
+    "message": "Skannaa lahjoittaaksesi"
   }
 }

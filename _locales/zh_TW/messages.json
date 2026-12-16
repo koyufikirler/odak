@@ -595,5 +595,17 @@
     },
     "filterAdguardMailTrackingProtectionDesc": {
         "message": "封鎖電子郵件中的追蹤像素和郵件活動追蹤器。由本機副本提供；僅在您按下「重新整理」時才會檢查遠端來源。"
+    },
+    "supportTitle": {
+        "message": "這個擴充功能背後的故事"
+    },
+    "supportDesc": {
+        "message": "嗨，我是 Buğra！我獨自開發了這個擴充功能，希望能讓你的上網體驗更清爽、更專注。目前我正在努力繼續追求我最大的熱情——在亞利桑那州立大學（Arizona State University）攻讀軟體工程。如果這個工具能讓你的日常工作輕鬆一點，一點點對學費的支持就能大大助力專案持續成長，也幫我實現目標。非常感謝你的支持！"
+    },
+    "supportDonate": {
+        "message": "支持專案"
+    },
+    "supportScan": {
+        "message": "掃碼贊助"
     }
 }

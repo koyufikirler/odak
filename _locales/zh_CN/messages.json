@@ -595,5 +595,17 @@
   },
   "filterAdguardMailTrackingProtectionDesc": {
     "message": "拦截电子邮件中的跟踪像素和邮件营销跟踪器。由本地副本提供；仅在您按下“刷新”时才会检查远程源。"
+  },
+  "supportTitle": {
+    "message": "这个扩展背后的故事"
+  },
+  "supportDesc": {
+    "message": "你好，我是 Buğra！我独自开发了这个扩展，希望能让你的上网体验更清爽、更专注。目前我正在努力继续追求我最大的热爱——在亚利桑那州立大学（Arizona State University）攻读软件工程。如果这个工具能让你的日常工作轻松一点，一点点对学费的支持就能大大助力项目的持续成长，也帮我实现目标。非常感谢你的支持！"
+  },
+  "supportDonate": {
+    "message": "支持项目"
+  },
+  "supportScan": {
+    "message": "扫码赞助"
   }
 }

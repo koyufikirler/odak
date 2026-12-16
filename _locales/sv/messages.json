@@ -595,5 +595,17 @@
   },
   "filterAdguardMailTrackingProtectionDesc": {
     "message": "Blockerar spårningspixlar och kampanjspårare i e-postmeddelanden. Levereras från en lokal kopia; fjärrkällan kontrolleras endast när du trycker på Uppdatera."
+  },
+  "supportTitle": {
+    "message": "Historien bakom det här tillägget"
+  },
+  "supportDesc": {
+    "message": "Hej, jag är Buğra! Jag bygger det här tillägget på egen hand för att göra din tid online lite renare och mer fokuserad. Just nu jobbar jag hårt för att kunna fortsätta med min största passion: att studera Software Engineering på Arizona State University. Om det här verktyget gör din vardag lite enklare betyder ett litet bidrag till min studieavgift otroligt mycket för att hålla projektet vid liv och nå mitt mål. Stort tack för ditt stöd!"
+  },
+  "supportDonate": {
+    "message": "Stöd projektet"
+  },
+  "supportScan": {
+    "message": "Skanna för att donera"
   }
 }

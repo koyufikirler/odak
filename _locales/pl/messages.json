@@ -595,5 +595,17 @@
     },
     "filterAdguardMailTrackingProtectionDesc": {
         "message": "Blokuje piksele śledzące i elementy śledzące kampanii w wiadomościach e-mail. Udostępniane z kopii lokalnej; źródło zdalne jest sprawdzane tylko po naciśnięciu Odśwież."
+    },
+    "supportTitle": {
+        "message": "Historia stojąca za tym rozszerzeniem"
+    },
+    "supportDesc": {
+        "message": "Cześć, jestem Buğra! Tworzę to rozszerzenie samodzielnie, aby Twój czas w sieci był trochę czystszy i bardziej skupiony. Obecnie ciężko pracuję, by kontynuować moją największą pasję: studia z inżynierii oprogramowania na Arizona State University. Jeśli to narzędzie choć trochę ułatwia Ci codzienną pracę, drobne wsparcie na moje czesne ogromnie pomaga w rozwijaniu projektu i osiągnięciu mojego celu. Dzięki wielkie za wsparcie!"
+    },
+    "supportDonate": {
+        "message": "Wesprzyj projekt"
+    },
+    "supportScan": {
+        "message": "Zeskanuj, aby wesprzeć"
     }
 }

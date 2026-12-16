@@ -595,5 +595,17 @@
     },
     "filterAdguardMailTrackingProtectionDesc": {
         "message": "Blokkeert trackingpixels en trackers van e-mailcampagnes in e-mails. Wordt geleverd vanuit een lokale kopie; de externe bron wordt alleen gecontroleerd wanneer u op Vernieuwen drukt."
+    },
+    "supportTitle": {
+        "message": "Het verhaal achter deze extensie"
+    },
+    "supportDesc": {
+        "message": "Hoi, ik ben Buğra! Ik bouw deze extensie in mijn eentje om jouw tijd online net wat rustiger en overzichtelijker te maken. Op dit moment werk ik hard om mijn grootste passie te blijven volgen: Software Engineering studeren aan de Arizona State University. Als deze tool jouw dagelijkse routine een beetje makkelijker maakt, helpt een kleine bijdrage aan mijn collegegeld enorm om dit project te laten groeien en mijn doel te bereiken. Heel erg bedankt voor je steun!"
+    },
+    "supportDonate": {
+        "message": "Steun het project"
+    },
+    "supportScan": {
+        "message": "Scan om te doneren"
     }
 }

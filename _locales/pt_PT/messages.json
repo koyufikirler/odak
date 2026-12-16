@@ -595,5 +595,17 @@
     },
     "filterAdguardMailTrackingProtectionDesc": {
         "message": "Bloqueia píxeis de monitorização e rastreadores de campanhas em e-mails. Disponibilizado a partir de uma cópia local; a fonte remota só é verificada quando prime Atualizar."
+    },
+    "supportTitle": {
+        "message": "A história por trás desta extensão"
+    },
+    "supportDesc": {
+        "message": "Olá, sou o Buğra! Estou a desenvolver esta extensão sozinho para ajudar a tornar o teu tempo online um pouco mais limpo e focado. Neste momento, estou a trabalhar arduamente para continuar a seguir a minha maior paixão: estudar Engenharia de Software na Arizona State University. Se esta ferramenta facilita um pouco o teu dia a dia, uma pequena contribuição para as minhas propinas ajuda imenso a manter o projeto a crescer e a alcançar o meu objetivo. Muito obrigado pelo apoio!"
+    },
+    "supportDonate": {
+        "message": "Apoiar o projeto"
+    },
+    "supportScan": {
+        "message": "Digitaliza para doar"
     }
 }

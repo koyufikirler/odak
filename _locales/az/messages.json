@@ -595,5 +595,17 @@
   },
   "filterAdguardMailTrackingProtectionDesc": {
     "message": "E-poçtlarda izləmə piksellərini və poçt kampaniyası izləyicilərini bloklayır. Lokal nüsxədən təqdim olunur; uzaq mənbə yalnız «Yenilə» düyməsini basdığınız zaman yoxlanılır."
+  },
+  "supportTitle": {
+    "message": "Bu əlavənin arxasındakı hekayə"
+  },
+  "supportDesc": {
+    "message": "Salam, mən Buğra! İnternetdəki vaxtını bir az daha təmiz və diqqətli etmək üçün bu əlavəni təkbaşına hazırlayıram. Hazırda ən böyük həvəsim olan Arizona State University-də Proqram Mühəndisliyi təhsilimi davam etdirmək üçün çox çalışıram. Əgər bu alət gündəlik işlərini bir az da olsa asanlaşdırırsa, təhsil haqqıma kiçik bir töhfə layihənin böyüməsinə və məqsədimə çatmağıma böyük kömək olar. Dəstəyin üçün çox təşəkkür edirəm!"
+  },
+  "supportDonate": {
+    "message": "Layihəni dəstəklə"
+  },
+  "supportScan": {
+    "message": "Dəstək üçün QR kodu skan et"
   }
 }

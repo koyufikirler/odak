@@ -595,5 +595,17 @@
   },
   "filterAdguardMailTrackingProtectionDesc": {
     "message": "Blokkerer sporingspiksler og kampanjesporere i e-poster. Leveres fra en lokal kopi; den eksterne kilden sjekkes bare når du trykker på Oppdater."
+  },
+  "supportTitle": {
+    "message": "Historien bak denne utvidelsen"
+  },
+  "supportDesc": {
+    "message": "Hei, jeg er Buğra! Jeg lager denne utvidelsen helt alene for å gjøre tiden din på nett litt ryddigere og mer fokusert. Akkurat nå jobber jeg hardt for å fortsette med min største lidenskap: å studere Software Engineering ved Arizona State University. Hvis dette verktøyet gjør hverdagen din litt enklere, hjelper et lite bidrag til studieavgiften min stort med å holde prosjektet i gang og nå målet mitt. Tusen takk for støtten!"
+  },
+  "supportDonate": {
+    "message": "Støtt prosjektet"
+  },
+  "supportScan": {
+    "message": "Skann for å donere"
   }
 }

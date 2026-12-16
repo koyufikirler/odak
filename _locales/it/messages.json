@@ -595,5 +595,17 @@
   },
   "filterAdguardMailTrackingProtectionDesc": {
     "message": "Blocca i pixel di tracciamento e i tracker delle campagne nelle e-mail. Fornito da una copia locale; l'origine remota viene controllata solo quando premi Aggiorna."
+  },
+  "supportTitle": {
+    "message": "La storia dietro questa estensione"
+  },
+  "supportDesc": {
+    "message": "Ciao, sono Buğra! Sto sviluppando questa estensione da solo per rendere il tuo tempo online un po' più pulito e focalizzato. Al momento sto lavorando sodo per continuare a seguire la mia più grande passione: studiare Ingegneria del Software all'Arizona State University. Se questo strumento ti rende la giornata un po' più semplice, un piccolo contributo per i miei studi aiuta tantissimo a far crescere il progetto e a raggiungere il mio obiettivo. Grazie mille per il tuo supporto!"
+  },
+  "supportDonate": {
+    "message": "Sostieni il progetto"
+  },
+  "supportScan": {
+    "message": "Scansiona per donare"
   }
 }

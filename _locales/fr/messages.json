@@ -595,5 +595,17 @@
   },
   "filterAdguardMailTrackingProtectionDesc": {
     "message": "Bloque les pixels de suivi et les traqueurs de campagnes dans les e-mails. Servi à partir d'une copie locale ; la source distante n'est vérifiée que lorsque vous appuyez sur Actualiser."
+  },
+  "supportTitle": {
+    "message": "L'histoire derrière cette extension"
+  },
+  "supportDesc": {
+    "message": "Salut, moi c'est Buğra ! Je développe cette extension seul pour rendre votre navigation sur le web un peu plus épurée et concentrée. En ce moment, je travaille dur pour continuer à poursuivre ma plus grande passion : mes études en génie logiciel à l'Arizona State University. Si cet outil vous facilite un peu le quotidien, une petite contribution pour mes frais de scolarité m'aide énormément à faire grandir le projet et à atteindre mon objectif. Merci beaucoup pour votre soutien !"
+  },
+  "supportDonate": {
+    "message": "Soutenir le projet"
+  },
+  "supportScan": {
+    "message": "Scanner pour faire un don"
   }
 }

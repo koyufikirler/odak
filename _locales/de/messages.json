@@ -341,6 +341,18 @@
   "panelRegionalAttribution": {
     "message": "Regionale Listen wurden aus der Regionen-Sammlung von uBlock Origin konvertiert."
   },
+  "supportTitle": {
+    "message": "Die Geschichte hinter dieser Erweiterung"
+  },
+  "supportDesc": {
+    "message": "Hey, ich bin Buğra! Ich entwickle diese Erweiterung allein, um deine Zeit im Netz ein bisschen sauberer und fokussierter zu machen. Gerade arbeite ich hart daran, meiner größten Leidenschaft weiter nachzugehen: dem Studium der Softwaretechnik an der Arizona State University. Wenn dir dieses Tool deinen Alltag ein wenig erleichtert, hilft ein kleiner Beitrag zu meinen Studiengebühren enorm dabei, das Projekt weiterzuentwickeln und mein Ziel zu erreichen. Vielen Dank für deine Unterstützung!"
+  },
+  "supportDonate": {
+    "message": "Projekt unterstützen"
+  },
+  "supportScan": {
+    "message": "Zum Spenden scannen"
+  },
   "panelStatistics": {
     "message": "Statistiken"
   },
