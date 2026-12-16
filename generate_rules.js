@@ -414,13 +414,20 @@ const LISTS = [
   },
   {
     id: 'risky',
-    file: 'risky.json',
-    category: 'security',
+    // The AdGuard Popups filter ships as a local file
+    // (rules/risky-popups.txt) and is served from there, merged with the
+    // curated risky ad hosts below. It is manual-update-only: the remote source
+    // is contacted only when the user presses Refresh.
+    localFile: 'rules/risky-popups.txt',
+    remoteUrl: 'https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_19_Annoyances_Popups/filter.txt',
+    category: 'visual',
     nameKey: 'filterRiskyName',
     descKey: 'filterRiskyDesc',
-    hosts: RISKY_AD_HOSTS,
+    extraHosts: RISKY_AD_HOSTS,
     defaultEnabled: false,
     recommended: false,
+    attribution: 'AdGuard',
+    manualUpdateOnly: true,
   },
   {
     id: 'urlhaus',
@@ -606,6 +613,7 @@ for (const list of LISTS) {
       recommended: list.recommended,
       attribution: list.attribution,
       ...(list.manualUpdateOnly === true ? { manualUpdateOnly: true } : {}),
+      ...(Array.isArray(list.extraHosts) && list.extraHosts.length > 0 ? { extraHosts: list.extraHosts } : {}),
       ...(seedEtag ? { seedEtag } : {}),
     });
 

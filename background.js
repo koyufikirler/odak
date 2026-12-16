@@ -79,7 +79,6 @@ const ADBLOCK_FALLBACK_LISTS = [
   { id: 'ads', defaultEnabled: true, autoLangs: [], remoteUrl: null },
   { id: 'privacy', defaultEnabled: true, autoLangs: [], remoteUrl: 'https://easylist.to/easylist/easyprivacy.txt' },
   { id: 'mobile', defaultEnabled: true, autoLangs: [], remoteUrl: null },
-  { id: 'risky', defaultEnabled: true, autoLangs: [], remoteUrl: null },
 ];
 
 const STATS_KEY = 'dh_stats';
@@ -117,6 +116,11 @@ function loadAdBlockLists() {
           // Optional HTTP validator generated at build time so even the first
           // manual refresh can be a conditional request.
           seedEtag: typeof list.seedEtag === 'string' && list.seedEtag ? list.seedEtag : null,
+          // Curated hosts merged into an upstream list (for example the risky
+          // ad hosts combined with the AdGuard Popups filter).
+          extraHosts: Array.isArray(list.extraHosts)
+            ? list.extraHosts.filter(host => typeof host === 'string' && host)
+            : [],
         }));
     } catch (e) {
       return ADBLOCK_FALLBACK_LISTS;
@@ -545,6 +549,17 @@ async function hashFilterText(text) {
   return Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
 }
 
+// Some lists combine an upstream filter with a curated set of hosts. The extra
+// hosts are part of the stored local copy and its hash, so refreshing the
+// upstream body keeps them.
+function withExtraHosts(list, text) {
+  const hosts = Array.isArray(list?.extraHosts) ? list.extraHosts : [];
+  if (hosts.length === 0) return String(text || '');
+  const base = String(text || '').replace(/\s*$/, '');
+  const extra = hosts.map(host => `||${host}^`).join('\n');
+  return `${base}\n${extra}\n`;
+}
+
 // Returns the local copy of a list's text, seeding it from the file bundled in
 // the extension on first use. The stored entry is the "local file" content.
 async function getLocalFilterText(list) {
@@ -556,7 +571,7 @@ async function getLocalFilterText(list) {
   }
   const localFile = localFileForList(list);
   const response = await fetch(_browser.runtime.getURL(localFile)).catch(() => null);
-  const text = response && response.ok ? await response.text() : '';
+  const text = withExtraHosts(list, response && response.ok ? await response.text() : '');
   const seeded = {
     text,
     sha256: await hashFilterText(text),
@@ -596,7 +611,7 @@ async function checkRemoteFilterUpdate(list, local) {
   if (result.status === 304) {
     return { updated: false, noUpdate: true, text: entry.text, etag: entry.etag || null, sha256: entry.sha256, updatedAt: entry.updatedAt };
   }
-  const text = result.text;
+  const text = withExtraHosts(list, result.text);
   const sha256 = await hashFilterText(text);
   const nextEtag = result.etag;
   const updated = sha256 !== (entry.sha256 || '');

@@ -27,11 +27,6 @@
         "path": "rules/mobile.json"
       },
       {
-        "id": "risky",
-        "enabled": true,
-        "path": "rules/risky.json"
-      },
-      {
         "id": "reg_alb_0",
         "enabled": false,
         "path": "rules/reg_alb_0.json"
