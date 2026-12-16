@@ -10,6 +10,7 @@ ODAK is free and ad-free. If it helped you focus, consider supporting its develo
 [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&labelColor=052D49)](https://patreon.com/koyufikirler)
 [![Open Collective](https://img.shields.io/badge/Open%20Collective-1F87FF?style=for-the-badge&logo=opencollective&labelColor=FFFFFF)](https://opencollective.com/koyufikirler)
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-111?style=for-the-badge&logo=githubsponsors&labelColor=111)](https://github.com/sponsors/bgr8)
+[![WhyDonate](https://img.shields.io/badge/WhyDonate-Support%20my%20education-2BAE72?style=for-the-badge&labelColor=1E8A57)](https://whydonate.com/fundraising/support-me-in-completing-my-software-engineering-education)
 
 ## Features
 

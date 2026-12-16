@@ -341,6 +341,18 @@
   "panelRegionalAttribution": {
     "message": "Bölgesel listeler uBlock Origin'in bölgeler koleksiyonundan dönüştürülmüştür."
   },
+  "supportTitle": {
+    "message": "Projeye destek ol"
+  },
+  "supportDesc": {
+    "message": "ODAK ücretsiz ve reklamsız. Odaklanmanıza yardımcı olduysa, geliştirilmesine bağışla destek olabilirsiniz."
+  },
+  "supportDonate": {
+    "message": "Bağış yap"
+  },
+  "supportScan": {
+    "message": "Bağış için QR kodu okutun"
+  },
   "panelStatistics": {
     "message": "İstatistikler"
   },

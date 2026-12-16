@@ -341,6 +341,18 @@
   "panelRegionalAttribution": {
     "message": "Regional lists are converted from uBlock Origin's regions collection."
   },
+  "supportTitle": {
+    "message": "Support the project"
+  },
+  "supportDesc": {
+    "message": "ODAK is free and ad-free. If it helps you focus, you can support its development with a donation."
+  },
+  "supportDonate": {
+    "message": "Donate"
+  },
+  "supportScan": {
+    "message": "Scan to donate"
+  },
   "panelStatistics": {
     "message": "Statistics"
   },
