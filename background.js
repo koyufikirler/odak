@@ -852,19 +852,38 @@ async function refreshCosmeticCssForTab(tabId, host, token) {
   const compiled = await getCosmeticCssForHost(host);
   const css = compiled.css || '';
   const prev = cosmeticTabCss.get(tabId);
-  if (prev && token && prev.token === token && prev.css === css) return compiled;
+  if (prev && token && prev.token === token && prev.css === css) {
+    return { compiled, restricted: false };
+  }
+  // A tab that navigated to chrome://, about:, an extension page, etc. after
+  // the content script sent its refresh cannot receive scripting.insertCSS.
+  // Treat it as a normal skipped tab instead of an error.
+  if (!(await isTabInjectable(tabId))) {
+    cosmeticTabCss.delete(tabId);
+    return { compiled, restricted: true };
+  }
   if (prev && prev.css) {
     try {
       await removeTabCss(tabId, prev.css);
     } catch (e) {}
   }
   if (css) {
-    await insertTabCss(tabId, css);
+    try {
+      await insertTabCss(tabId, css);
+    } catch (e) {
+      cosmeticTabCss.delete(tabId);
+      // The tab can navigate to a restricted page between tabs.get and
+      // insertCSS; if that happened, skip quietly. Real errors still surface.
+      if (!(await isTabInjectable(tabId))) {
+        return { compiled, restricted: true };
+      }
+      throw e;
+    }
     cosmeticTabCss.set(tabId, { css, token: token || '' });
   } else {
     cosmeticTabCss.delete(tabId);
   }
-  return compiled;
+  return { compiled, restricted: false };
 }
 
 // Conditional fetch: an unchanged upstream list answers 304 and the body is
@@ -1848,7 +1867,12 @@ _browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
         const next = !current;
         await setPickMode(tab.id, next);
         // Ensure content script is loaded, then forward the command
-        await ensureContentScript(tab.id);
+        const ready = await ensureContentScript(tab.id);
+        if (!ready) {
+          await setPickMode(tab.id, false);
+          sendResponse({ ok: false, restricted: true });
+          return;
+        }
         try {
           await _browser.tabs.sendMessage(tab.id, { action: 'setPickMode', active: next });
         } catch (msgErr) {
@@ -1877,10 +1901,14 @@ _browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
           return;
         }
         const token = typeof message.token === 'string' ? message.token : '';
-        const compiled = await enqueueCosmeticTabUpdate(tabId, () =>
+        const result = await enqueueCosmeticTabUpdate(tabId, () =>
           refreshCosmeticCssForTab(tabId, host, token)
         );
-        sendResponse({ ok: true, selectorCount: compiled.selectorCount });
+        if (result.restricted) {
+          sendResponse({ ok: false, restricted: true, selectorCount: result.compiled.selectorCount });
+          return;
+        }
+        sendResponse({ ok: true, selectorCount: result.compiled.selectorCount });
 
       } else if (message.action === 'recordCleanEvent' && tabId != null) {
         // Reported by content.js as cosmetic slots are counted on the page.
@@ -2105,13 +2133,23 @@ function isInjectableTab(tab) {
   const url = tab?.url;
   if (!url) return false;
   const blocked = [
-    'chrome://', 'chrome-extension://',
-    'edge://',
-    'moz-extension://', 'about:',
+    'chrome://', 'chrome-extension://', 'chrome-search://',
+    'chrome-untrusted://', 'edge://', 'devtools://',
+    'moz-extension://', 'about:', 'view-source:',
     'data:', 'javascript:', 'blob:',
     'file://',   // file:// requires extra permission
   ];
   return !blocked.some(prefix => url.startsWith(prefix));
+}
+
+async function isTabInjectable(tabId) {
+  if (tabId == null || !_browser.tabs || typeof _browser.tabs.get !== 'function') return false;
+  try {
+    const tab = await _browser.tabs.get(tabId);
+    return Boolean(tab && isInjectableTab(tab));
+  } catch (e) {
+    return false;
+  }
 }
 
 /**
@@ -2123,24 +2161,34 @@ async function ensureContentScript(tabId) {
   try {
     // Ping the content script — if it's alive it will respond.
     await _browser.tabs.sendMessage(tabId, { action: 'getStatus' });
+    return true;
   } catch {
+    if (!(await isTabInjectable(tabId))) return false;
     // Not loaded yet — inject now
-    if (_browser.scripting) {
-      await _browser.scripting.executeScript({
-        target: { tabId },
-        files: ['cosmetic.js', 'content.js'],
-      });
-      await _browser.scripting.insertCSS({
-        target: { tabId },
-        files: ['adblock.css', 'content.css'],
-      });
-    } else {
-      for (const file of ['cosmetic.js', 'content.js']) {
-        await _browser.tabs.executeScript(tabId, { file });
+    try {
+      if (_browser.scripting) {
+        await _browser.scripting.executeScript({
+          target: { tabId },
+          files: ['cosmetic.js', 'content.js'],
+        });
+        await _browser.scripting.insertCSS({
+          target: { tabId },
+          files: ['adblock.css', 'content.css'],
+        });
+      } else {
+        for (const file of ['cosmetic.js', 'content.js']) {
+          await _browser.tabs.executeScript(tabId, { file });
+        }
+        for (const file of ['adblock.css', 'content.css']) {
+          await _browser.tabs.insertCSS(tabId, { file });
+        }
       }
-      for (const file of ['adblock.css', 'content.css']) {
-        await _browser.tabs.insertCSS(tabId, { file });
-      }
+      return true;
+    } catch (e) {
+      // Navigating to a restricted page between the check and injection is
+      // expected; let callers treat it like any other non-injectable tab.
+      if (!(await isTabInjectable(tabId))) return false;
+      throw e;
     }
   }
 }
