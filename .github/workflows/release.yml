@@ -57,13 +57,14 @@ jobs:
           name: "s${{ steps.version.outputs.VERSION }}"
           body: |
             ## Yenilikler ve Güncellemeler
-            * Sürüm 2.3
-            * Firefoxta seçim modu seçilmeme sorunu düzeltildi.
-            * Adguard eposta izleme koruması eklendi.
-            * Güvenilen siteler sekmesi eklendi.
-            * Legitimate URL Shortener, URL İzleme Filtresi sorunu çözüldü. google hizmetlerine giriş sorunu çözüldü.
-            * kimlik avı url engelleme eklendi.
-            * Durablenapkin dolandırıcılık listesi eklendi.
+            * Sürüm 2.4
+            * adguard sosyal medya süzgeçi eklendi
+            * Açılır pencereler ve riskli reklamlar
+              * görsel gürültüye taşındı ve adguard açılır reklam süzgeciyle birleştirildi
+            * hakkımızda sayfasına bağış kutuları eklendi
+            * reklam ve sosyal medya gizleme sorunu çözüldü
+              * reklam ve sosyal medya gizlendikten sonra kalan alanlar ve sosyal medya url sorunu çözüldü
+            * çerez bildirimleri gizlendi.
           files: |
             release/odak-chrome-${{ steps.version.outputs.VERSION }}.zip
             release/odak-firefox-${{ steps.version.outputs.VERSION }}.zip
