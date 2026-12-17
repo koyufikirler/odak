@@ -95,6 +95,7 @@ need a network connection. To refresh the upstream lists:
 ```sh
 node generate_regional.js --refresh   # download + convert the 38 regional lists
 node generate_rules.js                # rebuild rules/*.json, lists.json, manifest.json
+node generate_cosmetic_data.js        # rebuild rules/cosmetic-data.json (element hiding)
 node generate_locales.js              # rebuild _locales/
 ```
 

@@ -5,6 +5,15 @@
 
 const _browser = typeof browser !== 'undefined' ? browser : chrome;
 
+// Chrome MV3 service worker loads the shared cosmetic parser with
+// importScripts. Firefox MV2 lists cosmetic_parser.js before this file in
+// manifest.firefox.json's background.scripts.
+if (typeof importScripts === 'function' && typeof globalThis.ODAK_COSMETIC_PARSER === 'undefined') {
+  try {
+    importScripts('cosmetic_parser.js');
+  } catch (e) {}
+}
+
 // ── Pick-mode state per tab ──────────────────────────────────────────────────
 // Prefer storage.session (Chrome MV3 / Firefox 115+) — fallback to storage.local.
 // Resolve through `_browser` rather than probing `chrome` first: in Firefox both
@@ -67,6 +76,10 @@ const ACTION_ICON_OFF = {
 // request ever depends on a remote connection for content that has already been
 // downloaded.
 const ADBLOCK_LOCAL_TEXT_PREFIX = 'dh_localFilterText_';
+const ADBLOCK_COSMETIC_DATA_FILE = 'rules/cosmetic-data.json';
+const ADBLOCK_COSMETIC_RULES_PREFIX = 'dh_cosmeticRules_';
+const ADBLOCK_COSMETIC_RULES_INDEX_KEY = 'dh_cosmeticRulesIndex';
+const COSMETIC_CSS_CACHE_LIMIT = 16;
 const ADBLOCK_REMOTE_UPDATE_CHECK_KEY = 'dh_remoteUpdateCheckAt';
 const ADBLOCK_AUTO_UPDATE_INTERVAL_KEY = 'dh_autoUpdateInterval';
 // How often the automatic update check runs when the user has not refreshed
@@ -587,6 +600,273 @@ async function storeLocalFilterText(list, entry) {
   await _browser.storage.local.set({ [localTextStorageKey(list.id)]: entry }).catch(() => {});
 }
 
+// ── Cosmetic filtering (element hiding from filter lists) ───────────────────
+// rules/cosmetic-data.json carries the element-hiding half (`##` / `#@#` /
+// `#?#`) of the bundled filter lists. For each page hostname the active lists
+// are merged into one stylesheet scoped to that host; background.js injects
+// it into the tab with insertCSS so page CSP style-src rules cannot block it.
+// Content.js marks <html data-dh-cosmetic-host="...">, which keeps stale
+// stylesheets inert after an SPA navigation changes the hostname.
+let bundledCosmeticDataPromise = null;
+let cosmeticOverrideIndex = null;
+const cosmeticRuntimeOverrides = new Map();
+const cosmeticCssCache = new Map();
+const cosmeticTabCss = new Map();
+const cosmeticTabQueues = new Map();
+
+function getCosmeticParser() {
+  if (globalThis.ODAK_COSMETIC_PARSER) return globalThis.ODAK_COSMETIC_PARSER;
+  if (typeof importScripts === 'function') {
+    try {
+      importScripts('cosmetic_parser.js');
+    } catch (e) {}
+  }
+  return globalThis.ODAK_COSMETIC_PARSER || null;
+}
+
+function withBuiltinCosmeticRules(listId, rules) {
+  const parser = getCosmeticParser();
+  if (!parser || typeof parser.getBuiltinCosmeticRules !== 'function') return rules;
+  const extras = parser.getBuiltinCosmeticRules(listId);
+  if (!Array.isArray(extras) || extras.length === 0) return rules;
+  const list = Array.isArray(rules) ? rules : [];
+  const present = new Set(list.map(rule => `${rule[0]}\u0001${rule[1]}\u0001${rule[2]}`));
+  const missing = extras.filter(rule => !present.has(`${rule[0]}\u0001${rule[1]}\u0001${rule[2]}`));
+  if (missing.length === 0) return list;
+  return list.length === 0 ? missing.slice() : list.concat(missing);
+}
+
+function loadBundledCosmeticData() {
+  if (!bundledCosmeticDataPromise) {
+    bundledCosmeticDataPromise = (async () => {
+      try {
+        const response = await fetch(_browser.runtime.getURL(ADBLOCK_COSMETIC_DATA_FILE));
+        if (!response.ok) return null;
+        const data = await response.json();
+        return data && data.lists && typeof data.lists === 'object' ? data : null;
+      } catch (e) {
+        return null;
+      }
+    })();
+  }
+  return bundledCosmeticDataPromise;
+}
+
+async function getCosmeticOverrideIndex() {
+  if (cosmeticOverrideIndex) return cosmeticOverrideIndex;
+  const stored = await _browser.storage.local.get(ADBLOCK_COSMETIC_RULES_INDEX_KEY).catch(() => ({}));
+  const raw = stored[ADBLOCK_COSMETIC_RULES_INDEX_KEY];
+  const index = {};
+  if (raw && typeof raw === 'object' && !Array.isArray(raw)) {
+    for (const [id, sha] of Object.entries(raw)) {
+      if (typeof sha === 'string' && sha) index[id] = sha;
+    }
+  }
+  cosmeticOverrideIndex = index;
+  return index;
+}
+
+async function loadStoredCosmeticOverride(listId, sha256) {
+  const memory = cosmeticRuntimeOverrides.get(listId);
+  if (memory && memory.sha256 === sha256 && Array.isArray(memory.rules)) return memory.rules;
+  const key = `${ADBLOCK_COSMETIC_RULES_PREFIX}${listId}`;
+  const stored = await _browser.storage.local.get(key).catch(() => ({}));
+  const entry = stored[key];
+  if (entry && entry.sha256 === sha256 && Array.isArray(entry.rules)) {
+    cosmeticRuntimeOverrides.set(listId, { sha256, rules: entry.rules });
+    return entry.rules;
+  }
+  return null;
+}
+
+async function updateCosmeticRulesOverride(list, text, sha256) {
+  if (!list || !list.id || !sha256) return;
+  const bundled = await loadBundledCosmeticData();
+  const bundledSha = bundled?.lists?.[list.id]?.sha256 || null;
+  const index = await getCosmeticOverrideIndex();
+  const key = `${ADBLOCK_COSMETIC_RULES_PREFIX}${list.id}`;
+  let changed = false;
+
+  if (bundledSha && sha256 === bundledSha) {
+    if (cosmeticRuntimeOverrides.delete(list.id)) changed = true;
+    if (index[list.id]) {
+      delete index[list.id];
+      await _browser.storage.local.set({ [ADBLOCK_COSMETIC_RULES_INDEX_KEY]: index }).catch(() => {});
+      await _browser.storage.local.remove(key).catch(() => {});
+      changed = true;
+    }
+    if (changed) {
+      cosmeticCssCache.clear();
+      notifyTabsCosmeticCssRefresh();
+    }
+    return;
+  }
+
+  const existing = cosmeticRuntimeOverrides.get(list.id);
+  if (index[list.id] === sha256 && existing?.sha256 === sha256) return;
+
+  const parser = getCosmeticParser();
+  const parsedRules = parser && typeof text === 'string' && text.indexOf('#') !== -1
+    ? parser.parseCosmeticFilterText(text)
+    : [];
+  const rules = withBuiltinCosmeticRules(list.id, parsedRules);
+
+  // Even an empty rule list is stored as an override: falling back to the
+  // bundled copy would keep hiding elements the upstream list has dropped.
+  cosmeticRuntimeOverrides.set(list.id, { sha256, rules });
+  const nextIndex = { ...index, [list.id]: sha256 };
+  try {
+    await _browser.storage.local.set({
+      [key]: { sha256, rules },
+      [ADBLOCK_COSMETIC_RULES_INDEX_KEY]: nextIndex,
+    });
+    Object.assign(index, nextIndex);
+    cosmeticOverrideIndex = index;
+  } catch (e) {}
+  changed = true;
+
+  if (changed) {
+    cosmeticCssCache.clear();
+    notifyTabsCosmeticCssRefresh();
+  }
+}
+
+function notifyTabsCosmeticCssRefresh() {
+  Promise.resolve().then(async () => {
+    const tabs = await _browser.tabs.query({}).catch(() => []);
+    for (const tab of tabs) {
+      if (!tab?.id || !isInjectableTab(tab)) continue;
+      try {
+        await _browser.tabs.sendMessage(tab.id, { action: 'cosmeticCssChanged' });
+      } catch (e) {}
+    }
+  }).catch(() => {});
+}
+
+function cosmeticHostAttrValue(host) {
+  return String(host || '').replace(/\\/g, '\\\\').replace(/"/g, '\\"');
+}
+
+async function getCosmeticCssForHost(rawHost) {
+  const host = String(rawHost || '').trim().toLowerCase().replace(/\.$/, '');
+  if (!host) return { css: '', selectorCount: 0 };
+  const parser = getCosmeticParser();
+  if (!parser) return { css: '', selectorCount: 0 };
+
+  const state = await getAdBlockState();
+  const activeIds = Object.keys(state.filters).filter(id => state.filters[id]).sort();
+  if (activeIds.length === 0) return { css: '', selectorCount: 0 };
+
+  const bundled = await loadBundledCosmeticData();
+  const index = await getCosmeticOverrideIndex();
+  const resolved = [];
+  for (const id of activeIds) {
+    const memory = cosmeticRuntimeOverrides.get(id);
+    if (memory && Array.isArray(memory.rules)) {
+      resolved.push({ id, sha256: memory.sha256 || '', rules: withBuiltinCosmeticRules(id, memory.rules) });
+      continue;
+    }
+    if (index[id]) {
+      const storedRules = await loadStoredCosmeticOverride(id, index[id]);
+      if (Array.isArray(storedRules)) {
+        resolved.push({ id, sha256: index[id], rules: withBuiltinCosmeticRules(id, storedRules) });
+        continue;
+      }
+    }
+    const bundledEntry = bundled?.lists?.[id];
+    if (bundledEntry && Array.isArray(bundledEntry.rules)) {
+      resolved.push({
+        id,
+        sha256: bundledEntry.sha256 || `bundled-${bundledEntry.rules.length}`,
+        rules: withBuiltinCosmeticRules(id, bundledEntry.rules),
+      });
+    }
+  }
+  if (resolved.length === 0) return { css: '', selectorCount: 0 };
+
+  const signature = resolved.map(item => `${item.id}:${item.sha256}`).join('|');
+  const cacheKey = `${host}\u0001${signature}`;
+  const cached = cosmeticCssCache.get(cacheKey);
+  if (cached) {
+    cosmeticCssCache.delete(cacheKey);
+    cosmeticCssCache.set(cacheKey, cached);
+    return cached;
+  }
+
+  const scope = `html:not(.dh-adblock-off)[data-dh-cosmetic-host="${cosmeticHostAttrValue(host)}"]`;
+  const compiled = parser.compileCosmeticCss(resolved.map(item => item.rules), host, scope);
+  while (cosmeticCssCache.size >= COSMETIC_CSS_CACHE_LIMIT) {
+    const firstKey = cosmeticCssCache.keys().next().value;
+    cosmeticCssCache.delete(firstKey);
+  }
+  cosmeticCssCache.set(cacheKey, compiled);
+  return compiled;
+}
+
+async function insertTabCss(tabId, css) {
+  let firstError = null;
+  if (_browser.scripting && typeof _browser.scripting.insertCSS === 'function') {
+    try {
+      await _browser.scripting.insertCSS({ target: { tabId }, css });
+      return;
+    } catch (e) {
+      firstError = e;
+    }
+  }
+  if (_browser.tabs && typeof _browser.tabs.insertCSS === 'function') {
+    await _browser.tabs.insertCSS(tabId, { code: css });
+    return;
+  }
+  throw firstError || new Error('insertCSS unavailable');
+}
+
+async function removeTabCss(tabId, css) {
+  let firstError = null;
+  if (_browser.scripting && typeof _browser.scripting.removeCSS === 'function') {
+    try {
+      await _browser.scripting.removeCSS({ target: { tabId }, css });
+      return;
+    } catch (e) {
+      firstError = e;
+    }
+  }
+  if (_browser.tabs && typeof _browser.tabs.removeCSS === 'function') {
+    await _browser.tabs.removeCSS(tabId, { code: css });
+    return;
+  }
+  throw firstError || new Error('removeCSS unavailable');
+}
+
+function enqueueCosmeticTabUpdate(tabId, task) {
+  const prev = cosmeticTabQueues.get(tabId) || Promise.resolve();
+  const run = prev.then(task, task);
+  const guard = run.catch(() => {});
+  cosmeticTabQueues.set(tabId, guard);
+  guard.then(() => {
+    if (cosmeticTabQueues.get(tabId) === guard) cosmeticTabQueues.delete(tabId);
+  });
+  return run;
+}
+
+async function refreshCosmeticCssForTab(tabId, host, token) {
+  const compiled = await getCosmeticCssForHost(host);
+  const css = compiled.css || '';
+  const prev = cosmeticTabCss.get(tabId);
+  if (prev && token && prev.token === token && prev.css === css) return compiled;
+  if (prev && prev.css) {
+    try {
+      await removeTabCss(tabId, prev.css);
+    } catch (e) {}
+  }
+  if (css) {
+    await insertTabCss(tabId, css);
+    cosmeticTabCss.set(tabId, { css, token: token || '' });
+  } else {
+    cosmeticTabCss.delete(tabId);
+  }
+  return compiled;
+}
+
 // Conditional fetch: an unchanged upstream list answers 304 and the body is
 // never transferred, so an up-to-date local file is not re-downloaded.
 async function fetchRemoteFilterText(list, etag) {
@@ -616,6 +896,9 @@ async function checkRemoteFilterUpdate(list, local) {
   const nextEtag = result.etag;
   const updated = sha256 !== (entry.sha256 || '');
   await storeLocalFilterText(list, { text, sha256, updatedAt: updated ? Date.now() : entry.updatedAt, sourceUrl: list.remoteUrl, etag: nextEtag });
+  if (updated) {
+    await updateCosmeticRulesOverride(list, text, sha256).catch(() => {});
+  }
   return { updated, noUpdate: !updated, text, etag: nextEtag, sha256, updatedAt: updated ? Date.now() : entry.updatedAt };
 }
 
@@ -1579,6 +1862,26 @@ _browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
         const { sites, totalHidden } = await readHiddenSites();
         sendResponse({ sites, totalHidden });
 
+      } else if (message.action === 'refreshCosmeticCss' && tabId != null) {
+        // Sent by content.js on load, SPA host changes and filter changes.
+        let host = typeof message.host === 'string'
+          ? message.host.trim().toLowerCase().replace(/\.$/, '')
+          : '';
+        if (!host && sender.tab?.url) {
+          try {
+            host = new URL(sender.tab.url).hostname.toLowerCase().replace(/\.$/, '');
+          } catch (e) {}
+        }
+        if (!host) {
+          sendResponse({ ok: false, error: 'Missing host' });
+          return;
+        }
+        const token = typeof message.token === 'string' ? message.token : '';
+        const compiled = await enqueueCosmeticTabUpdate(tabId, () =>
+          refreshCosmeticCssForTab(tabId, host, token)
+        );
+        sendResponse({ ok: true, selectorCount: compiled.selectorCount });
+
       } else if (message.action === 'recordCleanEvent' && tabId != null) {
         // Reported by content.js as cosmetic slots are counted on the page.
         recordCleanEvent(message.count);
@@ -1687,6 +1990,8 @@ _browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
 _browser.tabs.onRemoved.addListener(async (tabId) => {
   const key = `pickMode_${tabId}`;
   await _sessionStorage.remove(key).catch(() => {});
+  cosmeticTabCss.delete(tabId);
+  cosmeticTabQueues.delete(tabId);
 });
 
 // Tabs that were already open when the extension was installed/updated keep

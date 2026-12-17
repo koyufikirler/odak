@@ -139,6 +139,12 @@
   background: rgba(248, 113, 113, 0.25) !important;
 }
 
+/* Auto-collapsed empty ad wrappers (content.js). Disabled when ad blocking
+ * is off or paused for this site, just like adblock.css. */
+html:not(.dh-adblock-off) .dh-ad-collapsed {
+  display: none !important;
+}
+
 /* ── Narrow screens (phones) ─────────────────────────────────────────────── */
 /*
  * The bar is centered with `width: max-content`, so on a phone its buttons

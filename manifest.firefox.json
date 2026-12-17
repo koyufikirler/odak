@@ -28,6 +28,7 @@
   },
   "background": {
     "scripts": [
+      "cosmetic_parser.js",
       "background.js"
     ],
     "persistent": true

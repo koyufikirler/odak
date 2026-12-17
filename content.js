@@ -70,13 +70,19 @@
   let cosmeticIdleScheduled = false;
   let cosmeticDelayedTimer = null;
   let cosmeticCountedTotal = 0;
+  let currentCosmeticHost = '';
+  let adCleanupTimer = null;
+  const cosmeticPageToken = `${Date.now()}-${Math.random().toString(36).slice(2)}`;
   const cosmeticSeen = new WeakSet();
   const COSMETIC_PAGE_CAP = 250;
   const SHORTCUT_STORAGE_KEY = 'dh_keyboardShortcuts';
   const ADBLOCK_STORAGE_KEY = 'dh_adBlocking';
   const ADBLOCK_PAUSED_KEY = 'dh_adBlockSites';
   const ADBLOCK_TRUSTED_KEY = 'dh_trustedSitesEnabled';
+  const ADBLOCK_FILTERS_KEY = 'dh_filterLists';
   const ADBLOCK_OFF_CLASS = 'dh-adblock-off';
+  const COSMETIC_HOST_ATTR = 'data-dh-cosmetic-host';
+  const AD_COLLAPSED_CLASS = 'dh-ad-collapsed';
   // Use the platform's conventional modifier for the primary shortcuts:
   //   macOS  -> Command (⌘ / Meta)
   //   Windows/Linux -> Control (Ctrl)
@@ -143,7 +149,7 @@
     try {
       // Cosmetic ad filtering and the user's own hidden elements both need to
       // land before the observer starts re-hiding things.
-      await Promise.all([loadRulesForCurrentSite(), loadAdBlockState()]);
+      await Promise.all([loadRulesForCurrentSite(), loadAdBlockState(), refreshCosmeticCss()]);
       startDomObserver();
       startNavigationWatchers();
       scheduleRehide();
@@ -176,6 +182,9 @@
       }
       if (changes[ADBLOCK_STORAGE_KEY] || changes[ADBLOCK_PAUSED_KEY] || changes[ADBLOCK_TRUSTED_KEY]) {
         loadAdBlockState();
+      }
+      if (changes[ADBLOCK_FILTERS_KEY]) {
+        refreshCosmeticCss();
       }
     });
   } catch (e) {}
@@ -241,7 +250,41 @@
     } catch (e) {}
     // Turning protection on — or unpausing this site — reveals matches that
     // were never counted. Count them once the class has been applied.
-    if (wasOff && !off) scheduleCosmeticCount();
+    if (wasOff && !off) {
+      scheduleCosmeticCount();
+      scheduleAdCleanup();
+    }
+  }
+
+  function getCosmeticHost() {
+    try {
+      return String(window.location.hostname || '').toLowerCase().replace(/\.$/, '');
+    } catch (e) {
+      return '';
+    }
+  }
+
+  // Filter-list element hiding (`##` / `#@#` / `#?#`) is compiled per host in
+  // background.js from the enabled lists and injected with insertCSS, which
+  // also bypasses strict page CSP style-src policies. The host attribute on
+  // <html> scopes the stylesheet so stale CSS from an SPA host change is inert.
+  async function refreshCosmeticCss() {
+    const host = getCosmeticHost();
+    currentCosmeticHost = host;
+    if (!host) return;
+    try {
+      document.documentElement?.setAttribute(COSMETIC_HOST_ATTR, host);
+    } catch (e) {}
+    const resp = await sendToBackground({
+      action: 'refreshCosmeticCss',
+      host,
+      token: cosmeticPageToken,
+      url: window.location.href,
+    });
+    if (resp?.ok) {
+      scheduleCosmeticCount();
+      scheduleAdCleanup();
+    }
   }
 
   async function loadAdBlockState() {
@@ -261,12 +304,17 @@
   // feed and video sites, so one idle pass runs at load and one delayed pass
   // catches late slots. Elements already counted are remembered, and each page
   // reports at most COSMETIC_PAGE_CAP so the numbers stay bounded.
+  function runCosmeticPass() {
+    countCosmeticMatches();
+    collapseEmptyAdContainers();
+  }
+
   function scheduleCosmeticCount() {
     if (!cosmeticIdleScheduled) {
       cosmeticIdleScheduled = true;
       const run = () => {
         cosmeticIdleScheduled = false;
-        countCosmeticMatches();
+        runCosmeticPass();
       };
       if (typeof requestIdleCallback === 'function') {
         requestIdleCallback(run, { timeout: 2000 });
@@ -277,9 +325,17 @@
     if (!cosmeticDelayedTimer) {
       cosmeticDelayedTimer = setTimeout(() => {
         cosmeticDelayedTimer = null;
-        countCosmeticMatches();
+        runCosmeticPass();
       }, 3500);
     }
+  }
+
+  function scheduleAdCleanup() {
+    if (adCleanupTimer) return;
+    adCleanupTimer = setTimeout(() => {
+      adCleanupTimer = null;
+      collapseEmptyAdContainers();
+    }, 300);
   }
 
   function countCosmeticMatches() {
@@ -311,6 +367,179 @@
     } catch (e) {}
   }
 
+  // Filter-list and hardcoded cosmetic rules hide the ad element itself, but
+  // many publishers reserve the slot's height on a wrapper around it. Walk up
+  // from hidden ad elements and collapse wrappers that reserve space while
+  // containing nothing else visible. The class is inert while ad blocking is
+  // paused/off because content.css scopes it to html:not(.dh-adblock-off).
+  const AD_LIKE_RE =
+    /(?:^|[\s_-])(?:ad|ads|adv|advert(?:is\w*)?|advertorial|sponsor(?:ed|s)?|reklam\w*|banner(?:ad\w*)?|gpt|dfp|adsense|adslot|adunit|adcontainer|adwrapper|adbanner|adplaceholder|adbox|adspace|taboola|outbrain|mgid|revcontent|zergnet)(?:$|[\s_-])|adsbygoogle|google_ads|div-gpt|admanager|ad-slot|ad-unit|ad-container|ad-wrapper|ad-banner|advert|reklam|sponsor/i;
+  const COLLAPSE_SKIP_TAGS = new Set(['HTML', 'BODY', 'MAIN', 'ARTICLE', 'HEADER', 'FOOTER', 'NAV', 'FORM']);
+  const COLLAPSE_SKIP_ROLES = new Set(['main', 'article', 'banner', 'contentinfo', 'navigation']);
+  const COLLAPSE_EMPTY_TAGS = new Set([
+    'SCRIPT', 'STYLE', 'TEMPLATE', 'NOSCRIPT', 'LINK', 'META', 'BR', 'WBR', 'SOURCE', 'TRACK', 'BASE', 'TITLE',
+  ]);
+  const COLLAPSE_MEDIA_TAGS = new Set([
+    'IMG', 'VIDEO', 'CANVAS', 'IFRAME', 'EMBED', 'OBJECT', 'SVG', 'INPUT', 'BUTTON', 'SELECT', 'TEXTAREA',
+    'PICTURE', 'AUDIO',
+  ]);
+
+  function hasAdLikeSignal(el) {
+    try {
+      const values = [
+        el.id || '',
+        typeof el.className === 'string' ? el.className : '',
+        el.getAttribute('role') || '',
+        el.getAttribute('aria-label') || '',
+        el.getAttribute('data-testid') || '',
+        el.getAttribute('data-test') || '',
+        el.getAttribute('data-ad') || '',
+        el.getAttribute('data-ad-slot') || '',
+        el.getAttribute('data-google-query-id') || '',
+      ];
+      for (const value of values) {
+        if (value && AD_LIKE_RE.test(value)) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+
+  function isCollapseStructural(el) {
+    const tag = String(el.tagName || '').toUpperCase();
+    if (COLLAPSE_SKIP_TAGS.has(tag)) return true;
+    const role = String(el.getAttribute && el.getAttribute('role') || '').toLowerCase();
+    return COLLAPSE_SKIP_ROLES.has(role);
+  }
+
+  function isElementEffectivelyEmpty(node, depth = 0) {
+    if (!node) return true;
+    if (node.nodeType === 3) return !String(node.nodeValue || '').trim();
+    if (node.nodeType !== 1) return true;
+    if (depth > 12) return false;
+    const el = node;
+    const tag = String(el.tagName || '').toUpperCase();
+    if (COLLAPSE_EMPTY_TAGS.has(tag)) return true;
+    if (el.classList && el.classList.contains(AD_COLLAPSED_CLASS)) return true;
+    if (el.hasAttribute && el.hasAttribute('data-dh-hidden')) return true;
+    let cs;
+    try {
+      cs = getComputedStyle(el);
+    } catch (e) {
+      return false;
+    }
+    if (cs.display === 'none' || cs.visibility === 'hidden' || cs.visibility === 'collapse') return true;
+
+    const selector = globalThis.ODAK_COSMETIC_SELECTOR;
+    if (selector) {
+      try {
+        if (el.matches(selector)) return true;
+      } catch (e) {}
+    }
+
+    if (COLLAPSE_MEDIA_TAGS.has(tag)) {
+      const rect = el.getBoundingClientRect();
+      return !(rect.width > 2 && rect.height > 2);
+    }
+
+    for (const child of el.childNodes) {
+      if (!isElementEffectivelyEmpty(child, depth + 1)) return false;
+    }
+    try {
+      if (cs.backgroundImage && cs.backgroundImage !== 'none') {
+        const rect = el.getBoundingClientRect();
+        if (rect.width > 8 && rect.height > 8) return false;
+      }
+    } catch (e) {}
+    return true;
+  }
+
+  function elementReservesSpace(el) {
+    try {
+      const rect = el.getBoundingClientRect();
+      if (rect.height >= 32 && rect.width >= 16) return true;
+      const cs = getComputedStyle(el);
+      const mt = Math.max(0, Number.parseFloat(cs.marginTop) || 0);
+      const mb = Math.max(0, Number.parseFloat(cs.marginBottom) || 0);
+      return rect.height + mt + mb >= 48;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function getAdSeedElements() {
+    const selector = globalThis.ODAK_COSMETIC_SELECTOR || '';
+    const extra = [
+      '[id*="ad-slot" i]', '[id*="ad_slot" i]', '[id*="ad-container" i]', '[id*="ad-wrapper" i]', '[id*="ad-banner" i]',
+      '[class*="ad-slot" i]', '[class*="ad_slot" i]', '[class*="ad-container" i]', '[class*="ad-wrapper" i]', '[class*="ad-banner" i]',
+      '[class*="adsbox" i]', '[id*="google_ads" i]', '[data-ad-slot]', '[data-ad-unit]', '[data-google-query-id]',
+      '[id="ad" i]', '[id="ads" i]', '[id^="ad-" i]', '[id^="ad_" i]', '[id^="ads-" i]', '[id^="ads_" i]',
+      '[class~="ad" i]', '[class~="ads" i]', '[class~="adv" i]', '[class~="advert" i]',
+      '[class^="ad-" i]', '[class^="ad_" i]', '[class*=" ad-" i]',
+      '[class^="ads-" i]', '[class^="ads_" i]', '[class*=" ads-" i]',
+      '[class*="advert" i]', '[id*="advert" i]',
+      '[class*="reklam" i]', '[id*="reklam" i]',
+      '[class*="sponsor" i]', '[id*="sponsor" i]',
+      'iframe[src*="doubleclick.net"]', 'iframe[src*="googlesyndication.com"]', 'iframe[src*="googleadservices.com"]',
+      'iframe[src*="amazon-adsystem.com"]', 'iframe[src*="taboola.com"]', 'iframe[src*="outbrain.com"]',
+      'ins.adsbygoogle',
+    ];
+    const full = selector ? `${selector},${extra.join(',')}` : extra.join(',');
+    try {
+      return document.querySelectorAll(full);
+    } catch (e) {
+      try {
+        return document.querySelectorAll(selector || extra.join(','));
+      } catch (e2) {
+        return [];
+      }
+    }
+  }
+
+  function collapseEmptyAdContainers() {
+    try {
+      if (document.documentElement?.classList.contains(ADBLOCK_OFF_CLASS)) return;
+      const seeds = getAdSeedElements();
+      if (seeds.length === 0) return;
+
+      for (const seed of seeds) {
+        if (!seed || !seed.isConnected) continue;
+        if (seed.closest && seed.closest(`.${AD_COLLAPSED_CLASS}`)) continue;
+
+        let cs;
+        try {
+          cs = getComputedStyle(seed);
+        } catch (e) {
+          continue;
+        }
+        const seedHidden =
+          cs.display === 'none' || cs.visibility === 'hidden' || cs.visibility === 'collapse';
+
+        if (!seedHidden) {
+          // An empty ad slot rendered directly (script blocked before injecting
+          // its iframe) still reserves pixels. Only touch it when it really is
+          // empty and carries an ad signal.
+          if (!hasAdLikeSignal(seed)) continue;
+          if (!isElementEffectivelyEmpty(seed) || !elementReservesSpace(seed)) continue;
+          seed.classList.add(AD_COLLAPSED_CLASS);
+        }
+
+        let node = seed.parentElement;
+        let level = 0;
+        while (node && level < 5) {
+          if (isCollapseStructural(node)) break;
+          if (!isElementEffectivelyEmpty(node)) break;
+          if (elementReservesSpace(node)) {
+            if (!node.classList.contains(AD_COLLAPSED_CLASS)) {
+              node.classList.add(AD_COLLAPSED_CLASS);
+            }
+          }
+          node = node.parentElement;
+          level++;
+        }
+      }
+    } catch (e) {}
+  }
+
   function scheduleRehide() {
     if (rehideTimer) return;
     rehideTimer = setTimeout(() => {
@@ -337,11 +566,12 @@
           (t.id === 'dh-action-bar' ||
             t.id === 'dh-pick-shield' ||
             (t.closest && (t.closest('#dh-action-bar') || t.closest('#dh-pick-shield'))) ||
-            (t.classList && t.classList.contains(CANVAS_CLASS)))
+            (t.classList && (t.classList.contains(CANVAS_CLASS) || t.classList.contains(AD_COLLAPSED_CLASS))))
         ) {
           continue;
         }
         scheduleRehide();
+        scheduleAdCleanup();
         break;
       }
     });
@@ -393,9 +623,13 @@
           // Single-page navigation can also cross hosts (e.g. a web app that
           // switches subdomains without a reload). Await the state so a paused
           // site never gets counted before its class is applied.
+          if (getCosmeticHost() !== currentCosmeticHost) {
+            refreshCosmeticCss();
+          }
           await loadAdBlockState();
           scheduleRehide();
           scheduleCosmeticCount();
+          scheduleAdCleanup();
         } catch (e) {}
       },
       true
@@ -424,6 +658,9 @@
         sendResponse({ ok: true });
       } else if (message.action === 'getStatus') {
         sendResponse({ pickMode: pickModeActive, count: hiddenSelectors.length });
+      } else if (message.action === 'cosmeticCssChanged') {
+        refreshCosmeticCss();
+        sendResponse({ ok: true });
       }
       return true;
     });
