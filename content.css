@@ -145,6 +145,12 @@ html:not(.dh-adblock-off) .dh-ad-collapsed {
   display: none !important;
 }
 
+/* Auto-hidden fixed cookie/consent bars (content.js). Same on/off and paused
+ * behavior as the ad wrappers above. */
+html:not(.dh-adblock-off) .dh-cookie-collapsed {
+  display: none !important;
+}
+
 /* ── Narrow screens (phones) ─────────────────────────────────────────────── */
 /*
  * The bar is centered with `width: max-content`, so on a phone its buttons

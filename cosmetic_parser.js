@@ -18,11 +18,18 @@
   const UNSUPPORTED_SELECTOR_RE =
     /:(?:-abp-|contains(?:-v2)?|has-text|upward|xpath|nth-ancestor|matches-|style\b|remove(?:-attr|-class)?\b|watch-attr|min-text-length|others\b|if\b|if-not\b|shadow\b|properties\b|property\b|spath\b|videos\b|volume\b|misc\b|select\b)|\[-ext-|::content\b/i;
 
-  // A few common social controls are missing generic element-hiding rules
-  // from the upstream social list (for example X's intent/follow fallback
-  // link). They are attached to the list that owns that category, so they
-  // follow the same enable/disable toggle as the upstream rules.
+  // A few common social controls and consent bars are missing generic
+  // element-hiding rules from the upstream lists. They are attached to the
+  // list that owns that category, so they follow the same enable/disable
+  // toggle as the upstream rules.
   const BUILTIN_COSMETIC_RULES = {
+    // EasyList is on by default. NTV renders its bottom cookie bar with
+    // Tailwind utility classes and reveals it client-side; target the fixed
+    // wrapper through the stable inner class so no empty bar is left behind.
+    'easylist': [
+      ['ntv.com.tr', 0, 'div.fixed.bottom-0:has(.bar-inner)'],
+      ['ntv.com.tr', 0, 'div.dyg-class:has(.bar-inner)'],
+    ],
     'adguard-social-media': [
       ['', 0, 'a[href*="x.com/intent/follow"]'],
       ['', 0, 'a[href*="twitter.com/intent/follow"]'],

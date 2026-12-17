@@ -72,6 +72,8 @@
   let cosmeticCountedTotal = 0;
   let currentCosmeticHost = '';
   let adCleanupTimer = null;
+  let cookieCleanupTimer = null;
+  let cookieCleanupLastRun = 0;
   const cosmeticPageToken = `${Date.now()}-${Math.random().toString(36).slice(2)}`;
   const cosmeticSeen = new WeakSet();
   const COSMETIC_PAGE_CAP = 250;
@@ -83,6 +85,7 @@
   const ADBLOCK_OFF_CLASS = 'dh-adblock-off';
   const COSMETIC_HOST_ATTR = 'data-dh-cosmetic-host';
   const AD_COLLAPSED_CLASS = 'dh-ad-collapsed';
+  const COOKIE_COLLAPSED_CLASS = 'dh-cookie-collapsed';
   // Use the platform's conventional modifier for the primary shortcuts:
   //   macOS  -> Command (⌘ / Meta)
   //   Windows/Linux -> Control (Ctrl)
@@ -253,6 +256,7 @@
     if (wasOff && !off) {
       scheduleCosmeticCount();
       scheduleAdCleanup();
+      scheduleCookieCleanup();
     }
   }
 
@@ -307,6 +311,7 @@
   function runCosmeticPass() {
     countCosmeticMatches();
     collapseEmptyAdContainers();
+    collapseCookieNotices();
   }
 
   function scheduleCosmeticCount() {
@@ -336,6 +341,16 @@
       adCleanupTimer = null;
       collapseEmptyAdContainers();
     }, 300);
+  }
+
+  function scheduleCookieCleanup() {
+    if (cookieCleanupTimer) return;
+    const elapsed = Date.now() - cookieCleanupLastRun;
+    const delay = elapsed >= 900 ? 180 : Math.max(60, 900 - elapsed);
+    cookieCleanupTimer = setTimeout(() => {
+      cookieCleanupTimer = null;
+      collapseCookieNotices();
+    }, delay);
   }
 
   function countCosmeticMatches() {
@@ -503,7 +518,7 @@
 
       for (const seed of seeds) {
         if (!seed || !seed.isConnected) continue;
-        if (seed.closest && seed.closest(`.${AD_COLLAPSED_CLASS}`)) continue;
+        if (seed.closest && seed.closest(`.${AD_COLLAPSED_CLASS}, .${COOKIE_COLLAPSED_CLASS}`)) continue;
 
         let cs;
         try {
@@ -540,6 +555,106 @@
     } catch (e) {}
   }
 
+  // Fixed bottom cookie/consent bars are often not covered by the ad lists on
+  // smaller sites. Look only at viewport-bottom fixed/sticky overlays with
+  // cookie/consent wording, a policy link or strong consent phrase, and a
+  // button — never at ordinary page content. The class is inert while ad
+  // blocking is paused/off because content.css scopes it like adblock.css.
+  const COOKIE_CANDIDATE_SELECTOR = [
+    '[class*="fixed" i]',
+    '[class*="sticky" i]',
+    '[style*="fixed" i]',
+    '[style*="sticky" i]',
+    '[class*="cookie" i]',
+    '[id*="cookie" i]',
+    '[class*="consent" i]',
+    '[id*="consent" i]',
+    '[class*="cerez" i]',
+    '[id*="cerez" i]',
+    '[class*="gdpr" i]',
+    '[id*="gdpr" i]',
+    '[class*="kvkk" i]',
+    '[id*="kvkk" i]',
+    '[role="dialog"]',
+    '[role="alertdialog"]',
+  ].join(',');
+  const COOKIE_TERM_RE = /(?:çerez|cerez|\bcookies?\b|\bconsent\b|\bgdpr\b|\bkvkk\b)/i;
+  const COOKIE_STRONG_PHRASE_RE = /(?:web sitemizdeki çerez|çerez(?:leri|ler)?[^.!?]{0,40}(?:kullan|kabul|reddet|ayar|politika|tercih|onay)|çerez kullan|çerez politikası|kullanıyoruz[^.!?]{0,60}çerez|we use cookies|uses cookies|use of cookies|cookie (?:policy|consent|settings|preferences|notice)|accept (?:all )?cookies|manage (?:cookies|consent)|consent to (?:the )?use|gdpr|kvkk)/i;
+  const COOKIE_POLICY_HREF_RE = /(?:cerez|cerez|cookie|consent|privacy|gizlilik|kvkk|gdpr|datenschutz|confidentialite|privacidad|privacidade)/i;
+
+  function cookieNoticeText(el) {
+    try {
+      const inner = typeof el.innerText === 'string' && el.innerText.trim() ? el.innerText : el.textContent;
+      return String(inner || '').replace(/\s+/g, ' ').trim().toLocaleLowerCase('tr');
+    } catch (e) {
+      return '';
+    }
+  }
+
+  function isBottomOverlayBox(el) {
+    try {
+      const rect = el.getBoundingClientRect();
+      const vw = window.innerWidth || 1;
+      const vh = window.innerHeight || 1;
+      if (rect.width < vw * 0.25 || rect.height < 24 || rect.height > vh * 0.45) return false;
+      if (rect.bottom < vh * 0.75 || rect.top >= vh) return false;
+      const cs = getComputedStyle(el);
+      if (cs.position !== 'fixed' && cs.position !== 'sticky') return false;
+      if (cs.display === 'none' || cs.visibility === 'hidden' || cs.visibility === 'collapse') return false;
+      if (Number.parseFloat(cs.opacity) === 0) return false;
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function looksLikeCookieNotice(el) {
+    const text = cookieNoticeText(el);
+    if (text.length < 10 || text.length > 2500) return false;
+    if (!COOKIE_TERM_RE.test(text)) return false;
+
+    let hasPolicyLink = false;
+    try {
+      for (const a of el.querySelectorAll('a[href]')) {
+        const href = String(a.getAttribute('href') || '').toLocaleLowerCase('tr');
+        if (COOKIE_POLICY_HREF_RE.test(href)) {
+          hasPolicyLink = true;
+          break;
+        }
+      }
+    } catch (e) {}
+    if (!hasPolicyLink && !COOKIE_STRONG_PHRASE_RE.test(text)) return false;
+
+    try {
+      return Boolean(el.querySelector('button, [role="button"], input[type="button"], input[type="submit"]'));
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function collapseCookieNotices() {
+    cookieCleanupLastRun = Date.now();
+    try {
+      if (document.documentElement?.classList.contains(ADBLOCK_OFF_CLASS)) return;
+      const candidates = document.querySelectorAll(COOKIE_CANDIDATE_SELECTOR);
+      for (const candidate of candidates) {
+        if (!candidate || !candidate.isConnected) continue;
+        if (candidate.id === 'dh-action-bar' || candidate.id === 'dh-pick-shield') continue;
+        if (candidate.classList.contains(COOKIE_COLLAPSED_CLASS)) continue;
+        if (candidate.closest && candidate.closest('#dh-action-bar, #dh-pick-shield, [data-dh-hidden]')) continue;
+        if (!isBottomOverlayBox(candidate)) continue;
+        if (!looksLikeCookieNotice(candidate)) continue;
+
+        let target = candidate;
+        let ancestor = candidate.parentElement;
+        for (let depth = 0; ancestor && ancestor !== document.body && depth < 8; depth++, ancestor = ancestor.parentElement) {
+          if (isBottomOverlayBox(ancestor) && looksLikeCookieNotice(ancestor)) target = ancestor;
+        }
+        target.classList.add(COOKIE_COLLAPSED_CLASS);
+      }
+    } catch (e) {}
+  }
+
   function scheduleRehide() {
     if (rehideTimer) return;
     rehideTimer = setTimeout(() => {
@@ -566,12 +681,17 @@
           (t.id === 'dh-action-bar' ||
             t.id === 'dh-pick-shield' ||
             (t.closest && (t.closest('#dh-action-bar') || t.closest('#dh-pick-shield'))) ||
-            (t.classList && (t.classList.contains(CANVAS_CLASS) || t.classList.contains(AD_COLLAPSED_CLASS))))
+            (t.classList && (
+              t.classList.contains(CANVAS_CLASS) ||
+              t.classList.contains(AD_COLLAPSED_CLASS) ||
+              t.classList.contains(COOKIE_COLLAPSED_CLASS)
+            )))
         ) {
           continue;
         }
         scheduleRehide();
         scheduleAdCleanup();
+        scheduleCookieCleanup();
         break;
       }
     });
@@ -630,6 +750,7 @@
           scheduleRehide();
           scheduleCosmeticCount();
           scheduleAdCleanup();
+          scheduleCookieCleanup();
         } catch (e) {}
       },
       true
