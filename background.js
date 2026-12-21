@@ -190,22 +190,43 @@ async function isProtectionOffForUrl(url) {
     .some(site => hostMatchesSite(host, site));
 }
 
+// chrome.action.* failures (for example a tab that closes between a
+// tabs.onUpdated event and the icon update) are reported through
+// runtime.lastError instead of rejecting the returned promise, so an awaited
+// try/catch does not silence them. Pass a callback that reads the error, and
+// still handle the promise form used by Firefox.
+function updateActionApi(method, details) {
+  const actionApi = _browser.action || _browser.browserAction;
+  const fn = actionApi && actionApi[method];
+  if (typeof fn !== 'function') return Promise.resolve();
+
+  return new Promise(resolve => {
+    let settled = false;
+    const done = () => {
+      if (settled) return;
+      settled = true;
+      resolve();
+    };
+    try {
+      const result = fn.call(actionApi, details, () => {
+        void _browser.runtime.lastError;
+        done();
+      });
+      if (result && typeof result.then === 'function') result.then(done, done);
+    } catch (e) {
+      done();
+    }
+  });
+}
+
 // Keeps the toolbar icon honest per tab: gray with a pause glyph while the
 // site is trusted (or blocking is off), the normal purple icon otherwise.
 async function refreshActionIcon(tabId, url) {
   if (!tabId) return;
-  const actionApi = _browser.action || _browser.browserAction;
-  if (!actionApi) return;
 
   const off = await isProtectionOffForUrl(url);
-  try {
-    if (typeof actionApi.setIcon === 'function') {
-      await actionApi.setIcon({ tabId, path: off ? ACTION_ICON_OFF : ACTION_ICON_ON });
-    }
-    if (typeof actionApi.setBadgeBackgroundColor === 'function') {
-      await actionApi.setBadgeBackgroundColor({ tabId, color: off ? '#8e8e93' : '#9333ea' });
-    }
-  } catch (e) {}
+  await updateActionApi('setIcon', { tabId, path: off ? ACTION_ICON_OFF : ACTION_ICON_ON });
+  await updateActionApi('setBadgeBackgroundColor', { tabId, color: off ? '#8e8e93' : '#9333ea' });
 }
 
 async function refreshAllActionIcons() {
@@ -272,7 +293,10 @@ function removeAllContextMenus() {
   if (!api || typeof api.removeAll !== 'function') return Promise.resolve();
   return new Promise(resolve => {
     try {
-      const result = api.removeAll(() => resolve());
+      const result = api.removeAll(() => {
+        void _browser.runtime.lastError;
+        resolve();
+      });
       if (result && typeof result.then === 'function') result.then(resolve, resolve);
     } catch (e) {
       resolve();
@@ -2425,10 +2449,6 @@ function getSiteKey(url) {
 
 async function updateBadge(tabId, count) {
   if (!tabId) return;
-  const actionApi = _browser.action || _browser.browserAction;
-  if (!actionApi) return;
-  try {
-    const text = count > 0 ? count.toString() : '';
-    await actionApi.setBadgeText({ tabId, text });
-  } catch (e) {}
+  const text = count > 0 ? count.toString() : '';
+  await updateActionApi('setBadgeText', { tabId, text });
 }
