@@ -82,6 +82,7 @@ const ADBLOCK_COSMETIC_RULES_INDEX_KEY = 'dh_cosmeticRulesIndex';
 const COSMETIC_CSS_CACHE_LIMIT = 16;
 const ADBLOCK_REMOTE_UPDATE_CHECK_KEY = 'dh_remoteUpdateCheckAt';
 const ADBLOCK_AUTO_UPDATE_INTERVAL_KEY = 'dh_autoUpdateInterval';
+const CONTEXT_MENU_KEY = 'dh_contextMenu';
 // How often the automatic update check runs when the user has not refreshed
 // manually. Matches the remote rules cache TTL.
 const ADBLOCK_UPDATE_CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
@@ -215,6 +216,195 @@ async function refreshAllActionIcons() {
       .map(tab => refreshActionIcon(tab.id, tab.url))
   );
 }
+
+// ── Right-click menu ────────────────────────────────────────────────────────
+// A small ODAK submenu mirrors the toolbar controls: pause the current site,
+// start Pick Mode, or switch the global protection. Labels and item visibility
+// follow the active tab and storage, so the menu is rebuilt whenever either
+// changes. Rebuilding (instead of updating ids one by one) also keeps the
+// per-site item hidden while global protection is paused.
+const CONTEXT_MENU_ROOT_ID = 'odak-context-root';
+const CONTEXT_MENU_SITE_ID = 'odak-context-site';
+const CONTEXT_MENU_HIDE_ID = 'odak-context-hide';
+const CONTEXT_MENU_PROTECTION_ID = 'odak-context-protection';
+const CONTEXT_MENU_CONTEXTS = ['page', 'selection', 'link', 'image', 'video', 'audio', 'editable', 'frame'];
+
+let contextMenuRefreshQueue = Promise.resolve();
+
+function contextMessage(key, fallback) {
+  try {
+    return _browser.i18n.getMessage(key) || fallback;
+  } catch (e) {
+    return fallback;
+  }
+}
+
+function contextMenuHost(url) {
+  try {
+    const parsed = new URL(url);
+    if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') return '';
+    return normalizeHost(parsed.hostname);
+  } catch (e) {
+    return '';
+  }
+}
+
+async function getActiveTab() {
+  try {
+    const tabs = await _browser.tabs.query({ active: true, currentWindow: true });
+    return tabs && tabs[0] ? tabs[0] : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function createContextMenuItem(props) {
+  try {
+    _browser.contextMenus.create(props, () => {
+      // Reading lastError keeps Chrome from logging duplicate-id errors.
+      void _browser.runtime.lastError;
+    });
+  } catch (e) {}
+}
+
+function removeAllContextMenus() {
+  const api = _browser.contextMenus;
+  if (!api || typeof api.removeAll !== 'function') return Promise.resolve();
+  return new Promise(resolve => {
+    try {
+      const result = api.removeAll(() => resolve());
+      if (result && typeof result.then === 'function') result.then(resolve, resolve);
+    } catch (e) {
+      resolve();
+    }
+  });
+}
+
+async function refreshContextMenus() {
+  if (!_browser.contextMenus || typeof _browser.contextMenus.create !== 'function') return;
+
+  const [stored, tab] = await Promise.all([
+    _browser.storage.local
+      .get([CONTEXT_MENU_KEY, ADBLOCK_KEY, ADBLOCK_PAUSED_KEY, ADBLOCK_TRUSTED_KEY])
+      .catch(() => ({})),
+    getActiveTab(),
+  ]);
+
+  await removeAllContextMenus();
+  if (stored[CONTEXT_MENU_KEY] === false) return;
+
+  const protectionEnabled = stored[ADBLOCK_KEY] !== false;
+  const trustedEnabled = stored[ADBLOCK_TRUSTED_KEY] !== false;
+  const host = contextMenuHost(tab && tab.url);
+  const sitePaused = Boolean(host) && normalizePausedSites(stored[ADBLOCK_PAUSED_KEY])
+    .some(site => hostMatchesSite(host, site));
+
+  createContextMenuItem({
+    id: CONTEXT_MENU_ROOT_ID,
+    title: contextMessage('contextMenuRoot', 'ODAK'),
+    contexts: CONTEXT_MENU_CONTEXTS,
+  });
+
+  // While the whole engine is paused a per-site toggle could not do anything,
+  // so that entry is hidden and only the resume action is offered.
+  if (protectionEnabled && host) {
+    createContextMenuItem({
+      id: CONTEXT_MENU_SITE_ID,
+      parentId: CONTEXT_MENU_ROOT_ID,
+      title: !trustedEnabled
+        ? contextMessage('adblockTrustedEnable', 'Enable trusted sites')
+        : sitePaused
+          ? contextMessage('contextMenuResumeSite', 'Enable on this site')
+          : contextMessage('contextMenuPauseSite', 'Pause on this site'),
+      contexts: CONTEXT_MENU_CONTEXTS,
+    });
+  }
+
+  createContextMenuItem({
+    id: CONTEXT_MENU_HIDE_ID,
+    parentId: CONTEXT_MENU_ROOT_ID,
+    title: contextMessage('contextMenuHideAds', 'Hide ads manually'),
+    contexts: CONTEXT_MENU_CONTEXTS,
+  });
+
+  createContextMenuItem({
+    id: CONTEXT_MENU_PROTECTION_ID,
+    parentId: CONTEXT_MENU_ROOT_ID,
+    title: protectionEnabled
+      ? contextMessage('contextMenuPauseProtection', 'Pause ODAK protection')
+      : contextMessage('contextMenuResumeProtection', 'Resume ODAK protection'),
+    contexts: CONTEXT_MENU_CONTEXTS,
+  });
+}
+
+function scheduleContextMenuRefresh() {
+  contextMenuRefreshQueue = contextMenuRefreshQueue
+    .then(refreshContextMenus)
+    .catch(() => {});
+  return contextMenuRefreshQueue;
+}
+
+async function toggleContextMenuSite(tab) {
+  const host = contextMenuHost(tab && tab.url);
+  if (!host) return;
+
+  const stored = await _browser.storage.local
+    .get([ADBLOCK_PAUSED_KEY, ADBLOCK_TRUSTED_KEY])
+    .catch(() => ({}));
+
+  // Same escape hatch as the popup: with trusted sites switched off the entry
+  // turns them back on instead of silently doing nothing.
+  if (stored[ADBLOCK_TRUSTED_KEY] === false) {
+    await _browser.storage.local.set({ [ADBLOCK_TRUSTED_KEY]: true }).catch(() => {});
+    return;
+  }
+
+  let pausedSites = normalizePausedSites(stored[ADBLOCK_PAUSED_KEY]);
+  if (pausedSites.some(site => hostMatchesSite(host, site))) {
+    pausedSites = pausedSites.filter(site => !hostMatchesSite(host, site));
+  } else {
+    pausedSites = [...pausedSites.filter(site => site !== host), host].slice(-ADBLOCK_MAX_PAUSED_SITES);
+  }
+  await _browser.storage.local.set({ [ADBLOCK_PAUSED_KEY]: pausedSites }).catch(() => {});
+}
+
+async function toggleContextMenuProtection() {
+  const stored = await _browser.storage.local.get(ADBLOCK_KEY).catch(() => ({}));
+  const next = stored[ADBLOCK_KEY] === false;
+  await _browser.storage.local.set({ [ADBLOCK_KEY]: next }).catch(() => {});
+}
+
+async function startPickModeForTab(tab) {
+  if (!tab || tab.id == null || !isInjectableTab(tab)) return;
+  const ready = await ensureContentScript(tab.id);
+  if (!ready) return;
+  await setPickMode(tab.id, true);
+  try {
+    await _browser.tabs.sendMessage(tab.id, { action: 'setPickMode', active: true });
+  } catch (e) {
+    await delay(150);
+    try {
+      await _browser.tabs.sendMessage(tab.id, { action: 'setPickMode', active: true });
+    } catch (e2) {}
+  }
+}
+
+if (_browser.contextMenus && _browser.contextMenus.onClicked) {
+  _browser.contextMenus.onClicked.addListener((info, tab) => {
+    (async () => {
+      const targetTab = tab && tab.url ? tab : await getActiveTab();
+      if (info.menuItemId === CONTEXT_MENU_SITE_ID) {
+        await toggleContextMenuSite(targetTab);
+      } else if (info.menuItemId === CONTEXT_MENU_HIDE_ID) {
+        await startPickModeForTab(targetTab);
+      } else if (info.menuItemId === CONTEXT_MENU_PROTECTION_ID) {
+        await toggleContextMenuProtection();
+      }
+    })().catch(() => {});
+  });
+}
+
+scheduleContextMenuRefresh();
 
 async function resolveFilterLists(saved) {
   const lists = await loadAdBlockLists();
@@ -1448,6 +1638,9 @@ _browser.storage.onChanged.addListener((changes, areaName) => {
   if (changes[ADBLOCK_KEY] || changes[ADBLOCK_PAUSED_KEY] || changes[ADBLOCK_TRUSTED_KEY]) {
     refreshAllActionIcons();
   }
+  if (changes[CONTEXT_MENU_KEY] || changes[ADBLOCK_KEY] || changes[ADBLOCK_PAUSED_KEY] || changes[ADBLOCK_TRUSTED_KEY]) {
+    scheduleContextMenuRefresh();
+  }
 });
 
 
@@ -2113,15 +2306,24 @@ async function notifyTabsAllSitesCleared() {
 
 _browser.tabs.onActivated.addListener((activeInfo) => {
   syncBadgeForTab(activeInfo.tabId);
+  scheduleContextMenuRefresh();
 });
 
 _browser.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
   if (changeInfo.status === 'complete') {
     syncBadgeForTab(tabId);
+    scheduleContextMenuRefresh();
   } else if (changeInfo.url) {
     refreshActionIcon(tabId, changeInfo.url);
+    scheduleContextMenuRefresh();
   }
 });
+
+if (_browser.windows && _browser.windows.onFocusChanged) {
+  _browser.windows.onFocusChanged.addListener(() => {
+    scheduleContextMenuRefresh();
+  });
+}
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
 

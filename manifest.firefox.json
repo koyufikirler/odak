@@ -5,6 +5,7 @@
     "tabs",
     "webRequest",
     "webRequestBlocking",
+    "menus",
     "<all_urls>"
   ],
   "browser_action": {

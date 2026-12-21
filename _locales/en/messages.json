@@ -712,5 +712,29 @@
   },
   "supportScan": {
     "message": "Scan the QR code to donate"
+  },
+  "panelContextMenuTitle": {
+    "message": "Add ODAK options to right-click menu"
+  },
+  "panelContextMenuDesc": {
+    "message": "Show quick ODAK actions when you right-click a page."
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - Ad Blocker"
+  },
+  "contextMenuPauseSite": {
+    "message": "Pause on this site"
+  },
+  "contextMenuResumeSite": {
+    "message": "Enable on this site"
+  },
+  "contextMenuHideAds": {
+    "message": "Hide ads manually"
+  },
+  "contextMenuPauseProtection": {
+    "message": "Pause ODAK protection"
+  },
+  "contextMenuResumeProtection": {
+    "message": "Resume ODAK protection"
   }
 }

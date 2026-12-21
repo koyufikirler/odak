@@ -712,5 +712,29 @@
   },
   "filterAdguardSocialDesc": {
     "message": "Sosyal medya bileşenlerini, paylaşım düğmelerini ve izleyicileri engeller. Yerel kopyadan yüklenir; uzak kaynak yalnızca Yenile'ye bastığınızda kontrol edilir."
+  },
+  "panelContextMenuTitle": {
+    "message": "Sağ tıklama menüsüne ODAK seçeneklerini ekle"
+  },
+  "panelContextMenuDesc": {
+    "message": "Sayfaya sağ tıkladığınızda hızlı ODAK işlemlerini gösterin."
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - Reklam Engelleyici"
+  },
+  "contextMenuPauseSite": {
+    "message": "Bu sitede duraklat"
+  },
+  "contextMenuResumeSite": {
+    "message": "Bu sitede etkinleştir"
+  },
+  "contextMenuHideAds": {
+    "message": "Reklamları elle gizle"
+  },
+  "contextMenuPauseProtection": {
+    "message": "ODAK korumasını duraklat"
+  },
+  "contextMenuResumeProtection": {
+    "message": "ODAK korumasını sürdür"
   }
 }

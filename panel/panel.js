@@ -16,6 +16,7 @@ const FILTERS_KEY = 'dh_filterLists';
 const REMOTE_META_KEY = 'dh_remoteFilterMeta';
 const STATS_RANGE_KEY = 'odak.statsRange';
 const ADBLOCK_AUTO_UPDATE_INTERVAL_KEY = 'dh_autoUpdateInterval';
+const CONTEXT_MENU_KEY = 'dh_contextMenu';
 const ADBLOCK_UPDATE_CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
 const ADBLOCK_MAX_TRUSTED = 100;
 
@@ -38,6 +39,7 @@ const state = {
   statsCurrent: null,
   statsDays: readStoredStatsRange(),
   autoUpdateInterval: 'default',
+  contextMenuEnabled: true,
   trustedMode: 'single',
 };
 
@@ -102,6 +104,7 @@ const els = {
   checkUpdatesBtn: document.getElementById('check-updates-btn'),
   updateStatus: document.getElementById('filter-update-status'),
   autoUpdateInterval: document.getElementById('auto-update-interval'),
+  contextMenuToggle: document.getElementById('context-menu-toggle'),
   navFilterCount: document.getElementById('nav-filter-count'),
   statsTotal: document.getElementById('stats-total'),
   statsDays: document.getElementById('stats-days'),
@@ -417,7 +420,10 @@ function isLocalEcho(changes) {
   const filtersEcho =
     !(FILTERS_KEY in changes) ||
     sameFilters(changes[FILTERS_KEY].newValue, state.filters);
-  return masterEcho && pausedEcho && trustedEcho && filtersEcho;
+  const contextMenuEcho =
+    !(CONTEXT_MENU_KEY in changes) ||
+    (changes[CONTEXT_MENU_KEY].newValue !== false) === state.contextMenuEnabled;
+  return masterEcho && pausedEcho && trustedEcho && filtersEcho && contextMenuEcho;
 }
 
 // ── Data ──────────────────────────────────────────────────────────────────
@@ -454,6 +460,7 @@ async function loadState() {
       TRUSTED_ENABLED_KEY,
       FILTERS_KEY,
       REMOTE_META_KEY,
+      CONTEXT_MENU_KEY,
     ]);
   } catch (e) {
     stored = {};
@@ -467,6 +474,7 @@ async function loadState() {
   state.remoteMeta = stored[REMOTE_META_KEY] && typeof stored[REMOTE_META_KEY] === 'object'
     ? stored[REMOTE_META_KEY]
     : {};
+  state.contextMenuEnabled = stored[CONTEXT_MENU_KEY] !== false;
   render();
 }
 
@@ -985,7 +993,14 @@ function render() {
   renderMetrics();
   renderTrustedSites();
   renderTrustedEnabled();
+  renderContextMenuSetting();
   renderFilters();
+}
+
+function renderContextMenuSetting() {
+  if (els.contextMenuToggle) {
+    els.contextMenuToggle.checked = state.contextMenuEnabled;
+  }
 }
 
 function renderStatus() {
@@ -1538,6 +1553,13 @@ function setupEvents() {
     await _browser.runtime.sendMessage({ action: 'setAutoUpdateInterval', intervalMs: ms }).catch(() => { });
   });
 
+  els.contextMenuToggle?.addEventListener('change', async () => {
+    state.contextMenuEnabled = els.contextMenuToggle.checked;
+    try {
+      await _browser.storage.local.set({ [CONTEXT_MENU_KEY]: state.contextMenuEnabled });
+    } catch (e) { }
+  });
+
   els.statsBars?.addEventListener('keydown', event => {
     const bars = statsBarElements();
     const index = bars.indexOf(document.activeElement);
@@ -1662,7 +1684,7 @@ function setupEvents() {
         renderFilters();
       }
 
-      if (!changes[ADBLOCK_KEY] && !changes[PAUSED_KEY] && !changes[TRUSTED_ENABLED_KEY] && !changes[FILTERS_KEY]) return;
+      if (!changes[ADBLOCK_KEY] && !changes[PAUSED_KEY] && !changes[TRUSTED_ENABLED_KEY] && !changes[FILTERS_KEY] && !changes[CONTEXT_MENU_KEY]) return;
       if (isLocalEcho(changes)) return;
       loadState();
     });
