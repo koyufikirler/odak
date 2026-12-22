@@ -9,6 +9,10 @@
 
 const _browser = typeof browser !== 'undefined' ? browser : chrome;
 
+// Right-click menus do not exist on touch browsers (Firefox for Android), so
+// the related setting is dropped from the panel there.
+const IS_ANDROID = /Android/i.test(navigator.userAgent);
+
 const ADBLOCK_KEY = 'dh_adBlocking';
 const PAUSED_KEY = 'dh_adBlockSites';
 const TRUSTED_ENABLED_KEY = 'dh_trustedSitesEnabled';
@@ -1736,6 +1740,9 @@ function switchTab(tab, updateHash = true) {
 // ── Boot ──────────────────────────────────────────────────────────────────
 
 async function boot() {
+  if (IS_ANDROID) {
+    document.getElementById('context-menu-group')?.remove();
+  }
   applyI18n();
   setupEvents();
 

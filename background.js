@@ -270,6 +270,29 @@ function contextMenuHost(url) {
   }
 }
 
+// Right-click menus are a desktop-only affordance: touch browsers have no
+// right-click, and Firefox for Android opens extension pages full-width.
+// Resolve the platform once so every menu refresh can bail out cheaply.
+let mobilePlatformPromise = null;
+function isMobilePlatform() {
+  if (!mobilePlatformPromise) {
+    mobilePlatformPromise = (async () => {
+      try {
+        if (typeof _browser.runtime.getPlatformInfo === 'function') {
+          const info = await _browser.runtime.getPlatformInfo();
+          if (info && typeof info.os === 'string') return info.os === 'android';
+        }
+      } catch (e) {}
+      try {
+        return /Android/i.test(navigator.userAgent || '');
+      } catch (e) {
+        return false;
+      }
+    })();
+  }
+  return mobilePlatformPromise;
+}
+
 async function getActiveTab() {
   try {
     const tabs = await _browser.tabs.query({ active: true, currentWindow: true });
@@ -307,6 +330,9 @@ function removeAllContextMenus() {
 async function refreshContextMenus() {
   if (!_browser.contextMenus || typeof _browser.contextMenus.create !== 'function') return;
 
+  await removeAllContextMenus();
+  if (await isMobilePlatform()) return;
+
   const [stored, tab] = await Promise.all([
     _browser.storage.local
       .get([CONTEXT_MENU_KEY, ADBLOCK_KEY, ADBLOCK_PAUSED_KEY, ADBLOCK_TRUSTED_KEY])
@@ -314,7 +340,6 @@ async function refreshContextMenus() {
     getActiveTab(),
   ]);
 
-  await removeAllContextMenus();
   if (stored[CONTEXT_MENU_KEY] === false) return;
 
   const protectionEnabled = stored[ADBLOCK_KEY] !== false;
