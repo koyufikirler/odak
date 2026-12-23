@@ -607,5 +607,134 @@
   },
   "supportScan": {
     "message": "امسح الرمز للتبرع"
+  },
+  "panelTrusted": {
+    "message": "المواقع الموثوقة"
+  },
+  "panelTrustedLede": {
+    "message": "يُسمح بالإعلانات وأدوات التتبع على هذه المواقع تماماً كما يقصد الموقع."
+  },
+  "panelTrustedCount": {
+    "message": "المواقع الموثوقة"
+  },
+  "panelTrustedNote": {
+    "message": "تظهر هنا تلقائياً المواقع التي تم إيقافها مؤقتاً من شريط الأدوات."
+  },
+  "panelNoTrusted": {
+    "message": "لا توجد مواقع موثوقة"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "أوقف موقعاً مؤقتاً من شريط الأدوات، أو أضف موقعاً بالأسفل."
+  },
+  "panelTrustedResumeAll": {
+    "message": "استئناف الكل"
+  },
+  "panelTrustedRemove": {
+    "message": "إزالة $1"
+  },
+  "panelAddTrustedTitle": {
+    "message": "إضافة موقع"
+  },
+  "panelTrustedModeSingle": {
+    "message": "موقع واحد في كل مرة"
+  },
+  "panelTrustedModeBulk": {
+    "message": "لصق قائمة"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "إضافة"
+  },
+  "panelTrustedAddAll": {
+    "message": "إضافة الكل"
+  },
+  "panelTrustedAdded": {
+    "message": "تمت إضافة $1"
+  },
+  "panelTrustedAlready": {
+    "message": "مضاف مسبقاً إلى المواقع الموثوقة"
+  },
+  "panelTrustedInvalid": {
+    "message": "أدخل موقعاً صالحاً مثل example.com"
+  },
+  "panelTrustedLimitReached": {
+    "message": "تم الوصول إلى الحد الأقصى البالغ $1 من المواقع الموثوقة"
+  },
+  "panelTrustedSingleHint": {
+    "message": "أدخل نطاقاً. يتم إيقاف التصفية هناك فوراً."
+  },
+  "panelTrustedBulkHint": {
+    "message": "موقع واحد في كل سطر. الفواصل تعمل أيضاً."
+  },
+  "panelTrustedInputLabel": {
+    "message": "عنوان الموقع"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "عناوين المواقع، موقع واحد في كل سطر"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "المواقع الموثوقة"
+  },
+  "panelTrustedToggleOn": {
+    "message": "يُسمح بالإعلانات وأدوات التتبع على المواقع أدناه."
+  },
+  "panelTrustedToggleOff": {
+    "message": "محفوظة ولكن غير مطبقة. تعمل التصفية في كل مكان."
+  },
+  "panelTrustedListTitle": {
+    "message": "قائمة المواقع"
+  },
+  "adblockTrustedOff": {
+    "message": "المواقع الموثوقة متوقفة"
+  },
+  "adblockTrustedEnable": {
+    "message": "تفعيل المواقع الموثوقة"
+  },
+  "filterPhishingName": {
+    "message": "قائمة حظر روابط التصيد الاحتيالي"
+  },
+  "filterPhishingDesc": {
+    "message": "تحظر مواقع التصيد الاحتيالي وسرقة بيانات الاعتماد. تُقدَّم من نسخة محلية؛ ولا يتم التحقق من المصدر البعيد إلا عند الضغط على «تحديث»."
+  },
+  "filterScamBlocklistName": {
+    "message": "قائمة حظر الاحتيال من DurableNapkin"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "تحظر مواقع التسوق الاحتيالية ومواقع التصيد. تُقدَّم من نسخة محلية؛ ولا يتم التحقق من المصدر البعيد إلا عند الضغط على «تحديث»."
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard لوسائل التواصل الاجتماعي"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "تحظر أدوات وسائل التواصل الاجتماعي وأزرار المشاركة وأدوات التتبع. تُقدَّم من نسخة محلية؛ ولا يتم التحقق من المصدر البعيد إلا عند الضغط على «تحديث»."
+  },
+  "panelContextMenuTitle": {
+    "message": "إضافة خيارات ODAK إلى قائمة النقر بزر الماوس الأيمن"
+  },
+  "panelContextMenuDesc": {
+    "message": "إظهار إجراءات ODAK السريعة عند النقر بزر الماوس الأيمن على الصفحة."
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - مانع الإعلانات"
+  },
+  "contextMenuPauseSite": {
+    "message": "إيقاف مؤقت على هذا الموقع"
+  },
+  "contextMenuResumeSite": {
+    "message": "تفعيل على هذا الموقع"
+  },
+  "contextMenuHideAds": {
+    "message": "إخفاء الإعلانات يدوياً"
+  },
+  "contextMenuPauseProtection": {
+    "message": "إيقاف حماية ODAK مؤقتاً"
+  },
+  "contextMenuResumeProtection": {
+    "message": "استئناف حماية ODAK"
   }
 }
