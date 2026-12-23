@@ -1,0 +1,18 @@
+# Sürüm Notları
+
+Her sürüm için kısa notlar. Yeni değişiklik geldikçe ilgili başlığın altına tek satır ekle.
+
+## Sürüm 2.5
+
+- Sağ tık menüsü eklendi (mobilde gizleniyor)
+- URL takip parametreleri temizleniyor, e-posta izleme pikselleri engelleniyor
+- Araç çubuğu hataları giderildi (lastError)
+- 20+ dilde yeni kelimeler; kazakça bağış metni düzeltildi
+
+## Sürüm 2.4
+
+- AdGuard sosyal medya süzgeci eklendi
+- Açılır pencereler ve riskli reklamlar görsel gürültüye taşındı
+- Hakkımızda sayfasına bağış kutuları eklendi
+- Reklam ve sosyal medya gizlemede kalan alan/URL sorunları çözüldü
+- Çerez bildirimleri gizlendi

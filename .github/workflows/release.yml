@@ -57,14 +57,11 @@ jobs:
           name: "s${{ steps.version.outputs.VERSION }}"
           body: |
             ## Yenilikler ve Güncellemeler
-            * Sürüm 2.4
-            * adguard sosyal medya süzgeçi eklendi
-            * Açılır pencereler ve riskli reklamlar
-              * görsel gürültüye taşındı ve adguard açılır reklam süzgeciyle birleştirildi
-            * hakkımızda sayfasına bağış kutuları eklendi
-            * reklam ve sosyal medya gizleme sorunu çözüldü
-              * reklam ve sosyal medya gizlendikten sonra kalan alanlar ve sosyal medya url sorunu çözüldü
-            * çerez bildirimleri gizlendi.
+            ## Sürüm ${{ steps.version.outputs.VERSION }}
+            * sağ tık menüsü eklendi (mobilde gizleniyor)
+            * URL takip parametreleri temizleniyor, e-posta izleme pikselleri engelleniyor
+            * araç çubuğu hataları giderildi (lastError)
+            * 20+ dilde yeni kelimeler; kazakça bağış metni düzeltildi
           files: |
             release/odak-chrome-${{ steps.version.outputs.VERSION }}.zip
             release/odak-firefox-${{ steps.version.outputs.VERSION }}.zip
