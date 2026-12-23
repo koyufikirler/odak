@@ -607,5 +607,134 @@
   },
   "supportScan": {
     "message": "Dəstək üçün QR kodu skan et"
+  },
+  "panelTrusted": {
+    "message": "Etibarlı Saytlar"
+  },
+  "panelTrustedLede": {
+    "message": "Bu saytlarda reklamlar və izləyicilərə saytın nəzərdə tutduğu kimi icazə verilir."
+  },
+  "panelTrustedCount": {
+    "message": "Etibarlı saytlar"
+  },
+  "panelTrustedNote": {
+    "message": "Alətlər panelindən dayandırılan saytlar burada avtomatik görünür."
+  },
+  "panelNoTrusted": {
+    "message": "Etibarlı sayt yoxdur"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "Alətlər panelindən bir saytı dayandırın və ya aşağıdan əlavə edin."
+  },
+  "panelTrustedResumeAll": {
+    "message": "Hamısını davam etdir"
+  },
+  "panelTrustedRemove": {
+    "message": "$1 sil"
+  },
+  "panelAddTrustedTitle": {
+    "message": "Sayt əlavə et"
+  },
+  "panelTrustedModeSingle": {
+    "message": "Tək-tək"
+  },
+  "panelTrustedModeBulk": {
+    "message": "Siyahı yapışdır"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "Əlavə et"
+  },
+  "panelTrustedAddAll": {
+    "message": "Hamısını əlavə et"
+  },
+  "panelTrustedAdded": {
+    "message": "$1 əlavə edildi"
+  },
+  "panelTrustedAlready": {
+    "message": "Artıq etibarlıdır"
+  },
+  "panelTrustedInvalid": {
+    "message": "example.com kimi düzgün sayt daxil edin"
+  },
+  "panelTrustedLimitReached": {
+    "message": "$1 etibarlı sayt limitinə çatıldı"
+  },
+  "panelTrustedSingleHint": {
+    "message": "Domen daxil edin. Filtrləmə orada dərhal söndürülür."
+  },
+  "panelTrustedBulkHint": {
+    "message": "Hər sətirdə bir sayt. Vergüllər də işləyir."
+  },
+  "panelTrustedInputLabel": {
+    "message": "Sayt ünvanı"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "Sayt ünvanları, hər sətirdə biri"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "Etibarlı saytlar"
+  },
+  "panelTrustedToggleOn": {
+    "message": "Aşağıdakı saytlarda reklamlara və izləyicilərə icazə verilir."
+  },
+  "panelTrustedToggleOff": {
+    "message": "Saxlanılıb, lakin tətbiq edilmir. Filtrləmə hər yerdə işləyir."
+  },
+  "panelTrustedListTitle": {
+    "message": "Sayt siyahısı"
+  },
+  "adblockTrustedOff": {
+    "message": "Etibarlı saytlar sönülüdür"
+  },
+  "adblockTrustedEnable": {
+    "message": "Etibarlı saytları aktivləşdir"
+  },
+  "filterPhishingName": {
+    "message": "Fişinq URL Blok Siyahısı"
+  },
+  "filterPhishingDesc": {
+    "message": "Fişinq və məlumat oğurlayan saytları bloklayır. Lokal nüsxədən təqdim olunur; uzaq mənbə yalnız «Yenilə» düyməsini basdığınız zaman yoxlanılır."
+  },
+  "filterScamBlocklistName": {
+    "message": "DurableNapkin tərəfindən Dələduzluq Blok Siyahısı"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "Saxta alış-veriş və fişinq saytlarını bloklayır. Lokal nüsxədən təqdim olunur; uzaq mənbə yalnız «Yenilə» düyməsini basdığınız zaman yoxlanılır."
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard Sosial Şəbəkələr"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "Sosial şəbəkə vidjetlərini, paylaşma düymələrini və izləyiciləri bloklayır. Lokal nüsxədən təqdim olunur; uzaq mənbə yalnız «Yenilə» düyməsini basdığınız zaman yoxlanılır."
+  },
+  "panelContextMenuTitle": {
+    "message": "Sağ klik menyusuna ODAK seçimlərini əlavə et"
+  },
+  "panelContextMenuDesc": {
+    "message": "Səhifəyə sağ kliklədikdə sürətli ODAK əməliyyatlarını göstərin."
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - Reklam Bloklayıcısı"
+  },
+  "contextMenuPauseSite": {
+    "message": "Bu saytda dayandır"
+  },
+  "contextMenuResumeSite": {
+    "message": "Bu saytda aktivləşdir"
+  },
+  "contextMenuHideAds": {
+    "message": "Reklamları əl ilə gizlət"
+  },
+  "contextMenuPauseProtection": {
+    "message": "ODAK qorunmasını dayandır"
+  },
+  "contextMenuResumeProtection": {
+    "message": "ODAK qorunmasını davam etdir"
   }
 }
