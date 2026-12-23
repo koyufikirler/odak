@@ -607,5 +607,134 @@
     },
     "supportScan": {
         "message": "Zeskanuj, aby wesprzeć"
+    },
+    "panelTrusted": {
+        "message": "Zaufane witryny"
+    },
+    "panelTrustedLede": {
+        "message": "Na tych witrynach reklamy i elementy śledzące są dozwolone zgodnie z zamierzeniem strony."
+    },
+    "panelTrustedCount": {
+        "message": "Zaufane witryny"
+    },
+    "panelTrustedNote": {
+        "message": "Witryny wstrzymane z paska narzędzi pojawią się tutaj automatycznie."
+    },
+    "panelNoTrusted": {
+        "message": "Brak zaufanych witryn"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "Wstrzymaj witrynę z paska narzędzi lub dodaj ją poniżej."
+    },
+    "panelTrustedResumeAll": {
+        "message": "Wznów wszystkie"
+    },
+    "panelTrustedRemove": {
+        "message": "Usuń $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "Dodaj witrynę"
+    },
+    "panelTrustedModeSingle": {
+        "message": "Pojedynczo"
+    },
+    "panelTrustedModeBulk": {
+        "message": "Wklej listę"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "Dodaj"
+    },
+    "panelTrustedAddAll": {
+        "message": "Dodaj wszystkie"
+    },
+    "panelTrustedAdded": {
+        "message": "Dodano $1"
+    },
+    "panelTrustedAlready": {
+        "message": "Już na liście zaufanych"
+    },
+    "panelTrustedInvalid": {
+        "message": "Wpisz prawidłową witrynę, np. example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "Osiągnięto limit $1 zaufanych witryn"
+    },
+    "panelTrustedSingleHint": {
+        "message": "Wpisz domenę. Filtrowanie zostanie tam natychmiast wyłączone."
+    },
+    "panelTrustedBulkHint": {
+        "message": "Jedna witryna w wierszu. Przecinki również działają."
+    },
+    "panelTrustedInputLabel": {
+        "message": "Adres witryny"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "Adresy witryn, po jednym w wierszu"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "Zaufane witryny"
+    },
+    "panelTrustedToggleOn": {
+        "message": "Na poniższych witrynach reklamy i elementy śledzące są dozwolone."
+    },
+    "panelTrustedToggleOff": {
+        "message": "Zachowane, ale nieaktywne. Filtrowanie działa wszędzie."
+    },
+    "panelTrustedListTitle": {
+        "message": "Lista witryn"
+    },
+    "adblockTrustedOff": {
+        "message": "Zaufane witryny są wyłączone"
+    },
+    "adblockTrustedEnable": {
+        "message": "Włącz zaufane witryny"
+    },
+    "filterPhishingName": {
+        "message": "Lista blokowania adresów URL wyłudzających informacje (phishing)"
+    },
+    "filterPhishingDesc": {
+        "message": "Blokuje witryny wyłudzające dane i hasła. Udostępniana z kopii lokalnej; źródło zdalne jest sprawdzane tylko po naciśnięciu Odśwież."
+    },
+    "filterScamBlocklistName": {
+        "message": "Lista blokowania oszustw autorstwa DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "Blokuje fałszywe sklepy i witryny wyłudzające dane. Udostępniana z kopii lokalnej; źródło zdalne jest sprawdzane tylko po naciśnięciu Odśwież."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Media społecznościowe"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "Blokuje widżety społecznościowe, przyciski udostępniania i elementy śledzące. Udostępniana z kopii lokalnej; źródło zdalne jest sprawdzane tylko po naciśnięciu Odśwież."
+    },
+    "panelContextMenuTitle": {
+        "message": "Dodaj opcje ODAK do menu kontekstowego"
+    },
+    "panelContextMenuDesc": {
+        "message": "Pokazuj szybkie akcje ODAK po kliknięciu prawym przyciskiem myszy na stronie."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - Bloker reklam"
+    },
+    "contextMenuPauseSite": {
+        "message": "Wstrzymaj na tej stronie"
+    },
+    "contextMenuResumeSite": {
+        "message": "Włącz na tej stronie"
+    },
+    "contextMenuHideAds": {
+        "message": "Ukryj reklamy ręcznie"
+    },
+    "contextMenuPauseProtection": {
+        "message": "Wstrzymaj ochronę ODAK"
+    },
+    "contextMenuResumeProtection": {
+        "message": "Wznów ochronę ODAK"
     }
 }
