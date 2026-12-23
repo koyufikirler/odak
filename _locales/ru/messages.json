@@ -607,5 +607,134 @@
   },
   "supportScan": {
     "message": "Сканируйте для доната"
+  },
+  "panelTrusted": {
+    "message": "Доверенные сайты"
+  },
+  "panelTrustedLede": {
+    "message": "На этих сайтах реклама и трекеры разрешены так, как это задумано самим сайтом."
+  },
+  "panelTrustedCount": {
+    "message": "Доверенные сайты"
+  },
+  "panelTrustedNote": {
+    "message": "Сайты, приостановленные с панели инструментов, автоматически появляются здесь."
+  },
+  "panelNoTrusted": {
+    "message": "Нет доверенных сайтов"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "Приостановите сайт на панели инструментов или добавьте его ниже."
+  },
+  "panelTrustedResumeAll": {
+    "message": "Возобновить все"
+  },
+  "panelTrustedRemove": {
+    "message": "Удалить $1"
+  },
+  "panelAddTrustedTitle": {
+    "message": "Добавить сайт"
+  },
+  "panelTrustedModeSingle": {
+    "message": "По одному"
+  },
+  "panelTrustedModeBulk": {
+    "message": "Вставить список"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "Добавить"
+  },
+  "panelTrustedAddAll": {
+    "message": "Добавить все"
+  },
+  "panelTrustedAdded": {
+    "message": "Добавлено: $1"
+  },
+  "panelTrustedAlready": {
+    "message": "Уже в доверенных"
+  },
+  "panelTrustedInvalid": {
+    "message": "Введите корректный сайт, например example.com"
+  },
+  "panelTrustedLimitReached": {
+    "message": "Достигнут лимит доверенных сайтов ($1)"
+  },
+  "panelTrustedSingleHint": {
+    "message": "Введите домен. Фильтрация на нём отключится сразу."
+  },
+  "panelTrustedBulkHint": {
+    "message": "По одному сайту на строку. Запятые тоже поддерживаются."
+  },
+  "panelTrustedInputLabel": {
+    "message": "Адрес сайта"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "Адреса сайтов, по одному на строку"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "Доверенные сайты"
+  },
+  "panelTrustedToggleOn": {
+    "message": "На сайтах ниже реклама и трекеры разрешены."
+  },
+  "panelTrustedToggleOff": {
+    "message": "Сохранены, но не применяются. Фильтрация работает везде."
+  },
+  "panelTrustedListTitle": {
+    "message": "Список сайтов"
+  },
+  "adblockTrustedOff": {
+    "message": "Доверенные сайты отключены"
+  },
+  "adblockTrustedEnable": {
+    "message": "Включить доверенные сайты"
+  },
+  "filterPhishingName": {
+    "message": "Список блокировки фишинговых URL"
+  },
+  "filterPhishingDesc": {
+    "message": "Блокирует фишинговые сайты и ресурсы для кражи учётных данных. Предоставляется из локальной копии; удалённый источник проверяется только при нажатии кнопки «Обновить»."
+  },
+  "filterScamBlocklistName": {
+    "message": "Список блокировки мошеннических сайтов от DurableNapkin"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "Блокирует мошеннические магазины и фишинговые сайты. Предоставляется из локальной копии; удалённый источник проверяется только при нажатии кнопки «Обновить»."
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard Социальные сети"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "Блокирует виджеты соцсетей, кнопки «Поделиться» и трекеры. Предоставляется из локальной копии; удалённый источник проверяется только при нажатии кнопки «Обновить»."
+  },
+  "panelContextMenuTitle": {
+    "message": "Добавить пункты ODAK в контекстное меню"
+  },
+  "panelContextMenuDesc": {
+    "message": "Показывать быстрые действия ODAK при нажатии правой кнопкой мыши на странице."
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - Блокировщик рекламы"
+  },
+  "contextMenuPauseSite": {
+    "message": "Приостановить на этом сайте"
+  },
+  "contextMenuResumeSite": {
+    "message": "Включить на этом сайте"
+  },
+  "contextMenuHideAds": {
+    "message": "Скрыть рекламу вручную"
+  },
+  "contextMenuPauseProtection": {
+    "message": "Приостановить защиту ODAK"
+  },
+  "contextMenuResumeProtection": {
+    "message": "Возобновить защиту ODAK"
   }
 }
