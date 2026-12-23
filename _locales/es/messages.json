@@ -249,7 +249,7 @@
     "message": "Los cambios se aplican al instante. Desactivar una lista detiene sus reglas de red; nada más cambia."
   },
   "panelFiltersSummary": {
-    "message": "$1 de $2 listas · $3 dominios · $4 regla"
+    "message": "$1 de $2 listas · $3 dominios · $4 reglas"
   },
   "panelDomains": {
     "message": "$1 dominios"
@@ -297,7 +297,7 @@
     "message": "Regiones e idiomas"
   },
   "filterAdsName": {
-    "message": "Anuncios Odak"
+    "message": "Anuncios ODAK"
   },
   "filterAdsDesc": {
     "message": "Redes de anuncios gráficos, de video y nativos."
@@ -607,5 +607,134 @@
   },
   "supportScan": {
     "message": "Escanea para donar"
+  },
+  "panelTrusted": {
+    "message": "Sitios de confianza"
+  },
+  "panelTrustedLede": {
+    "message": "Los anuncios y rastreadores están permitidos en estos sitios, tal como el sitio prevé."
+  },
+  "panelTrustedCount": {
+    "message": "Sitios de confianza"
+  },
+  "panelTrustedNote": {
+    "message": "Los sitios pausados desde la barra de herramientas aparecen aquí automáticamente."
+  },
+  "panelNoTrusted": {
+    "message": "No hay sitios de confianza"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "Pausa un sitio desde la barra de herramientas o añade uno abajo."
+  },
+  "panelTrustedResumeAll": {
+    "message": "Reanudar todo"
+  },
+  "panelTrustedRemove": {
+    "message": "Eliminar $1"
+  },
+  "panelAddTrustedTitle": {
+    "message": "Añadir un sitio"
+  },
+  "panelTrustedModeSingle": {
+    "message": "Uno a la vez"
+  },
+  "panelTrustedModeBulk": {
+    "message": "Pegar una lista"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "Añadir"
+  },
+  "panelTrustedAddAll": {
+    "message": "Añadir todo"
+  },
+  "panelTrustedAdded": {
+    "message": "$1 añadido"
+  },
+  "panelTrustedAlready": {
+    "message": "Ya es de confianza"
+  },
+  "panelTrustedInvalid": {
+    "message": "Introduce un sitio válido como example.com"
+  },
+  "panelTrustedLimitReached": {
+    "message": "Se alcanzó el límite de $1 sitios de confianza"
+  },
+  "panelTrustedSingleHint": {
+    "message": "Introduce un dominio. El filtrado se desactiva allí de inmediato."
+  },
+  "panelTrustedBulkHint": {
+    "message": "Un sitio por línea. Las comas también funcionan."
+  },
+  "panelTrustedInputLabel": {
+    "message": "Dirección del sitio"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "Direcciones de sitios, una por línea"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "Sitios de confianza"
+  },
+  "panelTrustedToggleOn": {
+    "message": "Los anuncios y rastreadores están permitidos en los sitios de abajo."
+  },
+  "panelTrustedToggleOff": {
+    "message": "Guardados pero no aplicados. El filtrado funciona en todas partes."
+  },
+  "panelTrustedListTitle": {
+    "message": "Lista de sitios"
+  },
+  "adblockTrustedOff": {
+    "message": "Los sitios de confianza están desactivados"
+  },
+  "adblockTrustedEnable": {
+    "message": "Activar sitios de confianza"
+  },
+  "filterPhishingName": {
+    "message": "Lista de bloqueo de URL de phishing"
+  },
+  "filterPhishingDesc": {
+    "message": "Bloquea sitios de phishing y robo de credenciales. Se sirve desde una copia local; la fuente remota solo se comprueba al pulsar Actualizar."
+  },
+  "filterScamBlocklistName": {
+    "message": "Lista de bloqueo de estafas de DurableNapkin"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "Bloquea sitios de compras fraudulentas y phishing. Se sirve desde una copia local; la fuente remota solo se comprueba al pulsar Actualizar."
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard Redes Sociales"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "Bloquea widgets de redes sociales, botones para compartir y rastreadores. Se sirve desde una copia local; la fuente remota solo se comprueba al pulsar Actualizar."
+  },
+  "panelContextMenuTitle": {
+    "message": "Añadir opciones de ODAK al menú clic derecho"
+  },
+  "panelContextMenuDesc": {
+    "message": "Muestra acciones rápidas de ODAK al hacer clic derecho en una página."
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - Bloqueador de anuncios"
+  },
+  "contextMenuPauseSite": {
+    "message": "Pausar en este sitio"
+  },
+  "contextMenuResumeSite": {
+    "message": "Activar en este sitio"
+  },
+  "contextMenuHideAds": {
+    "message": "Ocultar anuncios manualmente"
+  },
+  "contextMenuPauseProtection": {
+    "message": "Pausar protección de ODAK"
+  },
+  "contextMenuResumeProtection": {
+    "message": "Reanudar protección de ODAK"
   }
 }
