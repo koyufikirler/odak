@@ -607,5 +607,134 @@
   },
   "supportScan": {
     "message": "Skann for å donere"
+  },
+  "panelTrusted": {
+    "message": "Klarerte nettsteder"
+  },
+  "panelTrustedLede": {
+    "message": "Annonser og sporere er tillatt på disse nettstedene, nøyaktig slik nettstedet ønsker."
+  },
+  "panelTrustedCount": {
+    "message": "Klarerte nettsteder"
+  },
+  "panelTrustedNote": {
+    "message": "Nettsteder som er satt på pause fra verktøylinjen, vises her automatisk."
+  },
+  "panelNoTrusted": {
+    "message": "Ingen klarerte nettsteder"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "Sett et nettsted på pause fra verktøylinjen, eller legg til et nedenfor."
+  },
+  "panelTrustedResumeAll": {
+    "message": "Gjenoppta alle"
+  },
+  "panelTrustedRemove": {
+    "message": "Fjern $1"
+  },
+  "panelAddTrustedTitle": {
+    "message": "Legg til et nettsted"
+  },
+  "panelTrustedModeSingle": {
+    "message": "Én om gangen"
+  },
+  "panelTrustedModeBulk": {
+    "message": "Lim inn en liste"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "Legg til"
+  },
+  "panelTrustedAddAll": {
+    "message": "Legg til alle"
+  },
+  "panelTrustedAdded": {
+    "message": "$1 lagt til"
+  },
+  "panelTrustedAlready": {
+    "message": "Allerede klarert"
+  },
+  "panelTrustedInvalid": {
+    "message": "Skriv inn et gyldig nettsted som example.com"
+  },
+  "panelTrustedLimitReached": {
+    "message": "Grensen på $1 klarerte nettsteder er nådd"
+  },
+  "panelTrustedSingleHint": {
+    "message": "Skriv inn et domene. Filtreringen slås av der umiddelbart."
+  },
+  "panelTrustedBulkHint": {
+    "message": "Ett nettsted per linje. Komma fungerer også."
+  },
+  "panelTrustedInputLabel": {
+    "message": "Nettstedsadresse"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "Nettstedsadresser, én per linje"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "Klarerte nettsteder"
+  },
+  "panelTrustedToggleOn": {
+    "message": "Annonser og sporere er tillatt på nettstedene nedenfor."
+  },
+  "panelTrustedToggleOff": {
+    "message": "Lagret, men ikke tatt i bruk. Filtrering kjører overalt."
+  },
+  "panelTrustedListTitle": {
+    "message": "Nettstedsliste"
+  },
+  "adblockTrustedOff": {
+    "message": "Klarerte nettsteder er slått av"
+  },
+  "adblockTrustedEnable": {
+    "message": "Aktiver klarerte nettsteder"
+  },
+  "filterPhishingName": {
+    "message": "Blokkeringsliste for phishing-nettadresser"
+  },
+  "filterPhishingDesc": {
+    "message": "Blokkerer phishing-nettsteder og nettsteder som stjeler påloggingsinformasjon. Leveres fra en lokal kopi; den eksterne kilden sjekkes bare når du trykker på Oppdater."
+  },
+  "filterScamBlocklistName": {
+    "message": "Svindelblokkeringsliste av DurableNapkin"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "Blokkerer svindelnettbutikker og phishing-nettsteder. Leveres fra en lokal kopi; den eksterne kilden sjekkes bare når du trykker på Oppdater."
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard sosiale medier"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "Blokkerer widgeter for sosiale medier, delingsknapper og sporere. Leveres fra en lokal kopi; den eksterne kilden sjekkes bare når du trykker på Oppdater."
+  },
+  "panelContextMenuTitle": {
+    "message": "Legg til ODAK-alternativer i høyreklikkmenyen"
+  },
+  "panelContextMenuDesc": {
+    "message": "Vis raske ODAK-handlinger når du høyreklikker på en side."
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - Annonseblokkering"
+  },
+  "contextMenuPauseSite": {
+    "message": "Sett på pause på dette nettstedet"
+  },
+  "contextMenuResumeSite": {
+    "message": "Aktiver på dette nettstedet"
+  },
+  "contextMenuHideAds": {
+    "message": "Skjul annonser manuelt"
+  },
+  "contextMenuPauseProtection": {
+    "message": "Sett ODAK-beskyttelsen på pause"
+  },
+  "contextMenuResumeProtection": {
+    "message": "Gjenoppta ODAK-beskyttelsen"
   }
 }
