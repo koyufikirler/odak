@@ -607,5 +607,134 @@
     },
     "supportScan": {
         "message": "Digitaliza para doar"
+    },
+    "panelTrusted": {
+        "message": "Sites fidedignos"
+    },
+    "panelTrustedLede": {
+        "message": "Os anúncios e rastreadores são permitidos nestes sites, tal como o site pretende."
+    },
+    "panelTrustedCount": {
+        "message": "Sites fidedignos"
+    },
+    "panelTrustedNote": {
+        "message": "Os sites colocados em pausa a partir da barra de ferramentas aparecem aqui automaticamente."
+    },
+    "panelNoTrusted": {
+        "message": "Nenhum site fidedigno"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "Coloque um site em pausa a partir da barra de ferramentas ou adicione um abaixo."
+    },
+    "panelTrustedResumeAll": {
+        "message": "Retomar todos"
+    },
+    "panelTrustedRemove": {
+        "message": "Remover $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "Adicionar um site"
+    },
+    "panelTrustedModeSingle": {
+        "message": "Um de cada vez"
+    },
+    "panelTrustedModeBulk": {
+        "message": "Colar uma lista"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "Adicionar"
+    },
+    "panelTrustedAddAll": {
+        "message": "Adicionar todos"
+    },
+    "panelTrustedAdded": {
+        "message": "$1 adicionado"
+    },
+    "panelTrustedAlready": {
+        "message": "Já é fidedigno"
+    },
+    "panelTrustedInvalid": {
+        "message": "Introduza um site válido, como example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "Limite de $1 sites fidedignos atingido"
+    },
+    "panelTrustedSingleHint": {
+        "message": "Introduza um domínio. A filtragem é desativada aí imediatamente."
+    },
+    "panelTrustedBulkHint": {
+        "message": "Um site por linha. Vírgulas também funcionam."
+    },
+    "panelTrustedInputLabel": {
+        "message": "Endereço do site"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "Endereços dos sites, um por linha"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "Sites fidedignos"
+    },
+    "panelTrustedToggleOn": {
+        "message": "Os anúncios e rastreadores são permitidos nos sites abaixo."
+    },
+    "panelTrustedToggleOff": {
+        "message": "Guardados, mas não aplicados. A filtragem está ativa em todo o lado."
+    },
+    "panelTrustedListTitle": {
+        "message": "Lista de sites"
+    },
+    "adblockTrustedOff": {
+        "message": "Os sites fidedignos estão desativados"
+    },
+    "adblockTrustedEnable": {
+        "message": "Ativar sites fidedignos"
+    },
+    "filterPhishingName": {
+        "message": "Lista de bloqueio de URL de phishing"
+    },
+    "filterPhishingDesc": {
+        "message": "Bloqueia sites de phishing e de roubo de credenciais. Disponibilizado a partir de uma cópia local; a fonte remota só é verificada quando prime Atualizar."
+    },
+    "filterScamBlocklistName": {
+        "message": "Lista de bloqueio de burlas por DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "Bloqueia lojas fraudulentas e sites de phishing. Disponibilizado a partir de uma cópia local; a fonte remota só é verificada quando prime Atualizar."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Redes Sociais"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "Bloqueia widgets de redes sociais, botões de partilha e rastreadores. Disponibilizado a partir de uma cópia local; a fonte remota só é verificada quando prime Atualizar."
+    },
+    "panelContextMenuTitle": {
+        "message": "Adicionar opções do ODAK ao menu de contexto"
+    },
+    "panelContextMenuDesc": {
+        "message": "Mostrar ações rápidas do ODAK quando clica com o botão direito numa página."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - Bloqueador de anúncios"
+    },
+    "contextMenuPauseSite": {
+        "message": "Pausar neste site"
+    },
+    "contextMenuResumeSite": {
+        "message": "Ativar neste site"
+    },
+    "contextMenuHideAds": {
+        "message": "Ocultar anúncios manualmente"
+    },
+    "contextMenuPauseProtection": {
+        "message": "Pausar proteção do ODAK"
+    },
+    "contextMenuResumeProtection": {
+        "message": "Retomar proteção do ODAK"
     }
 }
