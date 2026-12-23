@@ -607,5 +607,134 @@
   },
   "supportScan": {
     "message": "扫码赞助"
+  },
+  "panelTrusted": {
+    "message": "受信任的网站"
+  },
+  "panelTrustedLede": {
+    "message": "这些网站上将按照网站本身的意图允许广告和跟踪器。"
+  },
+  "panelTrustedCount": {
+    "message": "受信任的网站"
+  },
+  "panelTrustedNote": {
+    "message": "从工具栏暂停的网站会自动显示在这里。"
+  },
+  "panelNoTrusted": {
+    "message": "没有受信任的网站"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "从工具栏暂停网站，或在下方添加一个网站。"
+  },
+  "panelTrustedResumeAll": {
+    "message": "全部恢复"
+  },
+  "panelTrustedRemove": {
+    "message": "移除 $1"
+  },
+  "panelAddTrustedTitle": {
+    "message": "添加网站"
+  },
+  "panelTrustedModeSingle": {
+    "message": "逐个添加"
+  },
+  "panelTrustedModeBulk": {
+    "message": "粘贴列表"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "添加"
+  },
+  "panelTrustedAddAll": {
+    "message": "全部添加"
+  },
+  "panelTrustedAdded": {
+    "message": "已添加 $1"
+  },
+  "panelTrustedAlready": {
+    "message": "已在受信任列表中"
+  },
+  "panelTrustedInvalid": {
+    "message": "请输入有效的网站，例如 example.com"
+  },
+  "panelTrustedLimitReached": {
+    "message": "已达到 $1 个受信任网站的上限"
+  },
+  "panelTrustedSingleHint": {
+    "message": "输入域名。该网站上的过滤将立即关闭。"
+  },
+  "panelTrustedBulkHint": {
+    "message": "每行一个网站。也可以使用逗号分隔。"
+  },
+  "panelTrustedInputLabel": {
+    "message": "网站地址"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "网站地址，每行一个"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "受信任的网站"
+  },
+  "panelTrustedToggleOn": {
+    "message": "以下网站允许广告和跟踪器。"
+  },
+  "panelTrustedToggleOff": {
+    "message": "已保留但未应用。过滤在所有网站上运行。"
+  },
+  "panelTrustedListTitle": {
+    "message": "网站列表"
+  },
+  "adblockTrustedOff": {
+    "message": "受信任的网站已关闭"
+  },
+  "adblockTrustedEnable": {
+    "message": "启用受信任的网站"
+  },
+  "filterPhishingName": {
+    "message": "钓鱼 URL 拦截列表"
+  },
+  "filterPhishingDesc": {
+    "message": "拦截钓鱼网站和窃取凭据的网站。由本地副本提供；仅在您按下“刷新”时检查远程源。"
+  },
+  "filterScamBlocklistName": {
+    "message": "DurableNapkin 诈骗拦截列表"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "拦截诈骗购物和钓鱼网站。由本地副本提供；仅在您按下“刷新”时检查远程源。"
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard 社交媒体"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "拦截社交媒体小组件、分享按钮和跟踪器。由本地副本提供；仅在您按下“刷新”时检查远程源。"
+  },
+  "panelContextMenuTitle": {
+    "message": "将 ODAK 选项添加到右键菜单"
+  },
+  "panelContextMenuDesc": {
+    "message": "右键单击页面时显示 ODAK 快捷操作。"
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - 广告拦截器"
+  },
+  "contextMenuPauseSite": {
+    "message": "在此网站暂停"
+  },
+  "contextMenuResumeSite": {
+    "message": "在此网站启用"
+  },
+  "contextMenuHideAds": {
+    "message": "手动隐藏广告"
+  },
+  "contextMenuPauseProtection": {
+    "message": "暂停 ODAK 防护"
+  },
+  "contextMenuResumeProtection": {
+    "message": "恢复 ODAK 防护"
   }
 }
