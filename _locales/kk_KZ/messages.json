@@ -607,5 +607,134 @@
   },
   "supportScan": {
     "message": "Қолдау үшін сканерлеңіз"
+  },
+  "panelTrusted": {
+    "message": "Сенімді сайттар"
+  },
+  "panelTrustedLede": {
+    "message": "Бұл сайттарда жарнамалар мен трекерлерге сайт межелегендей рұқсат етіледі."
+  },
+  "panelTrustedCount": {
+    "message": "Сенімді сайттар"
+  },
+  "panelTrustedNote": {
+    "message": "Құралдар тақтасынан уақытша тоқтатылған сайттар мұнда автоматты түрде пайда болады."
+  },
+  "panelNoTrusted": {
+    "message": "Сенімді сайттар жоқ"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "Құралдар тақтасынан сайтты уақытша тоқтатыңыз немесе төменнен біреуін қосыңыз."
+  },
+  "panelTrustedResumeAll": {
+    "message": "Барлығын жалғастыру"
+  },
+  "panelTrustedRemove": {
+    "message": "$1 сайтын өшіру"
+  },
+  "panelAddTrustedTitle": {
+    "message": "Сайт қосу"
+  },
+  "panelTrustedModeSingle": {
+    "message": "Біртіндеп"
+  },
+  "panelTrustedModeBulk": {
+    "message": "Тізімді қою"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "Қосу"
+  },
+  "panelTrustedAddAll": {
+    "message": "Барлығын қосу"
+  },
+  "panelTrustedAdded": {
+    "message": "$1 қосылды"
+  },
+  "panelTrustedAlready": {
+    "message": "Қазірдің өзінде сенімді тізімде"
+  },
+  "panelTrustedInvalid": {
+    "message": "example.com сияқты жарамды сайтты енгізіңіз"
+  },
+  "panelTrustedLimitReached": {
+    "message": "$1 сенімді сайт шегіне жетті"
+  },
+  "panelTrustedSingleHint": {
+    "message": "Доменді енгізіңіз. Сүзу сол жерде бірден өшеді."
+  },
+  "panelTrustedBulkHint": {
+    "message": "Әр жолға бір сайт. Үтірмен де бөлуге болады."
+  },
+  "panelTrustedInputLabel": {
+    "message": "Сайт мекенжайы"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "Сайт мекенжайлары, әр жолға біреуден"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "Сенімді сайттар"
+  },
+  "panelTrustedToggleOn": {
+    "message": "Төмендегі сайттарда жарнамалар мен трекерлерге рұқсат етіледі."
+  },
+  "panelTrustedToggleOff": {
+    "message": "Сақталған, бірақ қолданылмайды. Сүзу барлық жерде жұмыс істейді."
+  },
+  "panelTrustedListTitle": {
+    "message": "Сайттар тізімі"
+  },
+  "adblockTrustedOff": {
+    "message": "Сенімді сайттар өшірулі"
+  },
+  "adblockTrustedEnable": {
+    "message": "Сенімді сайттарды қосу"
+  },
+  "filterPhishingName": {
+    "message": "Фишинг URL мекенжайларын бұғаттау тізімі"
+  },
+  "filterPhishingDesc": {
+    "message": "Фишинг және дерек ұрлайтын сайттарды бұғаттайды. Жергілікті көшірмеден беріледі; қашықтағы дереккөз тек «Жаңарту» түймесін басқанда тексеріледі."
+  },
+  "filterScamBlocklistName": {
+    "message": "DurableNapkin ұсынған алаяқтық бұғаттау тізімі"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "Алаяқ дүкендер мен фишинг сайттарын бұғаттайды. Жергілікті көшірмеден беріледі; қашықтағы дереккөз тек «Жаңарту» түймесін басқанда тексеріледі."
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard Әлеуметтік желілер"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "Әлеуметтік желі виджеттерін, бөлісу батырмаларын және трекерлерді бұғаттайды. Жергілікті көшірмеден беріледі; қашықтағы дереккөз тек «Жаңарту» түймесін басқанда тексеріледі."
+  },
+  "panelContextMenuTitle": {
+    "message": "Тінтуірдің оң жақ мәзіріне ODAK параметрлерін қосу"
+  },
+  "panelContextMenuDesc": {
+    "message": "Бетті оң жақ түймемен басқанда ODAK жылдам әрекеттерін көрсету."
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - Жарнама блокаторы"
+  },
+  "contextMenuPauseSite": {
+    "message": "Бұл сайтта уақытша тоқтату"
+  },
+  "contextMenuResumeSite": {
+    "message": "Бұл сайтта қосу"
+  },
+  "contextMenuHideAds": {
+    "message": "Жарнамаларды қолмен жасыру"
+  },
+  "contextMenuPauseProtection": {
+    "message": "ODAK қорғанысын уақытша тоқтату"
+  },
+  "contextMenuResumeProtection": {
+    "message": "ODAK қорғанысын жалғастыру"
   }
 }
