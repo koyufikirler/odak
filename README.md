@@ -127,7 +127,7 @@ rules/adguard-tracking-protection.txt  # AdGuard Tracking Protection (https://ra
 rules/adguard-social-media.txt  # AdGuard Social Media (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_4_Social/filter.txt)
 rules/risky-popups.txt  # AdGuard Popups + risky ad hosts (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_19_Annoyances_Popups/filter.txt)
 rules/adguard-mail-tracking-protection.txt  # AdGuard Email Tracking Protection (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_25_Mail_Tracking_Protection/filter.txt)
-rules/url-tracking-filter.txt      # URL Tracking Filter (https://filters.adtidy.org/extension/ublock/filters/17.txt)
+rules/url-tracking-filter.txt      # URL Tracking Filter (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_17_TrackParam/filter.txt)
 ```
 
 The background service worker serves ad-blocking rules from those local copies,
@@ -238,15 +238,27 @@ the background. The remote source is contacted only when the user presses
 **Refresh**; a conditional `If-None-Match` request means an unchanged list
 answers `304 Not Modified` and no file body is downloaded.
 
+Webmail services proxy message images, so the tracker host never reaches the
+network layer. On Gmail and Outlook the content script therefore also inspects
+image URLs in the message body (including the original URL that Gmail keeps in
+the fragment) and neutralizes anything the list recognizes as a tracking pixel.
+
 ### URL Tracking Filter
 
 The URL Tracking Filter list is maintained in the
-[AdGuard Filters Registry](https://filters.adtidy.org/extension/ublock/filters/17.txt)
+[AdGuard Filters Registry](https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_17_TrackParam/filter.txt)
 and ships as a local file (`rules/url-tracking-filter.txt`) inside the
 extension. The remote URL is only polled to detect upstream changes; the local
 copy is what feeds the blocking engine, and it is replaced only when the remote
 source reports a newer version (via the conditional `If-None-Match` check behind
 the **Refresh** button).
+
+Its `$removeparam` rules are enforced even though Chrome has no native
+`removeparam` action: they are converted into `declarativeNetRequest` redirect
+rules that rewrite the query string (`queryTransform.removeParams`, regex
+substitutions, and full query removal). Common parameters are merged into one
+rule so overlapping rules cannot cancel each other, and the converted rules run
+through the same engine on Firefox MV2 via `webRequest` redirects.
 
 ### Phishing URL Blocklist
 

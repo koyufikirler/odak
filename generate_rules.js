@@ -327,7 +327,7 @@ const LISTS = [
     // remote URL is only polled for upstream changes, so an up-to-date local
     // copy is never re-downloaded.
     localFile: 'rules/url-tracking-filter.txt',
-    remoteUrl: 'https://filters.adtidy.org/extension/ublock/filters/17.txt',
+    remoteUrl: 'https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_17_TrackParam/filter.txt',
     category: 'privacy',
     nameKey: 'filterUrlTrackingFilterName',
     descKey: 'filterUrlTrackingFilterDesc',

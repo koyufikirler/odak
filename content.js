@@ -74,6 +74,10 @@
   let adCleanupTimer = null;
   let cookieCleanupTimer = null;
   let cookieCleanupLastRun = 0;
+  let mailTrackingEnabled = false;
+  let mailPixelTimer = null;
+  let mailPixelScanning = false;
+  let mailPixelChecked = new WeakMap();
   const cosmeticPageToken = `${Date.now()}-${Math.random().toString(36).slice(2)}`;
   const cosmeticSeen = new WeakSet();
   const COSMETIC_PAGE_CAP = 250;
@@ -86,6 +90,15 @@
   const COSMETIC_HOST_ATTR = 'data-dh-cosmetic-host';
   const AD_COLLAPSED_CLASS = 'dh-ad-collapsed';
   const COOKIE_COLLAPSED_CLASS = 'dh-cookie-collapsed';
+  const MAIL_TRACKING_FILTER_ID = 'adguard-mail-tracking-protection';
+  const MAIL_PIXEL_PLACEHOLDER = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+  const MAIL_BODY_SELECTORS = [
+    'div.a3s',
+    '[role="main"]',
+    '[aria-label*="Message body" i]',
+    '[data-app-section="MessageBody"]',
+    '.allowTextSelection',
+  ];
   // Use the platform's conventional modifier for the primary shortcuts:
   //   macOS  -> Command (⌘ / Meta)
   //   Windows/Linux -> Control (Ctrl)
@@ -188,6 +201,7 @@
       }
       if (changes[ADBLOCK_FILTERS_KEY]) {
         refreshCosmeticCss();
+        loadAdBlockState();
       }
     });
   } catch (e) {}
@@ -258,6 +272,19 @@
       scheduleAdCleanup();
       scheduleCookieCleanup();
     }
+    return off;
+  }
+
+  function isWebmailPage() {
+    const host = String(window.location.hostname || '').toLowerCase();
+    return host === 'mail.google.com' ||
+      host === 'outlook.com' ||
+      host === 'www.outlook.com' ||
+      host === 'mail.outlook.com' ||
+      host === 'outlook.live.com' ||
+      host === 'outlook.office.com' ||
+      host === 'outlook.office365.com' ||
+      host === 'outlook.office.de';
   }
 
   function getCosmeticHost() {
@@ -293,7 +320,12 @@
 
   async function loadAdBlockState() {
     const requestId = ++adBlockRequestId;
-    const data = await storageGet([ADBLOCK_STORAGE_KEY, ADBLOCK_PAUSED_KEY, ADBLOCK_TRUSTED_KEY]);
+    const data = await storageGet([
+      ADBLOCK_STORAGE_KEY,
+      ADBLOCK_PAUSED_KEY,
+      ADBLOCK_TRUSTED_KEY,
+      ADBLOCK_FILTERS_KEY,
+    ]);
     // A newer toggle may have landed while this read was in flight.
     if (requestId !== adBlockRequestId) return;
     const enabled = data[ADBLOCK_STORAGE_KEY] !== false;
@@ -301,7 +333,14 @@
     const pausedSites = Array.isArray(data[ADBLOCK_PAUSED_KEY])
       ? data[ADBLOCK_PAUSED_KEY].map(normalizeHost).filter(Boolean)
       : [];
-    applyAdBlockState(enabled, trustedEnabled, pausedSites);
+    const off = applyAdBlockState(enabled, trustedEnabled, pausedSites);
+
+    const filters = data[ADBLOCK_FILTERS_KEY];
+    const mailFilterOn = Boolean(filters && filters[MAIL_TRACKING_FILTER_ID] === true);
+    mailTrackingEnabled = isWebmailPage() && !off && mailFilterOn;
+    // A filter change may reveal new matches for images already inspected.
+    mailPixelChecked = new WeakMap();
+    if (mailTrackingEnabled) scheduleMailPixelScan();
   }
 
   // Count what the cosmetic sheet collapsed. Ads often arrive after load on
@@ -655,6 +694,142 @@
     } catch (e) {}
   }
 
+  // ── Email tracking pixels (webmail) ──────────────────────────────────────
+  // Gmail proxies images through googleusercontent.com and appends the real
+  // tracker URL after "#", so network-level rules never see it. The background
+  // matches candidate URLs against the Email Tracking Protection list.
+  function isInMailBody(el) {
+    for (const selector of MAIL_BODY_SELECTORS) {
+      try {
+        if (el.closest(selector)) return true;
+      } catch (e) {}
+    }
+    return false;
+  }
+
+  function mailUrlFromFragment(src) {
+    const hash = String(src || '').indexOf('#');
+    if (hash === -1) return '';
+    let fragment = src.slice(hash + 1);
+    if (!fragment) return '';
+    if (/%3a%2f%2f/i.test(fragment)) {
+      try {
+        fragment = decodeURIComponent(fragment);
+      } catch (e) {}
+    }
+    return /^https?:\/\//i.test(fragment) ? fragment : '';
+  }
+
+  function looksLikeTrackingPixel(img) {
+    const size = value => {
+      const parsed = Number.parseInt(value, 10);
+      return Number.isFinite(parsed) ? parsed : 0;
+    };
+    const width = size(img.getAttribute('width'));
+    const height = size(img.getAttribute('height'));
+    if (width > 0 && width <= 2 && height > 0 && height <= 2) return true;
+    try {
+      const rect = img.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0 && rect.width <= 2 && rect.height <= 2) return true;
+    } catch (e) {}
+    return false;
+  }
+
+  function neutralizeMailPixel(img) {
+    if (!img || img.dataset.dhMailBlocked === 'true') return false;
+    img.dataset.dhMailBlocked = 'true';
+    try {
+      img.removeAttribute('srcset');
+      img.removeAttribute('data-src');
+      img.removeAttribute('data-surl');
+      img.src = MAIL_PIXEL_PLACEHOLDER;
+      img.style.setProperty('display', 'none', 'important');
+    } catch (e) {}
+    return true;
+  }
+
+  function scheduleMailPixelScan() {
+    if (!mailTrackingEnabled || mailPixelTimer) return;
+    mailPixelTimer = setTimeout(() => {
+      mailPixelTimer = null;
+      scanMailTrackingPixels();
+    }, 500);
+  }
+
+  async function scanMailTrackingPixels() {
+    if (!mailTrackingEnabled || mailPixelScanning) return;
+    mailPixelScanning = true;
+    try {
+      const pending = new Map();
+      const immediate = [];
+
+      for (const img of document.querySelectorAll('img')) {
+        const src = img.getAttribute('src') || '';
+        const candidates = new Set();
+        let hasFragment = false;
+        for (const value of [src, img.getAttribute('data-src') || '', img.getAttribute('data-surl') || '']) {
+          if (/^https?:\/\//i.test(value)) {
+            candidates.add(value);
+            // Some webmail clients wrap the original URL in a query parameter.
+            try {
+              const parsed = new URL(value);
+              for (const param of parsed.searchParams.values()) {
+                if (/^https?:\/\//i.test(param)) candidates.add(param);
+              }
+            } catch (e) {}
+          }
+          const fromFragment = mailUrlFromFragment(value);
+          if (fromFragment) {
+            candidates.add(fromFragment);
+            hasFragment = true;
+          }
+        }
+        if (candidates.size === 0) continue;
+
+        const key = [...candidates].join('\u0001');
+        if (mailPixelChecked.get(img) === key) continue;
+        mailPixelChecked.set(img, key);
+
+        const inBody = isInMailBody(img);
+        if (inBody && looksLikeTrackingPixel(img)) {
+          immediate.push(img);
+          continue;
+        }
+        // Outside the message body only a proxied URL (fragment) is trusted.
+        if (!inBody && !hasFragment) continue;
+        for (const url of candidates) {
+          const list = pending.get(url) || [];
+          list.push(img);
+          pending.set(url, list);
+        }
+      }
+
+      let cleaned = 0;
+      for (const img of immediate) {
+        if (neutralizeMailPixel(img)) cleaned++;
+      }
+
+      const allUrls = [...pending.keys()];
+      for (let offset = 0; offset < allUrls.length; offset += 60) {
+        const urls = allUrls.slice(offset, offset + 60);
+        const response = await sendToBackground({ action: 'checkMailTrackers', urls });
+        const matches = Array.isArray(response?.matches) ? response.matches : [];
+        urls.forEach((url, index) => {
+          if (!matches[index]) return;
+          for (const img of pending.get(url) || []) {
+            if (neutralizeMailPixel(img)) cleaned++;
+          }
+        });
+      }
+
+      if (cleaned > 0) {
+        sendToBackground({ action: 'recordCleanEvent', count: cleaned });
+      }
+    } finally {
+      mailPixelScanning = false;
+    }
+  }
+
   function scheduleRehide() {
     if (rehideTimer) return;
     rehideTimer = setTimeout(() => {
@@ -692,6 +867,7 @@
         scheduleRehide();
         scheduleAdCleanup();
         scheduleCookieCleanup();
+        scheduleMailPixelScan();
         break;
       }
     });

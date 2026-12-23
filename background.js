@@ -53,7 +53,7 @@ const ADBLOCK_REMOTE_RULES_PREFIX = 'dh_remoteFilterRules_';
 const ADBLOCK_REMOTE_TTL_MS = 24 * 60 * 60 * 1000;
 // Bump when the remote-list parser learns new syntax so cached conversions are
 // rebuilt instead of being reused for a full TTL.
-const ADBLOCK_REMOTE_PARSER_VERSION = 3;
+const ADBLOCK_REMOTE_PARSER_VERSION = 4;
 const ADBLOCK_ALLOW_RULE_BASE = 10000;
 const ADBLOCK_MAX_PAUSED_SITES = 100;
 const ADBLOCK_REMOTE_RULE_BASE = 20000;
@@ -83,6 +83,7 @@ const COSMETIC_CSS_CACHE_LIMIT = 16;
 const ADBLOCK_REMOTE_UPDATE_CHECK_KEY = 'dh_remoteUpdateCheckAt';
 const ADBLOCK_AUTO_UPDATE_INTERVAL_KEY = 'dh_autoUpdateInterval';
 const CONTEXT_MENU_KEY = 'dh_contextMenu';
+const MAIL_TRACKING_LIST_ID = 'adguard-mail-tracking-protection';
 // How often the automatic update check runs when the user has not refreshed
 // manually. Matches the remote rules cache TTL.
 const ADBLOCK_UPDATE_CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
@@ -100,6 +101,7 @@ const STATS_VERSION = 2;
 const STATS_MAX_DAYS = 400;
 
 let adBlockListsPromise = null;
+let mailTrackerMatcherCache = null;
 
 function loadAdBlockLists() {
   if (adBlockListsPromise) return adBlockListsPromise;
@@ -493,6 +495,24 @@ const REMOTE_ALL_TYPES = [
   'xmlhttprequest', 'ping', 'media', 'websocket', 'other',
 ];
 
+// URL parameter cleanup runs on navigations too: the address bar, history and
+// shared links are exactly where tracking parameters matter most. WebSocket
+// handshakes are left alone because rewriting their URL breaks the upgrade.
+const REMOTE_CLEANUP_TYPES = [
+  'main_frame',
+  ...REMOTE_ALL_TYPES.filter(type => type !== 'websocket'),
+];
+
+// The most common tracking parameters are copied into every exact cleanup
+// rule. Whichever overlapping rule DNR picks, these are removed; scoped rules
+// keep their own parameters as well.
+const HOT_CLEANUP_PARAMS = [
+  'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content',
+  'utm_id', 'fbclid', 'gclid', 'gclsrc', 'dclid', 'msclkid', 'twclid',
+  'ttclid', 'yclid', 'ysclid', '_ga', '_gl', 'mc_eid', 'mc_cid', 'mkt_tok',
+  'irclickid', 'srsltid', 'wickedid', 'epik', 'sc_cid',
+];
+
 const REMOTE_TYPE_MAP = {
   image: 'image',
   media: 'media',
@@ -512,12 +532,16 @@ const REMOTE_TYPE_MAP = {
   other: 'other',
 };
 
+// `document` and `denyallow` are parsed explicitly: they matter for
+// $removeparam rules (main-frame cleanup and per-domain exclusions). For
+// ordinary blocking rules convertRemoteLine keeps the old behaviour of
+// ignoring lines that use them.
 const REMOTE_SKIP_OPTIONS = new Set([
   'redirect', 'redirect-rule', 'csp', 'replace', 'rewrite',
   'empty', 'mp4', 'inline-script', 'inline-font', 'webrtc', 'cookie',
   'permissions', 'urltransform', 'method', 'header', 'badfilter',
-  'generichide', 'elemhide', 'specifichide', 'genericblock', 'document',
-  'doc', 'popup', 'popunder', 'match-case', 'sitekey', 'denyallow', 'to',
+  'generichide', 'elemhide', 'specifichide', 'genericblock',
+  'popup', 'popunder', 'match-case', 'sitekey', 'to',
   'from',
 ]);
 
@@ -546,20 +570,52 @@ function cleanRemoteDomains(values) {
   return result;
 }
 
+// ABP escapes commas inside option values (`\,`), so a plain split(',') cuts
+// regex-based $removeparam values in half.
+function splitRemoteOptions(raw) {
+  const parts = [];
+  let current = '';
+  for (let i = 0; i < raw.length; i++) {
+    const ch = raw[i];
+    if (ch === ',' && raw[i - 1] !== '\\') {
+      parts.push(current);
+      current = '';
+    } else {
+      current += ch;
+    }
+  }
+  parts.push(current);
+  return parts;
+}
+
+function parseRemoveParamValue(value) {
+  const raw = String(value || '');
+  if (!raw) return { kind: 'all' };
+  if (raw.startsWith('~') && raw.length > 1) {
+    return { kind: 'except', spec: parseRemoveParamValue(raw.slice(1)) };
+  }
+  if (raw.length > 2 && raw.startsWith('/') && raw.endsWith('/')) {
+    return { kind: 'regex', source: raw.slice(1, -1) };
+  }
+  return { kind: 'exact', name: raw };
+}
+
 function parseRemoteOptions(raw) {
   const opts = {
     types: [],
     negTypes: [],
     initiators: [],
     excludedInitiators: [],
+    denyallow: [],
+    removeParams: [],
     thirdParty: false,
     firstParty: false,
     important: false,
-    hasRemoveparam: false,
+    document: false,
   };
   if (!raw) return opts;
 
-  for (const piece of raw.split(',')) {
+  for (const piece of splitRemoteOptions(raw)) {
     if (!piece) return null;
     let name = piece;
     let neg = false;
@@ -600,10 +656,23 @@ function parseRemoteOptions(raw) {
       if (neg) return null;
       continue;
     }
-    // AdGuard's `$removeparam` strips query parameters. DNR has no equivalent
-    // action, so ignore this option and convert the rest of the rule instead.
+    // $removeparam is a modifier: the rule rewrites the URL instead of
+    // blocking it. Keep every spec so the DNR/MV2 builders can turn exact
+    // names into queryTransform rules and regex values into regex redirects.
     if (key === 'removeparam') {
-      opts.hasRemoveparam = true;
+      if (!neg) opts.removeParams.push(parseRemoveParamValue(value));
+      continue;
+    }
+    // denyallow excludes requests to the listed domains from the rule. It is
+    // the MV3-friendly replacement for `@@...$removeparam` exceptions.
+    if (key === 'denyallow') {
+      for (const domain of value.split('|')) {
+        if (domain) opts.denyallow.push(domain);
+      }
+      continue;
+    }
+    if (key === 'document' || key === 'doc') {
+      if (!neg) opts.document = true;
       continue;
     }
     if (REMOTE_SKIP_OPTIONS.has(key)) return null;
@@ -616,6 +685,39 @@ function parseRemoteOptions(raw) {
   }
 
   return opts;
+}
+
+function remoteConditionForPattern(pattern, bareHost, cleanup) {
+  const condition = {};
+  const bareHostPattern = cleanup && !bareHost && REMOTE_HOST_RE.test(pattern) && pattern.includes('.');
+  const effectivePattern = bareHost || bareHostPattern ? `||${pattern}^` : pattern;
+
+  const exactHost = effectivePattern.match(/^\|\|([^/*|^]+)\^$/);
+  if (exactHost) {
+    const ascii = toAsciiHost(exactHost[1]);
+    if (ascii) condition.requestDomains = [ascii];
+  }
+
+  if (!condition.requestDomains) {
+    if (!effectivePattern) {
+      // A generic cleanup rule still needs a matcher for the MV2 engine;
+      // DNR treats "*" as "every URL" and ignores no-op redirects.
+      if (cleanup) condition.urlFilter = '*';
+    } else if (effectivePattern === '*') {
+      // A bare "*" pattern would match every request - skip ordinary block
+      // rules for safety, but it is the normal form of a generic cleanup rule.
+      if (!cleanup) return null;
+      condition.urlFilter = '*';
+    } else {
+      if (!REMOTE_ASCII_RE.test(effectivePattern)) return null;
+      if (effectivePattern.startsWith('||*')) return null;
+      if (effectivePattern.indexOf('||', 2) !== -1) return null;
+      if (effectivePattern.length > 200) return null;
+      condition.urlFilter = effectivePattern;
+    }
+  }
+
+  return { condition, effectivePattern };
 }
 
 function convertRemoteLine(line, isException, bareHost) {
@@ -632,39 +734,20 @@ function convertRemoteLine(line, isException, bareHost) {
     pattern = body.slice(0, dollar);
     optionsRaw = body.slice(dollar + 1);
   }
-  if (!pattern) return null;
   if (/[\s\x00-\x1f]/.test(pattern)) return null;
 
   const opts = parseRemoteOptions(optionsRaw);
   if (!opts) return null;
+  const hasRemoveParam = opts.removeParams.length > 0;
 
-  // `$removeparam` is cosmetic (uBlock Origin / AdGuard only) and DNR has no
-  // param-removal action. A line whose only option is removeparam (with at
-  // most doc / type-scoping noise) has no DNR equivalent, so skip it.
-  // Converting it anyway turns its URL pattern into a block rule, which
-  // would block the matched hosts/URLs (e.g. google.com, gmail endpoints).
-  if (opts.hasRemoveparam && !opts.types.length && !opts.thirdParty && !opts.firstParty && !opts.important && !opts.initiators.length && !opts.excludedInitiators.length) {
-    return null;
-  }
+  // Blocking rules keep their previous behaviour: document/denyallow-scoped
+  // lines were skipped before and are still skipped. Cleanup rules handle both.
+  if (!hasRemoveParam && (opts.document || opts.denyallow.length > 0)) return null;
+  if (!pattern && !hasRemoveParam) return null;
 
-  const condition = {};
-  const effectivePattern = bareHost ? `||${pattern}^` : pattern;
-
-  const exactHost = effectivePattern.match(/^\|\|([^/*|^]+)\^$/);
-  if (exactHost) {
-    const ascii = toAsciiHost(exactHost[1]);
-    if (ascii) condition.requestDomains = [ascii];
-  }
-
-  if (!condition.requestDomains) {
-    // A bare "*" pattern would match every request — skip it for safety.
-    if (effectivePattern === '*') return null;
-    if (!REMOTE_ASCII_RE.test(effectivePattern)) return null;
-    if (effectivePattern.startsWith('||*')) return null;
-    if (effectivePattern.indexOf('||', 2) !== -1) return null;
-    if (effectivePattern.length > 200) return null;
-    condition.urlFilter = effectivePattern;
-  }
+  const built = remoteConditionForPattern(pattern, bareHost, hasRemoveParam);
+  if (!built) return null;
+  const { condition, effectivePattern } = built;
 
   if (opts.thirdParty && !opts.firstParty) condition.domainType = 'thirdParty';
   if (opts.firstParty && !opts.thirdParty) condition.domainType = 'firstParty';
@@ -676,6 +759,29 @@ function convertRemoteLine(line, isException, bareHost) {
   if (opts.initiators.length && initiators.length === 0) return null;
   if (opts.excludedInitiators.length && excluded.length === 0) return null;
 
+  if (hasRemoveParam) {
+    const denied = cleanRemoteDomains(opts.denyallow);
+    if (denied.length) condition.excludedRequestDomains = denied;
+
+    const types = new Set(opts.types);
+    if (opts.document) types.add('main_frame');
+    if (types.size) {
+      condition.resourceTypes = [...types];
+    } else if (opts.negTypes.length) {
+      condition.resourceTypes = REMOTE_CLEANUP_TYPES.filter(type => !opts.negTypes.includes(type));
+    } else {
+      condition.resourceTypes = [...REMOTE_CLEANUP_TYPES];
+    }
+    if (condition.resourceTypes.length === 0) return null;
+
+    return {
+      kind: isException ? 'removeparam-exception' : 'removeparam',
+      condition,
+      removeParams: opts.removeParams,
+      pattern: effectivePattern,
+    };
+  }
+
   if (opts.types.length) {
     condition.resourceTypes = [...new Set(opts.types)];
   } else if (opts.negTypes.length) {
@@ -684,18 +790,368 @@ function convertRemoteLine(line, isException, bareHost) {
   }
 
   return {
+    kind: 'network',
     priority: isException ? 3 : opts.important ? 4 : 1,
     action: { type: isException ? 'allow' : 'block' },
     condition,
   };
 }
 
+// AdGuard filter lists carry a tiny preprocessor syntax (!#if / !#else /
+// !#endif). The raw URL Tracking filter relies on it to swap plain
+// $removeparam rules for $denyallow-scoped ones on extensions. Our engine
+// supports denyallow and DNR-style redirects, so it is treated like a modern
+// extension build on every browser.
+function filterDirectiveContext() {
+  const isFirefox = typeof _browser.runtime?.getBrowserInfo === 'function';
+  return {
+    adguard_ext_chromium_mv3: true,
+    ext_ublock: true,
+    adguard_ext_chromium: !isFirefox,
+    adguard_ext_firefox: isFirefox,
+    adguard_ext_opera: false,
+    adguard: false,
+    ext_ubol: false,
+    env_chromium: !isFirefox,
+    env_firefox: isFirefox,
+    env_mobile: false,
+    env_safari: false,
+    cap_html_filtering: false,
+    cap_ipaddress: false,
+    adguard_app_windows: false,
+    adguard_app_mac: false,
+    adguard_app_android: false,
+    adguard_app_cli: false,
+  };
+}
+
+function evaluateFilterCondition(expr, vars) {
+  const tokens = String(expr || '').match(/[A-Za-z_][A-Za-z0-9_]*|&&|\|\||!|\(|\)/g) || [];
+  let pos = 0;
+  const peek = () => tokens[pos];
+  const parseUnary = () => {
+    if (peek() === '!') {
+      pos++;
+      return !parseUnary();
+    }
+    if (peek() === '(') {
+      pos++;
+      const value = parseOr();
+      if (peek() === ')') pos++;
+      return value;
+    }
+    const token = tokens[pos++];
+    return Boolean(vars[token]);
+  };
+  const parseAnd = () => {
+    let value = parseUnary();
+    while (peek() === '&&') {
+      pos++;
+      const right = parseUnary();
+      value = value && right;
+    }
+    return value;
+  };
+  const parseOr = () => {
+    let value = parseAnd();
+    while (peek() === '||') {
+      pos++;
+      const right = parseAnd();
+      value = value || right;
+    }
+    return value;
+  };
+  try {
+    return parseOr();
+  } catch (e) {
+    return true;
+  }
+}
+
+function resolveFilterDirectives(text) {
+  const vars = filterDirectiveContext();
+  const stack = [];
+  const output = [];
+  let active = true;
+
+  for (const rawLine of String(text || '').split('\n')) {
+    const line = rawLine.trim();
+    if (/^!#if\b/.test(line)) {
+      const parentActive = active;
+      const value = parentActive
+        ? evaluateFilterCondition(line.slice(4).trim(), vars)
+        : false;
+      stack.push({ parentActive, taken: value });
+      active = parentActive && value;
+      continue;
+    }
+    if (/^!#else\b/.test(line)) {
+      const top = stack[stack.length - 1];
+      if (top) {
+        active = top.parentActive && !top.taken;
+        top.taken = true;
+      }
+      continue;
+    }
+    if (/^!#endif\b/.test(line)) {
+      const top = stack.pop();
+      if (top) active = top.parentActive;
+      continue;
+    }
+    if (active) output.push(rawLine);
+  }
+
+  return output.join('\n');
+}
+
+function hostFromRemotePattern(pattern) {
+  let body = String(pattern || '').replace(/^\|\|?/, '');
+  if (!body) return null;
+  const cut = body.search(/[/^?*:]/);
+  if (cut !== -1) body = body.slice(0, cut);
+  if (!body.includes('.')) return null;
+  return toAsciiHost(body);
+}
+
+function safeRegexTest(value, source) {
+  try {
+    return new RegExp(source).test(value);
+  } catch (e) {
+    return false;
+  }
+}
+
+// RE2 has no backreferences, and our substitution uses \1..\4, so every
+// capturing group inside the filter's regex becomes non-capturing.
+function regexSourceToDnr(source) {
+  const input = String(source || '');
+  if (!input) return null;
+  let out = '';
+  for (let i = 0; i < input.length; i++) {
+    const ch = input[i];
+    if (ch === '\\') {
+      const next = input[i + 1] || '';
+      out += next === ',' ? ',' : ch + next;
+      i++;
+      continue;
+    }
+    if (ch === '(') {
+      if (input[i + 1] === '?') {
+        const third = input[i + 2];
+        if (third === '<' || third === 'P') return null;
+        out += '(?';
+        i++;
+        continue;
+      }
+      out += '(?:';
+      continue;
+    }
+    out += ch;
+  }
+  if (!/^[\x20-\x7e]+$/.test(out) || out.length > 1200) return null;
+  return out;
+}
+
+function withRemoveParamExclusions(condition, exclusions) {
+  const next = { ...condition };
+  if (!exclusions) return next;
+  const request = new Set([...(next.excludedRequestDomains || []), ...(exclusions.request || [])]);
+  const initiator = new Set([...(next.excludedInitiatorDomains || []), ...(exclusions.initiator || [])]);
+  if (request.size) next.excludedRequestDomains = [...request];
+  if (initiator.size) next.excludedInitiatorDomains = [...initiator];
+  return next;
+}
+
+function removeParamSpecsOverlap(exceptionSpec, spec) {
+  if (!exceptionSpec || !spec) return false;
+  if (exceptionSpec.kind === 'all') return true;
+  if (exceptionSpec.kind === 'exact') {
+    if (spec.kind === 'exact') return exceptionSpec.name === spec.name;
+    if (spec.kind === 'regex') return safeRegexTest(exceptionSpec.name, spec.source);
+    return true;
+  }
+  if (exceptionSpec.kind === 'regex') {
+    if (spec.kind === 'exact') return safeRegexTest(spec.name, exceptionSpec.source);
+    return true;
+  }
+  // "remove everything except X" overlaps almost everything.
+  return true;
+}
+
+function removeParamExclusionsFor(spec, exceptions) {
+  const request = new Set();
+  const initiator = new Set();
+  for (const exception of exceptions) {
+    if (!exception.removeParams.some(item => removeParamSpecsOverlap(item, spec))) continue;
+    for (const domain of exception.condition.requestDomains || []) request.add(domain);
+    for (const domain of exception.condition.initiatorDomains || []) initiator.add(domain);
+  }
+  return { request: [...request], initiator: [...initiator] };
+}
+
+function removeParamExactRules(condition, names, exclusions, priority = 1) {
+  if (names.length === 0) return [];
+  const next = withRemoveParamExclusions(condition, exclusions);
+  if (!next.urlFilter && !next.requestDomains && !next.regexFilter) next.urlFilter = '*';
+  return [{
+    priority,
+    action: {
+      type: 'redirect',
+      redirect: { transform: { queryTransform: { removeParams: names } } },
+    },
+    condition: next,
+  }];
+}
+
+function removeParamAllRules(condition, exclusions, priority = 1) {
+  const next = withRemoveParamExclusions(condition, exclusions);
+  if (!next.urlFilter && !next.requestDomains && !next.regexFilter) next.urlFilter = '*';
+  return [{
+    priority,
+    action: { type: 'redirect', redirect: { transform: { query: '' } } },
+    condition: next,
+  }];
+}
+
+function removeParamRegexRules(condition, source, exclusions, priority = 1) {
+  let raw = String(source || '');
+  // The filter's ^ / $ anchor the parameter pair, not the whole URL. The
+  // generated regex already pins the pair between "?/&" and "&/#/end".
+  if (raw.startsWith('^')) raw = raw.slice(1);
+  if (raw.endsWith('$') && !raw.endsWith('\\$')) raw = raw.slice(0, -1);
+
+  const body = regexSourceToDnr(raw);
+  if (!body) return [];
+  const next = withRemoveParamExclusions(condition, exclusions);
+  delete next.urlFilter;
+  next.isUrlFilterCaseSensitive = true;
+
+  // R may match only the key (^utm_) or the whole key=value pair
+  // (referrer=...), so the rest of the pair is consumed after it.
+  const patterns = [
+    [`^([^#]*?)([?&])(?:${body})[^&#]*&([^#]*)(#.*)?$`, '\\1\\2\\3\\4'],
+    [`^([^#]*?)[?&](?:${body})[^&#]*(#.*)?$`, '\\1\\2'],
+  ];
+
+  return patterns.map(([regexFilter, regexSubstitution]) => ({
+    priority,
+    action: { type: 'redirect', redirect: { regexSubstitution } },
+    condition: { ...next, regexFilter },
+  }));
+}
+
+// A rule whose scope is "every request": no URL pattern, no domain/party
+// restriction and every cleanup resource type. Only these parameters are
+// merged into the one global cleanup rule.
+function isGenericCleanupCondition(condition) {
+  if (!condition) return false;
+  if (condition.requestDomains || condition.initiatorDomains || condition.domainType) return false;
+  if (condition.regexFilter) return false;
+  if (condition.urlFilter && condition.urlFilter !== '*') return false;
+  const types = condition.resourceTypes;
+  return Array.isArray(types) && types.length === REMOTE_CLEANUP_TYPES.length;
+}
+
+function buildRemoveParamDnrRules(cleanupRules, exceptionRules, maxRules) {
+  if (maxRules <= 0 || cleanupRules.length === 0) return [];
+
+  const exceptions = exceptionRules.map(rule => {
+    const condition = { ...rule.condition };
+    if (!condition.requestDomains) {
+      const host = hostFromRemotePattern(rule.pattern);
+      if (host) condition.requestDomains = [host];
+    }
+    return { condition, removeParams: rule.removeParams };
+  });
+
+  // DNR applies one redirect per request, so overlapping exact rules would
+  // otherwise no-op each other (Chrome picks one candidate). Every generic
+  // parameter therefore lives in a single rule: whichever exact rule is
+  // chosen, utm_source/fbclid/gclid are removed together.
+  const genericNames = new Set();
+  for (const rule of cleanupRules) {
+    if (!isGenericCleanupCondition(rule.condition)) continue;
+    for (const spec of rule.removeParams) {
+      if (spec.kind === 'exact') genericNames.add(spec.name);
+    }
+  }
+
+  const allParamExceptions = exceptions.filter(exception =>
+    exception.removeParams.some(spec => spec.kind === 'all')
+  );
+
+  const groups = new Map();
+  const singles = [];
+
+  for (const rule of cleanupRules) {
+    const generic = isGenericCleanupCondition(rule.condition);
+    if (rule.removeParams.some(spec => spec.kind === 'all')) {
+      singles.push(
+        ...removeParamAllRules(rule.condition, removeParamExclusionsFor({ kind: 'all' }, exceptions))
+      );
+      continue;
+    }
+    for (const spec of rule.removeParams) {
+      if (spec.kind === 'exact') {
+        if (generic) continue;
+        const exclusions = removeParamExclusionsFor(spec, exceptions);
+        const key = JSON.stringify([rule.condition, exclusions]);
+        let group = groups.get(key);
+        if (!group) {
+          group = { condition: rule.condition, exclusions, names: new Set() };
+          groups.set(key, group);
+        }
+        group.names.add(spec.name);
+      } else if (spec.kind === 'regex') {
+        singles.push(
+          ...removeParamRegexRules(rule.condition, spec.source, removeParamExclusionsFor(spec, exceptions))
+        );
+      }
+      // "remove all except X" has no queryTransform equivalent; the MV2 path
+      // shares this conversion, so it is skipped on both engines.
+    }
+  }
+
+  const candidates = [];
+  if (genericNames.size > 0) {
+    candidates.push(
+      ...removeParamExactRules(
+        { urlFilter: '*', resourceTypes: [...REMOTE_CLEANUP_TYPES] },
+        [...genericNames],
+        removeParamExclusionsFor({ kind: 'all' }, allParamExceptions),
+        1
+      )
+    );
+  }
+  const hotGenericParams = HOT_CLEANUP_PARAMS.filter(name => genericNames.has(name));
+  for (const group of groups.values()) {
+    const names = hotGenericParams.length > 0
+      ? [...new Set([...group.names, ...hotGenericParams])]
+      : [...group.names];
+    candidates.push(...removeParamExactRules(group.condition, names, group.exclusions));
+  }
+  candidates.push(...singles);
+
+  const seen = new Set();
+  const rules = [];
+  for (const rule of candidates) {
+    if (rules.length >= maxRules) break;
+    const key = JSON.stringify(rule);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    rules.push(rule);
+  }
+  return rules;
+}
+
 function buildRemoteDnrRules(text, maxRules) {
   const groups = new Map();
   const urlRules = [];
   const seenUrl = new Set();
+  const cleanupRules = [];
+  const cleanupExceptions = [];
 
-  for (const rawLine of String(text || '').split('\n')) {
+  for (const rawLine of resolveFilterDirectives(text).split('\n')) {
     let line = rawLine.trim();
     if (!line || line.startsWith('!') || line.startsWith('[') || line.startsWith('#')) continue;
 
@@ -706,16 +1162,26 @@ function buildRemoteDnrRules(text, maxRules) {
     const rule = convertRemoteLine(isException ? `@@${line}` : line, isException, bareHost);
     if (!rule) continue;
 
-    if (rule.condition.requestDomains) {
-      const { requestDomains, ...rest } = rule.condition;
-      const key = JSON.stringify([rule.priority, rule.action.type, rest]);
-      if (!groups.has(key)) groups.set(key, { rule, domains: new Set() });
+    if (rule.kind === 'removeparam') {
+      cleanupRules.push(rule);
+      continue;
+    }
+    if (rule.kind === 'removeparam-exception') {
+      cleanupExceptions.push(rule);
+      continue;
+    }
+
+    const { kind, ...networkRule } = rule;
+    if (networkRule.condition.requestDomains) {
+      const { requestDomains, ...rest } = networkRule.condition;
+      const key = JSON.stringify([networkRule.priority, networkRule.action.type, rest]);
+      if (!groups.has(key)) groups.set(key, { rule: networkRule, domains: new Set() });
       for (const domain of requestDomains) groups.get(key).domains.add(domain);
     } else {
-      const key = JSON.stringify(rule);
+      const key = JSON.stringify(networkRule);
       if (seenUrl.has(key)) continue;
       seenUrl.add(key);
-      urlRules.push(rule);
+      urlRules.push(networkRule);
     }
   }
 
@@ -739,6 +1205,9 @@ function buildRemoteDnrRules(text, maxRules) {
     rules.push(rule);
   }
 
+  const cleanupBudget = Math.max(0, maxRules - rules.length);
+  rules.push(...buildRemoveParamDnrRules(cleanupRules, cleanupExceptions, cleanupBudget));
+
   const uniqueDomains = new Set();
   for (const rule of rules) {
     for (const domain of rule.condition?.requestDomains || []) {
@@ -747,6 +1216,66 @@ function buildRemoteDnrRules(text, maxRules) {
   }
 
   return { rules, domainCount: uniqueDomains.size };
+}
+
+// ── Email tracking pixels ──────────────────────────────────────────────────
+// Gmail proxies images through googleusercontent.com and keeps the real
+// tracker URL in the fragment, so the network-level DNR rules never see it.
+// content.js sends candidate URLs (including that fragment URL) here and gets
+// a yes/no answer per URL from the bundled Email Tracking Protection list.
+function compileMailTrackerMatchers(text) {
+  const includes = [];
+  const excludes = [];
+
+  const add = (pattern, target) => {
+    const regex = mv2CompileUrlFilter(pattern);
+    if (!regex) return;
+    const literals = pattern
+      .split(/[*^|]+/)
+      .filter(part => part.length >= 4)
+      .sort((a, b) => b.length - a.length);
+    target.push({ regex, hint: (literals[0] || '').toLowerCase() });
+  };
+
+  for (const rawLine of String(text || '').split('\n')) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith('!') || line.startsWith('[') || line.startsWith('#')) continue;
+    if (line.includes('##') || line.includes('#@#') || line.includes('#$#') || line.includes('#%#') || line.includes('#?#')) continue;
+
+    const isException = line.startsWith('@@');
+    let body = isException ? line.slice(2) : line;
+    const dollar = body.lastIndexOf('$');
+    if (dollar !== -1) body = body.slice(0, dollar);
+    body = body.trim();
+    if (!body || (body.startsWith('/') && body.endsWith('/'))) continue;
+    add(body, isException ? excludes : includes);
+  }
+
+  return { includes, excludes };
+}
+
+async function getMailTrackerMatchers() {
+  const lists = await loadAdBlockLists();
+  const list = lists.find(item => item.id === MAIL_TRACKING_LIST_ID);
+  if (!list) return null;
+  const local = await getLocalFilterText(list);
+  const sha = local.sha256 || '';
+  if (mailTrackerMatcherCache && mailTrackerMatcherCache.sha === sha) return mailTrackerMatcherCache;
+  mailTrackerMatcherCache = { sha, ...compileMailTrackerMatchers(resolveFilterDirectives(local.text)) };
+  return mailTrackerMatcherCache;
+}
+
+async function matchMailTrackerUrls(urls) {
+  const matchers = await getMailTrackerMatchers();
+  if (!matchers) return urls.map(() => false);
+  return urls.map(rawUrl => {
+    const url = String(rawUrl || '');
+    if (!url) return false;
+    const lower = url.toLowerCase();
+    const matches = matcher => (!matcher.hint || lower.includes(matcher.hint)) && matcher.regex.test(url);
+    if (matchers.excludes.some(matches)) return false;
+    return matchers.includes.some(matches);
+  });
 }
 
 function remoteOriginPattern(url) {
@@ -1176,7 +1705,10 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
     return;
   }
 
+  // Redirect rules (URL parameter cleanup) are "unsafe" in Chrome and live in a
+  // smaller quota than plain block/allow rules. Keep both limits in view.
   const maxDynamic = api.MAX_NUMBER_OF_DYNAMIC_RULES || api.MAX_NUMBER_OF_DYNAMIC_AND_SESSION_RULES || 5000;
+  const maxUnsafe = api.MAX_NUMBER_OF_UNSAFE_DYNAMIC_RULES || 5000;
   const budget = Math.max(0, maxDynamic - ADBLOCK_MAX_PAUSED_SITES);
   const perListBudget = Math.floor(budget / activeLists.length);
   const metaStored = await _browser.storage.local.get(ADBLOCK_REMOTE_META_KEY).catch(() => ({}));
@@ -1251,7 +1783,25 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
         updatedAt = Date.now();
       }
 
-      const { rules, domainCount } = buildRemoteDnrRules(text, perListBudget);
+      let { rules, domainCount } = buildRemoteDnrRules(text, perListBudget);
+
+      // One unsupported regex rejects the whole updateDynamicRules batch, so
+      // drop regex rules the engine refuses before they reach the browser.
+      if (api.isRegexSupported && rules.some(rule => rule.condition?.regexFilter)) {
+        const checked = [];
+        for (const rule of rules) {
+          if (!rule.condition?.regexFilter) {
+            checked.push(rule);
+            continue;
+          }
+          try {
+            const result = await api.isRegexSupported({ regex: rule.condition.regexFilter });
+            if (result?.isSupported) checked.push(rule);
+          } catch (e) {}
+        }
+        rules = checked;
+      }
+
       const resolvedUpdatedAt = updatedAt || Date.now();
 
       await _browser.storage.local.set({
@@ -1311,6 +1861,27 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
     totalRules -= drop;
   }
 
+  // Unsafe (redirect) rules have their own quota. Trim from the tail so the
+  // generic cleanup rules - which are emitted first - survive.
+  let redirectTotal = collected.reduce(
+    (sum, item) => sum + item.rules.filter(rule => rule.action?.type === 'redirect').length,
+    0
+  );
+  if (redirectTotal > maxUnsafe) {
+    let excess = redirectTotal - maxUnsafe;
+    for (let i = collected.length - 1; i >= 0 && excess > 0; i--) {
+      const kept = [];
+      for (const rule of collected[i].rules) {
+        if (excess > 0 && rule.action?.type === 'redirect') {
+          excess--;
+          continue;
+        }
+        kept.push(rule);
+      }
+      collected[i].rules = kept;
+    }
+  }
+
   const combinedRules = collected.flatMap(item => item.rules);
   const targetCount = Math.min(combinedRules.length, budget);
   const signatureKey = 'dh_remoteAppliedSignature';
@@ -1332,6 +1903,23 @@ async function syncRemoteFilters(api, { enabled, filters, lists, existingDynamic
     });
     await _browser.storage.local.set({ [signatureKey]: nextSignature }).catch(() => {});
   } catch (err) {
+    // A single invalid redirect rule rejects the whole batch. Blocking rules
+    // are the important half, so retry without the URL-cleanup rules instead
+    // of losing ad blocking entirely.
+    const blockingRules = addRules.filter(rule => rule.action?.type !== 'redirect');
+    if (blockingRules.length !== addRules.length) {
+      try {
+        await api.updateDynamicRules({
+          removeRuleIds: existingRemoteIds,
+          addRules: blockingRules,
+        });
+        await _browser.storage.local.set({ [signatureKey]: nextSignature }).catch(() => {});
+        console.warn('[DistractionHider] URL cleanup rules rejected; blocking rules applied.', err);
+        return;
+      } catch (retryErr) {
+        // Fall through and report the original failure.
+      }
+    }
     for (const list of activeLists) {
       const prevMeta = metaMap[list.id] || {};
       await setRemoteMetaEntry(list.id, {
@@ -1414,8 +2002,18 @@ function mv2CompileUrlFilter(filter) {
 function mv2CompileRule(rule) {
   if (!rule || !rule.action || !rule.condition) return null;
   const type = rule.action.type;
-  if (type !== 'block' && type !== 'allow') return null;
+  if (type !== 'block' && type !== 'allow' && type !== 'redirect') return null;
   const cond = rule.condition;
+  let urlRegex = null;
+  if (cond.regexFilter) {
+    try {
+      urlRegex = new RegExp(cond.regexFilter, cond.isUrlFilterCaseSensitive ? '' : 'i');
+    } catch (e) {
+      return null;
+    }
+  } else if (cond.urlFilter) {
+    urlRegex = mv2CompileUrlFilter(cond.urlFilter);
+  }
   const compiled = {
     priority: Number(rule.priority) || 1,
     actionType: type,
@@ -1423,11 +2021,18 @@ function mv2CompileRule(rule) {
     domainType: cond.domainType || null,
     initiatorDomains: Array.isArray(cond.initiatorDomains) && cond.initiatorDomains.length > 0 ? new Set(cond.initiatorDomains) : null,
     excludedInitiatorDomains: Array.isArray(cond.excludedInitiatorDomains) && cond.excludedInitiatorDomains.length > 0 ? new Set(cond.excludedInitiatorDomains) : null,
-    urlRegex: cond.urlFilter ? mv2CompileUrlFilter(cond.urlFilter) : null,
+    excludedRequestDomains: Array.isArray(cond.excludedRequestDomains) && cond.excludedRequestDomains.length > 0 ? new Set(cond.excludedRequestDomains) : null,
+    urlRegex,
     requestDomains: Array.isArray(cond.requestDomains) && cond.requestDomains.length > 0 ? cond.requestDomains : null,
+    redirectTransform: type === 'redirect' ? rule.action.redirect?.transform || null : null,
+    regexSubstitution: type === 'redirect' && typeof rule.action.redirect?.regexSubstitution === 'string'
+      ? rule.action.redirect.regexSubstitution
+      : null,
   };
   if (cond.urlFilter && !compiled.urlRegex) return null;
+  if (cond.regexFilter && !compiled.urlRegex) return null;
   if (!compiled.requestDomains && !compiled.urlRegex) return null;
+  if (type === 'redirect' && !compiled.redirectTransform && !compiled.regexSubstitution) return null;
   return compiled;
 }
 
@@ -1437,8 +2042,54 @@ function mv2RuleMatches(rule, url, reqHost, initHost, resourceType, isThirdParty
   if (rule.domainType === 'firstParty' && isThirdParty) return false;
   if (rule.initiatorDomains && (!initHost || !mv2HostMatches(initHost, rule.initiatorDomains))) return false;
   if (rule.excludedInitiatorDomains && initHost && mv2HostMatches(initHost, rule.excludedInitiatorDomains)) return false;
+  if (rule.excludedRequestDomains && mv2HostMatches(reqHost, rule.excludedRequestDomains)) return false;
   if (rule.urlRegex && !rule.urlRegex.test(url)) return false;
   return true;
+}
+
+function mv2ExpandSubstitution(substitution, match) {
+  return String(substitution || '').replace(/\\([0-9])/g, (_, index) => match[Number(index)] || '');
+}
+
+function mv2ApplyRedirect(rule, url) {
+  try {
+    if (rule.regexSubstitution) {
+      if (!rule.urlRegex) return null;
+      const match = url.match(rule.urlRegex);
+      if (!match) return null;
+      return mv2ExpandSubstitution(rule.regexSubstitution, match);
+    }
+
+    const parsed = new URL(url);
+    const transform = rule.redirectTransform || {};
+    if (typeof transform.query === 'string') {
+      parsed.search = transform.query;
+    }
+    if (transform.queryTransform) {
+      const removeParams = new Set(transform.queryTransform.removeParams || []);
+      if (removeParams.size > 0 && parsed.search) {
+        const parts = parsed.search.slice(1).split('&');
+        const kept = parts.filter(part => {
+          if (!part) return false;
+          const eq = part.indexOf('=');
+          const rawKey = eq === -1 ? part : part.slice(0, eq);
+          let key = rawKey;
+          try {
+            key = decodeURIComponent(rawKey.replace(/\+/g, ' '));
+          } catch (e) {}
+          return !removeParams.has(key);
+        });
+        parsed.search = kept.length ? `?${kept.join('&')}` : '';
+      }
+      for (const item of transform.queryTransform.addOrReplaceParams || []) {
+        if (parsed.searchParams.has(item.key)) parsed.searchParams.set(item.key, item.value);
+        else if (!item.replaceOnly) parsed.searchParams.append(item.key, item.value);
+      }
+    }
+    return parsed.href;
+  } catch (e) {
+    return null;
+  }
 }
 
 const mv2Engine = {
@@ -1503,13 +2154,20 @@ const mv2Engine = {
 
     let bestPriority = -1;
     let bestAction = null;
+    let bestRule = null;
+    // Same ordering as DNR: at equal priority allow beats block, and block
+    // beats redirect. A lower-priority allow must not cancel a block.
+    const ACTION_RANK = { allow: 3, block: 2, upgradeScheme: 1, redirect: 0 };
 
     const consider = (rule) => {
-      if (rule.priority < bestPriority) return;
-      if (rule.priority === bestPriority && bestAction === 'allow') return;
       if (!mv2RuleMatches(rule, details.url, reqHost, initHost, resourceType, isThirdParty)) return;
+      const rank = ACTION_RANK[rule.actionType] ?? 0;
+      const bestRank = bestAction ? ACTION_RANK[bestAction] ?? 0 : -1;
+      if (rule.priority < bestPriority) return;
+      if (rule.priority === bestPriority && rank <= bestRank) return;
       bestPriority = rule.priority;
       bestAction = rule.actionType;
+      bestRule = rule;
     };
 
     let cur = reqHost;
@@ -1527,7 +2185,14 @@ const mv2Engine = {
       consider(this.urlRules[i]);
     }
 
-    return bestAction === 'block' ? { cancel: true } : {};
+    if (bestAction === 'block') return { cancel: true };
+    if (bestAction === 'redirect' && bestRule) {
+      const target = mv2ApplyRedirect(bestRule, details.url);
+      if (target && target !== details.url && /^https?:/i.test(target)) {
+        return { redirectUrl: target };
+      }
+    }
+    return {};
   },
 
   ensureListener() {
@@ -1544,6 +2209,7 @@ const mv2Engine = {
 function createMv2DnrAdapter() {
   return {
     MAX_NUMBER_OF_DYNAMIC_RULES: 50000,
+    MAX_NUMBER_OF_UNSAFE_DYNAMIC_RULES: 50000,
     async getDynamicRules() {
       return mv2Engine.dynamicRules;
     },
@@ -2156,6 +2822,22 @@ _browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
         // Reported by content.js as cosmetic slots are counted on the page.
         recordCleanEvent(message.count);
         sendResponse({ ok: true });
+
+      } else if (message.action === 'checkMailTrackers') {
+        // Webmail pages ask which candidate image URLs belong to known email
+        // tracking pixels (Gmail hides the real URL in the fragment).
+        const urls = Array.isArray(message.urls)
+          ? message.urls.filter(url => typeof url === 'string' && url).slice(0, 60)
+          : [];
+        const state = await getAdBlockState();
+        let active = state.enabled && state.filters[MAIL_TRACKING_LIST_ID] === true;
+        if (active && sender.tab?.url) {
+          active = !(await isProtectionOffForUrl(sender.tab.url));
+        }
+        const matches = active && urls.length
+          ? await matchMailTrackerUrls(urls)
+          : urls.map(() => false);
+        sendResponse({ matches });
 
       } else if (message.action === 'getStatistics') {
         await flushCleanEvents();

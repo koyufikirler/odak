@@ -62,7 +62,7 @@ and the local copy is replaced only when an upstream change is reported.
 ## URL Tracking Filter
 
 `rules/url-tracking-filter.txt` is the bundled local copy of the
-[URL Tracking Filter](https://filters.adtidy.org/extension/ublock/filters/17.txt)
+[URL Tracking Filter](https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_17_TrackParam/filter.txt)
 filter list, maintained in the
 [AdGuard Filters Registry](https://github.com/AdguardTeam/AdguardFilters) and
 licensed under GPLv3.
