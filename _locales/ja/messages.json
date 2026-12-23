@@ -607,5 +607,134 @@
   },
   "supportScan": {
     "message": "スキャンして寄付"
+  },
+  "panelTrusted": {
+    "message": "信頼済みサイト"
+  },
+  "panelTrustedLede": {
+    "message": "これらのサイトでは、サイトの意図どおりに広告とトラッカーが許可されます。"
+  },
+  "panelTrustedCount": {
+    "message": "信頼済みサイト"
+  },
+  "panelTrustedNote": {
+    "message": "ツールバーから一時停止したサイトは、自動的にここに表示されます。"
+  },
+  "panelNoTrusted": {
+    "message": "信頼済みサイトはありません"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "ツールバーからサイトを一時停止するか、下から追加してください。"
+  },
+  "panelTrustedResumeAll": {
+    "message": "すべて再開"
+  },
+  "panelTrustedRemove": {
+    "message": "$1 を削除"
+  },
+  "panelAddTrustedTitle": {
+    "message": "サイトを追加"
+  },
+  "panelTrustedModeSingle": {
+    "message": "1つずつ"
+  },
+  "panelTrustedModeBulk": {
+    "message": "リストを貼り付け"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "追加"
+  },
+  "panelTrustedAddAll": {
+    "message": "すべて追加"
+  },
+  "panelTrustedAdded": {
+    "message": "$1 を追加しました"
+  },
+  "panelTrustedAlready": {
+    "message": "既に信頼済みに登録されています"
+  },
+  "panelTrustedInvalid": {
+    "message": "example.com のような有効なサイトを入力してください"
+  },
+  "panelTrustedLimitReached": {
+    "message": "信頼済みサイトの上限（$1 件）に達しました"
+  },
+  "panelTrustedSingleHint": {
+    "message": "ドメインを入力してください。そのサイトでのフィルタリングは即座にオフになります。"
+  },
+  "panelTrustedBulkHint": {
+    "message": "1行に1サイト。カンマ区切りも使えます。"
+  },
+  "panelTrustedInputLabel": {
+    "message": "サイトアドレス"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "サイトアドレス（1行に1つ）"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "信頼済みサイト"
+  },
+  "panelTrustedToggleOn": {
+    "message": "以下のサイトでは広告とトラッカーが許可されます。"
+  },
+  "panelTrustedToggleOff": {
+    "message": "保存されていますが適用されていません。すべてのサイトでフィルタリングが実行されます。"
+  },
+  "panelTrustedListTitle": {
+    "message": "サイトリスト"
+  },
+  "adblockTrustedOff": {
+    "message": "信頼済みサイトはオフです"
+  },
+  "adblockTrustedEnable": {
+    "message": "信頼済みサイトを有効にする"
+  },
+  "filterPhishingName": {
+    "message": "フィッシング URL ブロックリスト"
+  },
+  "filterPhishingDesc": {
+    "message": "フィッシングサイトや認証情報を盗むサイトをブロックします。ローカルコピーから提供され、リモートソースは「更新」を押したときにのみ確認されます。"
+  },
+  "filterScamBlocklistName": {
+    "message": "DurableNapkin 詐欺ブロックリスト"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "詐欺ショッピングサイトやフィッシングサイトをブロックします。ローカルコピーから提供され、リモートソースは「更新」を押したときにのみ確認されます。"
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard ソーシャルメディア"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "ソーシャルメディアウィジェット、共有ボタン、トラッカーをブロックします。ローカルコピーから提供され、リモートソースは「更新」を押したときにのみ確認されます。"
+  },
+  "panelContextMenuTitle": {
+    "message": "右クリックメニューに ODAK のオプションを追加"
+  },
+  "panelContextMenuDesc": {
+    "message": "ページを右クリックしたときに、ODAK のクイックアクションを表示します。"
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - 広告ブロッカー"
+  },
+  "contextMenuPauseSite": {
+    "message": "このサイトで一時停止"
+  },
+  "contextMenuResumeSite": {
+    "message": "このサイトで有効にする"
+  },
+  "contextMenuHideAds": {
+    "message": "広告を手動で非表示にする"
+  },
+  "contextMenuPauseProtection": {
+    "message": "ODAK の保護を一時停止"
+  },
+  "contextMenuResumeProtection": {
+    "message": "ODAK の保護を再開"
   }
 }
