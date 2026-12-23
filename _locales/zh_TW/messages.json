@@ -607,5 +607,134 @@
     },
     "supportScan": {
         "message": "掃碼贊助"
+    },
+    "panelTrusted": {
+        "message": "受信任的網站"
+    },
+    "panelTrustedLede": {
+        "message": "這些網站上將按照網站本身的意圖允許廣告與追蹤器。"
+    },
+    "panelTrustedCount": {
+        "message": "受信任的網站"
+    },
+    "panelTrustedNote": {
+        "message": "從工具列暫停的網站會自動顯示在這裡。"
+    },
+    "panelNoTrusted": {
+        "message": "沒有受信任的網站"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "從工具列暫停網站，或在下方新增一個網站。"
+    },
+    "panelTrustedResumeAll": {
+        "message": "全部繼續"
+    },
+    "panelTrustedRemove": {
+        "message": "移除 $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "新增網站"
+    },
+    "panelTrustedModeSingle": {
+        "message": "逐一新增"
+    },
+    "panelTrustedModeBulk": {
+        "message": "貼上清單"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "新增"
+    },
+    "panelTrustedAddAll": {
+        "message": "全部新增"
+    },
+    "panelTrustedAdded": {
+        "message": "已新增 $1"
+    },
+    "panelTrustedAlready": {
+        "message": "已在受信任清單中"
+    },
+    "panelTrustedInvalid": {
+        "message": "請輸入有效的網站，例如 example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "已達到 $1 個受信任網站的上限"
+    },
+    "panelTrustedSingleHint": {
+        "message": "輸入網域。該網站上的過濾將會立即關閉。"
+    },
+    "panelTrustedBulkHint": {
+        "message": "每行一個網站。也可以使用逗號分隔。"
+    },
+    "panelTrustedInputLabel": {
+        "message": "網站網址"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "網站網址，每行一個"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "受信任的網站"
+    },
+    "panelTrustedToggleOn": {
+        "message": "以下網站允許廣告與追蹤器。"
+    },
+    "panelTrustedToggleOff": {
+        "message": "已保留但未套用。過濾會在所有網站上執行。"
+    },
+    "panelTrustedListTitle": {
+        "message": "網站清單"
+    },
+    "adblockTrustedOff": {
+        "message": "受信任的網站已關閉"
+    },
+    "adblockTrustedEnable": {
+        "message": "啟用受信任的網站"
+    },
+    "filterPhishingName": {
+        "message": "網路釣魚 URL 封鎖清單"
+    },
+    "filterPhishingDesc": {
+        "message": "封鎖網路釣魚網站與竊取憑證的網站。由本機副本提供；僅在您按下「重新整理」時檢查遠端來源。"
+    },
+    "filterScamBlocklistName": {
+        "message": "DurableNapkin 詐騙封鎖清單"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "封鎖詐騙購物網站與網路釣魚網站。由本機副本提供；僅在您按下「重新整理」時檢查遠端來源。"
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard 社群媒體"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "封鎖社群媒體小工具、分享按鈕與追蹤器。由本機副本提供；僅在您按下「重新整理」時檢查遠端來源。"
+    },
+    "panelContextMenuTitle": {
+        "message": "將 ODAK 選項新增至右鍵選單"
+    },
+    "panelContextMenuDesc": {
+        "message": "在網頁上按一下右鍵時顯示 ODAK 快速操作。"
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - 廣告攔截器"
+    },
+    "contextMenuPauseSite": {
+        "message": "在此網站暫停"
+    },
+    "contextMenuResumeSite": {
+        "message": "在此網站啟用"
+    },
+    "contextMenuHideAds": {
+        "message": "手動隱藏廣告"
+    },
+    "contextMenuPauseProtection": {
+        "message": "暫停 ODAK 防護"
+    },
+    "contextMenuResumeProtection": {
+        "message": "繼續 ODAK 防護"
     }
 }
