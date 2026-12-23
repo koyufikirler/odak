@@ -607,5 +607,134 @@
     },
     "supportScan": {
         "message": "Scan for at donere"
+    },
+    "panelTrusted": {
+        "message": "Betroede websteder"
+    },
+    "panelTrustedLede": {
+        "message": "Reklamer og trackere er tilladt på disse websteder, præcis som webstedet tilsigter."
+    },
+    "panelTrustedCount": {
+        "message": "Betroede websteder"
+    },
+    "panelTrustedNote": {
+        "message": "Websteder, der sættes på pause fra værktøjslinjen, vises her automatisk."
+    },
+    "panelNoTrusted": {
+        "message": "Ingen betroede websteder"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "Sæt et websted på pause fra værktøjslinjen, eller tilføj et nedenfor."
+    },
+    "panelTrustedResumeAll": {
+        "message": "Genoptag alle"
+    },
+    "panelTrustedRemove": {
+        "message": "Fjern $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "Tilføj et websted"
+    },
+    "panelTrustedModeSingle": {
+        "message": "Ét ad gangen"
+    },
+    "panelTrustedModeBulk": {
+        "message": "Indsæt en liste"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "Tilføj"
+    },
+    "panelTrustedAddAll": {
+        "message": "Tilføj alle"
+    },
+    "panelTrustedAdded": {
+        "message": "$1 tilføjet"
+    },
+    "panelTrustedAlready": {
+        "message": "Allerede betroet"
+    },
+    "panelTrustedInvalid": {
+        "message": "Indtast et gyldigt websted som example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "Grænsen på $1 betroede websteder er nået"
+    },
+    "panelTrustedSingleHint": {
+        "message": "Indtast et domæne. Filtreringen slås fra der med det samme."
+    },
+    "panelTrustedBulkHint": {
+        "message": "Ét websted pr. linje. Kommaer virker også."
+    },
+    "panelTrustedInputLabel": {
+        "message": "Webstedsadresse"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "Webstedsadresser, én pr. linje"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "Betroede websteder"
+    },
+    "panelTrustedToggleOn": {
+        "message": "Reklamer og trackere er tilladt på webstederne nedenfor."
+    },
+    "panelTrustedToggleOff": {
+        "message": "Gemt, men ikke anvendt. Filtrering kører overalt."
+    },
+    "panelTrustedListTitle": {
+        "message": "Webstedliste"
+    },
+    "adblockTrustedOff": {
+        "message": "Betroede websteder er slået fra"
+    },
+    "adblockTrustedEnable": {
+        "message": "Aktivér betroede websteder"
+    },
+    "filterPhishingName": {
+        "message": "Phishing URL Blocklist"
+    },
+    "filterPhishingDesc": {
+        "message": "Blokerer phishing- og legitimationsstjælende websteder. Leveres fra en lokal kopi; fjernkilden kontrolleres kun, når du trykker på Opdater."
+    },
+    "filterScamBlocklistName": {
+        "message": "Scam Blocklist by DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "Blokerer svindel-shopping- og phishing-websteder. Leveres fra en lokal kopi; fjernkilden kontrolleres kun, når du trykker på Opdater."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Social Media"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "Blokerer sociale medier-widgets, deleknapper og trackere. Leveres fra en lokal kopi; fjernkilden kontrolleres kun, når du trykker på Opdater."
+    },
+    "panelContextMenuTitle": {
+        "message": "Føj ODAK-muligheder til højrekliksmenuen"
+    },
+    "panelContextMenuDesc": {
+        "message": "Vis hurtige ODAK-handlinger, når du højreklikker på en side."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - annonceblokering"
+    },
+    "contextMenuPauseSite": {
+        "message": "Sæt på pause på dette websted"
+    },
+    "contextMenuResumeSite": {
+        "message": "Aktivér på dette websted"
+    },
+    "contextMenuHideAds": {
+        "message": "Skjul reklamer manuelt"
+    },
+    "contextMenuPauseProtection": {
+        "message": "Sæt ODAK-beskyttelse på pause"
+    },
+    "contextMenuResumeProtection": {
+        "message": "Genoptag ODAK-beskyttelse"
     }
 }
