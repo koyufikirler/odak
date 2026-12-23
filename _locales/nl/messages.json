@@ -135,7 +135,7 @@
         "message": "Help deze tool gratis en advertentievrij te houden"
     },
     "donateDesc": {
-        "message": "Als je Distraction Hider graag gebruikt, overweeg dan om de verdere ontwikkeling te steunen. Elke bijdrage helpt om het project draaiende te houden!"
+        "message": "Als je ODAK graag gebruikt, overweeg dan om de verdere ontwikkeling te steunen. Elke bijdrage helpt om het project draaiende te houden!"
     },
     "donateCoffee": {
         "message": "Buy Me a Coffee"
@@ -607,5 +607,134 @@
     },
     "supportScan": {
         "message": "Scan om te doneren"
+    },
+    "panelTrusted": {
+        "message": "Vertrouwde websites"
+    },
+    "panelTrustedLede": {
+        "message": "Advertenties en trackers zijn op deze websites toegestaan, precies zoals de website bedoelt."
+    },
+    "panelTrustedCount": {
+        "message": "Vertrouwde websites"
+    },
+    "panelTrustedNote": {
+        "message": "Websites die vanuit de werkbalk zijn gepauzeerd, verschijnen hier automatisch."
+    },
+    "panelNoTrusted": {
+        "message": "Geen vertrouwde websites"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "Pauzeer een website vanuit de werkbalk of voeg er hieronder een toe."
+    },
+    "panelTrustedResumeAll": {
+        "message": "Alles hervatten"
+    },
+    "panelTrustedRemove": {
+        "message": "$1 verwijderen"
+    },
+    "panelAddTrustedTitle": {
+        "message": "Website toevoegen"
+    },
+    "panelTrustedModeSingle": {
+        "message": "Één voor één"
+    },
+    "panelTrustedModeBulk": {
+        "message": "Lijst plakken"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "Toevoegen"
+    },
+    "panelTrustedAddAll": {
+        "message": "Alles toevoegen"
+    },
+    "panelTrustedAdded": {
+        "message": "$1 toegevoegd"
+    },
+    "panelTrustedAlready": {
+        "message": "Al vertrouwd"
+    },
+    "panelTrustedInvalid": {
+        "message": "Voer een geldige website in, zoals example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "Limiet van $1 vertrouwde websites bereikt"
+    },
+    "panelTrustedSingleHint": {
+        "message": "Voer een domein in. Filtering wordt daar direct uitgeschakeld."
+    },
+    "panelTrustedBulkHint": {
+        "message": "Eén website per regel. Komma's werken ook."
+    },
+    "panelTrustedInputLabel": {
+        "message": "Websiteadres"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "Websiteadressen, één per regel"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "Vertrouwde websites"
+    },
+    "panelTrustedToggleOn": {
+        "message": "Advertenties en trackers zijn toegestaan op de onderstaande websites."
+    },
+    "panelTrustedToggleOff": {
+        "message": "Bewaard maar niet toegepast. Filtering draait overal."
+    },
+    "panelTrustedListTitle": {
+        "message": "Websitelijst"
+    },
+    "adblockTrustedOff": {
+        "message": "Vertrouwde websites staan uit"
+    },
+    "adblockTrustedEnable": {
+        "message": "Vertrouwde websites inschakelen"
+    },
+    "filterPhishingName": {
+        "message": "Blokkeerlijst voor phishing-URL's"
+    },
+    "filterPhishingDesc": {
+        "message": "Blokkeert phishingwebsites en sites die inloggegevens stelen. Wordt geleverd vanuit een lokale kopie; de externe bron wordt alleen gecontroleerd wanneer u op Vernieuwen drukt."
+    },
+    "filterScamBlocklistName": {
+        "message": "Scam Blocklist van DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "Blokkeert oplichtingswebwinkels en phishingwebsites. Wordt geleverd vanuit een lokale kopie; de externe bron wordt alleen gecontroleerd wanneer u op Vernieuwen drukt."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Sociale media"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "Blokkeert widgets voor sociale media, deelknoppen en trackers. Wordt geleverd vanuit een lokale kopie; de externe bron wordt alleen gecontroleerd wanneer u op Vernieuwen drukt."
+    },
+    "panelContextMenuTitle": {
+        "message": "ODAK-opties toevoegen aan het rechtsklikmenu"
+    },
+    "panelContextMenuDesc": {
+        "message": "Toon snelle ODAK-acties wanneer je met de rechtermuisknop op een pagina klikt."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - Advertentieblokkering"
+    },
+    "contextMenuPauseSite": {
+        "message": "Pauzeren op deze website"
+    },
+    "contextMenuResumeSite": {
+        "message": "Inschakelen op deze website"
+    },
+    "contextMenuHideAds": {
+        "message": "Advertenties handmatig verbergen"
+    },
+    "contextMenuPauseProtection": {
+        "message": "ODAK-bescherming pauzeren"
+    },
+    "contextMenuResumeProtection": {
+        "message": "ODAK-bescherming hervatten"
     }
 }
