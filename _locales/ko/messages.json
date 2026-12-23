@@ -135,7 +135,7 @@
         "message": "이 도구가 무료 및 광고 없이 유지될 수 있도록 도와주세요"
     },
     "donateDesc": {
-        "message": "Distraction Hider가 마음에 드셨다면 향후 개발을 위해 후원을 고려해 주세요. 여러분의 작은 보탬이 프로젝트를 계속 이어가는 큰 힘이 됩니다!"
+        "message": "ODAK 광고 차단기가 마음에 드셨다면 향후 개발을 위해 후원을 고려해 주세요. 여러분의 작은 보탬이 프로젝트를 계속 이어가는 큰 힘이 됩니다!"
     },
     "donateCoffee": {
         "message": "Buy Me a Coffee"
@@ -607,5 +607,134 @@
     },
     "supportScan": {
         "message": "스캔해서 후원하기"
+    },
+    "panelTrusted": {
+        "message": "신뢰할 수 있는 사이트"
+    },
+    "panelTrustedLede": {
+        "message": "이 사이트들에서는 사이트의 의도대로 광고와 추적기가 허용됩니다."
+    },
+    "panelTrustedCount": {
+        "message": "신뢰할 수 있는 사이트"
+    },
+    "panelTrustedNote": {
+        "message": "도구 모음에서 일시 중지된 사이트는 여기에 자동으로 표시됩니다."
+    },
+    "panelNoTrusted": {
+        "message": "신뢰할 수 있는 사이트 없음"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "도구 모음에서 사이트를 일시 중지하거나 아래에서 추가하세요."
+    },
+    "panelTrustedResumeAll": {
+        "message": "모두 다시 시작"
+    },
+    "panelTrustedRemove": {
+        "message": "$1 제거"
+    },
+    "panelAddTrustedTitle": {
+        "message": "사이트 추가"
+    },
+    "panelTrustedModeSingle": {
+        "message": "하나씩 추가"
+    },
+    "panelTrustedModeBulk": {
+        "message": "목록 붙여넣기"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "추가"
+    },
+    "panelTrustedAddAll": {
+        "message": "모두 추가"
+    },
+    "panelTrustedAdded": {
+        "message": "$1 추가됨"
+    },
+    "panelTrustedAlready": {
+        "message": "이미 신뢰할 수 있는 사이트로 등록됨"
+    },
+    "panelTrustedInvalid": {
+        "message": "example.com과 같은 유효한 사이트 주소를 입력하세요"
+    },
+    "panelTrustedLimitReached": {
+        "message": "신뢰할 수 있는 사이트 한도($1개)에 도달했습니다"
+    },
+    "panelTrustedSingleHint": {
+        "message": "도메인을 입력하세요. 해당 사이트에서 필터링이 즉시 꺼집니다."
+    },
+    "panelTrustedBulkHint": {
+        "message": "한 줄에 하나의 사이트를 입력하세요. 쉼표로 구분할 수도 있습니다."
+    },
+    "panelTrustedInputLabel": {
+        "message": "사이트 주소"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "사이트 주소 (한 줄에 하나씩)"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "신뢰할 수 있는 사이트"
+    },
+    "panelTrustedToggleOn": {
+        "message": "아래 사이트들에서는 광고와 추적기가 허용됩니다."
+    },
+    "panelTrustedToggleOff": {
+        "message": "목록은 유지되지만 적용되지 않습니다. 모든 사이트에서 필터링이 작동합니다."
+    },
+    "panelTrustedListTitle": {
+        "message": "사이트 목록"
+    },
+    "adblockTrustedOff": {
+        "message": "신뢰할 수 있는 사이트가 꺼져 있습니다"
+    },
+    "adblockTrustedEnable": {
+        "message": "신뢰할 수 있는 사이트 활성화"
+    },
+    "filterPhishingName": {
+        "message": "피싱 URL 차단 목록"
+    },
+    "filterPhishingDesc": {
+        "message": "피싱 및 계정 정보 탈취 사이트를 차단합니다. 로컬 사본에서 제공되며, 새로고침을 누를 때만 원격 소스를 확인합니다."
+    },
+    "filterScamBlocklistName": {
+        "message": "DurableNapkin 사기 차단 목록"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "사기 쇼핑몰 및 피싱 사이트를 차단합니다. 로컬 사본에서 제공되며, 새로고침을 누를 때만 원격 소스를 확인합니다."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard 소셜 미디어"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "소셜 미디어 위젯, 공유 버튼 및 추적기를 차단합니다. 로컬 사본에서 제공되며, 새로고침을 누를 때만 원격 소스를 확인합니다."
+    },
+    "panelContextMenuTitle": {
+        "message": "우클릭 메뉴에 ODAK 옵션 추가"
+    },
+    "panelContextMenuDesc": {
+        "message": "페이지에서 마우스 오른쪽 버튼을 클릭할 때 ODAK 빠른 작업을 표시합니다."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - 광고 차단기"
+    },
+    "contextMenuPauseSite": {
+        "message": "이 사이트에서 일시 중지"
+    },
+    "contextMenuResumeSite": {
+        "message": "이 사이트에서 활성화"
+    },
+    "contextMenuHideAds": {
+        "message": "수동으로 광고 숨기기"
+    },
+    "contextMenuPauseProtection": {
+        "message": "ODAK 보호 일시 중지"
+    },
+    "contextMenuResumeProtection": {
+        "message": "ODAK 보호 다시 시작"
     }
 }
