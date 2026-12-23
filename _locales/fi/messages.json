@@ -39,7 +39,7 @@
     "message": "Palauta kaikki"
   },
   "extName": {
-    "message": "Focus-mainostenesto"
+    "message": "ODAK-mainostenesto"
   },
   "extDesc": {
     "message": "Estä mainokset, seuranta ja verkkouhat. Piilota häiritsevät elementit ja nauti selkeämmästä, turvallisemmasta ja rauhallisemmasta verkkokokemuksesta."
@@ -607,5 +607,134 @@
   },
   "supportScan": {
     "message": "Skannaa lahjoittaaksesi"
+  },
+  "panelTrusted": {
+    "message": "Luotetut sivustot"
+  },
+  "panelTrustedLede": {
+    "message": "Mainokset ja seuranta on sallittu näillä sivustoilla täsmälleen sivuston tarkoittamalla tavalla."
+  },
+  "panelTrustedCount": {
+    "message": "Luotetut sivustot"
+  },
+  "panelTrustedNote": {
+    "message": "Työkalupalkista keskeytetyt sivustot näkyvät täällä automaattisesti."
+  },
+  "panelNoTrusted": {
+    "message": "Ei luotettuja sivustoja"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "Keskeytä sivusto työkalupalkista tai lisää sellainen alle."
+  },
+  "panelTrustedResumeAll": {
+    "message": "Jatka kaikkia"
+  },
+  "panelTrustedRemove": {
+    "message": "Poista $1"
+  },
+  "panelAddTrustedTitle": {
+    "message": "Lisää sivusto"
+  },
+  "panelTrustedModeSingle": {
+    "message": "Yksi kerrallaan"
+  },
+  "panelTrustedModeBulk": {
+    "message": "Liitä lista"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "Lisää"
+  },
+  "panelTrustedAddAll": {
+    "message": "Lisää kaikki"
+  },
+  "panelTrustedAdded": {
+    "message": "$1 lisätty"
+  },
+  "panelTrustedAlready": {
+    "message": "Jo luotettu"
+  },
+  "panelTrustedInvalid": {
+    "message": "Syötä kelvollinen sivusto, kuten example.com"
+  },
+  "panelTrustedLimitReached": {
+    "message": "Enintään $1 luotettua sivustoa saavutettu"
+  },
+  "panelTrustedSingleHint": {
+    "message": "Syötä verkkotunnus. Suodatus kytkeytyy siellä pois heti."
+  },
+  "panelTrustedBulkHint": {
+    "message": "Yksi sivusto riviä kohden. Pilkut toimivat myös."
+  },
+  "panelTrustedInputLabel": {
+    "message": "Sivuston osoite"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "Sivustojen osoitteet, yksi riviä kohden"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "Luotetut sivustot"
+  },
+  "panelTrustedToggleOn": {
+    "message": "Mainokset ja seuranta on sallittu alla olevilla sivustoilla."
+  },
+  "panelTrustedToggleOff": {
+    "message": "Tallennettu, mutta ei käytössä. Suodatus toimii kaikkialla."
+  },
+  "panelTrustedListTitle": {
+    "message": "Sivustolista"
+  },
+  "adblockTrustedOff": {
+    "message": "Luotetut sivustot pois päältä"
+  },
+  "adblockTrustedEnable": {
+    "message": "Ota luotetut sivustot käyttöön"
+  },
+  "filterPhishingName": {
+    "message": "Tietojenkalastelu-URL-estolista"
+  },
+  "filterPhishingDesc": {
+    "message": "Estää tietojenkalastelu- ja kirjautumistietoja varastavat sivustot. Tarjotaan paikallisesta kopiosta; etälähde tarkistetaan vain, kun painat Päivitä."
+  },
+  "filterScamBlocklistName": {
+    "message": "DurableNapkinin huijausestolista"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "Estää valekauppa- ja tietojenkalastelusivustot. Tarjotaan paikallisesta kopiosta; etälähde tarkistetaan vain, kun painat Päivitä."
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard Sosiaalinen media"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "Estää sosiaalisen median widgetit, jakopainikkeet ja seurannan. Tarjotaan paikallisesta kopiosta; etälähde tarkistetaan vain, kun painat Päivitä."
+  },
+  "panelContextMenuTitle": {
+    "message": "Lisää ODAK-valinnat hiiren kakkospainikevalikkoon"
+  },
+  "panelContextMenuDesc": {
+    "message": "Näytä ODAK-pika-toiminnot, kun napsautat sivua hiiren kakkospainikkeella."
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - Mainostenesto"
+  },
+  "contextMenuPauseSite": {
+    "message": "Keskeytä tällä sivustolla"
+  },
+  "contextMenuResumeSite": {
+    "message": "Ota käyttöön tällä sivustolla"
+  },
+  "contextMenuHideAds": {
+    "message": "Piilota mainokset manuaalisesti"
+  },
+  "contextMenuPauseProtection": {
+    "message": "Keskeytä ODAK-suojaus"
+  },
+  "contextMenuResumeProtection": {
+    "message": "Jatka ODAK-suojausta"
   }
 }
