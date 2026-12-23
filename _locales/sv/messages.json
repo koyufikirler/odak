@@ -607,5 +607,134 @@
   },
   "supportScan": {
     "message": "Skanna för att donera"
+  },
+  "panelTrusted": {
+    "message": "Betrodda webbplatser"
+  },
+  "panelTrustedLede": {
+    "message": "Annonser och spårare tillåts på dessa webbplatser, precis som webbplatsen avser."
+  },
+  "panelTrustedCount": {
+    "message": "Betrodda webbplatser"
+  },
+  "panelTrustedNote": {
+    "message": "Webbplatser som pausas från verktygsfältet visas här automatiskt."
+  },
+  "panelNoTrusted": {
+    "message": "Inga betrodda webbplatser"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "Pausa en webbplats från verktygsfältet eller lägg till en nedan."
+  },
+  "panelTrustedResumeAll": {
+    "message": "Återuppta alla"
+  },
+  "panelTrustedRemove": {
+    "message": "Ta bort $1"
+  },
+  "panelAddTrustedTitle": {
+    "message": "Lägg till en webbplats"
+  },
+  "panelTrustedModeSingle": {
+    "message": "En i taget"
+  },
+  "panelTrustedModeBulk": {
+    "message": "Klistra in en lista"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "Lägg till"
+  },
+  "panelTrustedAddAll": {
+    "message": "Lägg till alla"
+  },
+  "panelTrustedAdded": {
+    "message": "$1 tillagd"
+  },
+  "panelTrustedAlready": {
+    "message": "Redan betrodd"
+  },
+  "panelTrustedInvalid": {
+    "message": "Ange en giltig webbplats som example.com"
+  },
+  "panelTrustedLimitReached": {
+    "message": "Gränsen på $1 betrodda webbplatser har nåtts"
+  },
+  "panelTrustedSingleHint": {
+    "message": "Ange en domän. Filtreringen stängs av där omedelbart."
+  },
+  "panelTrustedBulkHint": {
+    "message": "En webbplats per rad. Kommatecken fungerar också."
+  },
+  "panelTrustedInputLabel": {
+    "message": "Webbplatsadress"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "Webbplatsadresser, en per rad"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "Betrodda webbplatser"
+  },
+  "panelTrustedToggleOn": {
+    "message": "Annonser och spårare tillåts på webbplatserna nedan."
+  },
+  "panelTrustedToggleOff": {
+    "message": "Sparade men tillämpas inte. Filtrering körs överallt."
+  },
+  "panelTrustedListTitle": {
+    "message": "Webbplatslista"
+  },
+  "adblockTrustedOff": {
+    "message": "Betrodda webbplatser är avstängda"
+  },
+  "adblockTrustedEnable": {
+    "message": "Aktivera betrodda webbplatser"
+  },
+  "filterPhishingName": {
+    "message": "Blockeringslista för nätfiske-URL:er"
+  },
+  "filterPhishingDesc": {
+    "message": "Blockerar nätfiskewebbplatser och sidor som stjäl inloggningsuppgifter. Levereras från en lokal kopia; fjärrkällan kontrolleras endast när du trycker på Uppdatera."
+  },
+  "filterScamBlocklistName": {
+    "message": "Blockeringslista mot bedrägerier av DurableNapkin"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "Blockerar bedrägliga butiker och nätfiskewebbplatser. Levereras från en lokal kopia; fjärrkällan kontrolleras endast när du trycker på Uppdatera."
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard sociala medier"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "Blockerar widgetar för sociala medier, delningsknappar och spårare. Levereras från en lokal kopia; fjärrkällan kontrolleras endast när du trycker på Uppdatera."
+  },
+  "panelContextMenuTitle": {
+    "message": "Lägg till ODAK-alternativ i högerklicksmenyn"
+  },
+  "panelContextMenuDesc": {
+    "message": "Visa snabbåtgärder för ODAK när du högerklickar på en sida."
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - Annonsblockerare"
+  },
+  "contextMenuPauseSite": {
+    "message": "Pausa på denna webbplats"
+  },
+  "contextMenuResumeSite": {
+    "message": "Aktivera på denna webbplats"
+  },
+  "contextMenuHideAds": {
+    "message": "Dölj annonser manuellt"
+  },
+  "contextMenuPauseProtection": {
+    "message": "Pausa ODAK-skyddet"
+  },
+  "contextMenuResumeProtection": {
+    "message": "Återuppta ODAK-skyddet"
   }
 }
