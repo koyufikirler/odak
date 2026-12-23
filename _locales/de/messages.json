@@ -607,5 +607,134 @@
   },
   "filterAdguardMailTrackingProtectionDesc": {
     "message": "Blockiert Zählpixel und E-Mail-Kampagnen-Tracker in E-Mails. Wird aus einer lokalen Kopie bereitgestellt; die Remote-Quelle wird nur überprüft, wenn Sie auf „Aktualisieren“ drücken."
+  },
+  "panelTrusted": {
+    "message": "Vertrauenswürdige Websites"
+  },
+  "panelTrustedLede": {
+    "message": "Werbung und Tracker sind auf diesen Websites genau wie vom Seitenbetreiber vorgesehen erlaubt."
+  },
+  "panelTrustedCount": {
+    "message": "Vertrauenswürdige Websites"
+  },
+  "panelTrustedNote": {
+    "message": "Websites, die über die Symbolleiste pausiert wurden, erscheinen hier automatisch."
+  },
+  "panelNoTrusted": {
+    "message": "Keine vertrauenswürdigen Websites"
+  },
+  "panelTrustedEmptyHint": {
+    "message": "Pausieren Sie eine Website über die Symbolleiste oder fügen Sie unten eine hinzu."
+  },
+  "panelTrustedResumeAll": {
+    "message": "Alle fortsetzen"
+  },
+  "panelTrustedRemove": {
+    "message": "$1 entfernen"
+  },
+  "panelAddTrustedTitle": {
+    "message": "Website hinzufügen"
+  },
+  "panelTrustedModeSingle": {
+    "message": "Einzeln"
+  },
+  "panelTrustedModeBulk": {
+    "message": "Liste einfügen"
+  },
+  "panelTrustedInputPlaceholder": {
+    "message": "example.com"
+  },
+  "panelTrustedBulkPlaceholder": {
+    "message": "example.com\nexample.org"
+  },
+  "panelTrustedAdd": {
+    "message": "Hinzufügen"
+  },
+  "panelTrustedAddAll": {
+    "message": "Alle hinzufügen"
+  },
+  "panelTrustedAdded": {
+    "message": "$1 hinzugefügt"
+  },
+  "panelTrustedAlready": {
+    "message": "Bereits als vertrauenswürdig eingestuft"
+  },
+  "panelTrustedInvalid": {
+    "message": "Geben Sie eine gültige Website wie example.com ein"
+  },
+  "panelTrustedLimitReached": {
+    "message": "Limit von $1 vertrauenswürdigen Websites erreicht"
+  },
+  "panelTrustedSingleHint": {
+    "message": "Geben Sie eine Domain ein. Die Filterung wird dort sofort deaktiviert."
+  },
+  "panelTrustedBulkHint": {
+    "message": "Eine Website pro Zeile. Kommas funktionieren ebenfalls."
+  },
+  "panelTrustedInputLabel": {
+    "message": "Website-Adresse"
+  },
+  "panelTrustedBulkLabel": {
+    "message": "Website-Adressen, eine pro Zeile"
+  },
+  "panelTrustedToggleTitle": {
+    "message": "Vertrauenswürdige Websites"
+  },
+  "panelTrustedToggleOn": {
+    "message": "Werbung und Tracker sind auf den untenstehenden Websites erlaubt."
+  },
+  "panelTrustedToggleOff": {
+    "message": "Gespeichert, aber nicht angewendet. Die Filterung läuft überall."
+  },
+  "panelTrustedListTitle": {
+    "message": "Website-Liste"
+  },
+  "adblockTrustedOff": {
+    "message": "Vertrauenswürdige Websites sind deaktiviert"
+  },
+  "adblockTrustedEnable": {
+    "message": "Vertrauenswürdige Websites aktivieren"
+  },
+  "filterPhishingName": {
+    "message": "Phishing-URL-Sperrliste"
+  },
+  "filterPhishingDesc": {
+    "message": "Blockiert Phishing-Websites und Seiten zum Abgreifen von Zugangsdaten. Wird aus einer lokalen Kopie bereitgestellt; die Remote-Quelle wird nur überprüft, wenn Sie auf „Aktualisieren“ drücken."
+  },
+  "filterScamBlocklistName": {
+    "message": "Scam Blocklist von DurableNapkin"
+  },
+  "filterScamBlocklistDesc": {
+    "message": "Blockiert Fake-Shop- und Phishing-Websites. Wird aus einer lokalen Kopie bereitgestellt; die Remote-Quelle wird nur überprüft, wenn Sie auf „Aktualisieren“ drücken."
+  },
+  "filterAdguardSocialName": {
+    "message": "AdGuard Soziale Netzwerke"
+  },
+  "filterAdguardSocialDesc": {
+    "message": "Blockiert Social-Media-Widgets, Teilen-Schaltflächen und Tracker. Wird aus einer lokalen Kopie bereitgestellt; die Remote-Quelle wird nur überprüft, wenn Sie auf „Aktualisieren“ drücken."
+  },
+  "panelContextMenuTitle": {
+    "message": "ODAK-Optionen zum Rechtsklick-Menü hinzufügen"
+  },
+  "panelContextMenuDesc": {
+    "message": "Schnellaktionen von ODAK anzeigen, wenn Sie mit der rechten Maustaste auf eine Seite klicken."
+  },
+  "contextMenuRoot": {
+    "message": "ODAK - Werbeblocker"
+  },
+  "contextMenuPauseSite": {
+    "message": "Auf dieser Website pausieren"
+  },
+  "contextMenuResumeSite": {
+    "message": "Auf dieser Website aktivieren"
+  },
+  "contextMenuHideAds": {
+    "message": "Werbung manuell ausblenden"
+  },
+  "contextMenuPauseProtection": {
+    "message": "ODAK-Schutz pausieren"
+  },
+  "contextMenuResumeProtection": {
+    "message": "ODAK-Schutz fortsetzen"
   }
 }
