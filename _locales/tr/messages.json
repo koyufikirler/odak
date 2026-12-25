@@ -736,5 +736,35 @@
   },
   "contextMenuResumeProtection": {
     "message": "ODAK korumasını sürdür"
+  },
+  "panelAppearance": {
+    "message": "Görünüm"
+  },
+  "panelThemeTitle": {
+    "message": "Panel teması"
+  },
+  "panelThemeDesc": {
+    "message": "ODAK panelinin görünümünü seçin. Varsayılan, sistem görünümünüzü izler."
+  },
+  "panelThemeDefault": {
+    "message": "Varsayılan"
+  },
+  "panelThemeLight": {
+    "message": "Açık"
+  },
+  "panelThemeDark": {
+    "message": "Koyu"
+  },
+  "panelThemeBlack": {
+    "message": "Siyah"
+  },
+  "panelThemeWhite": {
+    "message": "Beyaz"
+  },
+  "panelThemePaper": {
+    "message": "Kağıt"
+  },
+  "panelThemeBlueNight": {
+    "message": "Mavi Gece"
   }
 }

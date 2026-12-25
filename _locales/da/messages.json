@@ -736,5 +736,35 @@
     },
     "contextMenuResumeProtection": {
         "message": "Genoptag ODAK-beskyttelse"
+    },
+    "panelAppearance": {
+      "message": "Udseende"
+    },
+    "panelThemeTitle": {
+      "message": "Paneltema"
+    },
+    "panelThemeDesc": {
+      "message": "Vælg, hvordan ODAK-panelet ser ud. Standard følger systemets udseende."
+    },
+    "panelThemeDefault": {
+      "message": "Standard"
+    },
+    "panelThemeLight": {
+      "message": "Lyst"
+    },
+    "panelThemeDark": {
+      "message": "Mørkt"
+    },
+    "panelThemeBlack": {
+      "message": "Sort"
+    },
+    "panelThemeWhite": {
+      "message": "Hvidt"
+    },
+    "panelThemePaper": {
+      "message": "Papir - Sepia"
+    },
+    "panelThemeBlueNight": {
+      "message": "Blå nat"
     }
 }

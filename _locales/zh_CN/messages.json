@@ -736,5 +736,35 @@
   },
   "contextMenuResumeProtection": {
     "message": "恢复 ODAK 防护"
+  },
+  "panelAppearance": {
+    "message": "外观"
+  },
+  "panelThemeTitle": {
+    "message": "面板主题"
+  },
+  "panelThemeDesc": {
+    "message": "选择 ODAK 面板的外观。默认跟随系统外观。"
+  },
+  "panelThemeDefault": {
+    "message": "默认"
+  },
+  "panelThemeLight": {
+    "message": "浅色"
+  },
+  "panelThemeDark": {
+    "message": "深色"
+  },
+  "panelThemeBlack": {
+    "message": "纯黑"
+  },
+  "panelThemeWhite": {
+    "message": "纯白"
+  },
+  "panelThemePaper": {
+    "message": "纸张 - 棕褐色"
+  },
+  "panelThemeBlueNight": {
+    "message": "蓝色之夜"
   }
 }

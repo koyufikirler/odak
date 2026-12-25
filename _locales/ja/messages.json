@@ -736,5 +736,35 @@
   },
   "contextMenuResumeProtection": {
     "message": "ODAK の保護を再開"
+  },
+  "panelAppearance": {
+    "message": "外観"
+  },
+  "panelThemeTitle": {
+    "message": "パネルのテーマ"
+  },
+  "panelThemeDesc": {
+    "message": "ODAK パネルの見た目を選びます。デフォルトはシステムの外観に従います。"
+  },
+  "panelThemeDefault": {
+    "message": "デフォルト"
+  },
+  "panelThemeLight": {
+    "message": "ライト"
+  },
+  "panelThemeDark": {
+    "message": "ダーク"
+  },
+  "panelThemeBlack": {
+    "message": "ブラック"
+  },
+  "panelThemeWhite": {
+    "message": "ホワイト"
+  },
+  "panelThemePaper": {
+    "message": "紙・セピア"
+  },
+  "panelThemeBlueNight": {
+    "message": "ブルーナイト"
   }
 }

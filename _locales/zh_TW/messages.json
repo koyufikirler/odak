@@ -736,5 +736,35 @@
     },
     "contextMenuResumeProtection": {
         "message": "繼續 ODAK 防護"
+    },
+    "panelAppearance": {
+      "message": "外觀"
+    },
+    "panelThemeTitle": {
+      "message": "面板主題"
+    },
+    "panelThemeDesc": {
+      "message": "選擇 ODAK 面板的外觀。預設跟隨系統外觀。"
+    },
+    "panelThemeDefault": {
+      "message": "預設"
+    },
+    "panelThemeLight": {
+      "message": "淺色"
+    },
+    "panelThemeDark": {
+      "message": "深色"
+    },
+    "panelThemeBlack": {
+      "message": "純黑"
+    },
+    "panelThemeWhite": {
+      "message": "純白"
+    },
+    "panelThemePaper": {
+      "message": "紙張 - 棕褐色"
+    },
+    "panelThemeBlueNight": {
+      "message": "藍色之夜"
     }
 }

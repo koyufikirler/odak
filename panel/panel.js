@@ -21,6 +21,16 @@ const REMOTE_META_KEY = 'dh_remoteFilterMeta';
 const STATS_RANGE_KEY = 'odak.statsRange';
 const ADBLOCK_AUTO_UPDATE_INTERVAL_KEY = 'dh_autoUpdateInterval';
 const CONTEXT_MENU_KEY = 'dh_contextMenu';
+const PANEL_THEME_KEY = 'odak.panelTheme';
+const THEME_VALUES = ['default', 'light', 'dark', 'black', 'white', 'paper', 'blue-night'];
+const THEME_COLORS = {
+  light: '#f5f5f7',
+  dark: '#0d0d0f',
+  'blue-night': '#081222',
+  black: '#000000',
+  white: '#ffffff',
+  paper: '#f3ede2',
+};
 const ADBLOCK_UPDATE_CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
 const ADBLOCK_MAX_TRUSTED = 100;
 
@@ -45,6 +55,7 @@ const state = {
   autoUpdateInterval: 'default',
   contextMenuEnabled: true,
   trustedMode: 'single',
+  panelTheme: 'default',
 };
 
 const UI_LANG = (() => {
@@ -109,6 +120,7 @@ const els = {
   updateStatus: document.getElementById('filter-update-status'),
   autoUpdateInterval: document.getElementById('auto-update-interval'),
   contextMenuToggle: document.getElementById('context-menu-toggle'),
+  themeGrid: document.getElementById('theme-grid'),
   navFilterCount: document.getElementById('nav-filter-count'),
   statsTotal: document.getElementById('stats-total'),
   statsDays: document.getElementById('stats-days'),
@@ -427,7 +439,101 @@ function isLocalEcho(changes) {
   const contextMenuEcho =
     !(CONTEXT_MENU_KEY in changes) ||
     (changes[CONTEXT_MENU_KEY].newValue !== false) === state.contextMenuEnabled;
-  return masterEcho && pausedEcho && trustedEcho && filtersEcho && contextMenuEcho;
+  const themeEcho =
+    !(PANEL_THEME_KEY in changes) ||
+    changes[PANEL_THEME_KEY].newValue === state.panelTheme;
+  return masterEcho && pausedEcho && trustedEcho && filtersEcho && contextMenuEcho && themeEcho;
+}
+
+// ── Appearance ────────────────────────────────────────────────────────────
+
+const SYSTEM_DARK_QUERY = window.matchMedia
+  ? window.matchMedia('(prefers-color-scheme: dark)')
+  : null;
+
+function themeOptions() {
+  return els.themeGrid ? Array.from(els.themeGrid.querySelectorAll('.theme-option')) : [];
+}
+
+function resolvedAppearance(theme) {
+  if (theme === 'default') return SYSTEM_DARK_QUERY && SYSTEM_DARK_QUERY.matches ? 'dark' : 'light';
+  return THEME_VALUES.includes(theme) ? theme : 'light';
+}
+
+function applyTheme(theme, focusOption = false) {
+  const value = THEME_VALUES.includes(theme) ? theme : 'default';
+  state.panelTheme = value;
+
+  const appearance = resolvedAppearance(value);
+  document.documentElement.dataset.appearance = appearance;
+
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  if (themeColor) {
+    themeColor.setAttribute('content', THEME_COLORS[appearance] || '#f5f5f7');
+  }
+
+  let selected = null;
+  themeOptions().forEach(option => {
+    const active = option.dataset.themeValue === value;
+    option.setAttribute('aria-checked', active ? 'true' : 'false');
+    option.tabIndex = active ? 0 : -1;
+    if (active) selected = option;
+  });
+  if (selected && focusOption) selected.focus();
+}
+
+async function loadTheme() {
+  let stored = null;
+  try {
+    const data = await _browser.storage.local.get(PANEL_THEME_KEY);
+    stored = data[PANEL_THEME_KEY];
+  } catch (e) { }
+  applyTheme(typeof stored === 'string' ? stored : 'default');
+}
+
+function setTheme(value, focusOption = false) {
+  if (!THEME_VALUES.includes(value)) return;
+  if (value !== state.panelTheme) {
+    applyTheme(value);
+    _browser.storage.local.set({ [PANEL_THEME_KEY]: value }).catch(() => { });
+  }
+  if (focusOption) applyTheme(state.panelTheme, true);
+}
+
+function setupThemeEvents() {
+  if (!els.themeGrid) return;
+
+  els.themeGrid.addEventListener('click', event => {
+    const option = event.target.closest('.theme-option');
+    if (option) setTheme(option.dataset.themeValue);
+  });
+
+  els.themeGrid.addEventListener('keydown', event => {
+    const options = themeOptions();
+    const index = options.indexOf(document.activeElement);
+    if (index === -1) return;
+
+    let next = null;
+    if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (index + 1) % options.length;
+    else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (index - 1 + options.length) % options.length;
+    else if (event.key === 'Home') next = 0;
+    else if (event.key === 'End') next = options.length - 1;
+    if (next == null) return;
+
+    event.preventDefault();
+    setTheme(options[next].dataset.themeValue, true);
+  });
+
+  if (SYSTEM_DARK_QUERY) {
+    const onSystemChange = () => {
+      if (state.panelTheme === 'default') applyTheme('default');
+    };
+    if (typeof SYSTEM_DARK_QUERY.addEventListener === 'function') {
+      SYSTEM_DARK_QUERY.addEventListener('change', onSystemChange);
+    } else if (typeof SYSTEM_DARK_QUERY.addListener === 'function') {
+      SYSTEM_DARK_QUERY.addListener(onSystemChange);
+    }
+  }
 }
 
 // ── Data ──────────────────────────────────────────────────────────────────
@@ -1502,6 +1608,8 @@ function setFilterUpdateStatus(text, isError = false) {
 // ── Events ────────────────────────────────────────────────────────────────
 
 function setupEvents() {
+  setupThemeEvents();
+
   els.masterToggle.addEventListener('change', () => {
     setEnabled(els.masterToggle.checked);
   });
@@ -1688,6 +1796,10 @@ function setupEvents() {
         renderFilters();
       }
 
+      if (changes[PANEL_THEME_KEY]) {
+        applyTheme(changes[PANEL_THEME_KEY].newValue);
+      }
+
       if (!changes[ADBLOCK_KEY] && !changes[PAUSED_KEY] && !changes[TRUSTED_ENABLED_KEY] && !changes[FILTERS_KEY] && !changes[CONTEXT_MENU_KEY]) return;
       if (isLocalEcho(changes)) return;
       loadState();
@@ -1743,6 +1855,7 @@ async function boot() {
   if (IS_ANDROID) {
     document.getElementById('context-menu-group')?.remove();
   }
+  await loadTheme();
   applyI18n();
   setupEvents();
 

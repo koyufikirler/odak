@@ -736,5 +736,35 @@
     },
     "contextMenuResumeProtection": {
         "message": "ODAK-bescherming hervatten"
+    },
+    "panelAppearance": {
+      "message": "Uiterlijk"
+    },
+    "panelThemeTitle": {
+      "message": "Paneelthema"
+    },
+    "panelThemeDesc": {
+      "message": "Kies hoe het ODAK-paneel eruitziet. Standaard volgt uw systeemuiterlijk."
+    },
+    "panelThemeDefault": {
+      "message": "Standaard"
+    },
+    "panelThemeLight": {
+      "message": "Licht"
+    },
+    "panelThemeDark": {
+      "message": "Donker"
+    },
+    "panelThemeBlack": {
+      "message": "Zwart"
+    },
+    "panelThemeWhite": {
+      "message": "Wit"
+    },
+    "panelThemePaper": {
+      "message": "Papier - Sepia"
+    },
+    "panelThemeBlueNight": {
+      "message": "Blauwe nacht"
     }
 }

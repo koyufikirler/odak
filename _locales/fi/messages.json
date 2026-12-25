@@ -736,5 +736,35 @@
   },
   "contextMenuResumeProtection": {
     "message": "Jatka ODAK-suojausta"
+  },
+  "panelAppearance": {
+    "message": "Ulkoasu"
+  },
+  "panelThemeTitle": {
+    "message": "Paneelin teema"
+  },
+  "panelThemeDesc": {
+    "message": "Valitse ODAK-paneelin ulkoasu. Oletus seuraa järjestelmän ulkoasua."
+  },
+  "panelThemeDefault": {
+    "message": "Oletus"
+  },
+  "panelThemeLight": {
+    "message": "Vaalea"
+  },
+  "panelThemeDark": {
+    "message": "Tumma"
+  },
+  "panelThemeBlack": {
+    "message": "Musta"
+  },
+  "panelThemeWhite": {
+    "message": "Valkoinen"
+  },
+  "panelThemePaper": {
+    "message": "Paperi - Sepia"
+  },
+  "panelThemeBlueNight": {
+    "message": "Sininen yö"
   }
 }

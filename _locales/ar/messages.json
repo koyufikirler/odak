@@ -736,5 +736,35 @@
   },
   "contextMenuResumeProtection": {
     "message": "استئناف حماية ODAK"
+  },
+  "panelAppearance": {
+    "message": "المظهر"
+  },
+  "panelThemeTitle": {
+    "message": "سمة اللوحة"
+  },
+  "panelThemeDesc": {
+    "message": "اختر مظهر لوحة ODAK. الافتراضي يتبع مظهر نظامك."
+  },
+  "panelThemeDefault": {
+    "message": "افتراضي"
+  },
+  "panelThemeLight": {
+    "message": "فاتح"
+  },
+  "panelThemeDark": {
+    "message": "داكن"
+  },
+  "panelThemeBlack": {
+    "message": "أسود"
+  },
+  "panelThemeWhite": {
+    "message": "أبيض"
+  },
+  "panelThemePaper": {
+    "message": "ورق - سيبيا"
+  },
+  "panelThemeBlueNight": {
+    "message": "ليل أزرق"
   }
 }

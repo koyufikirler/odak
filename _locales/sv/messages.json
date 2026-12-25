@@ -736,5 +736,35 @@
   },
   "contextMenuResumeProtection": {
     "message": "Återuppta ODAK-skyddet"
+  },
+  "panelAppearance": {
+    "message": "Utseende"
+  },
+  "panelThemeTitle": {
+    "message": "Paneltema"
+  },
+  "panelThemeDesc": {
+    "message": "Välj hur ODAK-panelen ser ut. Standard följer systemets utseende."
+  },
+  "panelThemeDefault": {
+    "message": "Standard"
+  },
+  "panelThemeLight": {
+    "message": "Ljust"
+  },
+  "panelThemeDark": {
+    "message": "Mörkt"
+  },
+  "panelThemeBlack": {
+    "message": "Svart"
+  },
+  "panelThemeWhite": {
+    "message": "Vitt"
+  },
+  "panelThemePaper": {
+    "message": "Papper - Sepia"
+  },
+  "panelThemeBlueNight": {
+    "message": "Blå natt"
   }
 }

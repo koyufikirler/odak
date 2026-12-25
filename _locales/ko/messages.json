@@ -736,5 +736,35 @@
     },
     "contextMenuResumeProtection": {
         "message": "ODAK 보호 다시 시작"
+    },
+    "panelAppearance": {
+      "message": "외관"
+    },
+    "panelThemeTitle": {
+      "message": "패널 테마"
+    },
+    "panelThemeDesc": {
+      "message": "ODAK 패널의 모양을 선택하세요. 기본값은 시스템 외관을 따릅니다."
+    },
+    "panelThemeDefault": {
+      "message": "기본값"
+    },
+    "panelThemeLight": {
+      "message": "라이트"
+    },
+    "panelThemeDark": {
+      "message": "다크"
+    },
+    "panelThemeBlack": {
+      "message": "블랙"
+    },
+    "panelThemeWhite": {
+      "message": "화이트"
+    },
+    "panelThemePaper": {
+      "message": "종이 - 세피아"
+    },
+    "panelThemeBlueNight": {
+      "message": "블루 나이트"
     }
 }

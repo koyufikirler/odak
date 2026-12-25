@@ -4,7 +4,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f5f7" />
   <title data-i18n="panelTitle">Control Panel</title>
+  <script>
+    // Set the appearance before first paint to avoid a light/dark flash.
+    (function () {
+      var root = document.documentElement;
+      root.dataset.appearance = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        ? 'dark' : 'light';
+    })();
+  </script>
   <link rel="stylesheet" href="panel.css" />
 </head>
 
@@ -120,6 +129,179 @@
           </div>
         </div>
 
+        <div class="group" id="theme-group">
+          <div class="group-head">
+            <h2 data-i18n="panelAppearance">Appearance</h2>
+          </div>
+          <div class="group-card">
+            <div class="theme-head">
+              <div class="protection-icon theme-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"></path>
+                </svg>
+              </div>
+              <div class="protection-copy">
+                <h2 data-i18n="panelThemeTitle">Panel theme</h2>
+                <p data-i18n="panelThemeDesc">Choose how the ODAK panel looks. Default follows your system appearance.
+                </p>
+              </div>
+            </div>
+
+            <div class="theme-grid" id="theme-grid" role="radiogroup" data-i18n-aria-label="panelThemeTitle"
+              aria-label="Panel theme">
+              <button type="button" class="theme-option" role="radio" aria-checked="true" data-theme-value="default"
+                data-i18n-title="panelThemeDefault" title="Default">
+                <span class="theme-preview" aria-hidden="true">
+                  <span class="theme-preview-sidebar"><i></i><i></i><i></i><i></i></span>
+                  <span class="theme-preview-content">
+                    <span class="theme-preview-title"></span>
+                    <span class="theme-preview-card"></span>
+                    <span class="theme-preview-row"><span></span><span></span></span>
+                  </span>
+                  <span class="theme-preview-night">
+                    <span class="theme-preview-sidebar"><i></i><i></i><i></i><i></i></span>
+                    <span class="theme-preview-content">
+                      <span class="theme-preview-title"></span>
+                      <span class="theme-preview-card"></span>
+                      <span class="theme-preview-row"><span></span><span></span></span>
+                    </span>
+                    <span class="theme-preview-dot"></span>
+                  </span>
+                  <span class="theme-check">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 6L9 17l-5-5"></path>
+                    </svg>
+                  </span>
+                </span>
+                <span class="theme-label" data-i18n="panelThemeDefault">Default</span>
+              </button>
+
+              <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-value="light"
+                data-i18n-title="panelThemeLight" title="Light">
+                <span class="theme-preview" aria-hidden="true">
+                  <span class="theme-preview-sidebar"><i></i><i></i><i></i><i></i></span>
+                  <span class="theme-preview-content">
+                    <span class="theme-preview-title"></span>
+                    <span class="theme-preview-card"></span>
+                    <span class="theme-preview-row"><span></span><span></span></span>
+                  </span>
+                  <span class="theme-preview-dot"></span>
+                  <span class="theme-check">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 6L9 17l-5-5"></path>
+                    </svg>
+                  </span>
+                </span>
+                <span class="theme-label" data-i18n="panelThemeLight">Light</span>
+              </button>
+
+              <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-value="dark"
+                data-i18n-title="panelThemeDark" title="Dark">
+                <span class="theme-preview" aria-hidden="true">
+                  <span class="theme-preview-sidebar"><i></i><i></i><i></i><i></i></span>
+                  <span class="theme-preview-content">
+                    <span class="theme-preview-title"></span>
+                    <span class="theme-preview-card"></span>
+                    <span class="theme-preview-row"><span></span><span></span></span>
+                  </span>
+                  <span class="theme-preview-dot"></span>
+                  <span class="theme-check">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 6L9 17l-5-5"></path>
+                    </svg>
+                  </span>
+                </span>
+                <span class="theme-label" data-i18n="panelThemeDark">Dark</span>
+              </button>
+
+              <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-value="black"
+                data-i18n-title="panelThemeBlack" title="Black">
+                <span class="theme-preview" aria-hidden="true">
+                  <span class="theme-preview-sidebar"><i></i><i></i><i></i><i></i></span>
+                  <span class="theme-preview-content">
+                    <span class="theme-preview-title"></span>
+                    <span class="theme-preview-card"></span>
+                    <span class="theme-preview-row"><span></span><span></span></span>
+                  </span>
+                  <span class="theme-preview-dot"></span>
+                  <span class="theme-check">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 6L9 17l-5-5"></path>
+                    </svg>
+                  </span>
+                </span>
+                <span class="theme-label" data-i18n="panelThemeBlack">Black</span>
+              </button>
+
+              <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-value="white"
+                data-i18n-title="panelThemeWhite" title="White">
+                <span class="theme-preview" aria-hidden="true">
+                  <span class="theme-preview-sidebar"><i></i><i></i><i></i><i></i></span>
+                  <span class="theme-preview-content">
+                    <span class="theme-preview-title"></span>
+                    <span class="theme-preview-card"></span>
+                    <span class="theme-preview-row"><span></span><span></span></span>
+                  </span>
+                  <span class="theme-preview-dot"></span>
+                  <span class="theme-check">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 6L9 17l-5-5"></path>
+                    </svg>
+                  </span>
+                </span>
+                <span class="theme-label" data-i18n="panelThemeWhite">White</span>
+              </button>
+
+              <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-value="paper"
+                data-i18n-title="panelThemePaper" title="Paper">
+                <span class="theme-preview" aria-hidden="true">
+                  <span class="theme-preview-sidebar"><i></i><i></i><i></i><i></i></span>
+                  <span class="theme-preview-content">
+                    <span class="theme-preview-title"></span>
+                    <span class="theme-preview-card"></span>
+                    <span class="theme-preview-row"><span></span><span></span></span>
+                  </span>
+                  <span class="theme-preview-dot"></span>
+                  <span class="theme-check">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 6L9 17l-5-5"></path>
+                    </svg>
+                  </span>
+                </span>
+                <span class="theme-label" data-i18n="panelThemePaper">Paper - Sepia</span>
+              </button>
+
+              <button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-value="blue-night"
+                data-i18n-title="panelThemeBlueNight" title="Blue Night">
+                <span class="theme-preview" aria-hidden="true">
+                  <span class="theme-preview-sidebar"><i></i><i></i><i></i><i></i></span>
+                  <span class="theme-preview-content">
+                    <span class="theme-preview-title"></span>
+                    <span class="theme-preview-card"></span>
+                    <span class="theme-preview-row"><span></span><span></span></span>
+                  </span>
+                  <span class="theme-preview-dot"></span>
+                  <span class="theme-check">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 6L9 17l-5-5"></path>
+                    </svg>
+                  </span>
+                </span>
+                <span class="theme-label" data-i18n="panelThemeBlueNight">Blue Night</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
         <div class="group">
           <div class="group-card">
             <div class="protection-card auto-update-card">
@@ -165,7 +347,8 @@
                 <h2 data-i18n="panelContextMenuTitle">Add ODAK options to right-click menu</h2>
                 <p data-i18n="panelContextMenuDesc">Show quick ODAK actions when you right-click a page.</p>
               </div>
-              <label class="switch" data-i18n-aria-label="panelContextMenuTitle" aria-label="Toggle ODAK right-click menu options">
+              <label class="switch" data-i18n-aria-label="panelContextMenuTitle"
+                aria-label="Toggle ODAK right-click menu options">
                 <input type="checkbox" id="context-menu-toggle" checked />
                 <span class="switch-track"></span>
               </label>
@@ -343,9 +526,8 @@
                   <path d="M5 12h14"></path>
                 </svg>
               </button>
-              <button type="button" data-mode="bulk" aria-pressed="false"
-                data-i18n-aria-label="panelTrustedModeBulk" data-i18n-title="panelTrustedModeBulk"
-                aria-label="Paste a list" title="Paste a list">
+              <button type="button" data-mode="bulk" aria-pressed="false" data-i18n-aria-label="panelTrustedModeBulk"
+                data-i18n-title="panelTrustedModeBulk" aria-label="Paste a list" title="Paste a list">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                   aria-hidden="true">
                   <path d="M9 6h12"></path>
@@ -360,15 +542,15 @@
             <form class="trusted-add-form" id="trusted-add-form">
               <div class="trusted-field-wrap" id="trusted-single-wrap">
                 <input type="text" id="trusted-input" class="trusted-field"
-                  data-i18n-placeholder="panelTrustedInputPlaceholder"
-                  data-i18n-aria-label="panelTrustedInputLabel" aria-label="Site address" placeholder="example.com"
-                  autocomplete="off" autocapitalize="off" spellcheck="false" />
+                  data-i18n-placeholder="panelTrustedInputPlaceholder" data-i18n-aria-label="panelTrustedInputLabel"
+                  aria-label="Site address" placeholder="example.com" autocomplete="off" autocapitalize="off"
+                  spellcheck="false" />
               </div>
               <div class="trusted-field-wrap" id="trusted-bulk-wrap" hidden>
                 <textarea id="trusted-textarea" class="trusted-field trusted-textarea" rows="5"
-                  data-i18n-placeholder="panelTrustedBulkPlaceholder"
-                  data-i18n-aria-label="panelTrustedBulkLabel" aria-label="Site addresses, one per line"
-                  placeholder="example.com&#10;news.example.org" spellcheck="false"></textarea>
+                  data-i18n-placeholder="panelTrustedBulkPlaceholder" data-i18n-aria-label="panelTrustedBulkLabel"
+                  aria-label="Site addresses, one per line" placeholder="example.com&#10;news.example.org"
+                  spellcheck="false"></textarea>
               </div>
               <div class="trusted-add-foot">
                 <p class="trusted-status" id="trusted-add-status" role="status" aria-live="polite"></p>
@@ -441,8 +623,10 @@
         <div class="support-card">
           <div class="support-copy">
             <h3 data-i18n="supportTitle">Support the project</h3>
-            <p data-i18n="supportDesc">ODAK is free and ad-free. If it helps you focus, you can support its development with a donation.</p>
-            <a class="support-btn" href="https://whydonate.com/fundraising/support-me-in-completing-my-software-engineering-education"
+            <p data-i18n="supportDesc">ODAK is free and ad-free. If it helps you focus, you can support its development
+              with a donation.</p>
+            <a class="support-btn"
+              href="https://whydonate.com/fundraising/support-me-in-completing-my-software-engineering-education"
               target="_blank" rel="noopener noreferrer" data-i18n="supportDonate">Donate</a>
           </div>
           <figure class="support-qr">
@@ -531,7 +715,8 @@
           <p>
             <span data-i18n="panelDandelionAttribution">Filter lists such as the Legitimate URL Shortener are maintained
               in the adfilt repository.</span>
-            <a href="https://github.com/DandelionSprout/adfilt" target="_blank" rel="noopener noreferrer">Dandelion Sprout</a>
+            <a href="https://github.com/DandelionSprout/adfilt" target="_blank" rel="noopener noreferrer">Dandelion
+              Sprout</a>
           </p>
           <p>
             <span data-i18n="panelUboAssetsAttribution">Filter lists such as Block Outsider Intrusion into LAN are
@@ -542,12 +727,14 @@
           <p>
             <span data-i18n="panelAdguardTrackingProtectionAttribution">Filter lists such as AdGuard Tracking Protection
               are maintained in the AdGuard Filters Registry.</span>
-            <a href="https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt" target="_blank" rel="noopener noreferrer">AdGuard Tracking Protection filter</a>
+            <a href="https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt"
+              target="_blank" rel="noopener noreferrer">AdGuard Tracking Protection filter</a>
           </p>
           <p>
             <span data-i18n="panelUrlTrackingFilterAttribution">Filter lists such as URL Tracking Filter are maintained
               in the AdGuard Filters Registry.</span>
-            <a href="https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_17_TrackParam/filter.txt" target="_blank" rel="noopener noreferrer">URL Tracking Filter</a>
+            <a href="https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_17_TrackParam/filter.txt"
+              target="_blank" rel="noopener noreferrer">URL Tracking Filter</a>
           </p>
         </div>
       </section>

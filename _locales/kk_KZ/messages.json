@@ -736,5 +736,35 @@
   },
   "contextMenuResumeProtection": {
     "message": "ODAK қорғанысын жалғастыру"
+  },
+  "panelAppearance": {
+    "message": "Көрініс"
+  },
+  "panelThemeTitle": {
+    "message": "Панель тақырыбы"
+  },
+  "panelThemeDesc": {
+    "message": "ODAK панелінің көрінісін таңдаңыз. Әдепкі жүйе көрінісіне сәйкес келеді."
+  },
+  "panelThemeDefault": {
+    "message": "Әдепкі"
+  },
+  "panelThemeLight": {
+    "message": "Жарық"
+  },
+  "panelThemeDark": {
+    "message": "Қараңғы"
+  },
+  "panelThemeBlack": {
+    "message": "Қара"
+  },
+  "panelThemeWhite": {
+    "message": "Ақ"
+  },
+  "panelThemePaper": {
+    "message": "Қағаз - Сепия"
+  },
+  "panelThemeBlueNight": {
+    "message": "Көк түн"
   }
 }

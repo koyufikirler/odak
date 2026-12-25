@@ -736,5 +736,35 @@
   },
   "contextMenuResumeProtection": {
     "message": "Reprendre la protection ODAK"
+  },
+  "panelAppearance": {
+    "message": "Apparence"
+  },
+  "panelThemeTitle": {
+    "message": "Thème du panneau"
+  },
+  "panelThemeDesc": {
+    "message": "Choisissez l'apparence du panneau ODAK. Par défaut suit l'apparence de votre système."
+  },
+  "panelThemeDefault": {
+    "message": "Par défaut"
+  },
+  "panelThemeLight": {
+    "message": "Clair"
+  },
+  "panelThemeDark": {
+    "message": "Sombre"
+  },
+  "panelThemeBlack": {
+    "message": "Noir"
+  },
+  "panelThemeWhite": {
+    "message": "Blanc"
+  },
+  "panelThemePaper": {
+    "message": "Papier - Sépia"
+  },
+  "panelThemeBlueNight": {
+    "message": "Nuit bleue"
   }
 }

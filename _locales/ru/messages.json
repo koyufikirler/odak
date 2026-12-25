@@ -736,5 +736,35 @@
   },
   "contextMenuResumeProtection": {
     "message": "Возобновить защиту ODAK"
+  },
+  "panelAppearance": {
+    "message": "Оформление"
+  },
+  "panelThemeTitle": {
+    "message": "Тема панели"
+  },
+  "panelThemeDesc": {
+    "message": "Выберите вид панели ODAK. По умолчанию следует оформлению системы."
+  },
+  "panelThemeDefault": {
+    "message": "По умолчанию"
+  },
+  "panelThemeLight": {
+    "message": "Светлая"
+  },
+  "panelThemeDark": {
+    "message": "Тёмная"
+  },
+  "panelThemeBlack": {
+    "message": "Чёрная"
+  },
+  "panelThemeWhite": {
+    "message": "Белая"
+  },
+  "panelThemePaper": {
+    "message": "Бумага — Сепия"
+  },
+  "panelThemeBlueNight": {
+    "message": "Синяя ночь"
   }
 }
