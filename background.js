@@ -251,6 +251,10 @@ const CONTEXT_MENU_SITE_ID = 'odak-context-site';
 const CONTEXT_MENU_HIDE_ID = 'odak-context-hide';
 const CONTEXT_MENU_PROTECTION_ID = 'odak-context-protection';
 const CONTEXT_MENU_CONTEXTS = ['page', 'selection', 'link', 'image', 'video', 'audio', 'editable', 'frame'];
+// Firefox MV2 with the "menus" permission exposes browser.menus only, while
+// Chrome/Edge MV3 with "contextMenus" expose chrome.contextMenus. Firefox does
+// not alias the two namespaces, so resolve whichever one the build grants.
+const _menus = _browser.menus || _browser.contextMenus;
 
 let contextMenuRefreshQueue = Promise.resolve();
 
@@ -306,7 +310,7 @@ async function getActiveTab() {
 
 function createContextMenuItem(props) {
   try {
-    _browser.contextMenus.create(props, () => {
+    _menus.create(props, () => {
       // Reading lastError keeps Chrome from logging duplicate-id errors.
       void _browser.runtime.lastError;
     });
@@ -314,7 +318,7 @@ function createContextMenuItem(props) {
 }
 
 function removeAllContextMenus() {
-  const api = _browser.contextMenus;
+  const api = _menus;
   if (!api || typeof api.removeAll !== 'function') return Promise.resolve();
   return new Promise(resolve => {
     try {
@@ -330,7 +334,7 @@ function removeAllContextMenus() {
 }
 
 async function refreshContextMenus() {
-  if (!_browser.contextMenus || typeof _browser.contextMenus.create !== 'function') return;
+  if (!_menus || typeof _menus.create !== 'function') return;
 
   await removeAllContextMenus();
   if (await isMobilePlatform()) return;
@@ -440,8 +444,8 @@ async function startPickModeForTab(tab) {
   }
 }
 
-if (_browser.contextMenus && _browser.contextMenus.onClicked) {
-  _browser.contextMenus.onClicked.addListener((info, tab) => {
+if (_menus && _menus.onClicked) {
+  _menus.onClicked.addListener((info, tab) => {
     (async () => {
       const targetTab = tab && tab.url ? tab : await getActiveTab();
       if (info.menuItemId === CONTEXT_MENU_SITE_ID) {
