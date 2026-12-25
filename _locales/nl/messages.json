@@ -719,6 +719,12 @@
     "panelContextMenuDesc": {
         "message": "Toon snelle ODAK-acties wanneer je met de rechtermuisknop op een pagina klikt."
     },
+    "panelLongPressTitle": {
+        "message": "ODAK-knop bij lang indrukken tonen"
+    },
+    "panelLongPressDesc": {
+        "message": "Toon snelle ODAK-acties wanneer u lang op een pagina drukt."
+    },
     "contextMenuRoot": {
         "message": "ODAK - Advertentieblokkering"
     },
@@ -736,6 +742,9 @@
     },
     "contextMenuResumeProtection": {
         "message": "ODAK-bescherming hervatten"
+    },
+    "contextMenuSettings": {
+        "message": "ODAK-instellingen"
     },
     "panelAppearance": {
       "message": "Uiterlijk"

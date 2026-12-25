@@ -719,6 +719,12 @@
   "panelContextMenuDesc": {
     "message": "ページを右クリックしたときに、ODAK のクイックアクションを表示します。"
   },
+  "panelLongPressTitle": {
+    "message": "長押しで ODAK ボタンを表示"
+  },
+  "panelLongPressDesc": {
+    "message": "ページを長押ししたときに ODAK のクイック操作を表示します。"
+  },
   "contextMenuRoot": {
     "message": "ODAK - 広告ブロッカー"
   },
@@ -736,6 +742,9 @@
   },
   "contextMenuResumeProtection": {
     "message": "ODAK の保護を再開"
+  },
+  "contextMenuSettings": {
+    "message": "ODAK 設定"
   },
   "panelAppearance": {
     "message": "外観"

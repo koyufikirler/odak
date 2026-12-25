@@ -1852,8 +1852,15 @@ function switchTab(tab, updateHash = true) {
 // ── Boot ──────────────────────────────────────────────────────────────────
 
 async function boot() {
+  // Android has no right-click menu: the same setting controls the long-press
+  // floating ODAK button there, so relabel the card instead of hiding it.
   if (IS_ANDROID) {
-    document.getElementById('context-menu-group')?.remove();
+    document.querySelector('#context-menu-group [data-i18n="panelContextMenuTitle"]')
+      ?.setAttribute('data-i18n', 'panelLongPressTitle');
+    document.querySelector('#context-menu-group [data-i18n="panelContextMenuDesc"]')
+      ?.setAttribute('data-i18n', 'panelLongPressDesc');
+    document.querySelector('#context-menu-group [data-i18n-aria-label="panelContextMenuTitle"]')
+      ?.setAttribute('data-i18n-aria-label', 'panelLongPressTitle');
   }
   await loadTheme();
   applyI18n();

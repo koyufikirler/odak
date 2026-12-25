@@ -250,6 +250,8 @@ const CONTEXT_MENU_ROOT_ID = 'odak-context-root';
 const CONTEXT_MENU_SITE_ID = 'odak-context-site';
 const CONTEXT_MENU_HIDE_ID = 'odak-context-hide';
 const CONTEXT_MENU_PROTECTION_ID = 'odak-context-protection';
+const CONTEXT_MENU_SEPARATOR_ID = 'odak-context-separator';
+const CONTEXT_MENU_SETTINGS_ID = 'odak-context-settings';
 const CONTEXT_MENU_CONTEXTS = ['page', 'selection', 'link', 'image', 'video', 'audio', 'editable', 'frame'];
 // Firefox MV2 with the "menus" permission exposes browser.menus only, while
 // Chrome/Edge MV3 with "contextMenus" expose chrome.contextMenus. Firefox does
@@ -390,6 +392,32 @@ async function refreshContextMenus() {
       : contextMessage('contextMenuResumeProtection', 'Resume ODAK protection'),
     contexts: CONTEXT_MENU_CONTEXTS,
   });
+
+  createContextMenuItem({
+    id: CONTEXT_MENU_SEPARATOR_ID,
+    parentId: CONTEXT_MENU_ROOT_ID,
+    type: 'separator',
+    contexts: CONTEXT_MENU_CONTEXTS,
+  });
+
+  createContextMenuItem({
+    id: CONTEXT_MENU_SETTINGS_ID,
+    parentId: CONTEXT_MENU_ROOT_ID,
+    title: contextMessage('contextMenuSettings', 'ODAK Settings'),
+    contexts: CONTEXT_MENU_CONTEXTS,
+  });
+}
+
+async function openOdakSettings() {
+  try {
+    if (typeof _browser.runtime.openOptionsPage === 'function') {
+      await _browser.runtime.openOptionsPage();
+      return;
+    }
+  } catch (e) {}
+  try {
+    await _browser.tabs.create({ url: _browser.runtime.getURL('panel/panel.html') });
+  } catch (e) {}
 }
 
 function scheduleContextMenuRefresh() {
@@ -454,6 +482,8 @@ if (_menus && _menus.onClicked) {
         await startPickModeForTab(targetTab);
       } else if (info.menuItemId === CONTEXT_MENU_PROTECTION_ID) {
         await toggleContextMenuProtection();
+      } else if (info.menuItemId === CONTEXT_MENU_SETTINGS_ID) {
+        await openOdakSettings();
       }
     })().catch(() => {});
   });
@@ -2793,6 +2823,18 @@ _browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
           await _browser.tabs.sendMessage(tab.id, { action: 'setPickMode', active: next });
         }
         sendResponse({ active: next });
+
+      } else if (message.action === 'mobileMenuToggleSite') {
+        await toggleContextMenuSite({ url: message.url || sender.tab?.url });
+        sendResponse({ ok: true });
+
+      } else if (message.action === 'mobileMenuToggleProtection') {
+        await toggleContextMenuProtection();
+        sendResponse({ ok: true });
+
+      } else if (message.action === 'mobileMenuOpenSettings') {
+        await openOdakSettings();
+        sendResponse({ ok: true });
 
       } else if (message.action === 'getAllSitesData') {
         const { sites, totalHidden } = await readHiddenSites();

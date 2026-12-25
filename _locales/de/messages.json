@@ -719,6 +719,12 @@
   "panelContextMenuDesc": {
     "message": "Schnellaktionen von ODAK anzeigen, wenn Sie mit der rechten Maustaste auf eine Seite klicken."
   },
+  "panelLongPressTitle": {
+    "message": "ODAK-Taste bei langem Drücken anzeigen"
+  },
+  "panelLongPressDesc": {
+    "message": "Schnellaktionen von ODAK anzeigen, wenn Sie eine Seite lange gedrückt halten."
+  },
   "contextMenuRoot": {
     "message": "ODAK - Werbeblocker"
   },
@@ -736,6 +742,9 @@
   },
   "contextMenuResumeProtection": {
     "message": "ODAK-Schutz fortsetzen"
+  },
+  "contextMenuSettings": {
+    "message": "ODAK-Einstellungen"
   },
   "panelAppearance": {
     "message": "Erscheinungsbild"

@@ -719,6 +719,12 @@
   "panelContextMenuDesc": {
     "message": "右键单击页面时显示 ODAK 快捷操作。"
   },
+  "panelLongPressTitle": {
+    "message": "长按显示 ODAK 按钮"
+  },
+  "panelLongPressDesc": {
+    "message": "长按页面时显示 ODAK 快捷操作。"
+  },
   "contextMenuRoot": {
     "message": "ODAK - 广告拦截器"
   },
@@ -736,6 +742,9 @@
   },
   "contextMenuResumeProtection": {
     "message": "恢复 ODAK 防护"
+  },
+  "contextMenuSettings": {
+    "message": "ODAK 设置"
   },
   "panelAppearance": {
     "message": "外观"

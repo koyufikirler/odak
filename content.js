@@ -60,6 +60,10 @@
   let hiddenSelectors = [];
   let actionBarEl = null;
   let pickShieldEl = null;
+  let mobileMenuEl = null;
+  let mobileMenuEnabled = true;
+  let mobileMenuOpenedAt = 0;
+  let suppressLongPressClick = false;
   let scrollUnlockState = null;
   let domObserver = null;
   let rehideTimer = null;
@@ -90,6 +94,8 @@
   const COSMETIC_HOST_ATTR = 'data-dh-cosmetic-host';
   const AD_COLLAPSED_CLASS = 'dh-ad-collapsed';
   const COOKIE_COLLAPSED_CLASS = 'dh-cookie-collapsed';
+  const CONTEXT_MENU_KEY = 'dh_contextMenu';
+  const IS_ANDROID = /Android/i.test(navigator.userAgent);
   const MAIL_TRACKING_FILTER_ID = 'adguard-mail-tracking-protection';
   const MAIL_PIXEL_PLACEHOLDER = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
   const MAIL_BODY_SELECTORS = [
@@ -174,6 +180,8 @@
       // Storage not available (e.g. about: pages) — ignore
     }
 
+    if (IS_ANDROID) initMobileLongPressMenu();
+
     // Sync pick-mode state from background (e.g. if page reloaded while active)
     try {
       const resp = await sendToBackground({ action: 'getPickMode' });
@@ -196,8 +204,13 @@
         };
         updateActionBarShortcutLabel();
       }
+      if (changes[CONTEXT_MENU_KEY]) {
+        mobileMenuEnabled = changes[CONTEXT_MENU_KEY].newValue !== false;
+        if (!mobileMenuEnabled) hideMobileMenu();
+      }
       if (changes[ADBLOCK_STORAGE_KEY] || changes[ADBLOCK_PAUSED_KEY] || changes[ADBLOCK_TRUSTED_KEY]) {
         loadAdBlockState();
+        refreshMobileMenuItems();
       }
       if (changes[ADBLOCK_FILTERS_KEY]) {
         refreshCosmeticCss();
@@ -2031,5 +2044,206 @@
     const restoreBtn = document.getElementById('dh-restore-btn');
     if (undoBtn) undoBtn.disabled = hiddenSelectors.length === 0;
     if (restoreBtn) restoreBtn.disabled = hiddenSelectors.length === 0;
+  }
+
+  // ── Android long-press floating ODAK button ───────────────────────────────
+  // Firefox for Android and Edge for Android have no right-click menu. A long
+  // press fires `contextmenu` there, so we replace the native menu on plain
+  // page areas with a floating ODAK button that reveals the same quick actions
+  // as the desktop right-click submenu. Links, images, editable fields and
+  // active text selections keep their native browser menu.
+  const MOBILE_MENU_EXCLUDE = 'a, button, input, textarea, select, [contenteditable], img, video, audio, iframe, [role="button"], [role="link"]';
+
+  function mobileMenuHost(url) {
+    try {
+      const parsed = new URL(url);
+      if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') return '';
+      return normalizeHost(parsed.hostname);
+    } catch (e) {
+      return '';
+    }
+  }
+
+  async function initMobileLongPressMenu() {
+    const stored = await storageGet(CONTEXT_MENU_KEY);
+    mobileMenuEnabled = stored[CONTEXT_MENU_KEY] !== false;
+
+    window.addEventListener('contextmenu', onMobileContextMenu, { capture: true, passive: false });
+    window.addEventListener('pointerdown', onMobileMenuOutsidePointerDown, true);
+    window.addEventListener('click', onMobileLongPressClick, true);
+    window.addEventListener('keydown', onMobileMenuKeyDown, true);
+  }
+
+  function onMobileContextMenu(event) {
+    // While picking an element, suppress the native menu too — a long press
+    // should not interrupt Pick Mode.
+    if (pickModeActive) {
+      event.preventDefault();
+      return;
+    }
+    if (!mobileMenuEnabled) return;
+    if (event.target instanceof Element && event.target.closest(MOBILE_MENU_EXCLUDE)) return;
+    const selection = window.getSelection?.();
+    if (selection && String(selection).trim()) return;
+    if (mobileMenuEl && mobileMenuEl.contains(event.target)) return;
+
+    event.preventDefault();
+    event.stopPropagation();
+    suppressLongPressClick = true;
+    setTimeout(() => { suppressLongPressClick = false; }, 400);
+    showMobileMenu();
+  }
+
+  function onMobileLongPressClick(event) {
+    if (!suppressLongPressClick) return;
+    if (mobileMenuEl && mobileMenuEl.contains(event.target)) {
+      if (Date.now() - mobileMenuOpenedAt < 350) {
+        // The click synthesized at the end of the long press must not hit the
+        // freshly opened button or one of its items.
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      suppressLongPressClick = false;
+      return;
+    }
+    suppressLongPressClick = false;
+    event.preventDefault();
+    event.stopPropagation();
+  }
+
+  function onMobileMenuOutsidePointerDown(event) {
+    if (!mobileMenuEl) return;
+    if (mobileMenuEl.contains(event.target)) return;
+    if (Date.now() - mobileMenuOpenedAt < 350) return;
+    hideMobileMenu();
+  }
+
+  function onMobileMenuKeyDown(event) {
+    if (event.key === 'Escape') hideMobileMenu();
+  }
+
+  function showMobileMenu() {
+    if (mobileMenuEl) {
+      refreshMobileMenuItems();
+      return;
+    }
+
+    const title = getMsg('contextMenuRoot', 'ODAK');
+    const container = document.createElement('div');
+    container.id = 'dh-mobile-menu';
+    container.setAttribute('role', 'dialog');
+    container.setAttribute('aria-label', title);
+
+    const card = document.createElement('div');
+    card.id = 'dh-mobile-menu-card';
+    const header = document.createElement('div');
+    header.className = 'dh-mobile-menu-title';
+    header.textContent = title;
+    const list = document.createElement('div');
+    list.id = 'dh-mobile-menu-items';
+    card.appendChild(header);
+    card.appendChild(list);
+
+    const fab = document.createElement('button');
+    fab.id = 'dh-mobile-fab';
+    fab.type = 'button';
+    fab.setAttribute('aria-label', title);
+    fab.setAttribute('aria-expanded', 'true');
+    fab.textContent = 'ODAK';
+    fab.addEventListener('click', (event) => {
+      event.stopPropagation();
+      const collapsed = card.classList.toggle('dh-mobile-menu-collapsed');
+      fab.setAttribute('aria-expanded', String(!collapsed));
+    });
+
+    container.appendChild(card);
+    container.appendChild(fab);
+    (document.documentElement || document.body).appendChild(container);
+
+    // Top layer keeps the button above cookie bars and sticky ads that use a
+    // maximal z-index; fall back to CSS z-index when popover is unavailable.
+    if (typeof container.showPopover === 'function') {
+      container.setAttribute('popover', 'manual');
+      try {
+        container.showPopover();
+      } catch (e) {
+        container.removeAttribute('popover');
+      }
+    }
+
+    mobileMenuEl = container;
+    mobileMenuOpenedAt = Date.now();
+    refreshMobileMenuItems();
+  }
+
+  function hideMobileMenu() {
+    if (!mobileMenuEl) return;
+    try {
+      if (mobileMenuEl.matches(':popover-open')) mobileMenuEl.hidePopover();
+    } catch (e) {}
+    mobileMenuEl.remove();
+    mobileMenuEl = null;
+  }
+
+  function refreshMobileMenuItems() {
+    if (!mobileMenuEl) return;
+    const list = mobileMenuEl.querySelector('#dh-mobile-menu-items');
+    if (!list) return;
+    list.textContent = '';
+
+    storageGet([ADBLOCK_STORAGE_KEY, ADBLOCK_PAUSED_KEY, ADBLOCK_TRUSTED_KEY]).then(data => {
+      if (!mobileMenuEl || mobileMenuEl.querySelector('#dh-mobile-menu-items') !== list) return;
+      const protectionEnabled = data[ADBLOCK_STORAGE_KEY] !== false;
+      const trustedEnabled = data[ADBLOCK_TRUSTED_KEY] !== false;
+      const host = mobileMenuHost(window.location.href);
+      const pausedSites = Array.isArray(data[ADBLOCK_PAUSED_KEY])
+        ? data[ADBLOCK_PAUSED_KEY].map(normalizeHost).filter(Boolean)
+        : [];
+      const sitePaused = Boolean(host) && pausedSites.some(site => host === site || host.endsWith(`.${site}`));
+
+      // While global protection is paused ("Resume ODAK protection" is shown),
+      // the per-site pause/resume action has no effect, so hide it.
+      if (protectionEnabled && host) {
+        const label = !trustedEnabled
+          ? getMsg('adblockTrustedEnable', 'Enable trusted sites')
+          : sitePaused
+            ? getMsg('contextMenuResumeSite', 'Enable on this site')
+            : getMsg('contextMenuPauseSite', 'Pause on this site');
+        list.appendChild(createMobileMenuItem(label, 'site'));
+      }
+
+      list.appendChild(createMobileMenuItem(getMsg('contextMenuHideAds', 'Hide ads manually'), 'hide'));
+      list.appendChild(createMobileMenuItem(
+        protectionEnabled
+          ? getMsg('contextMenuPauseProtection', 'Pause ODAK protection')
+          : getMsg('contextMenuResumeProtection', 'Resume ODAK protection'),
+        'protection'
+      ));
+      list.appendChild(createMobileMenuItem(getMsg('contextMenuSettings', 'ODAK Settings'), 'settings', true));
+    });
+  }
+
+  function createMobileMenuItem(label, action, separated = false) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = separated ? 'dh-mobile-menu-item dh-mobile-menu-settings' : 'dh-mobile-menu-item';
+    btn.dataset.dhMobileAction = action;
+    btn.textContent = label;
+    btn.addEventListener('click', async (event) => {
+      event.stopPropagation();
+      suppressLongPressClick = false;
+      hideMobileMenu();
+      if (action === 'site') {
+        await sendToBackground({ action: 'mobileMenuToggleSite', url: window.location.href });
+      } else if (action === 'hide') {
+        enablePickMode();
+        await sendToBackground({ action: 'setPickMode', active: true });
+      } else if (action === 'protection') {
+        await sendToBackground({ action: 'mobileMenuToggleProtection' });
+      } else if (action === 'settings') {
+        await sendToBackground({ action: 'mobileMenuOpenSettings' });
+      }
+    });
+    return btn;
   }
 })();

@@ -719,6 +719,12 @@
   "panelContextMenuDesc": {
     "message": "Sayfaya sağ tıkladığınızda hızlı ODAK işlemlerini gösterin."
   },
+  "panelLongPressTitle": {
+    "message": "Ekrana basılı tutunca ODAK tuşunu göster"
+  },
+  "panelLongPressDesc": {
+    "message": "Sayfaya basılı tuttuğunuzda hızlı ODAK işlemlerini gösterin."
+  },
   "contextMenuRoot": {
     "message": "ODAK - Reklam Engelleyici"
   },
@@ -736,6 +742,9 @@
   },
   "contextMenuResumeProtection": {
     "message": "ODAK korumasını sürdür"
+  },
+  "contextMenuSettings": {
+    "message": "ODAK Ayarlar"
   },
   "panelAppearance": {
     "message": "Görünüm"

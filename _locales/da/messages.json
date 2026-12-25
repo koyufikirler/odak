@@ -719,6 +719,12 @@
     "panelContextMenuDesc": {
         "message": "Vis hurtige ODAK-handlinger, når du højreklikker på en side."
     },
+    "panelLongPressTitle": {
+        "message": "Vis ODAK-knap ved langtryk"
+    },
+    "panelLongPressDesc": {
+        "message": "Vis hurtige ODAK-handlinger, når du langtrykker på en side."
+    },
     "contextMenuRoot": {
         "message": "ODAK - annonceblokering"
     },
@@ -736,6 +742,9 @@
     },
     "contextMenuResumeProtection": {
         "message": "Genoptag ODAK-beskyttelse"
+    },
+    "contextMenuSettings": {
+        "message": "ODAK-indstillinger"
     },
     "panelAppearance": {
       "message": "Udseende"

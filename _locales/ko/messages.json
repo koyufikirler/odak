@@ -719,6 +719,12 @@
     "panelContextMenuDesc": {
         "message": "페이지에서 마우스 오른쪽 버튼을 클릭할 때 ODAK 빠른 작업을 표시합니다."
     },
+    "panelLongPressTitle": {
+        "message": "길게 눌러 ODAK 버튼 표시"
+    },
+    "panelLongPressDesc": {
+        "message": "페이지를 길게 누를 때 ODAK 빠른 작업을 표시합니다."
+    },
     "contextMenuRoot": {
         "message": "ODAK - 광고 차단기"
     },
@@ -736,6 +742,9 @@
     },
     "contextMenuResumeProtection": {
         "message": "ODAK 보호 다시 시작"
+    },
+    "contextMenuSettings": {
+        "message": "ODAK 설정"
     },
     "panelAppearance": {
       "message": "외관"

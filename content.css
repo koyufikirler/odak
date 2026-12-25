@@ -193,3 +193,123 @@ html:not(.dh-adblock-off) .dh-cookie-collapsed {
     border-radius: 10px !important;
   }
 }
+
+/* ── Android long-press floating ODAK button ──────────────────────────────── */
+#dh-mobile-menu {
+  position: fixed !important;
+  inset: auto !important;
+  right: calc(14px + env(safe-area-inset-right, 0px)) !important;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px)) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-end !important;
+  gap: 10px !important;
+  width: auto !important;
+  max-width: calc(100vw - 28px) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  overflow: visible !important;
+  pointer-events: none !important;
+  z-index: 2147483647 !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
+  animation: dh-mobile-pop 0.22s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+@keyframes dh-mobile-pop {
+  from { opacity: 0; transform: translateY(14px) scale(0.92); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+#dh-mobile-menu-card {
+  box-sizing: border-box !important;
+  width: min(290px, calc(100vw - 28px)) !important;
+  background: rgba(14, 14, 24, 0.94) !important;
+  backdrop-filter: blur(18px) !important;
+  -webkit-backdrop-filter: blur(18px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(147, 51, 234, 0.2) !important;
+  padding: 8px !important;
+  pointer-events: auto !important;
+  color: #fff !important;
+  isolation: isolate !important;
+}
+
+#dh-mobile-menu-card.dh-mobile-menu-collapsed {
+  display: none !important;
+}
+
+#dh-mobile-menu-card .dh-mobile-menu-title {
+  padding: 8px 12px 10px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  color: #d8b4fe !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  margin-bottom: 6px !important;
+}
+
+#dh-mobile-menu-items {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+}
+
+#dh-mobile-menu .dh-mobile-menu-item {
+  appearance: none !important;
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  text-align: left !important;
+  min-height: 46px !important;
+  padding: 11px 14px !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  background: transparent !important;
+  color: #fff !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 1.35 !important;
+  cursor: pointer !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+#dh-mobile-menu .dh-mobile-menu-item:active {
+  background: rgba(147, 51, 234, 0.28) !important;
+}
+
+#dh-mobile-menu .dh-mobile-menu-settings {
+  border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+  margin-top: 4px !important;
+  color: #d8b4fe !important;
+}
+
+#dh-mobile-fab {
+  appearance: none !important;
+  pointer-events: auto !important;
+  width: 58px !important;
+  height: 58px !important;
+  border-radius: 50% !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  background: linear-gradient(135deg, #9333ea, #7c3aed 55%, #38bdf8) !important;
+  color: #fff !important;
+  font-family: inherit !important;
+  font-size: 12px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.02em !important;
+  box-shadow: 0 8px 28px rgba(147, 51, 234, 0.5), 0 4px 12px rgba(0, 0, 0, 0.35) !important;
+  cursor: pointer !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  isolation: isolate !important;
+}
+
+#dh-mobile-fab:active {
+  transform: scale(0.94) !important;
+}

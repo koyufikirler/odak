@@ -4,7 +4,7 @@ Her sürüm için kısa notlar. Yeni değişiklik geldikçe ilgili başlığın 
 
 ## Sürüm 2.5
 
-- Sağ tık menüsü eklendi (mobilde gizleniyor)
+- Sağ tık menüsü eklendi; Firefox/Edge Android'de basılı tutunca yüzen ODAK tuşu gösteriliyor
 - URL takip parametreleri temizleniyor, e-posta izleme pikselleri engelleniyor
 - Araç çubuğu hataları giderildi (lastError)
 - 20+ dilde yeni kelimeler; kazakça bağış metni düzeltildi

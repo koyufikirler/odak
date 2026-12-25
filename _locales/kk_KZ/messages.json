@@ -719,6 +719,12 @@
   "panelContextMenuDesc": {
     "message": "Бетті оң жақ түймемен басқанда ODAK жылдам әрекеттерін көрсету."
   },
+  "panelLongPressTitle": {
+    "message": "Ұзақ басу кезінде ODAK түймесін көрсету"
+  },
+  "panelLongPressDesc": {
+    "message": "Бетті ұзақ басқанда ODAK жылдам әрекеттерін көрсетіңіз."
+  },
   "contextMenuRoot": {
     "message": "ODAK - Жарнама блокаторы"
   },
@@ -736,6 +742,9 @@
   },
   "contextMenuResumeProtection": {
     "message": "ODAK қорғанысын жалғастыру"
+  },
+  "contextMenuSettings": {
+    "message": "ODAK параметрлері"
   },
   "panelAppearance": {
     "message": "Көрініс"

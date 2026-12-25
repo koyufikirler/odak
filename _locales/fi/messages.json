@@ -719,6 +719,12 @@
   "panelContextMenuDesc": {
     "message": "Näytä ODAK-pika-toiminnot, kun napsautat sivua hiiren kakkospainikkeella."
   },
+  "panelLongPressTitle": {
+    "message": "Näytä ODAK-painike pitkällä painalluksella"
+  },
+  "panelLongPressDesc": {
+    "message": "Näytä ODAK-pikatoiminnot, kun pidät sivua painettuna."
+  },
   "contextMenuRoot": {
     "message": "ODAK - Mainostenesto"
   },
@@ -736,6 +742,9 @@
   },
   "contextMenuResumeProtection": {
     "message": "Jatka ODAK-suojausta"
+  },
+  "contextMenuSettings": {
+    "message": "ODAK-asetukset"
   },
   "panelAppearance": {
     "message": "Ulkoasu"

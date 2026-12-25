@@ -719,6 +719,12 @@
     "panelContextMenuDesc": {
         "message": "Mostrar ações rápidas do ODAK quando você clicar com o botão direito em uma página."
     },
+    "panelLongPressTitle": {
+        "message": "Mostrar botão ODAK ao pressionar e segurar"
+    },
+    "panelLongPressDesc": {
+        "message": "Mostre ações rápidas do ODAK ao pressionar e segurar uma página."
+    },
     "contextMenuRoot": {
         "message": "ODAK - Bloqueador de anúncios"
     },
@@ -736,6 +742,9 @@
     },
     "contextMenuResumeProtection": {
         "message": "Retomar proteção do ODAK"
+    },
+    "contextMenuSettings": {
+        "message": "Configurações do ODAK"
     },
     "panelAppearance": {
       "message": "Aparência"

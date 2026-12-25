@@ -719,6 +719,12 @@
   "panelContextMenuDesc": {
     "message": "Показывать быстрые действия ODAK при нажатии правой кнопкой мыши на странице."
   },
+  "panelLongPressTitle": {
+    "message": "Показывать кнопку ODAK при долгом нажатии"
+  },
+  "panelLongPressDesc": {
+    "message": "Показывать быстрые действия ODAK при долгом нажатии на страницу."
+  },
   "contextMenuRoot": {
     "message": "ODAK - Блокировщик рекламы"
   },
@@ -736,6 +742,9 @@
   },
   "contextMenuResumeProtection": {
     "message": "Возобновить защиту ODAK"
+  },
+  "contextMenuSettings": {
+    "message": "Настройки ODAK"
   },
   "panelAppearance": {
     "message": "Оформление"

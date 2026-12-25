@@ -719,6 +719,12 @@
   "panelContextMenuDesc": {
     "message": "إظهار إجراءات ODAK السريعة عند النقر بزر الماوس الأيمن على الصفحة."
   },
+  "panelLongPressTitle": {
+    "message": "إظهار زر ODAK عند الضغط المطوّل"
+  },
+  "panelLongPressDesc": {
+    "message": "إظهار إجراءات ODAK السريعة عند الضغط المطوّل على الصفحة."
+  },
   "contextMenuRoot": {
     "message": "ODAK - مانع الإعلانات"
   },
@@ -736,6 +742,9 @@
   },
   "contextMenuResumeProtection": {
     "message": "استئناف حماية ODAK"
+  },
+  "contextMenuSettings": {
+    "message": "إعدادات ODAK"
   },
   "panelAppearance": {
     "message": "المظهر"
