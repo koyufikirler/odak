@@ -58,7 +58,7 @@ jobs:
           body: |
             ## Yenilikler ve Güncellemeler
             ## Sürüm ${{ steps.version.outputs.VERSION }}
-            * sağ tık menüsü eklendi (mobilde gizleniyor)
+            * Sağ tık menüsü eklendi; Firefox/Edge Android'de basılı tutunca yüzen ODAK tuşu gösteriliyor
             * URL takip parametreleri temizleniyor, e-posta izleme pikselleri engelleniyor
             * araç çubuğu hataları giderildi (lastError)
             * 20+ dilde yeni kelimeler; kazakça bağış metni düzeltildi
