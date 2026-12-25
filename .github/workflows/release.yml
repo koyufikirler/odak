@@ -62,6 +62,9 @@ jobs:
             * URL takip parametreleri temizleniyor, e-posta izleme pikselleri engelleniyor
             * araç çubuğu hataları giderildi (lastError)
             * 20+ dilde yeni kelimeler; kazakça bağış metni düzeltildi
+            * generate_locales silindi
+            * panel için temalar eklendi
+            * firefox masaüstünde sağ tık menü sorunu düzeltildi
           files: |
             release/odak-chrome-${{ steps.version.outputs.VERSION }}.zip
             release/odak-firefox-${{ steps.version.outputs.VERSION }}.zip

@@ -8,6 +8,9 @@ Her sürüm için kısa notlar. Yeni değişiklik geldikçe ilgili başlığın 
 - URL takip parametreleri temizleniyor, e-posta izleme pikselleri engelleniyor
 - Araç çubuğu hataları giderildi (lastError)
 - 20+ dilde yeni kelimeler; kazakça bağış metni düzeltildi
+- generate_locales silindi
+- panel için temalar eklendi
+- firefox masaüstünde sağ tık menü sorunu düzeltildi
 
 ## Sürüm 2.4
 
