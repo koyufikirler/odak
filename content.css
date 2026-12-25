@@ -242,6 +242,9 @@ html:not(.dh-adblock-off) .dh-cookie-collapsed {
 }
 
 #dh-mobile-menu-card .dh-mobile-menu-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 9px !important;
   padding: 8px 12px 10px !important;
   font-size: 12px !important;
   font-weight: 700 !important;
@@ -250,6 +253,13 @@ html:not(.dh-adblock-off) .dh-cookie-collapsed {
   color: #d8b4fe !important;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
   margin-bottom: 6px !important;
+}
+
+#dh-mobile-menu-card .dh-mobile-menu-icon {
+  width: 20px !important;
+  height: 20px !important;
+  flex: 0 0 auto !important;
+  filter: drop-shadow(0 0 6px rgba(147, 51, 234, 0.5)) !important;
 }
 
 #dh-mobile-menu-items {

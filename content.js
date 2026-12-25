@@ -2138,7 +2138,10 @@
     card.id = 'dh-mobile-menu-card';
     const header = document.createElement('div');
     header.className = 'dh-mobile-menu-title';
-    header.textContent = title;
+    header.appendChild(createOdakHeaderIcon());
+    const headerText = document.createElement('span');
+    headerText.textContent = title;
+    header.appendChild(headerText);
     const list = document.createElement('div');
     list.id = 'dh-mobile-menu-items';
     card.appendChild(header);
@@ -2174,6 +2177,62 @@
     mobileMenuEl = container;
     mobileMenuOpenedAt = Date.now();
     refreshMobileMenuItems();
+  }
+
+  // Inline SVG of the ODAK eye-with-slash mark, built with createElementNS so
+  // strict page CSPs cannot block it and no extension resource allowlist is
+  // needed.
+  function createOdakHeaderIcon() {
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.classList.add('dh-mobile-menu-icon');
+
+    const defs = document.createElementNS(ns, 'defs');
+    const grad = document.createElementNS(ns, 'linearGradient');
+    grad.setAttribute('id', 'dh-odak-header-grad');
+    grad.setAttribute('x1', '2');
+    grad.setAttribute('y1', '20');
+    grad.setAttribute('x2', '22');
+    grad.setAttribute('y2', '4');
+    grad.setAttribute('gradientUnits', 'userSpaceOnUse');
+    const stopPurple = document.createElementNS(ns, 'stop');
+    stopPurple.setAttribute('offset', '0%');
+    stopPurple.setAttribute('stop-color', '#a855f7');
+    const stopCyan = document.createElementNS(ns, 'stop');
+    stopCyan.setAttribute('offset', '100%');
+    stopCyan.setAttribute('stop-color', '#38bdf8');
+    grad.appendChild(stopPurple);
+    grad.appendChild(stopCyan);
+    defs.appendChild(grad);
+    svg.appendChild(defs);
+
+    const eye = document.createElementNS(ns, 'path');
+    eye.setAttribute('d', 'M2.2 12S5.8 6 12 6s9.8 6 9.8 6-3.6 6-9.8 6-9.8-6-9.8-6z');
+    eye.setAttribute('stroke', 'url(#dh-odak-header-grad)');
+    eye.setAttribute('stroke-width', '1.8');
+    eye.setAttribute('stroke-linecap', 'round');
+    eye.setAttribute('stroke-linejoin', 'round');
+    svg.appendChild(eye);
+
+    const pupil = document.createElementNS(ns, 'circle');
+    pupil.setAttribute('cx', '12');
+    pupil.setAttribute('cy', '12');
+    pupil.setAttribute('r', '2.6');
+    pupil.setAttribute('stroke', 'url(#dh-odak-header-grad)');
+    pupil.setAttribute('stroke-width', '1.8');
+    svg.appendChild(pupil);
+
+    const slash = document.createElementNS(ns, 'path');
+    slash.setAttribute('d', 'M4 20L20 4');
+    slash.setAttribute('stroke', 'url(#dh-odak-header-grad)');
+    slash.setAttribute('stroke-width', '2');
+    slash.setAttribute('stroke-linecap', 'round');
+    svg.appendChild(slash);
+
+    return svg;
   }
 
   function hideMobileMenu() {
