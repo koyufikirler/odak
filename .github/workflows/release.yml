@@ -61,6 +61,7 @@ jobs:
             * Panelde destek sekmesi eklendi ve bağış kutuları destek sekmesine taşındı
             * firefox/edge androidte metin seçilirken yüzen tuş gelme sorunu düzeltildi.
             * Ukraynaca, Yunanca, Macarca eklendi.
+            * 9 yeni dil daha eklendi.
           files: |
             release/odak-chrome-${{ steps.version.outputs.VERSION }}.zip
             release/odak-firefox-${{ steps.version.outputs.VERSION }}.zip
