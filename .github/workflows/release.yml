@@ -58,13 +58,9 @@ jobs:
           body: |
             ## Yenilikler ve Güncellemeler
             ## Sürüm ${{ steps.version.outputs.VERSION }}
-            * Sağ tık menüsü eklendi; Firefox/Edge Android'de basılı tutunca yüzen ODAK tuşu gösteriliyor
-            * URL takip parametreleri temizleniyor, e-posta izleme pikselleri engelleniyor
-            * araç çubuğu hataları giderildi (lastError)
-            * 20+ dilde yeni kelimeler; kazakça bağış metni düzeltildi
-            * generate_locales silindi
-            * panel için temalar eklendi
-            * firefox masaüstünde sağ tık menü sorunu düzeltildi
+            * Panelde destek sekmesi eklendi ve bağış kutuları destek sekmesine taşındı
+            * firefox/edge androidte metin seçilirken yüzen tuş gelme sorunu düzeltildi.
+            * Ukraynaca eklendi. 
           files: |
             release/odak-chrome-${{ steps.version.outputs.VERSION }}.zip
             release/odak-firefox-${{ steps.version.outputs.VERSION }}.zip

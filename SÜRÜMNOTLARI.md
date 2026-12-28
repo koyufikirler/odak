@@ -2,6 +2,12 @@
 
 Her sürüm için kısa notlar. Yeni değişiklik geldikçe ilgili başlığın altına tek satır ekle.
 
+## Sürüm 2.6
+
+- Panelde destek sekmesi eklendi ve bağış kutuları destek sekmesine taşındı
+- firefox/edge androidte metin seçilirken yüzen tuş gelme sorunu düzeltildi.
+- Ukraynaca eklendi. 
+
 ## Sürüm 2.5
 
 - Sağ tık menüsü eklendi; Firefox/Edge Android'de basılı tutunca yüzen ODAK tuşu gösteriliyor
