@@ -209,6 +209,9 @@
   "panelAbout": {
     "message": "О программе"
   },
+  "panelSupport": {
+    "message": "Поддержка"
+  },
   "panelOn": {
     "message": "Защита включена"
   },

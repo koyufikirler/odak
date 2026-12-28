@@ -209,6 +209,9 @@
   "panelAbout": {
     "message": "About"
   },
+  "panelSupport": {
+    "message": "Support"
+  },
   "panelOn": {
     "message": "Protection on"
   },

@@ -1815,6 +1815,7 @@ const TAB_TITLE_KEYS = {
   filters: ['panelFilters', 'Filters'],
   trusted: ['panelTrusted', 'Trusted Sites'],
   about: ['panelAbout', 'About'],
+  support: ['panelSupport', 'Support'],
 };
 
 function currentHashTab() {

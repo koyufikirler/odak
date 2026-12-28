@@ -209,6 +209,9 @@
     "panelAbout": {
         "message": "정보"
     },
+    "panelSupport": {
+      "message": "후원"
+    },
     "panelOn": {
         "message": "보호 켜짐"
     },

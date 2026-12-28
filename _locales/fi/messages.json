@@ -209,6 +209,9 @@
   "panelAbout": {
     "message": "Tietoja"
   },
+  "panelSupport": {
+    "message": "Tuki"
+  },
   "panelOn": {
     "message": "Suojaus päällä"
   },

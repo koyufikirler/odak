@@ -209,6 +209,9 @@
     "panelAbout": {
         "message": "Informacje"
     },
+    "panelSupport": {
+      "message": "Wsparcie"
+    },
     "panelOn": {
         "message": "Ochrona włączona"
     },

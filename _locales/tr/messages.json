@@ -209,6 +209,9 @@
   "panelAbout": {
     "message": "Hakkında"
   },
+  "panelSupport": {
+    "message": "Destek"
+  },
   "panelOn": {
     "message": "Koruma açık"
   },

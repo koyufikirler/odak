@@ -209,6 +209,9 @@
   "panelAbout": {
     "message": "حول"
   },
+  "panelSupport": {
+    "message": "الدعم"
+  },
   "panelOn": {
     "message": "الحماية مفعّلة"
   },

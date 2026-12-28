@@ -209,6 +209,9 @@
   "panelAbout": {
     "message": "Қосымша туралы"
   },
+  "panelSupport": {
+    "message": "Қолдау"
+  },
   "panelOn": {
     "message": "Қорғаныс қосулы"
   },

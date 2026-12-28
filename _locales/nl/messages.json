@@ -209,6 +209,9 @@
     "panelAbout": {
         "message": "Over"
     },
+    "panelSupport": {
+      "message": "Steun"
+    },
     "panelOn": {
         "message": "Bescherming aan"
     },

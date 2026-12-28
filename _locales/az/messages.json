@@ -209,6 +209,9 @@
   "panelAbout": {
     "message": "Haqqında"
   },
+  "panelSupport": {
+    "message": "Dəstək"
+  },
   "panelOn": {
     "message": "Qoruma açıqdır"
   },

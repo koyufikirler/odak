@@ -209,6 +209,9 @@
   "panelAbout": {
     "message": "关于"
   },
+  "panelSupport": {
+    "message": "支持"
+  },
   "panelOn": {
     "message": "防护已开启"
   },

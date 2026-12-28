@@ -73,6 +73,14 @@
           </svg>
           <span data-i18n="panelAbout">About</span>
         </button>
+
+        <button class="nav-item" type="button" data-tab="support">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span data-i18n="panelSupport">Support</span>
+        </button>
       </nav>
 
       <div class="sidebar-foot">
@@ -613,6 +621,53 @@
           </div>
         </div>
 
+        <div class="about-meta">
+          <span><span data-i18n="panelVersion">Version</span> <span id="about-version">—</span></span>
+          <span class="meta-dot">·</span>
+          <a href="https://github.com/koyufikirler/odak" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+
+        <div class="attribution">
+          <h3 data-i18n="panelAttributionTitle">Filter data</h3>
+          <p>
+            <span data-i18n="panelAttributionBody">EasyPrivacy is maintained by the EasyList authors and bundled in a
+              browser-native format. Licensed under CC BY-SA 3.0 / GPLv3.</span>
+            <a href="https://easylist.to/" target="_blank" rel="noopener noreferrer">easylist.to</a>
+          </p>
+          <p>
+            <span data-i18n="panelRegionalAttribution">Regional lists are converted from uBlock Origin's regions
+              collection.</span>
+            <a href="https://github.com/gorhill/uBlock" target="_blank" rel="noopener noreferrer">uBlock Origin</a>
+          </p>
+          <p>
+            <span data-i18n="panelDandelionAttribution">Filter lists such as the Legitimate URL Shortener are maintained
+              in the adfilt repository.</span>
+            <a href="https://github.com/DandelionSprout/adfilt" target="_blank" rel="noopener noreferrer">Dandelion
+              Sprout</a>
+          </p>
+          <p>
+            <span data-i18n="panelUboAssetsAttribution">Filter lists such as Block Outsider Intrusion into LAN are
+              maintained in the uBlock Origin uAssets repository.</span>
+            <a href="https://github.com/uBlockOrigin/uAssets" target="_blank" rel="noopener noreferrer">uBlock Origin
+              uAssets</a>
+          </p>
+          <p>
+            <span data-i18n="panelAdguardTrackingProtectionAttribution">Filter lists such as AdGuard Tracking Protection
+              are maintained in the AdGuard Filters Registry.</span>
+            <a href="https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt"
+              target="_blank" rel="noopener noreferrer">AdGuard Tracking Protection filter</a>
+          </p>
+          <p>
+            <span data-i18n="panelUrlTrackingFilterAttribution">Filter lists such as URL Tracking Filter are maintained
+              in the AdGuard Filters Registry.</span>
+            <a href="https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_17_TrackParam/filter.txt"
+              target="_blank" rel="noopener noreferrer">URL Tracking Filter</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- Support -->
+      <section class="tab-panel" id="tab-support">
         <div class="support-card">
           <div class="support-copy">
             <h3 data-i18n="supportTitle">Support the project</h3>
@@ -685,50 +740,6 @@
               <span data-i18n="donateOpenCollective">Open Collective</span>
             </a>
           </div>
-        </div>
-
-        <div class="about-meta">
-          <span><span data-i18n="panelVersion">Version</span> <span id="about-version">—</span></span>
-          <span class="meta-dot">·</span>
-          <a href="https://github.com/koyufikirler/odak" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
-
-        <div class="attribution">
-          <h3 data-i18n="panelAttributionTitle">Filter data</h3>
-          <p>
-            <span data-i18n="panelAttributionBody">EasyPrivacy is maintained by the EasyList authors and bundled in a
-              browser-native format. Licensed under CC BY-SA 3.0 / GPLv3.</span>
-            <a href="https://easylist.to/" target="_blank" rel="noopener noreferrer">easylist.to</a>
-          </p>
-          <p>
-            <span data-i18n="panelRegionalAttribution">Regional lists are converted from uBlock Origin's regions
-              collection.</span>
-            <a href="https://github.com/gorhill/uBlock" target="_blank" rel="noopener noreferrer">uBlock Origin</a>
-          </p>
-          <p>
-            <span data-i18n="panelDandelionAttribution">Filter lists such as the Legitimate URL Shortener are maintained
-              in the adfilt repository.</span>
-            <a href="https://github.com/DandelionSprout/adfilt" target="_blank" rel="noopener noreferrer">Dandelion
-              Sprout</a>
-          </p>
-          <p>
-            <span data-i18n="panelUboAssetsAttribution">Filter lists such as Block Outsider Intrusion into LAN are
-              maintained in the uBlock Origin uAssets repository.</span>
-            <a href="https://github.com/uBlockOrigin/uAssets" target="_blank" rel="noopener noreferrer">uBlock Origin
-              uAssets</a>
-          </p>
-          <p>
-            <span data-i18n="panelAdguardTrackingProtectionAttribution">Filter lists such as AdGuard Tracking Protection
-              are maintained in the AdGuard Filters Registry.</span>
-            <a href="https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt"
-              target="_blank" rel="noopener noreferrer">AdGuard Tracking Protection filter</a>
-          </p>
-          <p>
-            <span data-i18n="panelUrlTrackingFilterAttribution">Filter lists such as URL Tracking Filter are maintained
-              in the AdGuard Filters Registry.</span>
-            <a href="https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_17_TrackParam/filter.txt"
-              target="_blank" rel="noopener noreferrer">URL Tracking Filter</a>
-          </p>
         </div>
       </section>
     </main>

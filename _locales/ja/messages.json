@@ -209,6 +209,9 @@
   "panelAbout": {
     "message": "概要"
   },
+  "panelSupport": {
+    "message": "サポート"
+  },
   "panelOn": {
     "message": "保護オン"
   },
