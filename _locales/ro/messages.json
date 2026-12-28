@@ -1,0 +1,782 @@
+{
+    "menuKeys": {
+        "message": "Taste"
+    },
+    "keysTitle": {
+        "message": "Scurtături de tastatură"
+    },
+    "keysDescription": {
+        "message": "Fă clic pe o scurtătură, apoi apasă tastele pe care vrei să le folosești."
+    },
+    "keysReset": {
+        "message": "Resetează"
+    },
+    "keysNote": {
+        "message": "Scurtăturile funcționează pe paginile web. Nu rulează cât timp scrii într-un câmp."
+    },
+    "keysRecording": {
+        "message": "Apasă o combinație de taste…"
+    },
+    "keysConflict": {
+        "message": "Această scurtătură este deja folosită."
+    },
+    "keysSaved": {
+        "message": "Scurtătură salvată."
+    },
+    "keysResetSuccess": {
+        "message": "Scurtăturile implicite au fost restaurate."
+    },
+    "shortcutTogglePickMode": {
+        "message": "Comută Modul de selectare"
+    },
+    "shortcutExitPickMode": {
+        "message": "Ieși din Modul de selectare"
+    },
+    "shortcutUndoLast": {
+        "message": "Anulează ultima acțiune"
+    },
+    "shortcutRestoreAll": {
+        "message": "Restaurează tot"
+    },
+    "extName": {
+        "message": "ODAK Ad Blocker"
+    },
+    "extDesc": {
+        "message": "Blochează reclamele, urmăritoarele și amenințările online. Ascunde elementele care îți distrag atenția pentru o experiență web mai curată, mai sigură și mai calmă."
+    },
+    "tagline": {
+        "message": "Concentrează-te pe ce contează"
+    },
+    "pickModeTitle": {
+        "message": "Mod de selectare"
+    },
+    "pickModeInactive": {
+        "message": "Treci cursorul peste elemente pentru a le ascunde"
+    },
+    "pickModeActive": {
+        "message": "Fă clic pe orice element pentru a-l dizolva"
+    },
+    "pickHintInactive": {
+        "message": "Fă clic pe comutator pentru a începe să ascunzi distragerile"
+    },
+    "pickHintActive": {
+        "message": "Treci cursorul pentru a selecta • Clic pentru a dizolva • Esc pentru a opri"
+    },
+    "pickHintRestricted": {
+        "message": "Nu este disponibil pe această pagină"
+    },
+    "pickStatusRestricted": {
+        "message": "Navighează către o pagină web obișnuită"
+    },
+    "statsLabel": {
+        "message": "Ascunse pe pagină"
+    },
+    "badgeInactive": {
+        "message": "Inactiv"
+    },
+    "badgeActive": {
+        "message": "Activ"
+    },
+    "btnUndo": {
+        "message": "Anulează ultima"
+    },
+    "btnRestore": {
+        "message": "Restaurează tot"
+    },
+    "btnDone": {
+        "message": "Gata (Esc)"
+    },
+    "footerText": {
+        "message": "Apasă Esc pentru a ieși din Modul de selectare"
+    },
+    "footerTextShortcut": {
+        "message": "Apasă $1 pentru a ieși din Modul de selectare"
+    },
+    "barHidden": {
+        "message": "Ascunse:"
+    },
+    "settings": {
+        "message": "Setări"
+    },
+    "menuHome": {
+        "message": "Controale"
+    },
+    "menuAboutUs": {
+        "message": "Despre noi"
+    },
+    "menuDonate": {
+        "message": "Donează"
+    },
+    "aboutTitle": {
+        "message": "Despre noi"
+    },
+    "aboutTagline": {
+        "message": "Concentrare pură, zero distrageri"
+    },
+    "aboutDesc": {
+        "message": "Blochează reclamele, urmăritoarele și amenințările online. Ascunde elementele care îți distrag atenția pentru o experiență web mai curată, mai sigură și mai calmă."
+    },
+    "aboutFeature1": {
+        "message": "Dizolvare instantanee a elementelor"
+    },
+    "aboutFeature2": {
+        "message": "100% Privat, zero urmărire"
+    },
+    "aboutFeature3": {
+        "message": "Ultrarapid și ușor"
+    },
+    "aboutVersion": {
+        "message": "Versiune"
+    },
+    "donateTitle": {
+        "message": "Susține-ne"
+    },
+    "donateSubtitle": {
+        "message": "Ajută-ne să păstrăm acest instrument gratuit și fără reclame"
+    },
+    "donateDesc": {
+        "message": "Dacă îți place să folosești Distraction Hider, ia în considerare să susții dezvoltarea viitoare. Orice contribuție ajută proiectul să continue!"
+    },
+    "donateCoffee": {
+        "message": "Cumpără-mi o cafea"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "Evaluează și lasă o recenzie"
+    },
+    "btnBack": {
+        "message": "Înapoi"
+    },
+    "menuSites": {
+        "message": "Site-uri"
+    },
+    "sitesTotalHidden": {
+        "message": "Total ascunse"
+    },
+    "clearAll": {
+        "message": "Șterge tot"
+    },
+    "sitesEmpty": {
+        "message": "Niciun element ascuns pe vreun site"
+    },
+    "siteHiddenCount": {
+        "message": "$1 ascunse"
+    },
+    "clearSite": {
+        "message": "Șterge $1"
+    },
+    "adblockTitle": {
+        "message": "Blocare reclame"
+    },
+    "adblockActive": {
+        "message": "Reclamele și urmăritoarele sunt blocate"
+    },
+    "adblockInactive": {
+        "message": "Oprit — reclamele și urmăritoarele sunt permise"
+    },
+    "adblockPaused": {
+        "message": "Pus pe pauză pe acest site"
+    },
+    "adblockPause": {
+        "message": "Pune pe pauză pe acest site"
+    },
+    "adblockResume": {
+        "message": "Reia pe acest site"
+    },
+    "aboutFeature4": {
+        "message": "Reclamele și urmăritoarele blocate implicit"
+    },
+    "adblockManage": {
+        "message": "Gestionează filtrele"
+    },
+    "panelTitle": {
+        "message": "Panou de control"
+    },
+    "panelGeneral": {
+        "message": "General"
+    },
+    "panelFilters": {
+        "message": "Filtre"
+    },
+    "panelAbout": {
+        "message": "Despre"
+    },
+    "panelSupport": {
+        "message": "Suport"
+    },
+    "panelOn": {
+        "message": "Protecție activă"
+    },
+    "panelOff": {
+        "message": "Protecție oprită"
+    },
+    "panelProtectionTitle": {
+        "message": "Blocare reclame"
+    },
+    "panelProtectionDesc": {
+        "message": "Blochează reclamele și urmăritoarele pe fiecare site."
+    },
+    "panelActiveLists": {
+        "message": "Liste active"
+    },
+    "panelPausedCount": {
+        "message": "Site-uri pe pauză"
+    },
+    "panelPausedSites": {
+        "message": "Site-uri pe pauză"
+    },
+    "panelPausedDesc": {
+        "message": "Blocarea reclamelor este oprită pe aceste site-uri. Restul rămâne protejat."
+    },
+    "panelNoPaused": {
+        "message": "Niciun site pe pauză"
+    },
+    "panelResumeAll": {
+        "message": "Reia tot"
+    },
+    "panelResume": {
+        "message": "Reia"
+    },
+    "panelFiltersDesc": {
+        "message": "Reguli de filtrare aplicate nativ de browser. Nimic nu este descărcat."
+    },
+    "panelFiltersNote": {
+        "message": "Modificările se aplică instantaneu. Dezactivarea unei liste oprește regulile ei de rețea; nimic altceva nu se schimbă."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 din $2 liste · $3 domenii · $4 reguli"
+    },
+    "panelDomains": {
+        "message": "$1 domenii"
+    },
+    "panelRecommended": {
+        "message": "Recomandat"
+    },
+    "panelVersion": {
+        "message": "Versiune"
+    },
+    "panelAboutDesc": {
+        "message": "Un web mai liniștit. Modul de selectare ascunde distragerile; Blocarea reclamelor elimină reclamele și urmăritoarele."
+    },
+    "panelFeature1Title": {
+        "message": "Blocare nativă"
+    },
+    "panelFeature1Desc": {
+        "message": "Regulile rulează în interiorul browserului, nu într-un script pe fiecare pagină."
+    },
+    "panelFeature2Title": {
+        "message": "Nimic descărcat"
+    },
+    "panelFeature2Desc": {
+        "message": "Listele vin incluse în extensie. Fără conturi, fără abonamente."
+    },
+    "panelFeature3Title": {
+        "message": "Privat prin design"
+    },
+    "panelFeature3Desc": {
+        "message": "Fără telemetrie. Nimic despre navigarea ta nu este raportat."
+    },
+    "panelAttributionTitle": {
+        "message": "Date de filtrare"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy este întreținut de autorii EasyList și este inclus într-un format nativ pentru browser. Licențiat sub CC BY-SA 3.0 / GPLv3."
+    },
+    "categoryAds": {
+        "message": "Reclame"
+    },
+    "categorySecurity": {
+        "message": "Securitate"
+    },
+    "categoryRegional": {
+        "message": "Regiuni și limbi"
+    },
+    "filterAdsName": {
+        "message": "ODAK Ads"
+    },
+    "filterAdsDesc": {
+        "message": "Rețele de reclame display, video și native."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "Urmăritoare, analitică și înregistrare de sesiuni. Întreținut de autorii EasyList."
+    },
+    "filterMobileName": {
+        "message": "Reclame mobile"
+    },
+    "filterMobileDesc": {
+        "message": "SDK-uri de reclame în aplicații și rețele de mediere."
+    },
+    "filterRiskyName": {
+        "message": "Ferestre pop-up și reclame riscante"
+    },
+    "filterRiskyDesc": {
+        "message": "Ferestre pop-under agresive, notificări push și rețele de reclame de slabă calitate."
+    },
+    "categoryPrivacy": {
+        "message": "Confidențialitate"
+    },
+    "panelRules": {
+        "message": "$1 reguli"
+    },
+    "panelSearchPlaceholder": {
+        "message": "Caută liste…"
+    },
+    "panelNoMatches": {
+        "message": "Nicio listă nu corespunde căutării tale."
+    },
+    "panelForYourLanguage": {
+        "message": "Pentru limba ta"
+    },
+    "filterRegionalDesc": {
+        "message": "Listă regională de reclame și urmăritoare pentru $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "Listele regionale sunt convertite din colecția de regiuni uBlock Origin."
+    },
+    "panelStatistics": {
+        "message": "Statistici"
+    },
+    "statsLede": {
+        "message": "O evidență liniștită a ceea ce ai curățat."
+    },
+    "statsHiddenTotal": {
+        "message": "Elemente ascunse"
+    },
+    "statsActiveDays": {
+        "message": "Zile active"
+    },
+    "statsSites": {
+        "message": "Site-uri curățate"
+    },
+    "statsRange": {
+        "message": "Ultimele $1 zile"
+    },
+    "statsPeriodTotal": {
+        "message": "$1 în total"
+    },
+    "statsDailyAverage": {
+        "message": "$1 pe zi"
+    },
+    "statsTopSites": {
+        "message": "Site-uri de top"
+    },
+    "statsNoActivity": {
+        "message": "Nicio activitate încă"
+    },
+    "statsNoActivityHint": {
+        "message": "Navighează cu protecția activată sau ascunde un element cu Modul de selectare."
+    },
+    "statsNoSites": {
+        "message": "Niciun element ascuns încă"
+    },
+    "statsSince": {
+        "message": "Din $1"
+    },
+    "statsBaselineNote": {
+        "message": "$1 elemente erau deja ascunse când a început monitorizarea."
+    },
+    "statsPrivacyNote": {
+        "message": "Statisticile rămân pe acest dispozitiv."
+    },
+    "statsClear": {
+        "message": "Șterge statisticile"
+    },
+    "statsClearConfirmTitle": {
+        "message": "Ștergi statisticile?"
+    },
+    "statsClearConfirm": {
+        "message": "Toate statisticile și graficele vor fi resetate. Reclamele și elementele deranjante pe care le-ai ascuns vor rămâne ascunse. Această acțiune nu poate fi anulată."
+    },
+    "statsClearCancel": {
+        "message": "Anulează"
+    },
+    "statsToday": {
+        "message": "Astăzi"
+    },
+    "statsChartRange": {
+        "message": "Interval grafic"
+    },
+    "statsInsightMore": {
+        "message": "Cu $1% mai mult față de precedentele $2 zile"
+    },
+    "statsInsightFewer": {
+        "message": "Cu $1% mai puțin față de precedentele $2 zile"
+    },
+    "statsInsightSame": {
+        "message": "Aproximativ la fel ca în precedentele $1 zile"
+    },
+    "statsNoActivityPeriod": {
+        "message": "Nicio activitate în această perioadă"
+    },
+    "statsRemovedTotal": {
+        "message": "Elemente eliminate"
+    },
+    "statsSeriesHidden": {
+        "message": "Ascunse de tine"
+    },
+    "statsSeriesCleaned": {
+        "message": "Curățate automat"
+    },
+    "statsBarAria": {
+        "message": "$1 — $2 în total ($3 ascunse, $4 curățate)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "Blochează reclamele pe site-uri web. Servit dintr-o copie locală verificată în raport cu easylist.to."
+    },
+    "panelRemoteBadge": {
+        "message": "La distanță"
+    },
+    "panelRemoteLoading": {
+        "message": "Se preia lista la distanță…"
+    },
+    "panelRemoteError": {
+        "message": "Nu s-a putut încărca lista la distanță ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "La distanță · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "Reîmprospătează"
+    },
+    "filterPeterLoweName": {
+        "message": "Peter Lowe's Blocklist"
+    },
+    "filterPeterLoweDesc": {
+        "message": "Servere de reclame și urmărire. Conectat de la distanță de la pgl.yoyo.org."
+    },
+    "panelRemotePermission": {
+        "message": "Permite accesul la $1 pentru a încărca această listă"
+    },
+    "panelRemoteGrant": {
+        "message": "Permite accesul"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Urmăritoare Facebook, Instagram și Messenger. Conectat de la distanță de la secure.fanboy.co.nz."
+    },
+    "categorySocial": {
+        "message": "Instrumente sociale"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "Widget-uri sociale, butoane de distribuire și urmăritoare. Conectat de la distanță de la easylist.to."
+    },
+    "categoryOther": {
+        "message": "Altele"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "Fonturi web terțe și amprentare prin fonturi. Conectat de la distanță de la secure.fanboy.co.nz."
+    },
+    "categoryVisual": {
+        "message": "Zgomot vizual"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy's Annoyance List"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "Ascunde discret notificările despre cookie-uri, ferestrele pop-up și alte suprapuneri inutile care aglomerează pagina și te încurcă."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy's Cookie Monster List"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "Blochează suprapunerile pentru consimțământul cookie-urilor și permisiuni. Conectat de la distanță de la secure.fanboy.co.nz."
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "Distribuție de malware și URL-uri malițioase. Conectat de la distanță de la malware-filter.gitlab.io."
+    },
+    "panelCheckUpdates": {
+        "message": "Verifică actualizările"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "Se verifică actualizările…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "Ești la zi"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "Actualizare disponibilă — filtrele au fost reîmprospătate"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "Verificarea actualizărilor a eșuat"
+    },
+    "panelAutoUpdates": {
+        "message": "Actualizare filtre"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "Menține regulile de protecție și listele de filtre actualizate în fundal."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "Implicit"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 de ore"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 de ore"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 ore"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 ore"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 oră"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "Oprit"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Badware risks"
+    },
+    "filterBadwareDesc": {
+        "message": "Site-uri cu descărcări malițioase și riscuri. Servit dintr-o copie locală verificată la distanță în raport cu uBlock Origin."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "Curăță automat parametrii inutili din URL, făcând linkurile mai simple, mai lizibile și mai ușor de partajat. Nu redirecționează și nu ascunde linkurile. Oferă o experiență web mai curată eliminând doar parametrii ? și & care nu sunt necesari. Mai puțină aglomerație. Linkuri mai curate. Un web mai transparent."
+    },
+    "panelDandelionAttribution": {
+        "message": "Listele de filtre precum Legitimate URL Shortener sunt întreținute în depozitul adfilt."
+    },
+    "filterLanBlockName": {
+        "message": "Blochează intruziunea din exterior în LAN"
+    },
+    "filterLanBlockDesc": {
+        "message": "Împiedică site-urile de pe internetul public să acceseze fișierele din rețeaua ta locală LAN."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "Listele de filtre precum Block Outsider Intrusion into LAN sunt întreținute în depozitul uBlock Origin uAssets."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard Tracking Protection"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "Listă cuprinzătoare de diverse contoare online și instrumente de analiză web. Folosește-o pentru a-ți ascunde acțiunile online și a evita urmărirea. Servit dintr-o copie locală verificată la distanță în raport cu AdGuard."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "Listele de filtre precum AdGuard Tracking Protection sunt întreținute în AdGuard Filters Registry."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL Tracking Filter"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "Îmbunătățește confidențialitatea prin eliminarea parametrilor de urmărire din URL-uri. Servit dintr-o copie locală verificată la distanță în raport cu AdGuard."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "Listele de filtre precum URL Tracking Filter sunt întreținute în AdGuard Filters Registry."
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard Email Tracking Protection"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "Blochează pixelii de urmărire și urmăritoarele campaniilor de e-mail. Servit dintr-o copie locală; sursa la distanță este verificată doar când apeși Reîmprospătează."
+    },
+    "panelTrusted": {
+        "message": "Site-uri de încredere"
+    },
+    "panelTrustedLede": {
+        "message": "Reclamele și urmăritoarele sunt permise pe aceste site-uri, exact așa cum intenționează site-ul."
+    },
+    "panelTrustedCount": {
+        "message": "Site-uri de încredere"
+    },
+    "panelTrustedNote": {
+        "message": "Site-urile puse pe pauză din bara de instrumente apar aici automat."
+    },
+    "panelNoTrusted": {
+        "message": "Niciun site de încredere"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "Pune pe pauză un site din bara de instrumente sau adaugă unul mai jos."
+    },
+    "panelTrustedResumeAll": {
+        "message": "Reia tot"
+    },
+    "panelTrustedRemove": {
+        "message": "Elimină $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "Adaugă un site"
+    },
+    "panelTrustedModeSingle": {
+        "message": "Câte unul"
+    },
+    "panelTrustedModeBulk": {
+        "message": "Lipește o listă"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "exemplu.ro"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "exemplu.ro\nexemplu.org"
+    },
+    "panelTrustedAdd": {
+        "message": "Adaugă"
+    },
+    "panelTrustedAddAll": {
+        "message": "Adaugă tot"
+    },
+    "panelTrustedAdded": {
+        "message": "$1 a fost adăugat"
+    },
+    "panelTrustedAlready": {
+        "message": "Deja de încredere"
+    },
+    "panelTrustedInvalid": {
+        "message": "Introdu un site valid, precum exemplu.ro"
+    },
+    "panelTrustedLimitReached": {
+        "message": "Limita de $1 site-uri de încredere a fost atinsă"
+    },
+    "panelTrustedSingleHint": {
+        "message": "Introdu un domeniu. Filtrarea se oprește acolo imediat."
+    },
+    "panelTrustedBulkHint": {
+        "message": "Câte un site pe linie. Funcționează și virgulele."
+    },
+    "panelTrustedInputLabel": {
+        "message": "Adresă site"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "Adrese de site-uri, câte una pe linie"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "Site-uri de încredere"
+    },
+    "panelTrustedToggleOn": {
+        "message": "Reclamele și urmăritoarele sunt permise pe site-urile de mai jos."
+    },
+    "panelTrustedToggleOff": {
+        "message": "Păstrate, dar neaplicate. Filtrarea rulează peste tot."
+    },
+    "panelTrustedListTitle": {
+        "message": "Listă de site-uri"
+    },
+    "adblockTrustedOff": {
+        "message": "Site-urile de încredere sunt oprite"
+    },
+    "adblockTrustedEnable": {
+        "message": "Activează site-urile de încredere"
+    },
+    "filterPhishingName": {
+        "message": "Phishing URL Blocklist"
+    },
+    "filterPhishingDesc": {
+        "message": "Blochează site-urile de phishing și pe cele care fură acreditări. Servit dintr-o copie locală; sursa la distanță este verificată doar când apeși Reîmprospătează."
+    },
+    "filterScamBlocklistName": {
+        "message": "Scam Blocklist by DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "Blochează site-urile de cumpărături frauduloase și phishing. Servit dintr-o copie locală; sursa la distanță este verificată doar când apeși Reîmprospătează."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Social Media"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "Blochează widget-urile de social media, butoanele de distribuire și urmăritoarele. Servit dintr-o copie locală; sursa la distanță este verificată doar când apeși Reîmprospătează."
+    },
+    "supportTitle": {
+        "message": "Povestea din spatele acestei extensii"
+    },
+    "supportDesc": {
+        "message": "Salut, sunt Buğra! Construiesc această extensie pe cont propriu pentru a-ți face timpul petrecut online puțin mai curat și mai concentrat. Acum muncesc din greu să-mi urmez cea mai mare pasiune: să studiez Inginerie Software la Arizona State University. Dacă acest instrument îți face rutina zilnică puțin mai ușoară, o mică contribuție pentru taxele mele de studiu contează mult în menținerea creșterii proiectului și mă ajută să-mi ating obiectivul. Mulțumesc mult pentru sprijin!"
+    },
+    "supportDonate": {
+        "message": "Susține proiectul"
+    },
+    "supportScan": {
+        "message": "Scanează codul QR pentru a dona"
+    },
+    "panelContextMenuTitle": {
+        "message": "Adaugă opțiunile ODAK în meniul clic dreapta"
+    },
+    "panelContextMenuDesc": {
+        "message": "Afișează acțiuni rapide ODAK când dai clic dreapta pe o pagină."
+    },
+    "panelLongPressTitle": {
+        "message": "Afișează butonul ODAK la apăsare lungă"
+    },
+    "panelLongPressDesc": {
+        "message": "Afișează acțiuni rapide ODAK când apeși lung pe o zonă goală a unei pagini."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - Ad Blocker"
+    },
+    "contextMenuPauseSite": {
+        "message": "Pune pe pauză pe acest site"
+    },
+    "contextMenuResumeSite": {
+        "message": "Activează pe acest site"
+    },
+    "contextMenuHideAds": {
+        "message": "Ascunde reclamele manual"
+    },
+    "contextMenuPauseProtection": {
+        "message": "Pune pe pauză protecția ODAK"
+    },
+    "contextMenuResumeProtection": {
+        "message": "Reia protecția ODAK"
+    },
+    "contextMenuSettings": {
+        "message": "Setări ODAK"
+    },
+    "panelAppearance": {
+        "message": "Aspect"
+    },
+    "panelThemeTitle": {
+        "message": "Temă panou"
+    },
+    "panelThemeDesc": {
+        "message": "Alege cum arată panoul ODAK. Implicit urmează aspectul sistemului tău."
+    },
+    "panelThemeDefault": {
+        "message": "Implicit"
+    },
+    "panelThemeLight": {
+        "message": "Luminos"
+    },
+    "panelThemeDark": {
+        "message": "Întunecat"
+    },
+    "panelThemeBlack": {
+        "message": "Negru"
+    },
+    "panelThemeWhite": {
+        "message": "Alb"
+    },
+    "panelThemePaper": {
+        "message": "Hârtie - Sepia"
+    },
+    "panelThemeBlueNight": {
+        "message": "Noapte albastră"
+    }
+}

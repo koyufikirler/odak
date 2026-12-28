@@ -1,0 +1,782 @@
+{
+    "menuKeys": {
+        "message": "Tombol"
+    },
+    "keysTitle": {
+        "message": "Pintasan keyboard"
+    },
+    "keysDescription": {
+        "message": "Klik pintasan, lalu tekan tombol yang ingin Anda gunakan."
+    },
+    "keysReset": {
+        "message": "Setel ulang"
+    },
+    "keysNote": {
+        "message": "Pintasan berfungsi di halaman web. Pintasan tidak berjalan saat Anda mengetik di kolom isian."
+    },
+    "keysRecording": {
+        "message": "Tekan kombinasi tombol…"
+    },
+    "keysConflict": {
+        "message": "Pintasan tersebut sudah digunakan."
+    },
+    "keysSaved": {
+        "message": "Pintasan disimpan."
+    },
+    "keysResetSuccess": {
+        "message": "Pintasan bawaan dipulihkan."
+    },
+    "shortcutTogglePickMode": {
+        "message": "Alihkan Mode Pilih"
+    },
+    "shortcutExitPickMode": {
+        "message": "Keluar dari Mode Pilih"
+    },
+    "shortcutUndoLast": {
+        "message": "Urungkan Terakhir"
+    },
+    "shortcutRestoreAll": {
+        "message": "Pulihkan Semua"
+    },
+    "extName": {
+        "message": "Pemblokir Iklan ODAK"
+    },
+    "extDesc": {
+        "message": "Blokir iklan, pelacak, dan ancaman daring. Sembunyikan elemen yang mengganggu agar pengalaman web terasa lebih bersih, aman, dan tenang."
+    },
+    "tagline": {
+        "message": "Fokus pada hal yang penting"
+    },
+    "pickModeTitle": {
+        "message": "Mode Pilih"
+    },
+    "pickModeInactive": {
+        "message": "Arahkan kursor ke elemen untuk menyembunyikannya"
+    },
+    "pickModeActive": {
+        "message": "Klik elemen mana pun untuk melarutkannya"
+    },
+    "pickHintInactive": {
+        "message": "Klik tombol alih untuk mulai menyembunyikan gangguan"
+    },
+    "pickHintActive": {
+        "message": "Arahkan untuk memilih • Klik untuk melarutkan • Esc untuk berhenti"
+    },
+    "pickHintRestricted": {
+        "message": "Tidak tersedia di halaman ini"
+    },
+    "pickStatusRestricted": {
+        "message": "Buka halaman web biasa"
+    },
+    "statsLabel": {
+        "message": "Disembunyikan di halaman"
+    },
+    "badgeInactive": {
+        "message": "Nonaktif"
+    },
+    "badgeActive": {
+        "message": "Aktif"
+    },
+    "btnUndo": {
+        "message": "Urungkan Terakhir"
+    },
+    "btnRestore": {
+        "message": "Pulihkan Semua"
+    },
+    "btnDone": {
+        "message": "Selesai (Esc)"
+    },
+    "footerText": {
+        "message": "Tekan Esc untuk keluar dari Mode Pilih"
+    },
+    "footerTextShortcut": {
+        "message": "Tekan $1 untuk keluar dari Mode Pilih"
+    },
+    "barHidden": {
+        "message": "Disembunyikan:"
+    },
+    "settings": {
+        "message": "Setelan"
+    },
+    "menuHome": {
+        "message": "Kontrol"
+    },
+    "menuAboutUs": {
+        "message": "Tentang Kami"
+    },
+    "menuDonate": {
+        "message": "Donasi"
+    },
+    "aboutTitle": {
+        "message": "Tentang Kami"
+    },
+    "aboutTagline": {
+        "message": "Fokus murni, tanpa gangguan"
+    },
+    "aboutDesc": {
+        "message": "Blokir iklan, pelacak, dan ancaman daring. Sembunyikan elemen yang mengganggu agar pengalaman web terasa lebih bersih, aman, dan tenang."
+    },
+    "aboutFeature1": {
+        "message": "Pelarutan elemen instan"
+    },
+    "aboutFeature2": {
+        "message": "100% Pribadi, tanpa pelacakan"
+    },
+    "aboutFeature3": {
+        "message": "Sangat cepat & ringan"
+    },
+    "aboutVersion": {
+        "message": "Versi"
+    },
+    "donateTitle": {
+        "message": "Dukung Kami"
+    },
+    "donateSubtitle": {
+        "message": "Bantu jaga alat ini tetap gratis & bebas iklan"
+    },
+    "donateDesc": {
+        "message": "Jika Anda suka menggunakan Distraction Hider, pertimbangkan untuk mendukung pengembangan ke depannya. Setiap kontribusi membuat proyek ini terus berjalan!"
+    },
+    "donateCoffee": {
+        "message": "Buy Me a Coffee"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "Beri Rating & Ulasan"
+    },
+    "btnBack": {
+        "message": "Kembali"
+    },
+    "menuSites": {
+        "message": "Situs"
+    },
+    "sitesTotalHidden": {
+        "message": "Total disembunyikan"
+    },
+    "clearAll": {
+        "message": "Hapus Semua"
+    },
+    "sitesEmpty": {
+        "message": "Tidak ada item tersembunyi di situs mana pun"
+    },
+    "siteHiddenCount": {
+        "message": "$1 disembunyikan"
+    },
+    "clearSite": {
+        "message": "Hapus $1"
+    },
+    "adblockTitle": {
+        "message": "Pemblokiran Iklan"
+    },
+    "adblockActive": {
+        "message": "Iklan & pelacak diblokir"
+    },
+    "adblockInactive": {
+        "message": "Mati — iklan dan pelacak diizinkan"
+    },
+    "adblockPaused": {
+        "message": "Dijeda di situs ini"
+    },
+    "adblockPause": {
+        "message": "Jeda di situs ini"
+    },
+    "adblockResume": {
+        "message": "Lanjutkan di situs ini"
+    },
+    "aboutFeature4": {
+        "message": "Iklan & pelacak diblokir secara bawaan"
+    },
+    "adblockManage": {
+        "message": "Kelola filter"
+    },
+    "panelTitle": {
+        "message": "Panel Kontrol"
+    },
+    "panelGeneral": {
+        "message": "Umum"
+    },
+    "panelFilters": {
+        "message": "Filter"
+    },
+    "panelAbout": {
+        "message": "Tentang"
+    },
+    "panelSupport": {
+        "message": "Dukungan"
+    },
+    "panelOn": {
+        "message": "Perlindungan aktif"
+    },
+    "panelOff": {
+        "message": "Perlindungan mati"
+    },
+    "panelProtectionTitle": {
+        "message": "Pemblokiran Iklan"
+    },
+    "panelProtectionDesc": {
+        "message": "Memblokir iklan dan pelacak di setiap situs."
+    },
+    "panelActiveLists": {
+        "message": "Daftar aktif"
+    },
+    "panelPausedCount": {
+        "message": "Situs dijeda"
+    },
+    "panelPausedSites": {
+        "message": "Situs dijeda"
+    },
+    "panelPausedDesc": {
+        "message": "Pemblokiran iklan dimatikan di situs-situs ini. Bagian lainnya tetap terlindungi."
+    },
+    "panelNoPaused": {
+        "message": "Tidak ada situs yang dijeda"
+    },
+    "panelResumeAll": {
+        "message": "Lanjutkan semua"
+    },
+    "panelResume": {
+        "message": "Lanjutkan"
+    },
+    "panelFiltersDesc": {
+        "message": "Aturan filter diterapkan secara bawaan oleh browser. Tidak ada yang diunduh."
+    },
+    "panelFiltersNote": {
+        "message": "Perubahan langsung diterapkan. Menonaktifkan daftar menghentikan aturan jaringannya; hal lain tidak berubah."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 dari $2 daftar · $3 domain · $4 aturan"
+    },
+    "panelDomains": {
+        "message": "$1 domain"
+    },
+    "panelRecommended": {
+        "message": "Direkomendasikan"
+    },
+    "panelVersion": {
+        "message": "Versi"
+    },
+    "panelAboutDesc": {
+        "message": "Web yang lebih tenang. Mode Pilih menyembunyikan gangguan; Pemblokiran Iklan menghapus iklan dan pelacak."
+    },
+    "panelFeature1Title": {
+        "message": "Pemblokiran bawaan"
+    },
+    "panelFeature1Desc": {
+        "message": "Aturan berjalan di dalam browser, bukan di skrip pada setiap halaman."
+    },
+    "panelFeature2Title": {
+        "message": "Tidak ada yang diunduh"
+    },
+    "panelFeature2Desc": {
+        "message": "Daftar disertakan bersama ekstensi. Tanpa akun, tanpa langganan."
+    },
+    "panelFeature3Title": {
+        "message": "Pribadi sejak awal"
+    },
+    "panelFeature3Desc": {
+        "message": "Tanpa telemetri. Aktivitas penjelajahan Anda tidak dilaporkan."
+    },
+    "panelAttributionTitle": {
+        "message": "Data filter"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy dikelola oleh penulis EasyList dan dikemas dalam format bawaan browser. Berlisensi CC BY-SA 3.0 / GPLv3."
+    },
+    "categoryAds": {
+        "message": "Iklan"
+    },
+    "categorySecurity": {
+        "message": "Keamanan"
+    },
+    "categoryRegional": {
+        "message": "Wilayah & bahasa"
+    },
+    "filterAdsName": {
+        "message": "Iklan ODAK"
+    },
+    "filterAdsDesc": {
+        "message": "Jaringan iklan display, video, dan native."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "Pelacak, analitik, dan perekaman sesi. Dikelola oleh penulis EasyList."
+    },
+    "filterMobileName": {
+        "message": "Iklan seluler"
+    },
+    "filterMobileDesc": {
+        "message": "SDK iklan dalam aplikasi dan jaringan mediasi."
+    },
+    "filterRiskyName": {
+        "message": "Pop-up & iklan berisiko"
+    },
+    "filterRiskyDesc": {
+        "message": "Pop-under agresif, push, dan jaringan iklan berkualitas rendah."
+    },
+    "categoryPrivacy": {
+        "message": "Privasi"
+    },
+    "panelRules": {
+        "message": "$1 aturan"
+    },
+    "panelSearchPlaceholder": {
+        "message": "Cari daftar…"
+    },
+    "panelNoMatches": {
+        "message": "Tidak ada daftar yang cocok dengan pencarian Anda."
+    },
+    "panelForYourLanguage": {
+        "message": "Untuk bahasa Anda"
+    },
+    "filterRegionalDesc": {
+        "message": "Daftar iklan dan pelacak regional untuk $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "Daftar regional dikonversi dari koleksi regions milik uBlock Origin."
+    },
+    "panelStatistics": {
+        "message": "Statistik"
+    },
+    "statsLede": {
+        "message": "Catatan tenang dari hal-hal yang telah Anda bersihkan."
+    },
+    "statsHiddenTotal": {
+        "message": "Elemen disembunyikan"
+    },
+    "statsActiveDays": {
+        "message": "Hari aktif"
+    },
+    "statsSites": {
+        "message": "Situs dibersihkan"
+    },
+    "statsRange": {
+        "message": "$1 hari terakhir"
+    },
+    "statsPeriodTotal": {
+        "message": "Total $1"
+    },
+    "statsDailyAverage": {
+        "message": "$1 per hari"
+    },
+    "statsTopSites": {
+        "message": "Situs teratas"
+    },
+    "statsNoActivity": {
+        "message": "Belum ada aktivitas"
+    },
+    "statsNoActivityHint": {
+        "message": "Jelajahi web dengan perlindungan aktif, atau sembunyikan elemen menggunakan Mode Pilih."
+    },
+    "statsNoSites": {
+        "message": "Belum ada elemen yang disembunyikan"
+    },
+    "statsSince": {
+        "message": "Sejak $1"
+    },
+    "statsBaselineNote": {
+        "message": "$1 elemen sudah disembunyikan saat pelacakan dimulai."
+    },
+    "statsPrivacyNote": {
+        "message": "Statistik tetap berada di perangkat ini."
+    },
+    "statsClear": {
+        "message": "Hapus Statistik"
+    },
+    "statsClearConfirmTitle": {
+        "message": "Hapus Statistik?"
+    },
+    "statsClearConfirm": {
+        "message": "Semua statistik dan grafik akan direset. Iklan dan elemen yang mengganggu yang telah Anda sembunyikan akan tetap tersembunyi. Tindakan ini tidak dapat dibatalkan."
+    },
+    "statsClearCancel": {
+        "message": "Batal"
+    },
+    "statsToday": {
+        "message": "Hari ini"
+    },
+    "statsChartRange": {
+        "message": "Rentang grafik"
+    },
+    "statsInsightMore": {
+        "message": "$1% lebih banyak dibanding $2 hari sebelumnya"
+    },
+    "statsInsightFewer": {
+        "message": "$1% lebih sedikit dibanding $2 hari sebelumnya"
+    },
+    "statsInsightSame": {
+        "message": "Kira-kira sama dengan $1 hari sebelumnya"
+    },
+    "statsNoActivityPeriod": {
+        "message": "Tidak ada aktivitas pada periode ini"
+    },
+    "statsRemovedTotal": {
+        "message": "Elemen dihapus"
+    },
+    "statsSeriesHidden": {
+        "message": "Disembunyikan oleh Anda"
+    },
+    "statsSeriesCleaned": {
+        "message": "Dibersihkan otomatis"
+    },
+    "statsBarAria": {
+        "message": "$1 — total $2 ($3 disembunyikan, $4 dibersihkan)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "Memblokir iklan di berbagai situs web. Disajikan dari salinan lokal yang diperiksa terhadap easylist.to."
+    },
+    "panelRemoteBadge": {
+        "message": "Jarak jauh"
+    },
+    "panelRemoteLoading": {
+        "message": "Mengambil daftar jarak jauh…"
+    },
+    "panelRemoteError": {
+        "message": "Gagal memuat daftar jarak jauh ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "Jarak jauh · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "Segarkan"
+    },
+    "filterPeterLoweName": {
+        "message": "Peter Lowe's Blocklist"
+    },
+    "filterPeterLoweDesc": {
+        "message": "Server iklan dan pelacakan. Terhubung dari jarak jauh ke pgl.yoyo.org."
+    },
+    "panelRemotePermission": {
+        "message": "Izinkan akses ke $1 untuk memuat daftar ini"
+    },
+    "panelRemoteGrant": {
+        "message": "Izinkan akses"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Pelacak Facebook, Instagram, dan Messenger. Terhubung dari jarak jauh ke secure.fanboy.co.nz."
+    },
+    "categorySocial": {
+        "message": "Alat sosial"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "Widget sosial, tombol bagikan, dan pelacak. Terhubung dari jarak jauh ke easylist.to."
+    },
+    "categoryOther": {
+        "message": "Lainnya"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "Font web pihak ketiga dan font fingerprinting. Terhubung dari jarak jauh ke secure.fanboy.co.nz."
+    },
+    "categoryVisual": {
+        "message": "Kebisingan visual"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy's Annoyance List"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "Secara halus menyembunyikan pemberitahuan cookie, pop-up, dan overlay tidak perlu lainnya yang memenuhi halaman dan mengganggu."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy's Cookie Monster List"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "Memblokir overlay persetujuan cookie dan izin. Terhubung dari jarak jauh ke secure.fanboy.co.nz."
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "Distribusi malware dan URL berbahaya. Terhubung dari jarak jauh ke malware-filter.gitlab.io."
+    },
+    "panelCheckUpdates": {
+        "message": "Periksa pembaruan"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "Memeriksa pembaruan…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "Sudah versi terbaru"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "Pembaruan tersedia — filter diperbarui"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "Gagal memeriksa pembaruan"
+    },
+    "panelAutoUpdates": {
+        "message": "Perbarui filter"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "Menjaga aturan perlindungan dan daftar filter tetap mutakhir di latar belakang."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "Bawaan"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 jam"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 jam"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 jam"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 jam"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 jam"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "Mati"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Badware risks"
+    },
+    "filterBadwareDesc": {
+        "message": "Situs unduhan berbahaya dan berisiko. Disajikan dari salinan lokal yang diperiksa dari jarak jauh terhadap uBlock Origin."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "Secara otomatis membersihkan parameter URL yang tidak perlu, membuat tautan lebih sederhana, mudah dibaca, dan mudah dibagikan. Tidak mengalihkan atau menyembunyikan tautan. Memberikan pengalaman web yang lebih bersih dengan hanya menghapus parameter ? dan & yang tidak diperlukan. Lebih sedikit kekacauan. Tautan lebih bersih. Web yang lebih transparan."
+    },
+    "panelDandelionAttribution": {
+        "message": "Daftar filter seperti Legitimate URL Shortener dikelola di repositori adfilt."
+    },
+    "filterLanBlockName": {
+        "message": "Block Outsider Intrusion into LAN"
+    },
+    "filterLanBlockDesc": {
+        "message": "Mencegah situs internet publik mengakses file di jaringan LAN lokal Anda."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "Daftar filter seperti Block Outsider Intrusion into LAN dikelola di repositori uBlock Origin uAssets."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard Tracking Protection"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "Daftar lengkap berbagai penghitung daring dan alat analitik web. Gunakan untuk menyembunyikan aktivitas daring Anda dan menghindari pelacakan. Disajikan dari salinan lokal yang diperiksa dari jarak jauh terhadap AdGuard."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "Daftar filter seperti AdGuard Tracking Protection dikelola di AdGuard Filters Registry."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL Tracking Filter"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "Meningkatkan privasi dengan menghapus parameter pelacakan dari URL. Disajikan dari salinan lokal yang diperiksa dari jarak jauh terhadap AdGuard."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "Daftar filter seperti URL Tracking Filter dikelola di AdGuard Filters Registry."
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard Email Tracking Protection"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "Memblokir piksel pelacak dan pelacak kampanye email di dalam email. Disajikan dari salinan lokal; sumber jarak jauh hanya diperiksa saat Anda menekan Segarkan."
+    },
+    "panelTrusted": {
+        "message": "Situs Tepercaya"
+    },
+    "panelTrustedLede": {
+        "message": "Iklan dan pelacak diizinkan di situs-situs ini, persis seperti yang dimaksudkan situs."
+    },
+    "panelTrustedCount": {
+        "message": "Situs tepercaya"
+    },
+    "panelTrustedNote": {
+        "message": "Situs yang dijeda dari bilah alat akan muncul di sini secara otomatis."
+    },
+    "panelNoTrusted": {
+        "message": "Tidak ada situs tepercaya"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "Jeda sebuah situs dari bilah alat, atau tambahkan di bawah ini."
+    },
+    "panelTrustedResumeAll": {
+        "message": "Lanjutkan semua"
+    },
+    "panelTrustedRemove": {
+        "message": "Hapus $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "Tambahkan situs"
+    },
+    "panelTrustedModeSingle": {
+        "message": "Satu per satu"
+    },
+    "panelTrustedModeBulk": {
+        "message": "Tempel daftar"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "Tambah"
+    },
+    "panelTrustedAddAll": {
+        "message": "Tambah semua"
+    },
+    "panelTrustedAdded": {
+        "message": "$1 ditambahkan"
+    },
+    "panelTrustedAlready": {
+        "message": "Sudah tepercaya"
+    },
+    "panelTrustedInvalid": {
+        "message": "Masukkan situs yang valid seperti example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "Batas $1 situs tepercaya tercapai"
+    },
+    "panelTrustedSingleHint": {
+        "message": "Masukkan domain. Pemfilteran langsung mati di sana."
+    },
+    "panelTrustedBulkHint": {
+        "message": "Satu situs per baris. Tanda koma juga bisa digunakan."
+    },
+    "panelTrustedInputLabel": {
+        "message": "Alamat situs"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "Alamat situs, satu per baris"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "Situs tepercaya"
+    },
+    "panelTrustedToggleOn": {
+        "message": "Iklan dan pelacak diizinkan di situs-situs di bawah ini."
+    },
+    "panelTrustedToggleOff": {
+        "message": "Disimpan tetapi tidak diterapkan. Pemfilteran berjalan di mana saja."
+    },
+    "panelTrustedListTitle": {
+        "message": "Daftar situs"
+    },
+    "adblockTrustedOff": {
+        "message": "Situs tepercaya mati"
+    },
+    "adblockTrustedEnable": {
+        "message": "Aktifkan situs tepercaya"
+    },
+    "filterPhishingName": {
+        "message": "Phishing URL Blocklist"
+    },
+    "filterPhishingDesc": {
+        "message": "Memblokir situs phishing dan pencuri kredensial. Disajikan dari salinan lokal; sumber jarak jauh hanya diperiksa saat Anda menekan Segarkan."
+    },
+    "filterScamBlocklistName": {
+        "message": "Scam Blocklist by DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "Memblokir situs belanja penipuan dan phishing. Disajikan dari salinan lokal; sumber jarak jauh hanya diperiksa saat Anda menekan Segarkan."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Social Media"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "Memblokir widget media sosial, tombol bagikan, dan pelacak. Disajikan dari salinan lokal; sumber jarak jauh hanya diperiksa saat Anda menekan Segarkan."
+    },
+    "supportTitle": {
+        "message": "Cerita di Balik Ekstensi Ini"
+    },
+    "supportDesc": {
+        "message": "Hai, saya Buğra! Saya membangun ekstensi ini seorang diri untuk membantu membuat waktu Anda di internet menjadi sedikit lebih bersih dan terfokus. Saat ini, saya bekerja keras untuk terus mengejar passion terbesar saya: kuliah Teknik Perangkat Lunak di Arizona State University. Jika alat ini membuat rutinitas harian Anda sedikit lebih mudah, kontribusi kecil untuk biaya kuliah saya sangat berarti dalam menjaga proyek ini terus berkembang dan membantu saya mencapai tujuan. Terima kasih banyak atas dukungan Anda!"
+    },
+    "supportDonate": {
+        "message": "Dukung proyek ini"
+    },
+    "supportScan": {
+        "message": "Pindai kode QR untuk berdonasi"
+    },
+    "panelContextMenuTitle": {
+        "message": "Tambahkan opsi ODAK ke menu klik kanan"
+    },
+    "panelContextMenuDesc": {
+        "message": "Tampilkan tindakan cepat ODAK saat Anda mengklik kanan halaman."
+    },
+    "panelLongPressTitle": {
+        "message": "Tampilkan tombol ODAK saat tekan lama"
+    },
+    "panelLongPressDesc": {
+        "message": "Tampilkan tindakan cepat ODAK saat Anda menekan lama area kosong pada halaman."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - Pemblokir Iklan"
+    },
+    "contextMenuPauseSite": {
+        "message": "Jeda di situs ini"
+    },
+    "contextMenuResumeSite": {
+        "message": "Aktifkan di situs ini"
+    },
+    "contextMenuHideAds": {
+        "message": "Sembunyikan iklan secara manual"
+    },
+    "contextMenuPauseProtection": {
+        "message": "Jeda perlindungan ODAK"
+    },
+    "contextMenuResumeProtection": {
+        "message": "Lanjutkan perlindungan ODAK"
+    },
+    "contextMenuSettings": {
+        "message": "Setelan ODAK"
+    },
+    "panelAppearance": {
+        "message": "Tampilan"
+    },
+    "panelThemeTitle": {
+        "message": "Tema panel"
+    },
+    "panelThemeDesc": {
+        "message": "Pilih tampilan panel ODAK. Bawaan mengikuti tampilan sistem Anda."
+    },
+    "panelThemeDefault": {
+        "message": "Bawaan"
+    },
+    "panelThemeLight": {
+        "message": "Terang"
+    },
+    "panelThemeDark": {
+        "message": "Gelap"
+    },
+    "panelThemeBlack": {
+        "message": "Hitam"
+    },
+    "panelThemeWhite": {
+        "message": "Putih"
+    },
+    "panelThemePaper": {
+        "message": "Kertas - Sepia"
+    },
+    "panelThemeBlueNight": {
+        "message": "Malam Biru"
+    }
+}

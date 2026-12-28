@@ -1,0 +1,782 @@
+{
+    "menuKeys": {
+        "message": "کیز"
+    },
+    "keysTitle": {
+        "message": "کی بورڈ شارٹ کٹس"
+    },
+    "keysDescription": {
+        "message": "کسی شارٹ کٹ پر کلک کریں، پھر وہ کیز دبائیں جو آپ استعمال کرنا چاہتے ہیں۔"
+    },
+    "keysReset": {
+        "message": "ری سیٹ کریں"
+    },
+    "keysNote": {
+        "message": "شارٹ کٹس ویب پیجز پر کام کرتے ہیں۔ کسی فیلڈ میں ٹائپ کرتے وقت یہ نہیں چلتے۔"
+    },
+    "keysRecording": {
+        "message": "کیز کا مجموعہ دبائیں…"
+    },
+    "keysConflict": {
+        "message": "یہ شارٹ کٹ پہلے سے زیر استعمال ہے۔"
+    },
+    "keysSaved": {
+        "message": "شارٹ کٹ محفوظ ہو گیا۔"
+    },
+    "keysResetSuccess": {
+        "message": "ڈیفالٹ شارٹ کٹس بحال کر دیے گئے۔"
+    },
+    "shortcutTogglePickMode": {
+        "message": "پک موڈ ٹوگل کریں"
+    },
+    "shortcutExitPickMode": {
+        "message": "پک موڈ سے باہر نکلیں"
+    },
+    "shortcutUndoLast": {
+        "message": "آخری عمل واپس لیں"
+    },
+    "shortcutRestoreAll": {
+        "message": "سب بحال کریں"
+    },
+    "extName": {
+        "message": "ODAK ایڈ بلاکر"
+    },
+    "extDesc": {
+        "message": "اشتہارات، ٹریکرز اور آن لائن خطرات کو بلاک کریں۔ زیادہ صاف، محفوظ اور پرسکون ویب تجربے کے لیے پریشان کن عناصر کو چھپائیں۔"
+    },
+    "tagline": {
+        "message": "اہم چیزوں پر توجہ مرکوز رکھیں"
+    },
+    "pickModeTitle": {
+        "message": "پک موڈ"
+    },
+    "pickModeInactive": {
+        "message": "عناصر چھپانے کے لیے ان پر کرسر لے جائیں"
+    },
+    "pickModeActive": {
+        "message": "اسے غائب کرنے کے لیے کسی بھی عنصر پر کلک کریں"
+    },
+    "pickHintInactive": {
+        "message": "پریشان کن چیزیں چھپانا شروع کرنے کے لیے ٹوگل پر کلک کریں"
+    },
+    "pickHintActive": {
+        "message": "منتخب کرنے کے لیے کرسر لے جائیں • غائب کرنے کے لیے کلک کریں • روکنے کے لیے Esc دبائیں"
+    },
+    "pickHintRestricted": {
+        "message": "اس صفحے پر دستیاب نہیں ہے"
+    },
+    "pickStatusRestricted": {
+        "message": "کسی عام ویب پیج پر جائیں"
+    },
+    "statsLabel": {
+        "message": "صفحے پر چھپائے گئے"
+    },
+    "badgeInactive": {
+        "message": "غیر فعال"
+    },
+    "badgeActive": {
+        "message": "فعال"
+    },
+    "btnUndo": {
+        "message": "آخری عمل واپس لیں"
+    },
+    "btnRestore": {
+        "message": "سب بحال کریں"
+    },
+    "btnDone": {
+        "message": "مکمل (Esc)"
+    },
+    "footerText": {
+        "message": "پک موڈ سے باہر نکلنے کے لیے Esc دبائیں"
+    },
+    "footerTextShortcut": {
+        "message": "پک موڈ سے باہر نکلنے کے لیے $1 دبائیں"
+    },
+    "barHidden": {
+        "message": "چھپائے گئے:"
+    },
+    "settings": {
+        "message": "ترتیبات"
+    },
+    "menuHome": {
+        "message": "کنٹرولز"
+    },
+    "menuAboutUs": {
+        "message": "ہمارے بارے میں"
+    },
+    "menuDonate": {
+        "message": "عطیہ دیں"
+    },
+    "aboutTitle": {
+        "message": "ہمارے بارے میں"
+    },
+    "aboutTagline": {
+        "message": "مکمل توجہ، صفر خلل"
+    },
+    "aboutDesc": {
+        "message": "اشتہارات، ٹریکرز اور آن لائن خطرات کو بلاک کریں۔ زیادہ صاف، محفوظ اور پرسکون ویب تجربے کے لیے پریشان کن عناصر کو چھپائیں۔"
+    },
+    "aboutFeature1": {
+        "message": "عناصر کا فوری خاتمہ"
+    },
+    "aboutFeature2": {
+        "message": "100% نجی، صفر ٹریکنگ"
+    },
+    "aboutFeature3": {
+        "message": "انتہائی تیز اور ہلکا پھلکا"
+    },
+    "aboutVersion": {
+        "message": "ورژن"
+    },
+    "donateTitle": {
+        "message": "ہماری مدد کریں"
+    },
+    "donateSubtitle": {
+        "message": "اس ٹول کو مفت اور اشتہارات سے پاک رکھنے میں مدد کریں"
+    },
+    "donateDesc": {
+        "message": "اگر آپ کو Distraction Hider استعمال کرنا پسند ہے، تو مستقبل کی ترقی میں تعاون کرنے پر غور کریں۔ ہر تعاون اسے جاری رکھنے میں مدد دیتا ہے!"
+    },
+    "donateCoffee": {
+        "message": "Buy Me a Coffee"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "ریٹنگ اور جائزہ دیں"
+    },
+    "btnBack": {
+        "message": "واپس"
+    },
+    "menuSites": {
+        "message": "سائٹس"
+    },
+    "sitesTotalHidden": {
+        "message": "کل چھپائے گئے"
+    },
+    "clearAll": {
+        "message": "سب صاف کریں"
+    },
+    "sitesEmpty": {
+        "message": "کسی بھی سائٹ پر کوئی چھپی ہوئی چیز نہیں ہے"
+    },
+    "siteHiddenCount": {
+        "message": "$1 چھپائے گئے"
+    },
+    "clearSite": {
+        "message": "$1 صاف کریں"
+    },
+    "adblockTitle": {
+        "message": "ایڈ بلاکنگ"
+    },
+    "adblockActive": {
+        "message": "اشتہارات اور ٹریکرز بلاک ہیں"
+    },
+    "adblockInactive": {
+        "message": "بند — اشتہارات اور ٹریکرز کی اجازت ہے"
+    },
+    "adblockPaused": {
+        "message": "اس سائٹ پر موقوف ہے"
+    },
+    "adblockPause": {
+        "message": "اس سائٹ پر موقوف کریں"
+    },
+    "adblockResume": {
+        "message": "اس سائٹ پر دوبارہ شروع کریں"
+    },
+    "aboutFeature4": {
+        "message": "ڈیفالٹ طور پر اشتہارات اور ٹریکرز بلاک ہیں"
+    },
+    "adblockManage": {
+        "message": "فلٹرز منظم کریں"
+    },
+    "panelTitle": {
+        "message": "کنٹرول پینل"
+    },
+    "panelGeneral": {
+        "message": "عمومی"
+    },
+    "panelFilters": {
+        "message": "فلٹرز"
+    },
+    "panelAbout": {
+        "message": "تعارف"
+    },
+    "panelSupport": {
+        "message": "تعاون"
+    },
+    "panelOn": {
+        "message": "تحفظ آن ہے"
+    },
+    "panelOff": {
+        "message": "تحفظ آف ہے"
+    },
+    "panelProtectionTitle": {
+        "message": "ایڈ بلاکنگ"
+    },
+    "panelProtectionDesc": {
+        "message": "ہر سائٹ پر اشتہارات اور ٹریکرز کو بلاک کرتا ہے۔"
+    },
+    "panelActiveLists": {
+        "message": "فعال فہرستیں"
+    },
+    "panelPausedCount": {
+        "message": "موقوف سائٹس"
+    },
+    "panelPausedSites": {
+        "message": "موقوف سائٹس"
+    },
+    "panelPausedDesc": {
+        "message": "ان سائٹس پر ایڈ بلاکنگ بند ہے۔ باقی ہر جگہ تحفظ برقرار رہتا ہے۔"
+    },
+    "panelNoPaused": {
+        "message": "کوئی موقوف سائٹ نہیں ہے"
+    },
+    "panelResumeAll": {
+        "message": "سب دوبارہ شروع کریں"
+    },
+    "panelResume": {
+        "message": "دوبارہ شروع کریں"
+    },
+    "panelFiltersDesc": {
+        "message": "فلٹر رولز براؤزر کی جانب سے قدرتی طور پر لاگو کیے جاتے ہیں۔ کچھ بھی ڈاؤن لوڈ نہیں ہوتا۔"
+    },
+    "panelFiltersNote": {
+        "message": "تبدیلیاں فوراً لاگو ہوتی ہیں۔ کسی فہرست کو غیر فعال کرنے سے اس کے نیٹ ورک رولز رک جاتے ہیں؛ باقی کچھ نہیں بدلتا۔"
+    },
+    "panelFiltersSummary": {
+        "message": "$2 فہرستوں میں سے $1 · $3 ڈومینز · $4 رولز"
+    },
+    "panelDomains": {
+        "message": "$1 ڈومینز"
+    },
+    "panelRecommended": {
+        "message": "تجویز کردہ"
+    },
+    "panelVersion": {
+        "message": "ورژن"
+    },
+    "panelAboutDesc": {
+        "message": "زیادہ پرسکون ویب۔ پک موڈ پریشان کن چیزوں کو چھپاتا ہے؛ ایڈ بلاکنگ اشتہارات اور ٹریکرز کو ہٹاتی ہے۔"
+    },
+    "panelFeature1Title": {
+        "message": "نیٹیو بلاکنگ"
+    },
+    "panelFeature1Desc": {
+        "message": "رولز براؤزر کے اندر چلتے ہیں، ہر صفحے پر کسی اسکرپٹ میں نہیں۔"
+    },
+    "panelFeature2Title": {
+        "message": "کچھ بھی ڈاؤن لوڈ نہیں ہوتا"
+    },
+    "panelFeature2Desc": {
+        "message": "فہرستیں ایکسٹینشن کے ساتھ ہی آتی ہیں۔ کوئی اکاؤنٹ نہیں، کوئی سبسکرپشن نہیں۔"
+    },
+    "panelFeature3Title": {
+        "message": "ڈیزائن کے لحاظ سے نجی"
+    },
+    "panelFeature3Desc": {
+        "message": "کوئی ٹیلی میٹری نہیں۔ آپ کی براؤزنگ کے بارے میں کچھ بھی رپورٹ نہیں کیا جاتا۔"
+    },
+    "panelAttributionTitle": {
+        "message": "فلٹر ڈیٹا"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy کو EasyList کے مصنفین برقرار رکھتے ہیں اور یہ براؤزر کے مطابق فارمیٹ میں شامل ہے۔ CC BY-SA 3.0 / GPLv3 کے تحت لائسنس یافتہ۔"
+    },
+    "categoryAds": {
+        "message": "اشتہارات"
+    },
+    "categorySecurity": {
+        "message": "سیکیورٹی"
+    },
+    "categoryRegional": {
+        "message": "علاقے اور زبانیں"
+    },
+    "filterAdsName": {
+        "message": "اوڈاک ایڈز"
+    },
+    "filterAdsDesc": {
+        "message": "ڈسپلے، ویڈیو اور نیٹیو ایڈ نیٹ ورکس۔"
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "ٹریکرز، اینالیٹکس اور سیشن ریکارڈنگ۔ EasyList کے مصنفین کی جانب سے برقرار رکھی گئی۔"
+    },
+    "filterMobileName": {
+        "message": "موبائل اشتہارات"
+    },
+    "filterMobileDesc": {
+        "message": "ان ایپ ایڈ SDKs اور میڈی ایشن نیٹ ورکس۔"
+    },
+    "filterRiskyName": {
+        "message": "پاپ اپس اور پُرخطر اشتہارات"
+    },
+    "filterRiskyDesc": {
+        "message": "جارحانہ پاپ انڈر، پش اور کم معیار کے ایڈ نیٹ ورکس۔"
+    },
+    "categoryPrivacy": {
+        "message": "پرائیویسی"
+    },
+    "panelRules": {
+        "message": "$1 رولز"
+    },
+    "panelSearchPlaceholder": {
+        "message": "فہرستیں تلاش کریں…"
+    },
+    "panelNoMatches": {
+        "message": "آپ کی تلاش سے کوئی فہرست میل نہیں کھاتی۔"
+    },
+    "panelForYourLanguage": {
+        "message": "آپ کی زبان کے لیے"
+    },
+    "filterRegionalDesc": {
+        "message": "$1 کے لیے علاقائی اشتہارات اور ٹریکر کی فہرست۔"
+    },
+    "panelRegionalAttribution": {
+        "message": "علاقائی فہرستیں uBlock Origin کے regions مجموعے سے تبدیل کی گئی ہیں۔"
+    },
+    "panelStatistics": {
+        "message": "اعداد و شمار"
+    },
+    "statsLede": {
+        "message": "جو کچھ آپ نے صاف کیا ہے اس کا ایک خاموش ریکارڈ۔"
+    },
+    "statsHiddenTotal": {
+        "message": "چھپائے گئے عناصر"
+    },
+    "statsActiveDays": {
+        "message": "فعال دن"
+    },
+    "statsSites": {
+        "message": "صاف کی گئی سائٹس"
+    },
+    "statsRange": {
+        "message": "پچھلے $1 دن"
+    },
+    "statsPeriodTotal": {
+        "message": "کل $1"
+    },
+    "statsDailyAverage": {
+        "message": "یومیہ $1"
+    },
+    "statsTopSites": {
+        "message": "نمایاں سائٹس"
+    },
+    "statsNoActivity": {
+        "message": "ابھی تک کوئی سرگرمی نہیں ہے"
+    },
+    "statsNoActivityHint": {
+        "message": "تحفظ آن رکھ کر براؤز کریں، یا پک موڈ سے کوئی عنصر چھپائیں۔"
+    },
+    "statsNoSites": {
+        "message": "ابھی تک کوئی چھپا ہوا عنصر نہیں ہے"
+    },
+    "statsSince": {
+        "message": "$1 سے"
+    },
+    "statsBaselineNote": {
+        "message": "ٹریکنگ شروع ہونے پر $1 عناصر پہلے ہی چھپائے جا چکے تھے۔"
+    },
+    "statsPrivacyNote": {
+        "message": "اعداد و شمار اسی ڈیوائس پر رہتے ہیں۔"
+    },
+    "statsClear": {
+        "message": "اعداد و شمار صاف کریں"
+    },
+    "statsClearConfirmTitle": {
+        "message": "کیا اعداد و شمار صاف کیے جائیں؟"
+    },
+    "statsClearConfirm": {
+        "message": "تمام اعداد و شمار اور چارٹس ری سیٹ ہو جائیں گے۔ آپ کے چھپائے گئے اشتہارات اور پریشان کن عناصر چھپے ہی رہیں گے۔ یہ عمل واپس نہیں ہو سکتا۔"
+    },
+    "statsClearCancel": {
+        "message": "منسوخ کریں"
+    },
+    "statsToday": {
+        "message": "آج"
+    },
+    "statsChartRange": {
+        "message": "چارٹ کی حد"
+    },
+    "statsInsightMore": {
+        "message": "پچھلے $2 دنوں کے مقابلے میں $1% زیادہ"
+    },
+    "statsInsightFewer": {
+        "message": "پچھلے $2 دنوں کے مقابلے میں $1% کم"
+    },
+    "statsInsightSame": {
+        "message": "پچھلے $1 دنوں کے تقریباً برابر"
+    },
+    "statsNoActivityPeriod": {
+        "message": "اس مدت میں کوئی سرگرمی نہیں ہوئی"
+    },
+    "statsRemovedTotal": {
+        "message": "ہٹائے گئے عناصر"
+    },
+    "statsSeriesHidden": {
+        "message": "آپ کے چھپائے گئے"
+    },
+    "statsSeriesCleaned": {
+        "message": "خودکار طور پر صاف کیے گئے"
+    },
+    "statsBarAria": {
+        "message": "$1 — کل $2 ($3 چھپائے گئے، $4 صاف کیے گئے)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "ویب سائٹس پر اشتہارات بلاک کرتا ہے۔ مقامی کاپی سے پیش کیا جاتا ہے جسے easylist.to کے خلاف چیک کیا جاتا ہے۔"
+    },
+    "panelRemoteBadge": {
+        "message": "ریموٹ"
+    },
+    "panelRemoteLoading": {
+        "message": "ریموٹ فہرست حاصل کی جا رہی ہے…"
+    },
+    "panelRemoteError": {
+        "message": "ریموٹ فہرست لوڈ کرنے میں ناکامی ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "ریموٹ · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "ریفریش کریں"
+    },
+    "filterPeterLoweName": {
+        "message": "Peter Lowe's Blocklist"
+    },
+    "filterPeterLoweDesc": {
+        "message": "اشتہارات اور ٹریکنگ سرورز۔ pgl.yoyo.org سے ریموٹلی منسلک۔"
+    },
+    "panelRemotePermission": {
+        "message": "اس فہرست کو لوڈ کرنے کے لیے $1 تک رسائی کی اجازت دیں"
+    },
+    "panelRemoteGrant": {
+        "message": "رسائی کی اجازت دیں"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Facebook، Instagram اور Messenger ٹریکرز۔ secure.fanboy.co.nz سے ریموٹلی منسلک۔"
+    },
+    "categorySocial": {
+        "message": "سوشل ٹولز"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "سوشل وجٹس، شیئر بٹنز اور ٹریکرز۔ easylist.to سے ریموٹلی منسلک۔"
+    },
+    "categoryOther": {
+        "message": "دیگر"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "تھرڈ پارٹی ویب فونٹس اور فونٹ فنگر پرنٹنگ۔ secure.fanboy.co.nz سے ریموٹلی منسلک۔"
+    },
+    "categoryVisual": {
+        "message": "بصری شور"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy's Annoyance List"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "کوکی نوٹسز، پاپ اپس اور دیگر غیر ضروری اوورلیز کو خاموشی سے چھپاتا ہے جو صفحے کو بوجھل بناتے اور راستے میں آتے ہیں۔"
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy's Cookie Monster List"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "کوکی رضامندی اور اجازت کے اوورلیز کو بلاک کرتا ہے۔ secure.fanboy.co.nz سے ریموٹلی منسلک۔"
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "مالویئر کی تقسیم اور نقصان دہ URLs۔ malware-filter.gitlab.io سے ریموٹلی منسلک۔"
+    },
+    "panelCheckUpdates": {
+        "message": "اپ ڈیٹس چیک کریں"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "اپ ڈیٹس چیک کی جا رہی ہیں…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "آپ کا سسٹم اپ ٹو ڈیٹ ہے"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "اپ ڈیٹ دستیاب ہے — فلٹرز ریفریش ہو گئے"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "اپ ڈیٹ چیک ناکام ہو گیا"
+    },
+    "panelAutoUpdates": {
+        "message": "فلٹر اپ ڈیٹ کریں"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "پس منظر میں تحفظ کے رولز اور فلٹر فہرستوں کو اپ ٹو ڈیٹ رکھتا ہے۔"
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "ڈیفالٹ"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 گھنٹے"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 گھنٹے"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 گھنٹے"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 گھنٹے"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 گھنٹہ"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "بند"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Badware risks"
+    },
+    "filterBadwareDesc": {
+        "message": "نقصان دہ ڈاؤن لوڈ اور پُرخطر سائٹس۔ مقامی کاپی سے پیش کیا جاتا ہے جسے uBlock Origin کے خلاف ریموٹلی چیک کیا جاتا ہے۔"
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "غیر ضروری URL پیرامیٹرز کو خودکار طور پر صاف کرتا ہے، جس سے لنکس زیادہ سادہ، قابلِ مطالعہ اور شیئر کرنے کے قابل بن جاتے ہیں۔ لنکس کو ری ڈائریکٹ یا نہیں چھپاتا۔ صرف غیر ضروری ? اور & پیرامیٹرز کو ہٹا کر زیادہ صاف ویب تجربہ فراہم کرتا ہے۔ کم بوجھ۔ صاف لنکس۔ زیادہ شفاف ویب۔"
+    },
+    "panelDandelionAttribution": {
+        "message": "Legitimate URL Shortener جیسی فلٹر فہرستیں adfilt ریپوزٹری میں برقرار رکھی جاتی ہیں۔"
+    },
+    "filterLanBlockName": {
+        "message": "Block Outsider Intrusion into LAN"
+    },
+    "filterLanBlockDesc": {
+        "message": "عوامی انٹرنیٹ سائٹس کو آپ کی مقامی LAN فائلوں میں کھوج لگانے سے روکتا ہے۔"
+    },
+    "panelUboAssetsAttribution": {
+        "message": "Block Outsider Intrusion into LAN جیسی فلٹر فہرستیں uBlock Origin کی uAssets ریپوزٹری میں برقرار رکھی جاتی ہیں۔"
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard Tracking Protection"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "مختلف آن لائن کاؤنٹرز اور ویب اینالیٹکس ٹولز کی جامع فہرست۔ آن لائن اپنی سرگرمیاں چھپانے اور ٹریکنگ سے بچنے کے لیے اسے استعمال کریں۔ مقامی کاپی سے پیش کیا جاتا ہے جسے AdGuard کے خلاف ریموٹلی چیک کیا جاتا ہے۔"
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "AdGuard Tracking Protection جیسی فلٹر فہرستیں AdGuard Filters Registry میں برقرار رکھی جاتی ہیں۔"
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL Tracking Filter"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "URLs سے ٹریکنگ پیرامیٹرز ہٹا کر پرائیویسی کو بہتر بناتا ہے۔ مقامی کاپی سے پیش کیا جاتا ہے جسے AdGuard کے خلاف ریموٹلی چیک کیا جاتا ہے۔"
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "URL Tracking Filter جیسی فلٹر فہرستیں AdGuard Filters Registry میں برقرار رکھی جاتی ہیں۔"
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard Email Tracking Protection"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "ای میلز میں ٹریکنگ پکسلز اور میل مہم کے ٹریکرز کو بلاک کرتا ہے۔ مقامی کاپی سے پیش کیا جاتا ہے؛ ریموٹ سورس صرف اس وقت چیک ہوتا ہے جب آپ ریفریش دباتے ہیں۔"
+    },
+    "panelTrusted": {
+        "message": "قابلِ اعتماد سائٹس"
+    },
+    "panelTrustedLede": {
+        "message": "ان سائٹس پر اشتہارات اور ٹریکرز کی اجازت ہے، بالکل ویسے ہی جیسے سائٹ کا منشا ہے۔"
+    },
+    "panelTrustedCount": {
+        "message": "قابلِ اعتماد سائٹس"
+    },
+    "panelTrustedNote": {
+        "message": "ٹول بار سے موقوف کی گئی سائٹس یہاں خودکار طور پر ظاہر ہوتی ہیں۔"
+    },
+    "panelNoTrusted": {
+        "message": "کوئی قابلِ اعتماد سائٹ نہیں ہے"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "ٹول بار سے کسی سائٹ کو موقوف کریں، یا نیچے ایک شامل کریں۔"
+    },
+    "panelTrustedResumeAll": {
+        "message": "سب دوبارہ شروع کریں"
+    },
+    "panelTrustedRemove": {
+        "message": "$1 ہٹائیں"
+    },
+    "panelAddTrustedTitle": {
+        "message": "سائٹ شامل کریں"
+    },
+    "panelTrustedModeSingle": {
+        "message": "ایک وقت میں ایک"
+    },
+    "panelTrustedModeBulk": {
+        "message": "فہرست پیسٹ کریں"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "شامل کریں"
+    },
+    "panelTrustedAddAll": {
+        "message": "سب شامل کریں"
+    },
+    "panelTrustedAdded": {
+        "message": "$1 شامل کر دی گئی"
+    },
+    "panelTrustedAlready": {
+        "message": "پہلے سے قابلِ اعتماد ہے"
+    },
+    "panelTrustedInvalid": {
+        "message": "example.com جیسی درست سائٹ درج کریں"
+    },
+    "panelTrustedLimitReached": {
+        "message": "$1 قابلِ اعتماد سائٹس کی حد مکمل ہو گئی"
+    },
+    "panelTrustedSingleHint": {
+        "message": "ڈومین درج کریں۔ وہاں فلٹرنگ فوراً بند ہو جاتی ہے۔"
+    },
+    "panelTrustedBulkHint": {
+        "message": "ہر سطر میں ایک سائٹ۔ کوماز بھی کام کرتے ہیں۔"
+    },
+    "panelTrustedInputLabel": {
+        "message": "سائٹ کا پتہ"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "سائٹس کے پتے، ہر سطر میں ایک"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "قابلِ اعتماد سائٹس"
+    },
+    "panelTrustedToggleOn": {
+        "message": "نیچے دی گئی سائٹس پر اشتہارات اور ٹریکرز کی اجازت ہے۔"
+    },
+    "panelTrustedToggleOff": {
+        "message": "محفوظ رکھی گئی ہیں لیکن لاگو نہیں ہیں۔ فلٹرنگ ہر جگہ چلتی ہے۔"
+    },
+    "panelTrustedListTitle": {
+        "message": "سائٹس کی فہرست"
+    },
+    "adblockTrustedOff": {
+        "message": "قابلِ اعتماد سائٹس بند ہیں"
+    },
+    "adblockTrustedEnable": {
+        "message": "قابلِ اعتماد سائٹس فعال کریں"
+    },
+    "filterPhishingName": {
+        "message": "Phishing URL Blocklist"
+    },
+    "filterPhishingDesc": {
+        "message": "فشنگ اور اسناد چرانے والی سائٹس کو بلاک کرتا ہے۔ مقامی کاپی سے پیش کیا جاتا ہے؛ ریموٹ سورس صرف اس وقت چیک ہوتا ہے جب آپ ریفریش دباتے ہیں۔"
+    },
+    "filterScamBlocklistName": {
+        "message": "Scam Blocklist by DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "فراڈ شاپنگ اور فشنگ سائٹس کو بلاک کرتا ہے۔ مقامی کاپی سے پیش کیا جاتا ہے؛ ریموٹ سورس صرف اس وقت چیک ہوتا ہے جب آپ ریفریش دباتے ہیں۔"
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Social Media"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "سوشل میڈیا وجٹس، شیئر بٹنز اور ٹریکرز کو بلاک کرتا ہے۔ مقامی کاپی سے پیش کیا جاتا ہے؛ ریموٹ سورس صرف اس وقت چیک ہوتا ہے جب آپ ریفریش دباتے ہیں۔"
+    },
+    "supportTitle": {
+        "message": "اس ایکسٹینشن کے پیچھے کی کہانی"
+    },
+    "supportDesc": {
+        "message": "ہائے، میں Buğra ہوں! میں آپ کے آن لائن وقت کو تھوڑا زیادہ صاف اور مرکوز بنانے کے لیے یہ ایکسٹینشن اکیلے تیار کر رہا ہوں۔ ابھی میں اپنے سب سے بڑے شوق کو جاری رکھنے کے لیے سخت محنت کر رہا ہوں: Arizona State University میں سافٹ ویئر انجینئرنگ کی تعلیم۔ اگر یہ ٹول آپ کے روزمرہ کے معمول کو تھوڑا آسان بناتا ہے، تو میری ٹیوشن فیس میں ایک چھوٹا سا تعاون اس پروجیکٹ کو بڑھانے اور مجھے اپنے ہدف تک پہنچنے میں بہت مدد دے گا۔ آپ کے تعاون کا بہت شکریہ!"
+    },
+    "supportDonate": {
+        "message": "پروجیکٹ میں تعاون کریں"
+    },
+    "supportScan": {
+        "message": "عطیہ دینے کے لیے QR کوڈ اسکین کریں"
+    },
+    "panelContextMenuTitle": {
+        "message": "رائٹ کلک مینو میں ODAK کے اختیارات شامل کریں"
+    },
+    "panelContextMenuDesc": {
+        "message": "صفحے پر رائٹ کلک کرنے پر ODAK کے فوری اقدامات دکھائیں۔"
+    },
+    "panelLongPressTitle": {
+        "message": "لانگ پریس پر ODAK بٹن دکھائیں"
+    },
+    "panelLongPressDesc": {
+        "message": "صفحے کے کسی خالی حصے پر دیر تک دبانے پر ODAK کے فوری اقدامات دکھائیں۔"
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - ایڈ بلاکر"
+    },
+    "contextMenuPauseSite": {
+        "message": "اس سائٹ پر موقوف کریں"
+    },
+    "contextMenuResumeSite": {
+        "message": "اس سائٹ پر فعال کریں"
+    },
+    "contextMenuHideAds": {
+        "message": "اشتہارات دستی طور پر چھپائیں"
+    },
+    "contextMenuPauseProtection": {
+        "message": "ODAK تحفظ موقوف کریں"
+    },
+    "contextMenuResumeProtection": {
+        "message": "ODAK تحفظ دوبارہ شروع کریں"
+    },
+    "contextMenuSettings": {
+        "message": "ODAK ترتیبات"
+    },
+    "panelAppearance": {
+        "message": "ظاہری شکل"
+    },
+    "panelThemeTitle": {
+        "message": "پینل تھیم"
+    },
+    "panelThemeDesc": {
+        "message": "منتخب کریں کہ ODAK پینل کیسا دکھائی دے۔ ڈیفالٹ آپ کے سسٹم کی ظاہری شکل کے مطابق چلتا ہے۔"
+    },
+    "panelThemeDefault": {
+        "message": "ڈیفالٹ"
+    },
+    "panelThemeLight": {
+        "message": "لائٹ"
+    },
+    "panelThemeDark": {
+        "message": "ڈارک"
+    },
+    "panelThemeBlack": {
+        "message": "بلیک"
+    },
+    "panelThemeWhite": {
+        "message": "وائٹ"
+    },
+    "panelThemePaper": {
+        "message": "پیپر - سیپیا"
+    },
+    "panelThemeBlueNight": {
+        "message": "بلیو نائٹ"
+    }
+}

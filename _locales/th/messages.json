@@ -1,0 +1,782 @@
+{
+    "menuKeys": {
+        "message": "ปุ่มลัด"
+    },
+    "keysTitle": {
+        "message": "แป้นพิมพ์ลัด"
+    },
+    "keysDescription": {
+        "message": "คลิกที่ปุ่มลัด แล้วกดปุ่มที่คุณต้องการใช้งาน"
+    },
+    "keysReset": {
+        "message": "รีเซ็ต"
+    },
+    "keysNote": {
+        "message": "ปุ่มลัดจะทำงานบนหน้าเว็บ และจะไม่ทำงานขณะที่คุณกำลังพิมพ์ในช่องกรอกข้อมูล"
+    },
+    "keysRecording": {
+        "message": "กดปุ่มผสม…"
+    },
+    "keysConflict": {
+        "message": "ปุ่มลัดนี้ถูกใช้งานอยู่แล้ว"
+    },
+    "keysSaved": {
+        "message": "บันทึกปุ่มลัดแล้ว"
+    },
+    "keysResetSuccess": {
+        "message": "คืนค่าปุ่มลัดเริ่มต้นแล้ว"
+    },
+    "shortcutTogglePickMode": {
+        "message": "สลับโหมดเลือกองค์ประกอบ"
+    },
+    "shortcutExitPickMode": {
+        "message": "ออกจากโหมดเลือกองค์ประกอบ"
+    },
+    "shortcutUndoLast": {
+        "message": "เลิกทำรายการล่าสุด"
+    },
+    "shortcutRestoreAll": {
+        "message": "กู้คืนทั้งหมด"
+    },
+    "extName": {
+        "message": "โปรแกรมบล็อกโฆษณา ODAK"
+    },
+    "extDesc": {
+        "message": "บล็อกโฆษณา ตัวติดตาม และภัยคุกคามออนไลน์ ซ่อนองค์ประกอบที่รบกวนสมาธิ เพื่อประสบการณ์เว็บที่สะอาด ปลอดภัย และสงบยิ่งขึ้น"
+    },
+    "tagline": {
+        "message": "โฟกัสกับสิ่งที่สำคัญ"
+    },
+    "pickModeTitle": {
+        "message": "โหมดเลือกองค์ประกอบ"
+    },
+    "pickModeInactive": {
+        "message": "วางเมาส์เหนือองค์ประกอบเพื่อซ่อน"
+    },
+    "pickModeActive": {
+        "message": "คลิกองค์ประกอบใดก็ได้เพื่อลบออก"
+    },
+    "pickHintInactive": {
+        "message": "คลิกปุ่มสลับเพื่อเริ่มซ่อนสิ่งรบกวน"
+    },
+    "pickHintActive": {
+        "message": "วางเมาส์เพื่อเลือก • คลิกเพื่อลบออก • กด Esc เพื่อหยุด"
+    },
+    "pickHintRestricted": {
+        "message": "ไม่สามารถใช้งานได้บนหน้านี้"
+    },
+    "pickStatusRestricted": {
+        "message": "ไปที่หน้าเว็บปกติ"
+    },
+    "statsLabel": {
+        "message": "ซ่อนบนหน้านี้แล้ว"
+    },
+    "badgeInactive": {
+        "message": "ปิดใช้งาน"
+    },
+    "badgeActive": {
+        "message": "เปิดใช้งาน"
+    },
+    "btnUndo": {
+        "message": "เลิกทำล่าสุด"
+    },
+    "btnRestore": {
+        "message": "กู้คืนทั้งหมด"
+    },
+    "btnDone": {
+        "message": "เสร็จสิ้น (Esc)"
+    },
+    "footerText": {
+        "message": "กด Esc เพื่อออกจากโหมดเลือกองค์ประกอบ"
+    },
+    "footerTextShortcut": {
+        "message": "กด $1 เพื่อออกจากโหมดเลือกองค์ประกอบ"
+    },
+    "barHidden": {
+        "message": "ซ่อนแล้ว:"
+    },
+    "settings": {
+        "message": "การตั้งค่า"
+    },
+    "menuHome": {
+        "message": "การควบคุม"
+    },
+    "menuAboutUs": {
+        "message": "เกี่ยวกับเรา"
+    },
+    "menuDonate": {
+        "message": "บริจาค"
+    },
+    "aboutTitle": {
+        "message": "เกี่ยวกับเรา"
+    },
+    "aboutTagline": {
+        "message": "โฟกัสอย่างแท้จริง ไร้สิ่งรบกวน"
+    },
+    "aboutDesc": {
+        "message": "บล็อกโฆษณา ตัวติดตาม และภัยคุกคามออนไลน์ ซ่อนองค์ประกอบที่รบกวนสมาธิ เพื่อประสบการณ์เว็บที่สะอาด ปลอดภัย และสงบยิ่งขึ้น"
+    },
+    "aboutFeature1": {
+        "message": "ซ่อนองค์ประกอบได้ทันที"
+    },
+    "aboutFeature2": {
+        "message": "ความเป็นส่วนตัว 100% ไม่มีการติดตาม"
+    },
+    "aboutFeature3": {
+        "message": "เร็วเป็นพิเศษและน้ำหนักเบา"
+    },
+    "aboutVersion": {
+        "message": "เวอร์ชัน"
+    },
+    "donateTitle": {
+        "message": "สนับสนุนเรา"
+    },
+    "donateSubtitle": {
+        "message": "ช่วยทำให้เครื่องมือนี้ใช้งานได้ฟรีและไม่มีโฆษณา"
+    },
+    "donateDesc": {
+        "message": "หากคุณชอบใช้งาน Distraction Hider โปรดพิจารณาสนับสนุนการพัฒนาต่อไป ทุกการสนับสนุนช่วยให้โปรเจกต์เดินหน้าต่อได้!"
+    },
+    "donateCoffee": {
+        "message": "Buy Me a Coffee"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "ให้คะแนนและรีวิว"
+    },
+    "btnBack": {
+        "message": "กลับ"
+    },
+    "menuSites": {
+        "message": "เว็บไซต์"
+    },
+    "sitesTotalHidden": {
+        "message": "ซ่อนทั้งหมด"
+    },
+    "clearAll": {
+        "message": "ล้างทั้งหมด"
+    },
+    "sitesEmpty": {
+        "message": "ไม่มีรายการที่ถูกซ่อนในเว็บไซต์ใดๆ"
+    },
+    "siteHiddenCount": {
+        "message": "ซ่อนแล้ว $1 รายการ"
+    },
+    "clearSite": {
+        "message": "ล้าง $1"
+    },
+    "adblockTitle": {
+        "message": "การบล็อกโฆษณา"
+    },
+    "adblockActive": {
+        "message": "บล็อกโฆษณาและตัวติดตามแล้ว"
+    },
+    "adblockInactive": {
+        "message": "ปิดอยู่ — อนุญาตโฆษณาและตัวติดตาม"
+    },
+    "adblockPaused": {
+        "message": "หยุดชั่วคราวบนเว็บไซต์นี้"
+    },
+    "adblockPause": {
+        "message": "หยุดชั่วคราวบนเว็บไซต์นี้"
+    },
+    "adblockResume": {
+        "message": "กลับมาใช้งานบนเว็บไซต์นี้"
+    },
+    "aboutFeature4": {
+        "message": "บล็อกโฆษณาและตัวติดตามเป็นค่าเริ่มต้น"
+    },
+    "adblockManage": {
+        "message": "จัดการตัวกรอง"
+    },
+    "panelTitle": {
+        "message": "แผงควบคุม"
+    },
+    "panelGeneral": {
+        "message": "ทั่วไป"
+    },
+    "panelFilters": {
+        "message": "ตัวกรอง"
+    },
+    "panelAbout": {
+        "message": "เกี่ยวกับ"
+    },
+    "panelSupport": {
+        "message": "สนับสนุน"
+    },
+    "panelOn": {
+        "message": "เปิดการป้องกัน"
+    },
+    "panelOff": {
+        "message": "ปิดการป้องกัน"
+    },
+    "panelProtectionTitle": {
+        "message": "การบล็อกโฆษณา"
+    },
+    "panelProtectionDesc": {
+        "message": "บล็อกโฆษณาและตัวติดตามในทุกเว็บไซต์"
+    },
+    "panelActiveLists": {
+        "message": "รายการที่ใช้งานอยู่"
+    },
+    "panelPausedCount": {
+        "message": "เว็บไซต์ที่หยุดชั่วคราว"
+    },
+    "panelPausedSites": {
+        "message": "เว็บไซต์ที่หยุดชั่วคราว"
+    },
+    "panelPausedDesc": {
+        "message": "การบล็อกโฆษณาปิดอยู่บนเว็บไซต์เหล่านี้ ส่วนที่เหลือยังคงได้รับการป้องกัน"
+    },
+    "panelNoPaused": {
+        "message": "ไม่มีเว็บไซต์ที่หยุดชั่วคราว"
+    },
+    "panelResumeAll": {
+        "message": "กลับมาใช้งานทั้งหมด"
+    },
+    "panelResume": {
+        "message": "กลับมาใช้งาน"
+    },
+    "panelFiltersDesc": {
+        "message": "กฎตัวกรองที่ทำงานในระดับเบราว์เซอร์โดยตรง ไม่มีการดาวน์โหลดข้อมูล"
+    },
+    "panelFiltersNote": {
+        "message": "การเปลี่ยนแปลงมีผลทันที การปิดรายการจะหยุดกฎเครือข่ายของรายการนั้นเท่านั้น อย่างอื่นไม่เปลี่ยนแปลง"
+    },
+    "panelFiltersSummary": {
+        "message": "ใช้งาน $1 จาก $2 รายการ · $3 โดเมน · $4 กฎ"
+    },
+    "panelDomains": {
+        "message": "$1 โดเมน"
+    },
+    "panelRecommended": {
+        "message": "แนะนำ"
+    },
+    "panelVersion": {
+        "message": "เวอร์ชัน"
+    },
+    "panelAboutDesc": {
+        "message": "เว็บที่สงบขึ้น โหมดเลือกองค์ประกอบซ่อนสิ่งรบกวน ส่วนการบล็อกโฆษณาลบโฆษณาและตัวติดตาม"
+    },
+    "panelFeature1Title": {
+        "message": "การบล็อกระดับเบราว์เซอร์"
+    },
+    "panelFeature1Desc": {
+        "message": "กฎทำงานภายในเบราว์เซอร์ ไม่ใช่สคริปต์บนทุกหน้าเว็บ"
+    },
+    "panelFeature2Title": {
+        "message": "ไม่มีการดาวน์โหลด"
+    },
+    "panelFeature2Desc": {
+        "message": "รายการตัวกรองมาพร้อมส่วนขยาย ไม่มีบัญชี ไม่มีค่าสมัครสมาชิก"
+    },
+    "panelFeature3Title": {
+        "message": "เป็นส่วนตัวตั้งแต่ต้น"
+    },
+    "panelFeature3Desc": {
+        "message": "ไม่มีการส่งข้อมูลสถิติการใช้งาน ไม่มีการรายงานประวัติการท่องเว็บของคุณ"
+    },
+    "panelAttributionTitle": {
+        "message": "ข้อมูลตัวกรอง"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy ดูแลโดยผู้เขียน EasyList และรวมไว้ในรูปแบบที่เบราว์เซอร์รองรับโดยตรง เผยแพร่ภายใต้สัญญาอนุญาต CC BY-SA 3.0 / GPLv3"
+    },
+    "categoryAds": {
+        "message": "โฆษณา"
+    },
+    "categorySecurity": {
+        "message": "ความปลอดภัย"
+    },
+    "categoryRegional": {
+        "message": "ภูมิภาคและภาษา"
+    },
+    "filterAdsName": {
+        "message": "โฆษณา ODAK"
+    },
+    "filterAdsDesc": {
+        "message": "เครือข่ายโฆษณาแบนเนอร์ วิดีโอ และโฆษณาเนทีฟ"
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "ตัวติดตาม ระบบวิเคราะห์ และบันทึกเซสชัน ดูแลโดยผู้เขียน EasyList"
+    },
+    "filterMobileName": {
+        "message": "โฆษณาบนมือถือ"
+    },
+    "filterMobileDesc": {
+        "message": "SDK โฆษณาในแอปและเครือข่ายตัวกลางโฆษณา"
+    },
+    "filterRiskyName": {
+        "message": "ป๊อปอัปและโฆษณาเสี่ยงภัย"
+    },
+    "filterRiskyDesc": {
+        "message": "ป๊อปอันเดอร์ การแจ้งเตือนพุชที่รบกวน และเครือข่ายโฆษณาคุณภาพต่ำ"
+    },
+    "categoryPrivacy": {
+        "message": "ความเป็นส่วนตัว"
+    },
+    "panelRules": {
+        "message": "$1 กฎ"
+    },
+    "panelSearchPlaceholder": {
+        "message": "ค้นหารายการ…"
+    },
+    "panelNoMatches": {
+        "message": "ไม่มีรายการที่ตรงกับการค้นหาของคุณ"
+    },
+    "panelForYourLanguage": {
+        "message": "สำหรับภาษาของคุณ"
+    },
+    "filterRegionalDesc": {
+        "message": "รายการบล็อกโฆษณาและตัวติดตามเฉพาะภูมิภาคสำหรับ $1"
+    },
+    "panelRegionalAttribution": {
+        "message": "รายการเฉพาะภูมิภาคแปลงมาจากคอลเลกชัน regions ของ uBlock Origin"
+    },
+    "panelStatistics": {
+        "message": "สถิติ"
+    },
+    "statsLede": {
+        "message": "บันทึกเงียบๆ ของสิ่งที่คุณได้เคลียร์ออกไป"
+    },
+    "statsHiddenTotal": {
+        "message": "องค์ประกอบที่ซ่อน"
+    },
+    "statsActiveDays": {
+        "message": "วันที่ใช้งาน"
+    },
+    "statsSites": {
+        "message": "เว็บไซต์ที่เคลียร์แล้ว"
+    },
+    "statsRange": {
+        "message": "$1 วันที่ผ่านมา"
+    },
+    "statsPeriodTotal": {
+        "message": "รวม $1"
+    },
+    "statsDailyAverage": {
+        "message": "$1 ต่อวัน"
+    },
+    "statsTopSites": {
+        "message": "เว็บไซต์ยอดนิยม"
+    },
+    "statsNoActivity": {
+        "message": "ยังไม่มีกิจกรรม"
+    },
+    "statsNoActivityHint": {
+        "message": "ท่องเว็บโดยเปิดการป้องกัน หรือซ่อนองค์ประกอบด้วยโหมดเลือกองค์ประกอบ"
+    },
+    "statsNoSites": {
+        "message": "ยังไม่มีองค์ประกอบที่ถูกซ่อน"
+    },
+    "statsSince": {
+        "message": "ตั้งแต่ $1"
+    },
+    "statsBaselineNote": {
+        "message": "มีองค์ประกอบ $1 รายการถูกซ่อนอยู่แล้วเมื่อเริ่มการติดตาม"
+    },
+    "statsPrivacyNote": {
+        "message": "ข้อมูลสถิติถูกเก็บไว้บนอุปกรณ์นี้เท่านั้น"
+    },
+    "statsClear": {
+        "message": "ล้างสถิติ"
+    },
+    "statsClearConfirmTitle": {
+        "message": "ล้างสถิติหรือไม่?"
+    },
+    "statsClearConfirm": {
+        "message": "สถิติและแผนภูมิทั้งหมดจะถูกรีเซ็ต โฆษณาและองค์ประกอบที่รบกวนสมาธิที่คุณซ่อนไว้จะยังคงถูกซ่อนอยู่ การดำเนินการนี้ไม่สามารถย้อนกลับได้"
+    },
+    "statsClearCancel": {
+        "message": "ยกเลิก"
+    },
+    "statsToday": {
+        "message": "วันนี้"
+    },
+    "statsChartRange": {
+        "message": "ช่วงเวลาของแผนภูมิ"
+    },
+    "statsInsightMore": {
+        "message": "มากกว่า $2 วันที่ผ่านมา $1%"
+    },
+    "statsInsightFewer": {
+        "message": "น้อยกว่า $2 วันที่ผ่านมา $1%"
+    },
+    "statsInsightSame": {
+        "message": "ใกล้เคียงกับ $1 วันที่ผ่านมา"
+    },
+    "statsNoActivityPeriod": {
+        "message": "ไม่มีกิจกรรมในช่วงเวลานี้"
+    },
+    "statsRemovedTotal": {
+        "message": "องค์ประกอบที่ถูกลบ"
+    },
+    "statsSeriesHidden": {
+        "message": "ซ่อนโดยคุณ"
+    },
+    "statsSeriesCleaned": {
+        "message": "ลบออกอัตโนมัติ"
+    },
+    "statsBarAria": {
+        "message": "$1 — รวม $2 (ซ่อน $3, ลบอัตโนมัติ $4)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "บล็อกโฆษณาในเว็บไซต์ต่างๆ ใช้สำเนาในเครื่องและตรวจสอบกับ easylist.to"
+    },
+    "panelRemoteBadge": {
+        "message": "ระยะไกล"
+    },
+    "panelRemoteLoading": {
+        "message": "กำลังดึงรายการจากระยะไกล…"
+    },
+    "panelRemoteError": {
+        "message": "โหลดรายการจากระยะไกลไม่สำเร็จ ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "ระยะไกล · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "รีเฟรช"
+    },
+    "filterPeterLoweName": {
+        "message": "Peter Lowe's Blocklist"
+    },
+    "filterPeterLoweDesc": {
+        "message": "เซิร์ฟเวอร์โฆษณาและตัวติดตาม เชื่อมต่อจากระยะไกลที่ pgl.yoyo.org"
+    },
+    "panelRemotePermission": {
+        "message": "อนุญาตการเข้าถึง $1 เพื่อโหลดรายการนี้"
+    },
+    "panelRemoteGrant": {
+        "message": "อนุญาตการเข้าถึง"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "ตัวติดตามของ Facebook, Instagram และ Messenger เชื่อมต่อจากระยะไกลที่ secure.fanboy.co.nz"
+    },
+    "categorySocial": {
+        "message": "เครื่องมือโซเชียล"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "วิดเจ็ตโซเชียล ปุ่มแชร์ และตัวติดตาม เชื่อมต่อจากระยะไกลที่ easylist.to"
+    },
+    "categoryOther": {
+        "message": "อื่นๆ"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "เว็บฟอนต์จากบุคคลที่สามและการตรวจลายนิ้วมือฟอนต์ เชื่อมต่อจากระยะไกลที่ secure.fanboy.co.nz"
+    },
+    "categoryVisual": {
+        "message": "ความรกทางสายตา"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy's Annoyance List"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "ซ่อนประกาศคุกกี้ ป๊อปอัป และหน้าต่างซ้อนทับที่ไม่จำเป็นอย่างเงียบๆ เพื่อไม่ให้หน้าเว็บรกและขวางการใช้งาน"
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy's Cookie Monster List"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "บล็อกหน้าต่างขอความยินยอมและขออนุญาตคุกกี้ เชื่อมต่อจากระยะไกลที่ secure.fanboy.co.nz"
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "การแจกจ่ายมัลแวร์และ URL ที่เป็นอันตราย เชื่อมต่อจากระยะไกลที่ malware-filter.gitlab.io"
+    },
+    "panelCheckUpdates": {
+        "message": "ตรวจสอบการอัปเดต"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "กำลังตรวจสอบการอัปเดต…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "คุณใช้งานเวอร์ชันล่าสุดอยู่แล้ว"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "มีอัปเดตใหม่ — รีเฟรชตัวกรองแล้ว"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "ตรวจสอบการอัปเดตไม่สำเร็จ"
+    },
+    "panelAutoUpdates": {
+        "message": "อัปเดตตัวกรอง"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "อัปเดตกฎการป้องกันและรายการตัวกรองในเบื้องหลังให้ทันสมัยอยู่เสมอ"
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "ค่าเริ่มต้น"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 ชั่วโมง"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 ชั่วโมง"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 ชั่วโมง"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 ชั่วโมง"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 ชั่วโมง"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "ปิด"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Badware risks"
+    },
+    "filterBadwareDesc": {
+        "message": "เว็บไซต์ดาวน์โหลดที่เป็นอันตรายและเว็บไซต์ที่มีความเสี่ยง ใช้สำเนาในเครื่องและตรวจสอบกับ uBlock Origin จากระยะไกล"
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "ล้างพารามิเตอร์ URL ที่ไม่จำเป็นโดยอัตโนมัติ ทำให้ลิงก์เรียบง่าย อ่านง่าย และแชร์ได้สะดวกขึ้น ไม่มีการเปลี่ยนเส้นทางหรือซ่อนลิงก์ มอบประสบการณ์เว็บที่สะอาดขึ้นโดยลบเฉพาะพารามิเตอร์ ? และ & ที่ไม่จำเป็น ลดความรก ลิงก์สะอาดขึ้น เว็บโปร่งใสยิ่งขึ้น"
+    },
+    "panelDandelionAttribution": {
+        "message": "รายการตัวกรองอย่างเช่น Legitimate URL Shortener ดูแลรักษาอยู่ในคลังเก็บ adfilt"
+    },
+    "filterLanBlockName": {
+        "message": "Block Outsider Intrusion into LAN"
+    },
+    "filterLanBlockDesc": {
+        "message": "ป้องกันไม่ให้เว็บไซต์บนอินเทอร์เน็ตสาธารณะเข้าถึงไฟล์ในเครือข่าย LAN ภายในของคุณ"
+    },
+    "panelUboAssetsAttribution": {
+        "message": "รายการตัวกรองอย่างเช่น Block Outsider Intrusion into LAN ดูแลรักษาอยู่ในคลังเก็บ uAssets ของ uBlock Origin"
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard Tracking Protection"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "รายการตัวนับออนไลน์และเครื่องมือวิเคราะห์เว็บที่ครอบคลุม ใช้เพื่อซ่อนกิจกรรมออนไลน์ของคุณและหลีกเลี่ยงการติดตาม ใช้สำเนาในเครื่องและตรวจสอบกับ AdGuard จากระยะไกล"
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "รายการตัวกรองอย่างเช่น AdGuard Tracking Protection ดูแลรักษาอยู่ใน AdGuard Filters Registry"
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL Tracking Filter"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "เพิ่มความเป็นส่วนตัวด้วยการลบพารามิเตอร์ติดตามออกจาก URL ใช้สำเนาในเครื่องและตรวจสอบกับ AdGuard จากระยะไกล"
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "รายการตัวกรองอย่างเช่น URL Tracking Filter ดูแลรักษาอยู่ใน AdGuard Filters Registry"
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard Email Tracking Protection"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "บล็อกพิกเซลติดตามและตัวติดตามแคมเปญในอีเมล ใช้สำเนาในเครื่อง โดยจะตรวจสอบแหล่งข้อมูลระยะไกลเฉพาะเมื่อคุณกดรีเฟรช"
+    },
+    "panelTrusted": {
+        "message": "เว็บไซต์ที่เชื่อถือได้"
+    },
+    "panelTrustedLede": {
+        "message": "อนุญาตให้แสดงโฆษณาและตัวติดตามบนเว็บไซต์เหล่านี้ตามที่เว็บไซต์กำหนด"
+    },
+    "panelTrustedCount": {
+        "message": "เว็บไซต์ที่เชื่อถือได้"
+    },
+    "panelTrustedNote": {
+        "message": "เว็บไซต์ที่หยุดชั่วคราวจากแถบเครื่องมือจะมาปรากฏที่นี่โดยอัตโนมัติ"
+    },
+    "panelNoTrusted": {
+        "message": "ไม่มีเว็บไซต์ที่เชื่อถือได้"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "หยุดชั่วคราวบนเว็บไซต์จากแถบเครื่องมือ หรือเพิ่มด้านล่าง"
+    },
+    "panelTrustedResumeAll": {
+        "message": "กลับมาใช้งานทั้งหมด"
+    },
+    "panelTrustedRemove": {
+        "message": "ลบ $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "เพิ่มเว็บไซต์"
+    },
+    "panelTrustedModeSingle": {
+        "message": "ทีละรายการ"
+    },
+    "panelTrustedModeBulk": {
+        "message": "วางรายการ"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "เพิ่ม"
+    },
+    "panelTrustedAddAll": {
+        "message": "เพิ่มทั้งหมด"
+    },
+    "panelTrustedAdded": {
+        "message": "เพิ่ม $1 แล้ว"
+    },
+    "panelTrustedAlready": {
+        "message": "อยู่ในรายการที่เชื่อถือได้แล้ว"
+    },
+    "panelTrustedInvalid": {
+        "message": "ป้อนเว็บไซต์ที่ถูกต้อง เช่น example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "ถึงขีดจำกัด $1 เว็บไซต์ที่เชื่อถือได้แล้ว"
+    },
+    "panelTrustedSingleHint": {
+        "message": "ป้อนโดเมน การกรองจะปิดลงที่นั่นทันที"
+    },
+    "panelTrustedBulkHint": {
+        "message": "หนึ่งเว็บไซต์ต่อหนึ่งบรรทัด ใช้เครื่องหมายจุลภาคคั่นก็ได้"
+    },
+    "panelTrustedInputLabel": {
+        "message": "ที่อยู่เว็บไซต์"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "ที่อยู่เว็บไซต์ หนึ่งรายการต่อหนึ่งบรรทัด"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "เว็บไซต์ที่เชื่อถือได้"
+    },
+    "panelTrustedToggleOn": {
+        "message": "อนุญาตโฆษณาและตัวติดตามบนเว็บไซต์ด้านล่าง"
+    },
+    "panelTrustedToggleOff": {
+        "message": "เก็บรายการไว้แต่ยังไม่บังคับใช้ การกรองทำงานในทุกที่"
+    },
+    "panelTrustedListTitle": {
+        "message": "รายการเว็บไซต์"
+    },
+    "adblockTrustedOff": {
+        "message": "เว็บไซต์ที่เชื่อถือได้ปิดอยู่"
+    },
+    "adblockTrustedEnable": {
+        "message": "เปิดใช้งานเว็บไซต์ที่เชื่อถือได้"
+    },
+    "filterPhishingName": {
+        "message": "Phishing URL Blocklist"
+    },
+    "filterPhishingDesc": {
+        "message": "บล็อกเว็บไซต์ฟิชชิงและเว็บไซต์ขโมยข้อมูลรับรอง ใช้สำเนาในเครื่อง โดยจะตรวจสอบแหล่งข้อมูลระยะไกลเฉพาะเมื่อคุณกดรีเฟรช"
+    },
+    "filterScamBlocklistName": {
+        "message": "Scam Blocklist by DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "บล็อกเว็บไซต์หลอกลวงซื้อของและฟิชชิง ใช้สำเนาในเครื่อง โดยจะตรวจสอบแหล่งข้อมูลระยะไกลเฉพาะเมื่อคุณกดรีเฟรช"
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Social Media"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "บล็อกวิดเจ็ตโซเชียลมีเดีย ปุ่มแชร์ และตัวติดตาม ใช้สำเนาในเครื่อง โดยจะตรวจสอบแหล่งข้อมูลระยะไกลเฉพาะเมื่อคุณกดรีเฟรช"
+    },
+    "supportTitle": {
+        "message": "เรื่องราวเบื้องหลังส่วนขยายนี้"
+    },
+    "supportDesc": {
+        "message": "สวัสดี ผมชื่อ Buğra! ผมกำลังสร้างส่วนขยายนี้ด้วยตัวเองเพื่อช่วยให้เวลาออนไลน์ของคุณสะอาดและมีสมาธิมากขึ้น ตอนนี้ผมกำลังทุ่มเททำตามความฝันสูงสุด นั่นคือการเรียนวิศวกรรมซอฟต์แวร์ที่ Arizona State University หากเครื่องมือนี้ช่วยให้กิจวัตรประจำวันของคุณง่ายขึ้นเล็กน้อย การสนับสนุนเล็กๆ น้อยๆ เพื่อเป็นค่าเล่าเรียนของผมจะช่วยหล่อเลี้ยงโปรเจกต์นี้ให้เติบโตและพาผมไปถึงเป้าหมายได้มากเลย ขอบคุณมากๆ สำหรับการสนับสนุนครับ!"
+    },
+    "supportDonate": {
+        "message": "สนับสนุนโปรเจกต์"
+    },
+    "supportScan": {
+        "message": "สแกนคิวอาร์โค้ดเพื่อบริจาค"
+    },
+    "panelContextMenuTitle": {
+        "message": "เพิ่มตัวเลือก ODAK ในเมนูคลิกขวา"
+    },
+    "panelContextMenuDesc": {
+        "message": "แสดงการทำงานด่วนของ ODAK เมื่อคุณคลิกขวาบนหน้าเว็บ"
+    },
+    "panelLongPressTitle": {
+        "message": "แสดงปุ่ม ODAK เมื่อกดค้าง"
+    },
+    "panelLongPressDesc": {
+        "message": "แสดงการทำงานด่วนของ ODAK เมื่อคุณกดค้างบนพื้นที่ว่างของหน้าเว็บ"
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - ตัวบล็อกโฆษณา"
+    },
+    "contextMenuPauseSite": {
+        "message": "หยุดชั่วคราวบนเว็บไซต์นี้"
+    },
+    "contextMenuResumeSite": {
+        "message": "เปิดใช้งานบนเว็บไซต์นี้"
+    },
+    "contextMenuHideAds": {
+        "message": "ซ่อนโฆษณาด้วยตนเอง"
+    },
+    "contextMenuPauseProtection": {
+        "message": "หยุดการป้องกันของ ODAK ชั่วคราว"
+    },
+    "contextMenuResumeProtection": {
+        "message": "กลับมาป้องกันของ ODAK ต่อ"
+    },
+    "contextMenuSettings": {
+        "message": "การตั้งค่า ODAK"
+    },
+    "panelAppearance": {
+        "message": "รูปลักษณ์"
+    },
+    "panelThemeTitle": {
+        "message": "ธีมของแผงควบคุม"
+    },
+    "panelThemeDesc": {
+        "message": "เลือกรูปแบบการแสดงผลของแผง ODAK ค่าเริ่มต้นจะอิงตามธีมระบบของคุณ"
+    },
+    "panelThemeDefault": {
+        "message": "ค่าเริ่มต้น"
+    },
+    "panelThemeLight": {
+        "message": "สว่าง"
+    },
+    "panelThemeDark": {
+        "message": "มืด"
+    },
+    "panelThemeBlack": {
+        "message": "ดำสนิท"
+    },
+    "panelThemeWhite": {
+        "message": "ขาว"
+    },
+    "panelThemePaper": {
+        "message": "กระดาษ - ซีเปีย"
+    },
+    "panelThemeBlueNight": {
+        "message": "ราตรีสีน้ำเงิน"
+    }
+}

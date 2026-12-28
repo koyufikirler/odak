@@ -1,0 +1,782 @@
+{
+    "menuKeys": {
+        "message": "کلیدها"
+    },
+    "keysTitle": {
+        "message": "میان‌برهای صفحه‌کلید"
+    },
+    "keysDescription": {
+        "message": "روی یک میان‌بر کلیک کنید و سپس کلیدهای موردنظرتان را فشار دهید."
+    },
+    "keysReset": {
+        "message": "بازنشانی"
+    },
+    "keysNote": {
+        "message": "میان‌برها در صفحات وب کار می‌کنند و هنگام تایپ کردن در یک کادر اجرا نمی‌شوند."
+    },
+    "keysRecording": {
+        "message": "ترکیب کلید را فشار دهید…"
+    },
+    "keysConflict": {
+        "message": "این میان‌بر در حال حاضر استفاده می‌شود."
+    },
+    "keysSaved": {
+        "message": "میان‌بر ذخیره شد."
+    },
+    "keysResetSuccess": {
+        "message": "میان‌برهای پیش‌فرض بازگردانی شدند."
+    },
+    "shortcutTogglePickMode": {
+        "message": "تغییر وضعیت حالت انتخاب"
+    },
+    "shortcutExitPickMode": {
+        "message": "خروج از حالت انتخاب"
+    },
+    "shortcutUndoLast": {
+        "message": "واگرد آخرین مورد"
+    },
+    "shortcutRestoreAll": {
+        "message": "بازیابی همه"
+    },
+    "extName": {
+        "message": "مسدودکننده تبلیغات ODAK"
+    },
+    "extDesc": {
+        "message": "تبلیغات، ردیاب‌ها و تهدیدهای آنلاین را مسدود کنید. عناصر مزاحم را پنهان کنید تا تجربه‌ای تمیزتر، امن‌تر و آرام‌تر در وب داشته باشید."
+    },
+    "tagline": {
+        "message": "روی چیزهای مهم تمرکز کنید"
+    },
+    "pickModeTitle": {
+        "message": "حالت انتخاب"
+    },
+    "pickModeInactive": {
+        "message": "نشانگر را روی عناصر ببرید تا پنهان شوند"
+    },
+    "pickModeActive": {
+        "message": "روی هر عنصر کلیک کنید تا محو شود"
+    },
+    "pickHintInactive": {
+        "message": "برای شروع پنهان‌سازی موارد مزاحم، کلید تغییر وضعیت را بزنید"
+    },
+    "pickHintActive": {
+        "message": "نگه‌داشتن نشانگر برای انتخاب • کلیک برای محو کردن • Esc برای توقف"
+    },
+    "pickHintRestricted": {
+        "message": "در این صفحه در دسترس نیست"
+    },
+    "pickStatusRestricted": {
+        "message": "به یک صفحه وب معمولی بروید"
+    },
+    "statsLabel": {
+        "message": "پنهان‌شده در صفحه"
+    },
+    "badgeInactive": {
+        "message": "غیرفعال"
+    },
+    "badgeActive": {
+        "message": "فعال"
+    },
+    "btnUndo": {
+        "message": "واگرد آخرین مورد"
+    },
+    "btnRestore": {
+        "message": "بازیابی همه"
+    },
+    "btnDone": {
+        "message": "انجام شد (Esc)"
+    },
+    "footerText": {
+        "message": "برای خروج از حالت انتخاب، کلید Esc را فشار دهید"
+    },
+    "footerTextShortcut": {
+        "message": "برای خروج از حالت انتخاب، $1 را فشار دهید"
+    },
+    "barHidden": {
+        "message": "پنهان‌شده:"
+    },
+    "settings": {
+        "message": "تنظیمات"
+    },
+    "menuHome": {
+        "message": "کنترل‌ها"
+    },
+    "menuAboutUs": {
+        "message": "درباره ما"
+    },
+    "menuDonate": {
+        "message": "حمایت مالی"
+    },
+    "aboutTitle": {
+        "message": "درباره ما"
+    },
+    "aboutTagline": {
+        "message": "تمرکز خالص، بدون حواس‌پرتی"
+    },
+    "aboutDesc": {
+        "message": "تبلیغات، ردیاب‌ها و تهدیدهای آنلاین را مسدود کنید. عناصر مزاحم را پنهان کنید تا تجربه‌ای تمیزتر، امن‌تر و آرام‌تر در وب داشته باشید."
+    },
+    "aboutFeature1": {
+        "message": "محو شدن فوری عناصر"
+    },
+    "aboutFeature2": {
+        "message": "۱۰۰٪ خصوصی، بدون ردیابی"
+    },
+    "aboutFeature3": {
+        "message": "فوق‌العاده سریع و سبک"
+    },
+    "aboutVersion": {
+        "message": "نسخه"
+    },
+    "donateTitle": {
+        "message": "حمایت از ما"
+    },
+    "donateSubtitle": {
+        "message": "به رایگان و بدون تبلیغ ماندن این ابزار کمک کنید"
+    },
+    "donateDesc": {
+        "message": "اگر از استفاده از مسدودکننده موارد مزاحم لذت می‌برید، حمایت از توسعه آینده آن را در نظر بگیرید. هر مشارکتی به ادامه این مسیر کمک می‌کند!"
+    },
+    "donateCoffee": {
+        "message": "یک قهوه برام بخر (Buy Me a Coffee)"
+    },
+    "donateSponsors": {
+        "message": "حامیان گیت‌هاب (GitHub Sponsors)"
+    },
+    "donatePatreon": {
+        "message": "پاترئون (Patreon)"
+    },
+    "donateOpenCollective": {
+        "message": "اوپن کالکتیو (Open Collective)"
+    },
+    "donateReview": {
+        "message": "امتیاز و دیدگاه"
+    },
+    "btnBack": {
+        "message": "بازگشت"
+    },
+    "menuSites": {
+        "message": "سایت‌ها"
+    },
+    "sitesTotalHidden": {
+        "message": "مجموع پنهان‌شده‌ها"
+    },
+    "clearAll": {
+        "message": "پاک کردن همه"
+    },
+    "sitesEmpty": {
+        "message": "هیچ مورد پنهانی در هیچ سایتی وجود ندارد"
+    },
+    "siteHiddenCount": {
+        "message": "$1 پنهان‌شده"
+    },
+    "clearSite": {
+        "message": "پاک کردن $1"
+    },
+    "adblockTitle": {
+        "message": "مسدودسازی تبلیغات"
+    },
+    "adblockActive": {
+        "message": "تبلیغات و ردیاب‌ها مسدود شدند"
+    },
+    "adblockInactive": {
+        "message": "خاموش — تبلیغات و ردیاب‌ها مجاز هستند"
+    },
+    "adblockPaused": {
+        "message": "در این سایت متوقف شده است"
+    },
+    "adblockPause": {
+        "message": "توقف در این سایت"
+    },
+    "adblockResume": {
+        "message": "ادامه در این سایت"
+    },
+    "aboutFeature4": {
+        "message": "تبلیغات و ردیاب‌ها به‌صورت پیش‌فرض مسدود هستند"
+    },
+    "adblockManage": {
+        "message": "مدیریت فیلترها"
+    },
+    "panelTitle": {
+        "message": "پنل کنترل"
+    },
+    "panelGeneral": {
+        "message": "عمومی"
+    },
+    "panelFilters": {
+        "message": "فیلترها"
+    },
+    "panelAbout": {
+        "message": "درباره"
+    },
+    "panelSupport": {
+        "message": "پشتیبانی"
+    },
+    "panelOn": {
+        "message": "محافظت روشن است"
+    },
+    "panelOff": {
+        "message": "محافظت خاموش است"
+    },
+    "panelProtectionTitle": {
+        "message": "مسدودسازی تبلیغات"
+    },
+    "panelProtectionDesc": {
+        "message": "تبلیغات و ردیاب‌ها را در همه سایت‌ها مسدود می‌کند."
+    },
+    "panelActiveLists": {
+        "message": "فهرست‌های فعال"
+    },
+    "panelPausedCount": {
+        "message": "سایت‌های متوقف‌شده"
+    },
+    "panelPausedSites": {
+        "message": "سایت‌های متوقف‌شده"
+    },
+    "panelPausedDesc": {
+        "message": "مسدودسازی تبلیغات در این سایت‌ها خاموش است. بقیه موارد محافظت‌شده باقی می‌مانند."
+    },
+    "panelNoPaused": {
+        "message": "هیچ سایت متوقف‌شده‌ای وجود ندارد"
+    },
+    "panelResumeAll": {
+        "message": "فعال‌سازی همه"
+    },
+    "panelResume": {
+        "message": "فعال‌سازی"
+    },
+    "panelFiltersDesc": {
+        "message": "قوانین فیلتر به‌صورت بومی توسط مرورگر اعمال می‌شوند. هیچ چیزی دانلود نمی‌شود."
+    },
+    "panelFiltersNote": {
+        "message": "تغییرات فوراً اعمال می‌شوند. غیرفعال کردن یک فهرست، قوانین شبکه آن را متوقف می‌کند؛ چیز دیگری تغییر نمی‌کند."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 از $2 فهرست · $3 دامنه · $4 قانون"
+    },
+    "panelDomains": {
+        "message": "$1 دامنه"
+    },
+    "panelRecommended": {
+        "message": "پیشنهادی"
+    },
+    "panelVersion": {
+        "message": "نسخه"
+    },
+    "panelAboutDesc": {
+        "message": "یک وب آرام‌تر. حالت انتخاب موارد مزاحم را پنهان می‌کند و مسدودسازی تبلیغات، آگهی‌ها و ردیاب‌ها را حذف می‌کند."
+    },
+    "panelFeature1Title": {
+        "message": "مسدودسازی بومی"
+    },
+    "panelFeature1Desc": {
+        "message": "قوانین در درون مرورگر اجرا می‌شوند، نه به‌صورت اسکریپت در هر صفحه."
+    },
+    "panelFeature2Title": {
+        "message": "بدون دانلود"
+    },
+    "panelFeature2Desc": {
+        "message": "فهرست‌ها همراه با افزونه ارائه می‌شوند. بدون حساب کاربری و بدون اشتراک."
+    },
+    "panelFeature3Title": {
+        "message": "خصوصی از اساس"
+    },
+    "panelFeature3Desc": {
+        "message": "بدون تله‌متری. هیچ اطلاعاتی درباره مرور شما گزارش نمی‌شود."
+    },
+    "panelAttributionTitle": {
+        "message": "اطلاعات فیلترها"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy توسط نویسندگان EasyList نگهداری می‌شود و در قالبی سازگار با مرورگر بسته‌بندی شده است. تحت مجوز CC BY-SA 3.0 / GPLv3."
+    },
+    "categoryAds": {
+        "message": "تبلیغات"
+    },
+    "categorySecurity": {
+        "message": "امنیت"
+    },
+    "categoryRegional": {
+        "message": "مناطق و زبان‌ها"
+    },
+    "filterAdsName": {
+        "message": "تبلیغات ODAK"
+    },
+    "filterAdsDesc": {
+        "message": "شبکه‌های تبلیغات بنری، ویدیویی و همسان."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "ردیاب‌ها، ابزارهای آمارگیری و ضبط نشست. نگهداری‌شده توسط نویسندگان EasyList."
+    },
+    "filterMobileName": {
+        "message": "تبلیغات موبایل"
+    },
+    "filterMobileDesc": {
+        "message": "SDKهای تبلیغاتی درون‌برنامه‌ای و شبکه‌های واسط تبلیغاتی."
+    },
+    "filterRiskyName": {
+        "message": "پاپ‌آپ‌ها و تبلیغات پرخطر"
+    },
+    "filterRiskyDesc": {
+        "message": "پاپ‌اندرهای مهاجم، پوش‌نوتیفیکیشن‌ها و شبکه‌های تبلیغاتی بی‌کیفیت."
+    },
+    "categoryPrivacy": {
+        "message": "حریم خصوصی"
+    },
+    "panelRules": {
+        "message": "$1 قانون"
+    },
+    "panelSearchPlaceholder": {
+        "message": "جستجو در فهرست‌ها…"
+    },
+    "panelNoMatches": {
+        "message": "هیچ فهرستی با جستجوی شما مطابقت ندارد."
+    },
+    "panelForYourLanguage": {
+        "message": "برای زبان شما"
+    },
+    "filterRegionalDesc": {
+        "message": "فهرست منطقه‌ای تبلیغات و ردیاب‌ها برای $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "فهرست‌های منطقه‌ای از مجموعه منطقه‌ای uBlock Origin تبدیل شده‌اند."
+    },
+    "panelStatistics": {
+        "message": "آمار"
+    },
+    "statsLede": {
+        "message": "گزارشی آرام از مواردی که پاک‌سازی کرده‌اید."
+    },
+    "statsHiddenTotal": {
+        "message": "عناصر پنهان‌شده"
+    },
+    "statsActiveDays": {
+        "message": "روزهای فعال"
+    },
+    "statsSites": {
+        "message": "سایت‌های پاک‌سازی‌شده"
+    },
+    "statsRange": {
+        "message": "$1 روز گذشته"
+    },
+    "statsPeriodTotal": {
+        "message": "$1 در کل"
+    },
+    "statsDailyAverage": {
+        "message": "$1 در روز"
+    },
+    "statsTopSites": {
+        "message": "سایت‌های برتر"
+    },
+    "statsNoActivity": {
+        "message": "هنوز فعالیتی ثبت نشده است"
+    },
+    "statsNoActivityHint": {
+        "message": "با محافظت روشن وبگردی کنید یا عنصری را با حالت انتخاب پنهان کنید."
+    },
+    "statsNoSites": {
+        "message": "هنوز عنصر پنهانی وجود ندارد"
+    },
+    "statsSince": {
+        "message": "از $1"
+    },
+    "statsBaselineNote": {
+        "message": "$1 عنصر از پیش هنگام شروع ردیابی پنهان شده بودند."
+    },
+    "statsPrivacyNote": {
+        "message": "آمار در همین دستگاه باقی می‌ماند."
+    },
+    "statsClear": {
+        "message": "پاک کردن آمار"
+    },
+    "statsClearConfirmTitle": {
+        "message": "آمار پاک شود؟"
+    },
+    "statsClearConfirm": {
+        "message": "تمام آمار و نمودارها بازنشانی می‌شوند. تبلیغات و عناصر مزاحمی که پنهان کرده‌اید همچنان پنهان می‌مانند. این عمل قابل بازگشت نیست."
+    },
+    "statsClearCancel": {
+        "message": "لغو"
+    },
+    "statsToday": {
+        "message": "امروز"
+    },
+    "statsChartRange": {
+        "message": "بازه نمودار"
+    },
+    "statsInsightMore": {
+        "message": "$1٪ بیشتر از $2 روز قبل"
+    },
+    "statsInsightFewer": {
+        "message": "$1٪ کمتر از $2 روز قبل"
+    },
+    "statsInsightSame": {
+        "message": "تقریباً مشابه $1 روز قبل"
+    },
+    "statsNoActivityPeriod": {
+        "message": "در این بازه زمانی فعالیتی ثبت نشده است"
+    },
+    "statsRemovedTotal": {
+        "message": "عناصر حذف‌شده"
+    },
+    "statsSeriesHidden": {
+        "message": "پنهان‌شده توسط شما"
+    },
+    "statsSeriesCleaned": {
+        "message": "پاک‌سازی‌شده به‌صورت خودکار"
+    },
+    "statsBarAria": {
+        "message": "$1 — $2 در کل ($3 پنهان‌شده، $4 پاک‌سازی‌شده)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "تبلیغات را در وب‌سایت‌ها مسدود می‌کند. از یک نسخه محلی ارائه می‌شود که با easylist.to بررسی می‌شود."
+    },
+    "panelRemoteBadge": {
+        "message": "ریموت"
+    },
+    "panelRemoteLoading": {
+        "message": "در حال دریافت فهرست از راه دور…"
+    },
+    "panelRemoteError": {
+        "message": "بارگذاری فهرست از راه دور ناموفق بود ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "ریموت · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "به‌روزرسانی"
+    },
+    "filterPeterLoweName": {
+        "message": "فهرست مسدودی پیتر لو (Peter Lowe's Blocklist)"
+    },
+    "filterPeterLoweDesc": {
+        "message": "سرورهای تبلیغاتی و ردیابی. اتصال از راه دور از pgl.yoyo.org."
+    },
+    "panelRemotePermission": {
+        "message": "برای بارگذاری این فهرست، دسترسی به $1 را مجاز کنید"
+    },
+    "panelRemoteGrant": {
+        "message": "اجازه دسترسی"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "فهرست ضد فیسبوک فن‌بوی (Fanboy's Anti-Facebook List)"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "ردیاب‌های فیسبوک، اینستاگرام و مسنجر. اتصال از راه دور از secure.fanboy.co.nz."
+    },
+    "categorySocial": {
+        "message": "ابزارهای اجتماعی"
+    },
+    "filterFanboySocialName": {
+        "message": "فهرست مسدودسازی شبکه‌های اجتماعی فن‌بوی (Fanboy's Social Blocking List)"
+    },
+    "filterFanboySocialDesc": {
+        "message": "ویجت‌های اجتماعی، دکمه‌های اشتراک‌گذاری و ردیاب‌ها. اتصال از راه دور از easylist.to."
+    },
+    "categoryOther": {
+        "message": "سایر"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "فهرست ضد فونت فن‌بوی (Fanboy's Anti-Fonts List)"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "فونت‌های وب شخص ثالث و اثرانگشت‌گیری فونت. اتصال از راه دور از secure.fanboy.co.nz."
+    },
+    "categoryVisual": {
+        "message": "شلوغی بصری"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "فهرست موارد مزاحم فن‌بوی (Fanboy's Annoyance List)"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "اعلان‌های کوکی، پاپ‌آپ‌ها و سایر لایه‌های مزاحمی که صفحه را شلوغ می‌کنند و سر راه قرار می‌گیرند را بی‌صدا پنهان می‌کند."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "فهرست کوکی مانستر فن‌بوی (Fanboy's Cookie Monster List)"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "پنجره‌های تایید کوکی و درخواست مجوز را مسدود می‌کند. اتصال از راه دور از secure.fanboy.co.nz."
+    },
+    "filterUrlhausName": {
+        "message": "فهرست نشانی‌های مخرب URLhaus"
+    },
+    "filterUrlhausDesc": {
+        "message": "توزیع بدافزار و نشانی‌های اینترنتی مخرب. اتصال از راه دور از malware-filter.gitlab.io."
+    },
+    "panelCheckUpdates": {
+        "message": "بررسی برای به‌روزرسانی"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "در حال بررسی به‌روزرسانی…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "به‌روز هستید"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "به‌روزرسانی موجود است — فیلترها تازه‌سازی شدند"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "بررسی به‌روزرسانی ناموفق بود"
+    },
+    "panelAutoUpdates": {
+        "message": "به‌روزرسانی فیلتر"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "قوانین محافظتی و فهرست‌های فیلتر را در پس‌زمینه به‌روز نگه می‌دارد."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "پیش‌فرض"
+    },
+    "panelAutoUpdates48": {
+        "message": "۴۸ ساعت"
+    },
+    "panelAutoUpdates24": {
+        "message": "۲۴ ساعت"
+    },
+    "panelAutoUpdates12": {
+        "message": "۱۲ ساعت"
+    },
+    "panelAutoUpdates6": {
+        "message": "۶ ساعت"
+    },
+    "panelAutoUpdates1": {
+        "message": "۱ ساعت"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "خاموش"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – خطرات بدافزار"
+    },
+    "filterBadwareDesc": {
+        "message": "سایت‌های دانلود مخرب و پرخطر. از یک نسخه محلی ارائه می‌شود که از راه دور با uBlock Origin بررسی می‌شود."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "کوتاه‌کننده معتبر نشانی (Legitimate URL Shortener)"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "پارامترهای غیرضروری نشانی را به‌طور خودکار پاک‌سازی می‌کند و لینک‌ها را ساده‌تر، خواناتر و قابل اشتراک‌گذاری‌تر می‌سازد. لینک‌ها را تغییر مسیر نمی‌دهد یا پنهان نمی‌کند. با حذف تنها پارامترهای اضافی ? و & تجربه‌ای تمیزتر در وب فراهم می‌کند. شلوغی کمتر، لینک‌های تمیزتر و وبی شفاف‌تر."
+    },
+    "panelDandelionAttribution": {
+        "message": "فهرست‌های فیلتری مانند Legitimate URL Shortener در مخزن adfilt نگهداری می‌شوند."
+    },
+    "filterLanBlockName": {
+        "message": "مسدودسازی نفوذ خارجی به شبکه محلی (LAN)"
+    },
+    "filterLanBlockDesc": {
+        "message": "از نفوذ سایت‌های اینترنت عمومی به فایل‌های شبکه محلی (LAN) شما جلوگیری می‌کند."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "فهرست‌های فیلتری مانند Block Outsider Intrusion into LAN در مخزن uAssets متعلق به uBlock Origin نگهداری می‌شوند."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "محافظت در برابر ردیابی AdGuard"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "فهرست جامع از شمارنده‌های آنلاین و ابزارهای آمارگیری وب. برای پنهان نگه داشتن فعالیت‌های آنلاین و جلوگیری از ردیابی از آن استفاده کنید. از یک نسخه محلی ارائه می‌شود که از راه دور با AdGuard بررسی می‌شود."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "فهرست‌های فیلتری مانند AdGuard Tracking Protection در مخزن فیلترهای AdGuard نگهداری می‌شوند."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "فیلتر ردیابی نشانی (URL Tracking Filter)"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "با حذف پارامترهای ردیابی از نشانی‌های اینترنتی، حریم خصوصی را افزایش می‌دهد. از یک نسخه محلی ارائه می‌شود که از راه دور با AdGuard بررسی می‌شود."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "فهرست‌های فیلتری مانند URL Tracking Filter در مخزن فیلترهای AdGuard نگهداری می‌شوند."
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "محافظت در برابر ردیابی ایمیل AdGuard"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "پیکسل‌های ردیابی و ردیاب‌های کمپین ایمیلی را در ایمیل‌ها مسدود می‌کند. از یک نسخه محلی ارائه می‌شود؛ منبع ریموت فقط زمانی که به‌روزرسانی را بزنید بررسی می‌شود."
+    },
+    "panelTrusted": {
+        "message": "سایت‌های مورد اعتماد"
+    },
+    "panelTrustedLede": {
+        "message": "تبلیغات و ردیاب‌ها در این سایت‌ها دقیقاً همان‌طور که سایت در نظر گرفته مجاز هستند."
+    },
+    "panelTrustedCount": {
+        "message": "سایت‌های مورد اعتماد"
+    },
+    "panelTrustedNote": {
+        "message": "سایت‌هایی که از نوار ابزار متوقف شوند به‌طور خودکار اینجا نمایش داده می‌شوند."
+    },
+    "panelNoTrusted": {
+        "message": "هیچ سایت مورد اعتمادی وجود ندارد"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "سایتی را از نوار ابزار متوقف کنید یا یکی در پایین بیفزایید."
+    },
+    "panelTrustedResumeAll": {
+        "message": "فعال‌سازی همه"
+    },
+    "panelTrustedRemove": {
+        "message": "حذف $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "افزودن یک سایت"
+    },
+    "panelTrustedModeSingle": {
+        "message": "تکی"
+    },
+    "panelTrustedModeBulk": {
+        "message": "چسباندن فهرست"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "افزودن"
+    },
+    "panelTrustedAddAll": {
+        "message": "افزودن همه"
+    },
+    "panelTrustedAdded": {
+        "message": "$1 اضافه شد"
+    },
+    "panelTrustedAlready": {
+        "message": "از قبل مورد اعتماد است"
+    },
+    "panelTrustedInvalid": {
+        "message": "یک سایت معتبر مانند example.com وارد کنید"
+    },
+    "panelTrustedLimitReached": {
+        "message": "به محدودیت $1 سایت مورد اعتماد رسیدید"
+    },
+    "panelTrustedSingleHint": {
+        "message": "یک دامنه وارد کنید. فیلتر کردن در آنجا فوراً خاموش می‌شود."
+    },
+    "panelTrustedBulkHint": {
+        "message": "در هر خط یک سایت. کاما نیز قابل استفاده است."
+    },
+    "panelTrustedInputLabel": {
+        "message": "نشانی سایت"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "نشانی سایت‌ها، یکی در هر خط"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "سایت‌های مورد اعتماد"
+    },
+    "panelTrustedToggleOn": {
+        "message": "تبلیغات و ردیاب‌ها در سایت‌های زیر مجاز هستند."
+    },
+    "panelTrustedToggleOff": {
+        "message": "نگه‌داری می‌شوند اما اعمال نمی‌شوند. فیلتر کردن در همه‌جا اجرا می‌شود."
+    },
+    "panelTrustedListTitle": {
+        "message": "فهرست سایت‌ها"
+    },
+    "adblockTrustedOff": {
+        "message": "سایت‌های مورد اعتماد خاموش هستند"
+    },
+    "adblockTrustedEnable": {
+        "message": "فعال کردن سایت‌های مورد اعتماد"
+    },
+    "filterPhishingName": {
+        "message": "فهرست مسدودی نشانی‌های فیشینگ"
+    },
+    "filterPhishingDesc": {
+        "message": "سایت‌های فیشینگ و سرقت اطلاعات ورود را مسدود می‌کند. از یک نسخه محلی ارائه می‌شود؛ منبع ریموت فقط زمانی که به‌روزرسانی را بزنید بررسی می‌شود."
+    },
+    "filterScamBlocklistName": {
+        "message": "فهرست مسدودی کلاهبرداری اثر DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "سایت‌های خرید کلاهبرداری و فیشینگ را مسدود می‌کند. از یک نسخه محلی ارائه می‌شود؛ منبع ریموت فقط زمانی که به‌روزرسانی را بزنید بررسی می‌شود."
+    },
+    "filterAdguardSocialName": {
+        "message": "شبکه‌های اجتماعی AdGuard"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "ویجت‌های شبکه‌های اجتماعی، دکمه‌های اشتراک‌گذاری و ردیاب‌ها را مسدود می‌کند. از یک نسخه محلی ارائه می‌شود؛ منبع ریموت فقط زمانی که به‌روزرسانی را بزنید بررسی می‌شود."
+    },
+    "supportTitle": {
+        "message": "داستان پشت این افزونه"
+    },
+    "supportDesc": {
+        "message": "سلام، من بوغرا (Buğra) هستم! این افزونه را به‌تنهایی می‌سازم تا زمان آنلاین شما کمی تمیزتر و متمرکزتر شود. الان سخت تلاش می‌کنم تا بزرگ‌ترین علاقه‌ام یعنی تحصیل در رشته مهندسی نرم‌افزار در دانشگاه ایالتی آریزونا را دنبال کنم. اگر این ابزار کار روزمره‌تان را کمی راحت‌تر می‌کند، یک کمک مالی کوچک به شهریه من نقش بزرگی در رشد این پروژه و رسیدن من به هدفم دارد. از حمایت شما بسیار سپاسگزارم!"
+    },
+    "supportDonate": {
+        "message": "حمایت از پروژه"
+    },
+    "supportScan": {
+        "message": "برای حمایت مالی، کد QR را اسکن کنید"
+    },
+    "panelContextMenuTitle": {
+        "message": "افزودن گزینه‌های ODAK به منوی کلیک راست"
+    },
+    "panelContextMenuDesc": {
+        "message": "هنگام کلیک راست روی صفحه، اقدامات سریع ODAK را نمایش دهد."
+    },
+    "panelLongPressTitle": {
+        "message": "نمایش دکمه ODAK در لمس طولانی"
+    },
+    "panelLongPressDesc": {
+        "message": "هنگام لمس طولانی یک ناحیه خالی از صفحه، اقدامات سریع ODAK را نمایش دهد."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - مسدودکننده تبلیغات"
+    },
+    "contextMenuPauseSite": {
+        "message": "توقف در این سایت"
+    },
+    "contextMenuResumeSite": {
+        "message": "فعال کردن در این سایت"
+    },
+    "contextMenuHideAds": {
+        "message": "پنهان کردن دستی تبلیغات"
+    },
+    "contextMenuPauseProtection": {
+        "message": "توقف محافظت ODAK"
+    },
+    "contextMenuResumeProtection": {
+        "message": "ادامه محافظت ODAK"
+    },
+    "contextMenuSettings": {
+        "message": "تنظیمات ODAK"
+    },
+    "panelAppearance": {
+        "message": "ظاهر"
+    },
+    "panelThemeTitle": {
+        "message": "پوسته پنل"
+    },
+    "panelThemeDesc": {
+        "message": "نحوه نمایش پنل ODAK را انتخاب کنید. پیش‌فرض از ظاهر سیستم شما پیروی می‌کند."
+    },
+    "panelThemeDefault": {
+        "message": "پیش‌فرض"
+    },
+    "panelThemeLight": {
+        "message": "روشن"
+    },
+    "panelThemeDark": {
+        "message": "تیره"
+    },
+    "panelThemeBlack": {
+        "message": "مشکی"
+    },
+    "panelThemeWhite": {
+        "message": "سفید"
+    },
+    "panelThemePaper": {
+        "message": "کاغذی - سپیا"
+    },
+    "panelThemeBlueNight": {
+        "message": "شب آبی"
+    }
+}

@@ -1,0 +1,782 @@
+{
+    "menuKeys": {
+        "message": "Klávesy"
+    },
+    "keysTitle": {
+        "message": "Klávesové zkratky"
+    },
+    "keysDescription": {
+        "message": "Klikněte na zkratku a pak stiskněte klávesy, které chcete použít."
+    },
+    "keysReset": {
+        "message": "Obnovit"
+    },
+    "keysNote": {
+        "message": "Zkratky fungují na webových stránkách. Nespouštějí se, když píšete do textového pole."
+    },
+    "keysRecording": {
+        "message": "Stiskněte kombinaci kláves…"
+    },
+    "keysConflict": {
+        "message": "Tato zkratka se již používá."
+    },
+    "keysSaved": {
+        "message": "Zkratka uložena."
+    },
+    "keysResetSuccess": {
+        "message": "Výchozí zkratky byly obnoveny."
+    },
+    "shortcutTogglePickMode": {
+        "message": "Přepnout režim výběru"
+    },
+    "shortcutExitPickMode": {
+        "message": "Ukončit režim výběru"
+    },
+    "shortcutUndoLast": {
+        "message": "Vrátit poslední"
+    },
+    "shortcutRestoreAll": {
+        "message": "Obnovit vše"
+    },
+    "extName": {
+        "message": "Blokátor reklam ODAK"
+    },
+    "extDesc": {
+        "message": "Blokujte reklamy, sledovače a online hrozby. Skryjte rušivé prvky pro čistší, bezpečnější a klidnější prohlížení webu."
+    },
+    "tagline": {
+        "message": "Souřeďte se na to, na čem záleží"
+    },
+    "pickModeTitle": {
+        "message": "Režim výběru"
+    },
+    "pickModeInactive": {
+        "message": "Najeďte na prvky, které chcete skrýt"
+    },
+    "pickModeActive": {
+        "message": "Kliknutím na libovolný prvek ho rozpustíte"
+    },
+    "pickHintInactive": {
+        "message": "Kliknutím na přepínač začněte skrývat rušivé prvky"
+    },
+    "pickHintActive": {
+        "message": "Najeďte pro výběr • Klikněte pro rozpuštění • Esc pro ukončení"
+    },
+    "pickHintRestricted": {
+        "message": "Na této stránce není k dispozici"
+    },
+    "pickStatusRestricted": {
+        "message": "Přejděte na běžnou webovou stránku"
+    },
+    "statsLabel": {
+        "message": "Skryto na stránce"
+    },
+    "badgeInactive": {
+        "message": "Neaktivní"
+    },
+    "badgeActive": {
+        "message": "Aktivní"
+    },
+    "btnUndo": {
+        "message": "Vrátit poslední"
+    },
+    "btnRestore": {
+        "message": "Obnovit vše"
+    },
+    "btnDone": {
+        "message": "Hotovo (Esc)"
+    },
+    "footerText": {
+        "message": "Stisknutím Esc ukončíte režim výběru"
+    },
+    "footerTextShortcut": {
+        "message": "Stisknutím $1 ukončíte režim výběru"
+    },
+    "barHidden": {
+        "message": "Skryto:"
+    },
+    "settings": {
+        "message": "Nastavení"
+    },
+    "menuHome": {
+        "message": "Ovládání"
+    },
+    "menuAboutUs": {
+        "message": "O nás"
+    },
+    "menuDonate": {
+        "message": "Podpořit"
+    },
+    "aboutTitle": {
+        "message": "O nás"
+    },
+    "aboutTagline": {
+        "message": "Čisté soustředění, žádné rozptylování"
+    },
+    "aboutDesc": {
+        "message": "Blokujte reklamy, sledovače a online hrozby. Skryjte rušivé prvky pro čistší, bezpečnější a klidnější prohlížení webu."
+    },
+    "aboutFeature1": {
+        "message": "Okamžité rozpuštění prvků"
+    },
+    "aboutFeature2": {
+        "message": "100% soukromí, žádné sledování"
+    },
+    "aboutFeature3": {
+        "message": "Extrémně rychlé a lehké"
+    },
+    "aboutVersion": {
+        "message": "Verze"
+    },
+    "donateTitle": {
+        "message": "Podpořte nás"
+    },
+    "donateSubtitle": {
+        "message": "Pomozte udržet tento nástroj zdarma a bez reklam"
+    },
+    "donateDesc": {
+        "message": "Pokud rádi používáte Distraction Hider, zvažte podporu dalšího vývoje. Každý příspěvek pomáhá projekt udržet v chodu!"
+    },
+    "donateCoffee": {
+        "message": "Kup mi kávu"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "Ohodnotit a napsat recenzi"
+    },
+    "btnBack": {
+        "message": "Zpět"
+    },
+    "menuSites": {
+        "message": "Stránky"
+    },
+    "sitesTotalHidden": {
+        "message": "Celkem skryto"
+    },
+    "clearAll": {
+        "message": "Vymazat vše"
+    },
+    "sitesEmpty": {
+        "message": "Na žádné stránce nejsou žádné skryté prvky"
+    },
+    "siteHiddenCount": {
+        "message": "Skryto: $1"
+    },
+    "clearSite": {
+        "message": "Vymazat $1"
+    },
+    "adblockTitle": {
+        "message": "Blokování reklam"
+    },
+    "adblockActive": {
+        "message": "Reklamy a sledovače blokovány"
+    },
+    "adblockInactive": {
+        "message": "Vypnuto — reklamy a sledovače jsou povoleny"
+    },
+    "adblockPaused": {
+        "message": "Pozastaveno na této stránce"
+    },
+    "adblockPause": {
+        "message": "Pozastavit na této stránce"
+    },
+    "adblockResume": {
+        "message": "Obnovit na této stránce"
+    },
+    "aboutFeature4": {
+        "message": "Reklamy a sledovače blokovány ve výchozím nastavení"
+    },
+    "adblockManage": {
+        "message": "Spravovat filtry"
+    },
+    "panelTitle": {
+        "message": "Ovládací panel"
+    },
+    "panelGeneral": {
+        "message": "Obecné"
+    },
+    "panelFilters": {
+        "message": "Filtry"
+    },
+    "panelAbout": {
+        "message": "O rozšíření"
+    },
+    "panelSupport": {
+        "message": "Podpora"
+    },
+    "panelOn": {
+        "message": "Ochrana zapnuta"
+    },
+    "panelOff": {
+        "message": "Ochrana vypnuta"
+    },
+    "panelProtectionTitle": {
+        "message": "Blokování reklam"
+    },
+    "panelProtectionDesc": {
+        "message": "Blokuje reklamy a sledovače na každém webu."
+    },
+    "panelActiveLists": {
+        "message": "Aktivní seznamy"
+    },
+    "panelPausedCount": {
+        "message": "Pozastavené weby"
+    },
+    "panelPausedSites": {
+        "message": "Pozastavené weby"
+    },
+    "panelPausedDesc": {
+        "message": "Na těchto webech je blokování reklam vypnuté. Vše ostatní zůstává chráněno."
+    },
+    "panelNoPaused": {
+        "message": "Žádné pozastavené weby"
+    },
+    "panelResumeAll": {
+        "message": "Obnovit vše"
+    },
+    "panelResume": {
+        "message": "Obnovit"
+    },
+    "panelFiltersDesc": {
+        "message": "Filtrační pravidla uplatňovaná nativně prohlížečem. Nic se nestahuje."
+    },
+    "panelFiltersNote": {
+        "message": "Změny se projeví okamžitě. Zakázání seznamu zastaví jeho síťová pravidla; nic jiného se nezmění."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 z $2 seznamů · $3 domén · $4 pravidel"
+    },
+    "panelDomains": {
+        "message": "$1 domén"
+    },
+    "panelRecommended": {
+        "message": "Doporučeno"
+    },
+    "panelVersion": {
+        "message": "Verze"
+    },
+    "panelAboutDesc": {
+        "message": "Klidnější web. Režim výběru skrývá rušivé prvky; blokování reklam odstraňuje reklamy a sledovače."
+    },
+    "panelFeature1Title": {
+        "message": "Nativní blokování"
+    },
+    "panelFeature1Desc": {
+        "message": "Pravidla běží přímo v prohlížeči, nikoli jako skript na každé stránce."
+    },
+    "panelFeature2Title": {
+        "message": "Nic se nestahuje"
+    },
+    "panelFeature2Desc": {
+        "message": "Seznamy jsou součástí rozšíření. Žádné účty, žádné předplatné."
+    },
+    "panelFeature3Title": {
+        "message": "Soukromí od návrhu"
+    },
+    "panelFeature3Desc": {
+        "message": "Žádná telemetrie. Nic o vašem prohlížení se neodesílá."
+    },
+    "panelAttributionTitle": {
+        "message": "Data filtrů"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy spravují autoři EasyList a je přibaleno v nativním formátu prohlížeče. Licencováno pod CC BY-SA 3.0 / GPLv3."
+    },
+    "categoryAds": {
+        "message": "Reklamy"
+    },
+    "categorySecurity": {
+        "message": "Zabezpečení"
+    },
+    "categoryRegional": {
+        "message": "Regiony a jazyky"
+    },
+    "filterAdsName": {
+        "message": "Reklamy ODAK"
+    },
+    "filterAdsDesc": {
+        "message": "Bannerové, video a nativní reklamní sítě."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "Sledovače, analytika a nahrávání relací. Spravují autoři EasyList."
+    },
+    "filterMobileName": {
+        "message": "Mobilní reklamy"
+    },
+    "filterMobileDesc": {
+        "message": "Reklamní sady SDK v aplikacích a mediační sítě."
+    },
+    "filterRiskyName": {
+        "message": "Vyskakovací a rizikové reklamy"
+    },
+    "filterRiskyDesc": {
+        "message": "Agresivní pop-under, push a nekvalitní reklamní sítě."
+    },
+    "categoryPrivacy": {
+        "message": "Soukromí"
+    },
+    "panelRules": {
+        "message": "$1 pravidel"
+    },
+    "panelSearchPlaceholder": {
+        "message": "Hledat seznamy…"
+    },
+    "panelNoMatches": {
+        "message": "Hledání neodpovídají žádné seznamy."
+    },
+    "panelForYourLanguage": {
+        "message": "Pro váš jazyk"
+    },
+    "filterRegionalDesc": {
+        "message": "Regionální seznam reklam a sledovačů pro $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "Regionální seznamy jsou převedeny ze sbírky regionů uBlock Origin."
+    },
+    "panelStatistics": {
+        "message": "Statistiky"
+    },
+    "statsLede": {
+        "message": "Tichý záznam toho, co jste vyčistili."
+    },
+    "statsHiddenTotal": {
+        "message": "Skryté prvky"
+    },
+    "statsActiveDays": {
+        "message": "Aktivní dny"
+    },
+    "statsSites": {
+        "message": "Vyčištěné weby"
+    },
+    "statsRange": {
+        "message": "Posledních $1 dní"
+    },
+    "statsPeriodTotal": {
+        "message": "Celkem $1"
+    },
+    "statsDailyAverage": {
+        "message": "$1 denně"
+    },
+    "statsTopSites": {
+        "message": "Nejčastější weby"
+    },
+    "statsNoActivity": {
+        "message": "Zatím žádná aktivita"
+    },
+    "statsNoActivityHint": {
+        "message": "Prohlížejte se zapnutou ochranou nebo skryjte prvek v režimu výběru."
+    },
+    "statsNoSites": {
+        "message": "Zatím žádné skryté prvky"
+    },
+    "statsSince": {
+        "message": "Od $1"
+    },
+    "statsBaselineNote": {
+        "message": "Při zahájení sledování bylo již skryto $1 prvků."
+    },
+    "statsPrivacyNote": {
+        "message": "Statistiky zůstávají v tomto zařízení."
+    },
+    "statsClear": {
+        "message": "Vymazat statistiky"
+    },
+    "statsClearConfirmTitle": {
+        "message": "Vymazat statistiky?"
+    },
+    "statsClearConfirm": {
+        "message": "Všechny statistiky a grafy budou resetovány. Reklamy a rušivé prvky, které jste skryli, zůstanou skryté. Tuto akci nelze vrátit zpět."
+    },
+    "statsClearCancel": {
+        "message": "Zrušit"
+    },
+    "statsToday": {
+        "message": "Dnes"
+    },
+    "statsChartRange": {
+        "message": "Rozsah grafu"
+    },
+    "statsInsightMore": {
+        "message": "O $1 % více než za předchozích $2 dní"
+    },
+    "statsInsightFewer": {
+        "message": "O $1 % méně než za předchozích $2 dní"
+    },
+    "statsInsightSame": {
+        "message": "Přibližně stejně jako za předchozích $1 dní"
+    },
+    "statsNoActivityPeriod": {
+        "message": "V tomto období není žádná aktivita"
+    },
+    "statsRemovedTotal": {
+        "message": "Odstraněné prvky"
+    },
+    "statsSeriesHidden": {
+        "message": "Skryto vámi"
+    },
+    "statsSeriesCleaned": {
+        "message": "Automaticky vyčištěno"
+    },
+    "statsBarAria": {
+        "message": "$1 — celkem $2 ($3 skryto, $4 vyčištěno)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "Blokuje reklamy napříč weby. Poskytováno z místní kopie, která se ověřuje proti easylist.to."
+    },
+    "panelRemoteBadge": {
+        "message": "Vzdálený"
+    },
+    "panelRemoteLoading": {
+        "message": "Načítání vzdáleného seznamu…"
+    },
+    "panelRemoteError": {
+        "message": "Nepodařilo se načíst vzdálený seznam ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "Vzdáleně · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "Obnovit"
+    },
+    "filterPeterLoweName": {
+        "message": "Peter Lowe's Blocklist"
+    },
+    "filterPeterLoweDesc": {
+        "message": "Reklamní a sledovací servery. Připojeno vzdáleně z pgl.yoyo.org."
+    },
+    "panelRemotePermission": {
+        "message": "Pro načtení tohoto seznamu povolte přístup k $1"
+    },
+    "panelRemoteGrant": {
+        "message": "Povolit přístup"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Sledovače Facebooku, Instagramu a Messengeru. Připojeno vzdáleně ze secure.fanboy.co.nz."
+    },
+    "categorySocial": {
+        "message": "Sociální nástroje"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "Sociální widgety, tlačítka sdílení a sledovače. Připojeno vzdáleně z easylist.to."
+    },
+    "categoryOther": {
+        "message": "Ostatní"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "Webová písma třetích stran a otisk prstů písem. Připojeno vzdáleně ze secure.fanboy.co.nz."
+    },
+    "categoryVisual": {
+        "message": "Vizuální ruch"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy's Annoyance List"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "Tiše skrývá oznámení o cookies, vyskakovací okna a další zbytečné překryvy, které zahlcují stránku a překážejí."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy's Cookie Monster List"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "Blokuje překryvy souhlasu s cookies a oprávněními. Připojeno vzdáleně ze secure.fanboy.co.nz."
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "Šíření malwaru a škodlivé URL adresy. Připojeno vzdáleně z malware-filter.gitlab.io."
+    },
+    "panelCheckUpdates": {
+        "message": "Zkontrolovat aktualizace"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "Kontrola aktualizací…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "Vše je aktuální"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "K dispozici je aktualizace — filtry byly obnoveny"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "Kontrola aktualizací se nezdařila"
+    },
+    "panelAutoUpdates": {
+        "message": "Aktualizace filtrů"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "Udržuje pravidla ochrany a seznamy filtrů na pozadí aktuální."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "Výchozí"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 hodin"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 hodin"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 hodin"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 hodin"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 hodina"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "Vypnuto"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Badware risks"
+    },
+    "filterBadwareDesc": {
+        "message": "Škodlivé stahování a rizikové weby. Poskytováno z místní kopie, která se vzdáleně ověřuje proti uBlock Origin."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "Automaticky čistí zbytečné parametry URL, takže odkazy jsou jednodušší, čitelnější a lépe sdílitelné. Nepřesměrovává ani neskrývá odkazy. Poskytuje čistší web tím, že odstraňuje pouze nepotřebné parametry ? a &. Méně nepořádku. Čistší odkazy. Průhlednější web."
+    },
+    "panelDandelionAttribution": {
+        "message": "Seznamy filtrů, jako je Legitimate URL Shortener, jsou spravovány v repozitáři adfilt."
+    },
+    "filterLanBlockName": {
+        "message": "Block Outsider Intrusion into LAN"
+    },
+    "filterLanBlockDesc": {
+        "message": "Brání veřejným internetovým stránkám v přístupu k souborům ve vaší místní síti LAN."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "Seznamy filtrů, jako je Block Outsider Intrusion into LAN, jsou spravovány v repozitáři uBlock Origin uAssets."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard Tracking Protection"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "Komplexní seznam různých online počítadel a nástrojů webové analytiky. Použijte ho ke skrytí svých aktivit online a vyhnutí se sledování. Poskytováno z místní kopie, která se vzdáleně ověřuje proti AdGuardu."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "Seznamy filtrů, jako je AdGuard Tracking Protection, jsou spravovány v registru AdGuard Filters Registry."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL Tracking Filter"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "Zvyšuje soukromí odstraňováním sledovacích parametrů z URL adres. Poskytováno z místní kopie, která se vzdáleně ověřuje proti AdGuardu."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "Seznamy filtrů, jako je URL Tracking Filter, jsou spravovány v registru AdGuard Filters Registry."
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard Email Tracking Protection"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "Blokuje sledovací pixely a sledovače e-mailových kampaní v e-mailech. Poskytováno z místní kopie; vzdálený zdroj se kontroluje pouze při stisknutí Obnovit."
+    },
+    "panelTrusted": {
+        "message": "Důvěryhodné weby"
+    },
+    "panelTrustedLede": {
+        "message": "Na těchto webech jsou reklamy a sledovače povoleny přesně tak, jak web zamýšlí."
+    },
+    "panelTrustedCount": {
+        "message": "Důvěryhodné weby"
+    },
+    "panelTrustedNote": {
+        "message": "Weby pozastavené z panelu nástrojů se zde zobrazí automaticky."
+    },
+    "panelNoTrusted": {
+        "message": "Žádné důvěryhodné weby"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "Pozastavte web z panelu nástrojů nebo jej přidejte níže."
+    },
+    "panelTrustedResumeAll": {
+        "message": "Obnovit vše"
+    },
+    "panelTrustedRemove": {
+        "message": "Odebrat $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "Přidat web"
+    },
+    "panelTrustedModeSingle": {
+        "message": "Po jednom"
+    },
+    "panelTrustedModeBulk": {
+        "message": "Vložit seznam"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "Přidat"
+    },
+    "panelTrustedAddAll": {
+        "message": "Přidat vše"
+    },
+    "panelTrustedAdded": {
+        "message": "Přidáno: $1"
+    },
+    "panelTrustedAlready": {
+        "message": "Již je mezi důvěryhodnými"
+    },
+    "panelTrustedInvalid": {
+        "message": "Zadejte platný web, například example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "Byl dosažen limit $1 důvěryhodných webů"
+    },
+    "panelTrustedSingleHint": {
+        "message": "Zadejte doménu. Filtrování se tam okamžitě vypne."
+    },
+    "panelTrustedBulkHint": {
+        "message": "Jeden web na řádek. Fungují i čárky."
+    },
+    "panelTrustedInputLabel": {
+        "message": "Adresa webu"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "Adresy webů, jedna na řádek"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "Důvěryhodné weby"
+    },
+    "panelTrustedToggleOn": {
+        "message": "Na níže uvedených webech jsou reklamy a sledovače povoleny."
+    },
+    "panelTrustedToggleOff": {
+        "message": "Ponecháno, ale nepoužívá se. Filtrování běží všude."
+    },
+    "panelTrustedListTitle": {
+        "message": "Seznam webů"
+    },
+    "adblockTrustedOff": {
+        "message": "Důvěryhodné weby jsou vypnuty"
+    },
+    "adblockTrustedEnable": {
+        "message": "Povolit důvěryhodné weby"
+    },
+    "filterPhishingName": {
+        "message": "Phishing URL Blocklist"
+    },
+    "filterPhishingDesc": {
+        "message": "Blokuje phishingové weby a weby kradoucí přihlašovací údaje. Poskytováno z místní kopie; vzdálený zdroj se kontroluje pouze při stisknutí Obnovit."
+    },
+    "filterScamBlocklistName": {
+        "message": "Scam Blocklist by DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "Blokuje podvodné nákupní a phishingové weby. Poskytováno z místní kopie; vzdálený zdroj se kontroluje pouze při stisknutí Obnovit."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Social Media"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "Blokuje widgety sociálních sítí, tlačítka sdílení a sledovače. Poskytováno z místní kopie; vzdálený zdroj se kontroluje pouze při stisknutí Obnovit."
+    },
+    "supportTitle": {
+        "message": "Příběh za tímto rozšířením"
+    },
+    "supportDesc": {
+        "message": "Ahoj, jsem Buğra! Toto rozšíření vyvíjím sám, abych pomohl zpříjemnit a zpřehlednit váš čas online. Právě teď tvrdě pracuji na tom, abych mohl dál rozvíjet svou největší vášeň: studium softwarového inženýrství na Arizona State University. Pokud vám tento nástroj alespoň trochu usnadňuje každodenní rutinu, i malý příspěvek na školné hodně pomůže udržet projekt v růstu a přiblížit mě k mému cíli. Moc děkuji za vaši podporu!"
+    },
+    "supportDonate": {
+        "message": "Podpořit projekt"
+    },
+    "supportScan": {
+        "message": "Naskenujte QR kód pro darování"
+    },
+    "panelContextMenuTitle": {
+        "message": "Přidat možnosti ODAK do kontextové nabídky"
+    },
+    "panelContextMenuDesc": {
+        "message": "Zobrazit rychlé akce ODAK při kliknutí pravým tlačítkem na stránku."
+    },
+    "panelLongPressTitle": {
+        "message": "Zobrazit tlačítko ODAK při dlouhém stisknutí"
+    },
+    "panelLongPressDesc": {
+        "message": "Zobrazit rychlé akce ODAK při dlouhém stisknutí prázdného místa na stránce."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK – Blokátor reklam"
+    },
+    "contextMenuPauseSite": {
+        "message": "Pozastavit na tomto webu"
+    },
+    "contextMenuResumeSite": {
+        "message": "Povolit na tomto webu"
+    },
+    "contextMenuHideAds": {
+        "message": "Skrýt reklamy ručně"
+    },
+    "contextMenuPauseProtection": {
+        "message": "Pozastavit ochranu ODAK"
+    },
+    "contextMenuResumeProtection": {
+        "message": "Obnovit ochranu ODAK"
+    },
+    "contextMenuSettings": {
+        "message": "Nastavení ODAK"
+    },
+    "panelAppearance": {
+        "message": "Vzhled"
+    },
+    "panelThemeTitle": {
+        "message": "Motiv panelu"
+    },
+    "panelThemeDesc": {
+        "message": "Vyberte, jak bude panel ODAK vypadat. Výchozí možnost sleduje vzhled systému."
+    },
+    "panelThemeDefault": {
+        "message": "Výchozí"
+    },
+    "panelThemeLight": {
+        "message": "Světlý"
+    },
+    "panelThemeDark": {
+        "message": "Tmavý"
+    },
+    "panelThemeBlack": {
+        "message": "Černý"
+    },
+    "panelThemeWhite": {
+        "message": "Bílý"
+    },
+    "panelThemePaper": {
+        "message": "Papír - sépiová"
+    },
+    "panelThemeBlueNight": {
+        "message": "Modrá noc"
+    }
+}

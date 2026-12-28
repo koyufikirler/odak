@@ -1,0 +1,782 @@
+{
+    "menuKeys": {
+        "message": "מקשים"
+    },
+    "keysTitle": {
+        "message": "קיצורי מקלדת"
+    },
+    "keysDescription": {
+        "message": "לחץ על קיצור דרך ולאחר מכן הקש את המקשים שברצונך להגדיר."
+    },
+    "keysReset": {
+        "message": "איפוס"
+    },
+    "keysNote": {
+        "message": "קיצורי הדרך פועלים בדפי אינטרנט. הם אינם מופעלים בזמן הקלדה בשדה טקסט."
+    },
+    "keysRecording": {
+        "message": "הקש צירוף מקשים…"
+    },
+    "keysConflict": {
+        "message": "קיצור דרך זה כבר נמצא בשימוש."
+    },
+    "keysSaved": {
+        "message": "קיצור הדרך נשמר."
+    },
+    "keysResetSuccess": {
+        "message": "קיצורי ברירת המחדל שוחזרו."
+    },
+    "shortcutTogglePickMode": {
+        "message": "החלפת מצב בחירה"
+    },
+    "shortcutExitPickMode": {
+        "message": "יציאה ממצב בחירה"
+    },
+    "shortcutUndoLast": {
+        "message": "בטל פעולה אחרונה"
+    },
+    "shortcutRestoreAll": {
+        "message": "שחזר הכול"
+    },
+    "extName": {
+        "message": "ODAK חוסם פרסומות"
+    },
+    "extDesc": {
+        "message": "חסימת פרסומות, עוקבים ואיומים מקוונים. הסתר אלמנטים מסיחי דעת לחוויית גלישה נקייה, בטוחה ורגועה יותר."
+    },
+    "tagline": {
+        "message": "התמקד במה שחשוב"
+    },
+    "pickModeTitle": {
+        "message": "מצב בחירה"
+    },
+    "pickModeInactive": {
+        "message": "העבר את העכבר מעל אלמנטים כדי להסתיר אותם"
+    },
+    "pickModeActive": {
+        "message": "לחץ על כל אלמנט כדי להעלים אותו"
+    },
+    "pickHintInactive": {
+        "message": "לחץ על המתג כדי להתחיל להסתיר מסיחי דעת"
+    },
+    "pickHintActive": {
+        "message": "רחף לבחירה • לחץ להעלים • Esc לעצירה"
+    },
+    "pickHintRestricted": {
+        "message": "לא זמין בדף זה"
+    },
+    "pickStatusRestricted": {
+        "message": "עבור לדף אינטרנט רגיל"
+    },
+    "statsLabel": {
+        "message": "מוסתרים בדף"
+    },
+    "badgeInactive": {
+        "message": "לא פעיל"
+    },
+    "badgeActive": {
+        "message": "פעיל"
+    },
+    "btnUndo": {
+        "message": "בטל אחרון"
+    },
+    "btnRestore": {
+        "message": "שחזר הכול"
+    },
+    "btnDone": {
+        "message": "סיום (Esc)"
+    },
+    "footerText": {
+        "message": "לחץ על Esc ליציאה ממצב בחירה"
+    },
+    "footerTextShortcut": {
+        "message": "לחץ על $1 ליציאה ממצב בחירה"
+    },
+    "barHidden": {
+        "message": "מוסתרים:"
+    },
+    "settings": {
+        "message": "הגדרות"
+    },
+    "menuHome": {
+        "message": "בקרות"
+    },
+    "menuAboutUs": {
+        "message": "אודותינו"
+    },
+    "menuDonate": {
+        "message": "תרומה"
+    },
+    "aboutTitle": {
+        "message": "אודותינו"
+    },
+    "aboutTagline": {
+        "message": "מיקוד טהור, אפס הסחות דעת"
+    },
+    "aboutDesc": {
+        "message": "חסימת פרסומות, עוקבים ואיומים מקוונים. הסתר אלמנטים מסיחי דעת לחוויית גלישה נקייה, בטוחה ורגועה יותר."
+    },
+    "aboutFeature1": {
+        "message": "העלמת אלמנטים מיידית"
+    },
+    "aboutFeature2": {
+        "message": "פרטיות מלאה, אפס מעקב"
+    },
+    "aboutFeature3": {
+        "message": "מהיר וקל משקל במיוחד"
+    },
+    "aboutVersion": {
+        "message": "גרסה"
+    },
+    "donateTitle": {
+        "message": "תמכו בנו"
+    },
+    "donateSubtitle": {
+        "message": "עזרו לשמור על הכלי הזה חינמי וללא פרסומות"
+    },
+    "donateDesc": {
+        "message": "אם אתם נהנים להשתמש ב-Distraction Hider, שקלו לתמוך בפיתוח העתידי. כל תרומה עוזרת להמשיך!"
+    },
+    "donateCoffee": {
+        "message": "קנה לי קפה"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "דרג וכתוב ביקורת"
+    },
+    "btnBack": {
+        "message": "חזרה"
+    },
+    "menuSites": {
+        "message": "אתרים"
+    },
+    "sitesTotalHidden": {
+        "message": "סה״כ מוסתרים"
+    },
+    "clearAll": {
+        "message": "נקה הכול"
+    },
+    "sitesEmpty": {
+        "message": "אין פריטים מוסתרים באף אתר"
+    },
+    "siteHiddenCount": {
+        "message": "$1 מוסתרים"
+    },
+    "clearSite": {
+        "message": "נקה את $1"
+    },
+    "adblockTitle": {
+        "message": "חסימת פרסומות"
+    },
+    "adblockActive": {
+        "message": "פרסומות ועוקבים חסומים"
+    },
+    "adblockInactive": {
+        "message": "כבוי — פרסומות ועוקבים מותרים"
+    },
+    "adblockPaused": {
+        "message": "מושהה באתר זה"
+    },
+    "adblockPause": {
+        "message": "השהה באתר זה"
+    },
+    "adblockResume": {
+        "message": "הפעל מחדש באתר זה"
+    },
+    "aboutFeature4": {
+        "message": "פרסומות ועוקבים חסומים כברירת מחדל"
+    },
+    "adblockManage": {
+        "message": "ניהול מסננים"
+    },
+    "panelTitle": {
+        "message": "לוח בקרה"
+    },
+    "panelGeneral": {
+        "message": "כללי"
+    },
+    "panelFilters": {
+        "message": "מסננים"
+    },
+    "panelAbout": {
+        "message": "אודות"
+    },
+    "panelSupport": {
+        "message": "תמיכה"
+    },
+    "panelOn": {
+        "message": "ההגנה פעילה"
+    },
+    "panelOff": {
+        "message": "ההגנה כבויה"
+    },
+    "panelProtectionTitle": {
+        "message": "חסימת פרסומות"
+    },
+    "panelProtectionDesc": {
+        "message": "חוסם פרסומות ועוקבים בכל אתר."
+    },
+    "panelActiveLists": {
+        "message": "רשימות פעילות"
+    },
+    "panelPausedCount": {
+        "message": "אתרים מושהים"
+    },
+    "panelPausedSites": {
+        "message": "אתרים מושהים"
+    },
+    "panelPausedDesc": {
+        "message": "חסימת הפרסומות כבויה באתרים אלה. כל השאר נשאר מוגן."
+    },
+    "panelNoPaused": {
+        "message": "אין אתרים מושהים"
+    },
+    "panelResumeAll": {
+        "message": "הפעל הכול מחדש"
+    },
+    "panelResume": {
+        "message": "הפעל מחדש"
+    },
+    "panelFiltersDesc": {
+        "message": "כללי סינון המופעלים באופן מובנה על ידי הדפדפן. דבר אינו יורד מהרשת."
+    },
+    "panelFiltersNote": {
+        "message": "השינויים חלים מיד. השבתת רשימה עוצרת את כללי הרשת שלה; שום דבר אחר לא משתנה."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 מתוך $2 רשימות · $3 דומיינים · $4 כללים"
+    },
+    "panelDomains": {
+        "message": "$1 דומיינים"
+    },
+    "panelRecommended": {
+        "message": "מומלץ"
+    },
+    "panelVersion": {
+        "message": "גרסה"
+    },
+    "panelAboutDesc": {
+        "message": "אינטרנט שקט יותר. מצב בחירה מסתיר מסיחי דעת; חסימת פרסומות מסירה פרסומות ועוקבים."
+    },
+    "panelFeature1Title": {
+        "message": "חסימה מובנית"
+    },
+    "panelFeature1Desc": {
+        "message": "הכללים פועלים בתוך הדפדפן, ולא באמצעות סקריפט בכל דף."
+    },
+    "panelFeature2Title": {
+        "message": "ללא הורדות"
+    },
+    "panelFeature2Desc": {
+        "message": "הרשימות מגיעות עם התוסף. ללא חשבונות וללא מנויים."
+    },
+    "panelFeature3Title": {
+        "message": "פרטיות מובנית"
+    },
+    "panelFeature3Desc": {
+        "message": "ללא טלמטריה. שום מידע על הגלישה שלך אינו מדווח."
+    },
+    "panelAttributionTitle": {
+        "message": "נתוני מסננים"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy מתוחזקת על ידי יוצרי EasyList ומצורפת בפורמט מותאם לדפדפן. ברישיון CC BY-SA 3.0 / GPLv3."
+    },
+    "categoryAds": {
+        "message": "פרסומות"
+    },
+    "categorySecurity": {
+        "message": "אבטחה"
+    },
+    "categoryRegional": {
+        "message": "אזורים ושפות"
+    },
+    "filterAdsName": {
+        "message": "פרסומות ODAK"
+    },
+    "filterAdsDesc": {
+        "message": "רשתות פרסומות באנרים, וידאו ופרסום מובנה."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "עוקבים, כלי אנליטיקה והקלטת הפעלה. מתוחזק על ידי יוצרי EasyList."
+    },
+    "filterMobileName": {
+        "message": "פרסומות לנייד"
+    },
+    "filterMobileDesc": {
+        "message": "ערכות SDK לפרסומות באפליקציות ורשתות תיווך."
+    },
+    "filterRiskyName": {
+        "message": "חלונות קופצים ופרסומות מסוכנות"
+    },
+    "filterRiskyDesc": {
+        "message": "חלונות קופצים אגרסיביים, התראות דחיפה ורשתות פרסום באיכות ירודה."
+    },
+    "categoryPrivacy": {
+        "message": "פרטיות"
+    },
+    "panelRules": {
+        "message": "$1 כללים"
+    },
+    "panelSearchPlaceholder": {
+        "message": "חיפוש רשימות…"
+    },
+    "panelNoMatches": {
+        "message": "אין רשימות התואמות לחיפוש שלך."
+    },
+    "panelForYourLanguage": {
+        "message": "עבור השפה שלך"
+    },
+    "filterRegionalDesc": {
+        "message": "רשימת פרסומות ועוקבים אזורית עבור $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "הרשימות האזוריות מומרות מאוסף האזורים של uBlock Origin."
+    },
+    "panelStatistics": {
+        "message": "סטטיסטיקות"
+    },
+    "statsLede": {
+        "message": "תיעוד שקט של מה שניקית."
+    },
+    "statsHiddenTotal": {
+        "message": "אלמנטים מוסתרים"
+    },
+    "statsActiveDays": {
+        "message": "ימים פעילים"
+    },
+    "statsSites": {
+        "message": "אתרים שנוקו"
+    },
+    "statsRange": {
+        "message": "$1 הימים האחרונים"
+    },
+    "statsPeriodTotal": {
+        "message": "$1 סה״כ"
+    },
+    "statsDailyAverage": {
+        "message": "$1 ליום"
+    },
+    "statsTopSites": {
+        "message": "אתרים מובילים"
+    },
+    "statsNoActivity": {
+        "message": "אין עדיין פעילות"
+    },
+    "statsNoActivityHint": {
+        "message": "גלוש כשהגנה פעילה, או הסתר אלמנט באמצעות מצב בחירה."
+    },
+    "statsNoSites": {
+        "message": "אין עדיין אלמנטים מוסתרים"
+    },
+    "statsSince": {
+        "message": "מאז $1"
+    },
+    "statsBaselineNote": {
+        "message": "$1 אלמנטים כבר היו מוסתרים כשהמעקב התחיל."
+    },
+    "statsPrivacyNote": {
+        "message": "הסטטיסטיקות נשארות במכשיר זה."
+    },
+    "statsClear": {
+        "message": "נקה סטטיסטיקות"
+    },
+    "statsClearConfirmTitle": {
+        "message": "לנקות את הסטטיסטיקות?"
+    },
+    "statsClearConfirm": {
+        "message": "כל הסטטיסטיקות והתרשימים יאופסו. פרסומות ואלמנטים מסיחי דעת שהסתרת יישארו מוסתרים. לא ניתן לבטל פעולה זו."
+    },
+    "statsClearCancel": {
+        "message": "ביטול"
+    },
+    "statsToday": {
+        "message": "היום"
+    },
+    "statsChartRange": {
+        "message": "טווח התרשים"
+    },
+    "statsInsightMore": {
+        "message": "$1% יותר מאשר ב-$2 הימים הקודמים"
+    },
+    "statsInsightFewer": {
+        "message": "$1% פחות מאשר ב-$2 הימים הקודמים"
+    },
+    "statsInsightSame": {
+        "message": "בערך כמו ב-$1 הימים הקודמים"
+    },
+    "statsNoActivityPeriod": {
+        "message": "אין פעילות בתקופה זו"
+    },
+    "statsRemovedTotal": {
+        "message": "אלמנטים שהוסרו"
+    },
+    "statsSeriesHidden": {
+        "message": "הוסתרו על ידך"
+    },
+    "statsSeriesCleaned": {
+        "message": "נוקו אוטומטית"
+    },
+    "statsBarAria": {
+        "message": "$1 — $2 סה״כ ($3 מוסתרים, $4 נוקו)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "חוסם פרסומות באתרי אינטרנט. מוגש מעותק מקומי הנבדק מול easylist.to."
+    },
+    "panelRemoteBadge": {
+        "message": "מרוחק"
+    },
+    "panelRemoteLoading": {
+        "message": "טוען רשימה מרוחקת…"
+    },
+    "panelRemoteError": {
+        "message": "טעינת הרשימה המרוחקת נכשלה ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "מרוחק · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "רענן"
+    },
+    "filterPeterLoweName": {
+        "message": "Peter Lowe's Blocklist"
+    },
+    "filterPeterLoweDesc": {
+        "message": "שרתי פרסומות ומעקב. מחובר מרחוק מ-pgl.yoyo.org."
+    },
+    "panelRemotePermission": {
+        "message": "אפשר גישה אל $1 כדי לטעון רשימה זו"
+    },
+    "panelRemoteGrant": {
+        "message": "אפשר גישה"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "עוקבים של פייסבוק, אינסטגרם ומסנג'ר. מחובר מרחוק מ-secure.fanboy.co.nz."
+    },
+    "categorySocial": {
+        "message": "כלים חברתיים"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "ווידג'טים חברתיים, כפתורי שיתוף ועוקבים. מחובר מרחוק מ-easylist.to."
+    },
+    "categoryOther": {
+        "message": "אחר"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "גופני רשת של צד שלישי וזיהוי טביעת אצבע לפי גופנים. מחובר מרחוק מ-secure.fanboy.co.nz."
+    },
+    "categoryVisual": {
+        "message": "רעש חזותי"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy's Annoyance List"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "מסתיר בשקט הודעות עוגיות, חלונות קופצים ושכבות מיותרות אחרות שמעמיסות על הדף ומפריעות."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy's Cookie Monster List"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "חוסם שכבות הסכמה לעוגיות והרשאות. מחובר מרחוק מ-secure.fanboy.co.nz."
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "הפצת נוזקות וכתובות URL זדוניות. מחובר מרחוק מ-malware-filter.gitlab.io."
+    },
+    "panelCheckUpdates": {
+        "message": "בדוק אם יש עדכונים"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "בודק אם יש עדכונים…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "התוסף מעודכן"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "קיים עדכון — המסננים רועננו"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "בדיקת העדכונים נכשלה"
+    },
+    "panelAutoUpdates": {
+        "message": "עדכון מסנן"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "שומר על כללי ההגנה ורשימות הסינון מעודכנים ברקע."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "ברירת מחדל"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 שעות"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 שעות"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 שעות"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 שעות"
+    },
+    "panelAutoUpdates1": {
+        "message": "שעה אחת"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "כבוי"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Badware risks"
+    },
+    "filterBadwareDesc": {
+        "message": "אתרי הורדות זדוניות ואתרים מסוכנים. מוגש מעותק מקומי הנבדק מול uBlock Origin מרחוק."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "מנקה אוטומטית פרמטרים מיותרים מכתובות URL, והופך קישורים לפשוטים, קריאים וקלים יותר לשיתוף. אינו מפנה מחדש ואינו מסתיר קישורים. מספק חוויית גלישה נקייה יותר על ידי הסרת פרמטרי ? ו-& מיותרים בלבד. פחות עומס. קישורים נקיים יותר. אינטרנט שקוף יותר."
+    },
+    "panelDandelionAttribution": {
+        "message": "רשימות סינון כגון Legitimate URL Shortener מתוחזקות במאגר adfilt."
+    },
+    "filterLanBlockName": {
+        "message": "Block Outsider Intrusion into LAN"
+    },
+    "filterLanBlockDesc": {
+        "message": "מונע מאתרים באינטרנט הציבורי לחטט בקבצים ברשת המקומית (LAN) שלך."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "רשימות סינון כגון Block Outsider Intrusion into LAN מתוחזקות במאגר uAssets של uBlock Origin."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard Tracking Protection"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "רשימה מקיפה של מונים מקוונים שונים וכלי אנליטיקה לאינטרנט. השתמש בה כדי להסתיר את הפעולות שלך ברשת ולהימנע ממעקב. מוגש מעותק מקומי הנבדק מול AdGuard מרחוק."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "רשימות סינון כגון AdGuard Tracking Protection מתוחזקות ב-AdGuard Filters Registry."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL Tracking Filter"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "משפר את הפרטיות על ידי הסרת פרמטרי מעקב מכתובות URL. מוגש מעותק מקומי הנבדק מול AdGuard מרחוק."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "רשימות סינון כגון URL Tracking Filter מתוחזקות ב-AdGuard Filters Registry."
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard Email Tracking Protection"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "חוסם פיקסלים של מעקב ועוקבי קמפיינים במיילים. מוגש מעותק מקומי; המקור המרוחק נבדק רק בעת לחיצה על רענן."
+    },
+    "panelTrusted": {
+        "message": "אתרים מהימנים"
+    },
+    "panelTrustedLede": {
+        "message": "פרסומות ועוקבים מותרים באתרים אלה, בדיוק כפי שהאתר מייעד."
+    },
+    "panelTrustedCount": {
+        "message": "אתרים מהימנים"
+    },
+    "panelTrustedNote": {
+        "message": "אתרים שהושהו מסרגל הכלים מופיעים כאן אוטומטית."
+    },
+    "panelNoTrusted": {
+        "message": "אין אתרים מהימנים"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "השהה אתר מסרגל הכלים, או הוסף אחד למטה."
+    },
+    "panelTrustedResumeAll": {
+        "message": "הפעל הכול מחדש"
+    },
+    "panelTrustedRemove": {
+        "message": "הסר את $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "הוסף אתר"
+    },
+    "panelTrustedModeSingle": {
+        "message": "אחד בכל פעם"
+    },
+    "panelTrustedModeBulk": {
+        "message": "הדבק רשימה"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "הוסף"
+    },
+    "panelTrustedAddAll": {
+        "message": "הוסף הכול"
+    },
+    "panelTrustedAdded": {
+        "message": "$1 נוסף"
+    },
+    "panelTrustedAlready": {
+        "message": "כבר מסומן כמהימן"
+    },
+    "panelTrustedInvalid": {
+        "message": "הזן אתר תקין כגון example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "הגעת למגבלה של $1 אתרים מהימנים"
+    },
+    "panelTrustedSingleHint": {
+        "message": "הזן דומיין. הסינון ייכבה שם מיד."
+    },
+    "panelTrustedBulkHint": {
+        "message": "אתר אחד בכל שורה. גם פסיקים עובדים."
+    },
+    "panelTrustedInputLabel": {
+        "message": "כתובת אתר"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "כתובות אתרים, אחת בכל שורה"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "אתרים מהימנים"
+    },
+    "panelTrustedToggleOn": {
+        "message": "פרסומות ועוקבים מותרים באתרים שלמטה."
+    },
+    "panelTrustedToggleOff": {
+        "message": "נשמר אך אינו מופעל. הסינון פועל בכל מקום."
+    },
+    "panelTrustedListTitle": {
+        "message": "רשימת אתרים"
+    },
+    "adblockTrustedOff": {
+        "message": "אתרים מהימנים כבויים"
+    },
+    "adblockTrustedEnable": {
+        "message": "הפעל אתרים מהימנים"
+    },
+    "filterPhishingName": {
+        "message": "Phishing URL Blocklist"
+    },
+    "filterPhishingDesc": {
+        "message": "חוסם אתרי פישינג ואתרים לגניבת פרטי התחברות. מוגש מעותק מקומי; המקור המרוחק נבדק רק בעת לחיצה על רענן."
+    },
+    "filterScamBlocklistName": {
+        "message": "Scam Blocklist by DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "חוסם אתרי קניות הונאה ופישינג. מוגש מעותק מקומי; המקור המרוחק נבדק רק בעת לחיצה על רענן."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Social Media"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "חוסם ווידג'טים של רשתות חברתיות, כפתורי שיתוף ועוקבים. מוגש מעותק מקומי; המקור המרוחק נבדק רק בעת לחיצה על רענן."
+    },
+    "supportTitle": {
+        "message": "הסיפור שמאחורי התוסף"
+    },
+    "supportDesc": {
+        "message": "היי, אני בוגרה! אני בונה את התוסף הזה בעצמי כדי לעזור להפוך את הזמן שלך ברשת לקצת יותר נקי וממוקד. כרגע אני עובד קשה כדי להמשיך להגשים את התשוקה הכי גדולה שלי: לימודי הנדסת תוכנה באוניברסיטת אריזונה סטייט. אם הכלי הזה מקל על השגרה היומית שלך אפילו קצת, תרומה קטנה לשכר הלימוד שלי עוזרת מאוד להמשיך לפתח את הפרויקט ולהתקרב למטרה שלי. תודה רבה על התמיכה!"
+    },
+    "supportDonate": {
+        "message": "תמוך בפרויקט"
+    },
+    "supportScan": {
+        "message": "סרוק את קוד ה-QR לתרומה"
+    },
+    "panelContextMenuTitle": {
+        "message": "הוסף אפשרויות ODAK לתפריט לחיצה ימנית"
+    },
+    "panelContextMenuDesc": {
+        "message": "הצג פעולות מהירות של ODAK בלחיצה ימנית על דף."
+    },
+    "panelLongPressTitle": {
+        "message": "הצג כפתור ODAK בלחיצה ארוכה"
+    },
+    "panelLongPressDesc": {
+        "message": "הצג פעולות מהירות של ODAK בלחיצה ארוכה על אזור ריק בדף."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - חוסם פרסומות"
+    },
+    "contextMenuPauseSite": {
+        "message": "השהה באתר זה"
+    },
+    "contextMenuResumeSite": {
+        "message": "הפעל באתר זה"
+    },
+    "contextMenuHideAds": {
+        "message": "הסתר פרסומות ידנית"
+    },
+    "contextMenuPauseProtection": {
+        "message": "השהה את ההגנה של ODAK"
+    },
+    "contextMenuResumeProtection": {
+        "message": "הפעל מחדש את ההגנה של ODAK"
+    },
+    "contextMenuSettings": {
+        "message": "הגדרות ODAK"
+    },
+    "panelAppearance": {
+        "message": "מראה"
+    },
+    "panelThemeTitle": {
+        "message": "ערכת נושא של הפאנל"
+    },
+    "panelThemeDesc": {
+        "message": "בחר כיצד פאנל ODAK ייראה. ברירת המחדל עוקבת אחר מראה המערכת שלך."
+    },
+    "panelThemeDefault": {
+        "message": "ברירת מחדל"
+    },
+    "panelThemeLight": {
+        "message": "בהיר"
+    },
+    "panelThemeDark": {
+        "message": "כהה"
+    },
+    "panelThemeBlack": {
+        "message": "שחור"
+    },
+    "panelThemeWhite": {
+        "message": "לבן"
+    },
+    "panelThemePaper": {
+        "message": "נייר - ספיה"
+    },
+    "panelThemeBlueNight": {
+        "message": "לילה כחול"
+    }
+}

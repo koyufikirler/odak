@@ -1,0 +1,782 @@
+{
+    "menuKeys": {
+        "message": "Phím"
+    },
+    "keysTitle": {
+        "message": "Phím tắt bàn phím"
+    },
+    "keysDescription": {
+        "message": "Nhấp vào một phím tắt, sau đó nhấn các phím bạn muốn sử dụng."
+    },
+    "keysReset": {
+        "message": "Đặt lại"
+    },
+    "keysNote": {
+        "message": "Phím tắt hoạt động trên các trang web. Chúng không chạy khi bạn đang nhập liệu trong một ô."
+    },
+    "keysRecording": {
+        "message": "Nhấn một tổ hợp phím…"
+    },
+    "keysConflict": {
+        "message": "Phím tắt này đã được sử dụng."
+    },
+    "keysSaved": {
+        "message": "Đã lưu phím tắt."
+    },
+    "keysResetSuccess": {
+        "message": "Đã khôi phục phím tắt mặc định."
+    },
+    "shortcutTogglePickMode": {
+        "message": "Bật/tắt Chế độ Chọn"
+    },
+    "shortcutExitPickMode": {
+        "message": "Thoát Chế độ Chọn"
+    },
+    "shortcutUndoLast": {
+        "message": "Hoàn tác lần cuối"
+    },
+    "shortcutRestoreAll": {
+        "message": "Khôi phục tất cả"
+    },
+    "extName": {
+        "message": "Trình chặn quảng cáo ODAK"
+    },
+    "extDesc": {
+        "message": "Chặn quảng cáo, trình theo dõi và các mối đe dọa trực tuyến. Ẩn các thành phần gây xao nhãng để tận hưởng trải nghiệm web sạch sẽ, an toàn và yên tĩnh hơn."
+    },
+    "tagline": {
+        "message": "Tập trung vào điều quan trọng"
+    },
+    "pickModeTitle": {
+        "message": "Chế độ Chọn"
+    },
+    "pickModeInactive": {
+        "message": "Di chuột qua các thành phần để ẩn chúng"
+    },
+    "pickModeActive": {
+        "message": "Nhấp vào thành phần bất kỳ để làm biến mất"
+    },
+    "pickHintInactive": {
+        "message": "Nhấp vào nút chuyển để bắt đầu ẩn các yếu tố gây xao nhãng"
+    },
+    "pickHintActive": {
+        "message": "Di chuột để chọn • Nhấp để làm biến mất • Esc để dừng"
+    },
+    "pickHintRestricted": {
+        "message": "Không khả dụng trên trang này"
+    },
+    "pickStatusRestricted": {
+        "message": "Hãy điều hướng đến một trang web thông thường"
+    },
+    "statsLabel": {
+        "message": "Đã ẩn trên trang"
+    },
+    "badgeInactive": {
+        "message": "Không hoạt động"
+    },
+    "badgeActive": {
+        "message": "Đang hoạt động"
+    },
+    "btnUndo": {
+        "message": "Hoàn tác lần cuối"
+    },
+    "btnRestore": {
+        "message": "Khôi phục tất cả"
+    },
+    "btnDone": {
+        "message": "Xong (Esc)"
+    },
+    "footerText": {
+        "message": "Nhấn Esc để thoát Chế độ Chọn"
+    },
+    "footerTextShortcut": {
+        "message": "Nhấn $1 để thoát Chế độ Chọn"
+    },
+    "barHidden": {
+        "message": "Đã ẩn:"
+    },
+    "settings": {
+        "message": "Cài đặt"
+    },
+    "menuHome": {
+        "message": "Điều khiển"
+    },
+    "menuAboutUs": {
+        "message": "Về chúng tôi"
+    },
+    "menuDonate": {
+        "message": "Quyên góp"
+    },
+    "aboutTitle": {
+        "message": "Về chúng tôi"
+    },
+    "aboutTagline": {
+        "message": "Tập trung thuần túy, không xao nhãng"
+    },
+    "aboutDesc": {
+        "message": "Chặn quảng cáo, trình theo dõi và các mối đe dọa trực tuyến. Ẩn các thành phần gây xao nhãng để tận hưởng trải nghiệm web sạch sẽ, an toàn và yên tĩnh hơn."
+    },
+    "aboutFeature1": {
+        "message": "Làm biến mất thành phần tức thì"
+    },
+    "aboutFeature2": {
+        "message": "Riêng tư 100%, không theo dõi"
+    },
+    "aboutFeature3": {
+        "message": "Siêu nhanh & nhẹ"
+    },
+    "aboutVersion": {
+        "message": "Phiên bản"
+    },
+    "donateTitle": {
+        "message": "Ủng hộ chúng tôi"
+    },
+    "donateSubtitle": {
+        "message": "Giúp duy trì công cụ này miễn phí & không quảng cáo"
+    },
+    "donateDesc": {
+        "message": "Nếu bạn thích sử dụng Distraction Hider, hãy cân nhắc ủng hộ quá trình phát triển trong tương lai. Mọi đóng góp đều giúp dự án tiếp tục phát triển!"
+    },
+    "donateCoffee": {
+        "message": "Buy Me a Coffee"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "Đánh giá & Nhận xét"
+    },
+    "btnBack": {
+        "message": "Quay lại"
+    },
+    "menuSites": {
+        "message": "Trang web"
+    },
+    "sitesTotalHidden": {
+        "message": "Tổng số đã ẩn"
+    },
+    "clearAll": {
+        "message": "Xóa tất cả"
+    },
+    "sitesEmpty": {
+        "message": "Không có mục nào bị ẩn trên bất kỳ trang web nào"
+    },
+    "siteHiddenCount": {
+        "message": "Đã ẩn $1"
+    },
+    "clearSite": {
+        "message": "Xóa $1"
+    },
+    "adblockTitle": {
+        "message": "Chặn quảng cáo"
+    },
+    "adblockActive": {
+        "message": "Đã chặn quảng cáo & trình theo dõi"
+    },
+    "adblockInactive": {
+        "message": "Tắt — cho phép quảng cáo và trình theo dõi"
+    },
+    "adblockPaused": {
+        "message": "Đã tạm dừng trên trang này"
+    },
+    "adblockPause": {
+        "message": "Tạm dừng trên trang này"
+    },
+    "adblockResume": {
+        "message": "Tiếp tục trên trang này"
+    },
+    "aboutFeature4": {
+        "message": "Chặn quảng cáo & trình theo dõi theo mặc định"
+    },
+    "adblockManage": {
+        "message": "Quản lý bộ lọc"
+    },
+    "panelTitle": {
+        "message": "Bảng điều khiển"
+    },
+    "panelGeneral": {
+        "message": "Chung"
+    },
+    "panelFilters": {
+        "message": "Bộ lọc"
+    },
+    "panelAbout": {
+        "message": "Giới thiệu"
+    },
+    "panelSupport": {
+        "message": "Hỗ trợ"
+    },
+    "panelOn": {
+        "message": "Bảo vệ đang bật"
+    },
+    "panelOff": {
+        "message": "Bảo vệ đang tắt"
+    },
+    "panelProtectionTitle": {
+        "message": "Chặn quảng cáo"
+    },
+    "panelProtectionDesc": {
+        "message": "Chặn quảng cáo và trình theo dõi trên mọi trang web."
+    },
+    "panelActiveLists": {
+        "message": "Danh sách đang hoạt động"
+    },
+    "panelPausedCount": {
+        "message": "Trang đã tạm dừng"
+    },
+    "panelPausedSites": {
+        "message": "Trang đã tạm dừng"
+    },
+    "panelPausedDesc": {
+        "message": "Chặn quảng cáo đang tắt trên các trang này. Mọi thứ khác vẫn được bảo vệ."
+    },
+    "panelNoPaused": {
+        "message": "Không có trang nào bị tạm dừng"
+    },
+    "panelResumeAll": {
+        "message": "Tiếp tục tất cả"
+    },
+    "panelResume": {
+        "message": "Tiếp tục"
+    },
+    "panelFiltersDesc": {
+        "message": "Quy tắc lọc được trình duyệt áp dụng trực tiếp. Không tải xuống bất kỳ dữ liệu nào."
+    },
+    "panelFiltersNote": {
+        "message": "Thay đổi có hiệu lực ngay lập tức. Tắt một danh sách sẽ dừng các quy tắc mạng của danh sách đó; mọi thứ khác không đổi."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 / $2 danh sách · $3 tên miền · $4 quy tắc"
+    },
+    "panelDomains": {
+        "message": "$1 tên miền"
+    },
+    "panelRecommended": {
+        "message": "Đề xuất"
+    },
+    "panelVersion": {
+        "message": "Phiên bản"
+    },
+    "panelAboutDesc": {
+        "message": "Một không gian web yên tĩnh hơn. Chế độ Chọn ẩn các yếu tố gây xao nhãng; Chặn quảng cáo loại bỏ quảng cáo và trình theo dõi."
+    },
+    "panelFeature1Title": {
+        "message": "Chặn tích hợp sẵn"
+    },
+    "panelFeature1Desc": {
+        "message": "Quy tắc chạy bên trong trình duyệt, không chạy qua tập lệnh trên từng trang."
+    },
+    "panelFeature2Title": {
+        "message": "Không tải xuống dữ liệu"
+    },
+    "panelFeature2Desc": {
+        "message": "Danh sách đi kèm sẵn với tiện ích. Không tài khoản, không đăng ký."
+    },
+    "panelFeature3Title": {
+        "message": "Riêng tư ngay từ thiết kế"
+    },
+    "panelFeature3Desc": {
+        "message": "Không thu thập dữ liệu đo từ xa. Không báo cáo bất kỳ thông tin duyệt web nào của bạn."
+    },
+    "panelAttributionTitle": {
+        "message": "Dữ liệu bộ lọc"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy được duy trì bởi các tác giả EasyList và đóng gói theo định dạng tích hợp của trình duyệt. Cấp phép theo CC BY-SA 3.0 / GPLv3."
+    },
+    "categoryAds": {
+        "message": "Quảng cáo"
+    },
+    "categorySecurity": {
+        "message": "Bảo mật"
+    },
+    "categoryRegional": {
+        "message": "Khu vực & ngôn ngữ"
+    },
+    "filterAdsName": {
+        "message": "Quảng cáo ODAK"
+    },
+    "filterAdsDesc": {
+        "message": "Mạng quảng cáo hiển thị, video và quảng cáo tự nhiên."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "Trình theo dõi, phân tích và ghi lại phiên. Được duy trì bởi các tác giả EasyList."
+    },
+    "filterMobileName": {
+        "message": "Quảng cáo di động"
+    },
+    "filterMobileDesc": {
+        "message": "SDK quảng cáo trong ứng dụng và mạng trung gian."
+    },
+    "filterRiskyName": {
+        "message": "Cửa sổ bật lên & quảng cáo rủi ro"
+    },
+    "filterRiskyDesc": {
+        "message": "Cửa sổ pop-under hung hãn, thông báo đẩy và mạng quảng cáo chất lượng thấp."
+    },
+    "categoryPrivacy": {
+        "message": "Quyền riêng tư"
+    },
+    "panelRules": {
+        "message": "$1 quy tắc"
+    },
+    "panelSearchPlaceholder": {
+        "message": "Tìm danh sách…"
+    },
+    "panelNoMatches": {
+        "message": "Không có danh sách nào khớp với tìm kiếm của bạn."
+    },
+    "panelForYourLanguage": {
+        "message": "Dành cho ngôn ngữ của bạn"
+    },
+    "filterRegionalDesc": {
+        "message": "Danh sách quảng cáo và trình theo dõi khu vực cho $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "Danh sách khu vực được chuyển đổi từ bộ sưu tập regions của uBlock Origin."
+    },
+    "panelStatistics": {
+        "message": "Thống kê"
+    },
+    "statsLede": {
+        "message": "Nhật ký yên tĩnh về những gì bạn đã dọn dẹp."
+    },
+    "statsHiddenTotal": {
+        "message": "Thành phần đã ẩn"
+    },
+    "statsActiveDays": {
+        "message": "Ngày hoạt động"
+    },
+    "statsSites": {
+        "message": "Trang đã dọn dẹp"
+    },
+    "statsRange": {
+        "message": "$1 ngày qua"
+    },
+    "statsPeriodTotal": {
+        "message": "Tổng cộng $1"
+    },
+    "statsDailyAverage": {
+        "message": "$1 mỗi ngày"
+    },
+    "statsTopSites": {
+        "message": "Trang hàng đầu"
+    },
+    "statsNoActivity": {
+        "message": "Chưa có hoạt động nào"
+    },
+    "statsNoActivityHint": {
+        "message": "Duyệt web khi bật bảo vệ, hoặc ẩn một thành phần bằng Chế độ Chọn."
+    },
+    "statsNoSites": {
+        "message": "Chưa có thành phần nào bị ẩn"
+    },
+    "statsSince": {
+        "message": "Từ $1"
+    },
+    "statsBaselineNote": {
+        "message": "$1 thành phần đã được ẩn từ trước khi bắt đầu theo dõi."
+    },
+    "statsPrivacyNote": {
+        "message": "Thống kê chỉ lưu trên thiết bị này."
+    },
+    "statsClear": {
+        "message": "Xóa thống kê"
+    },
+    "statsClearConfirmTitle": {
+        "message": "Xóa thống kê?"
+    },
+    "statsClearConfirm": {
+        "message": "Tất cả thống kê và biểu đồ sẽ được đặt lại. Quảng cáo và các thành phần gây xao nhãng bạn đã ẩn sẽ vẫn bị ẩn. Không thể hoàn tác hành động này."
+    },
+    "statsClearCancel": {
+        "message": "Hủy"
+    },
+    "statsToday": {
+        "message": "Hôm nay"
+    },
+    "statsChartRange": {
+        "message": "Phạm vi biểu đồ"
+    },
+    "statsInsightMore": {
+        "message": "Nhiều hơn $1% so với $2 ngày trước"
+    },
+    "statsInsightFewer": {
+        "message": "Ít hơn $1% so với $2 ngày trước"
+    },
+    "statsInsightSame": {
+        "message": "Gần tương đương với $1 ngày trước"
+    },
+    "statsNoActivityPeriod": {
+        "message": "Không có hoạt động trong khoảng thời gian này"
+    },
+    "statsRemovedTotal": {
+        "message": "Thành phần đã xóa"
+    },
+    "statsSeriesHidden": {
+        "message": "Do bạn ẩn"
+    },
+    "statsSeriesCleaned": {
+        "message": "Tự động dọn dẹp"
+    },
+    "statsBarAria": {
+        "message": "$1 — tổng $2 ($3 đã ẩn, $4 đã dọn dẹp)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "Chặn quảng cáo trên các trang web. Được phục vụ từ bản sao cục bộ và đối chiếu với easylist.to."
+    },
+    "panelRemoteBadge": {
+        "message": "Từ xa"
+    },
+    "panelRemoteLoading": {
+        "message": "Đang tải danh sách từ xa…"
+    },
+    "panelRemoteError": {
+        "message": "Không thể tải danh sách từ xa ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "Từ xa · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "Làm mới"
+    },
+    "filterPeterLoweName": {
+        "message": "Peter Lowe's Blocklist"
+    },
+    "filterPeterLoweDesc": {
+        "message": "Máy chủ quảng cáo và theo dõi. Kết nối từ xa tới pgl.yoyo.org."
+    },
+    "panelRemotePermission": {
+        "message": "Cho phép truy cập $1 để tải danh sách này"
+    },
+    "panelRemoteGrant": {
+        "message": "Cho phép truy cập"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Trình theo dõi của Facebook, Instagram và Messenger. Kết nối từ xa tới secure.fanboy.co.nz."
+    },
+    "categorySocial": {
+        "message": "Công cụ mạng xã hội"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "Tiện ích mạng xã hội, nút chia sẻ và trình theo dõi. Kết nối từ xa tới easylist.to."
+    },
+    "categoryOther": {
+        "message": "Khác"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "Phông chữ web bên thứ ba và nhận diện vân tay phông chữ. Kết nối từ xa tới secure.fanboy.co.nz."
+    },
+    "categoryVisual": {
+        "message": "Nhiễu thị giác"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy's Annoyance List"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "Ẩn nhẹ nhàng thông báo cookie, cửa sổ bật lên và các lớp phủ không cần thiết khác làm rối trang và cản trở."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy's Cookie Monster List"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "Chặn lớp phủ đồng ý cookie và cấp quyền. Kết nối từ xa tới secure.fanboy.co.nz."
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "Phát tán phần mềm độc hại và các URL độc hại. Kết nối từ xa tới malware-filter.gitlab.io."
+    },
+    "panelCheckUpdates": {
+        "message": "Kiểm tra cập nhật"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "Đang kiểm tra cập nhật…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "Bạn đã cập nhật phiên bản mới nhất"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "Có bản cập nhật — đã làm mới bộ lọc"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "Kiểm tra cập nhật thất bại"
+    },
+    "panelAutoUpdates": {
+        "message": "Cập nhật bộ lọc"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "Giữ cho quy tắc bảo vệ và danh sách bộ lọc luôn cập nhật trong nền."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "Mặc định"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 giờ"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 giờ"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 giờ"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 giờ"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 giờ"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "Tắt"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Badware risks"
+    },
+    "filterBadwareDesc": {
+        "message": "Các trang tải xuống độc hại và có rủi ro. Phục vụ từ bản sao cục bộ và đối chiếu từ xa với uBlock Origin."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "Tự động dọn dẹp các tham số URL không cần thiết, giúp liên kết đơn giản, dễ đọc và dễ chia sẻ hơn. Không chuyển hướng hay ẩn liên kết. Mang lại trải nghiệm web gọn gàng hơn bằng cách chỉ xóa các tham số ? và & không cần thiết. Ít rối mắt hơn. Liên kết sạch hơn. Một không gian web minh bạch hơn."
+    },
+    "panelDandelionAttribution": {
+        "message": "Các danh sách bộ lọc như Legitimate URL Shortener được duy trì trong kho lưu trữ adfilt."
+    },
+    "filterLanBlockName": {
+        "message": "Block Outsider Intrusion into LAN"
+    },
+    "filterLanBlockDesc": {
+        "message": "Ngăn các trang web trên internet công cộng truy cập sâu vào tệp trong mạng LAN cục bộ của bạn."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "Các danh sách bộ lọc như Block Outsider Intrusion into LAN được duy trì trong kho lưu trữ uBlock Origin uAssets."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard Tracking Protection"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "Danh sách toàn diện về các bộ đếm trực tuyến và công cụ phân tích web. Dùng để ẩn hành động của bạn trên mạng và tránh bị theo dõi. Phục vụ từ bản sao cục bộ và đối chiếu từ xa với AdGuard."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "Các danh sách bộ lọc như AdGuard Tracking Protection được duy trì trong AdGuard Filters Registry."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL Tracking Filter"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "Tăng cường quyền riêng tư bằng cách xóa các tham số theo dõi khỏi URL. Phục vụ từ bản sao cục bộ và đối chiếu từ xa với AdGuard."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "Các danh sách bộ lọc như URL Tracking Filter được duy trì trong AdGuard Filters Registry."
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard Email Tracking Protection"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "Chặn pixel theo dõi và trình theo dõi chiến dịch thư trong email. Phục vụ từ bản sao cục bộ; nguồn từ xa chỉ được kiểm tra khi bạn nhấn Làm mới."
+    },
+    "panelTrusted": {
+        "message": "Trang web tin cậy"
+    },
+    "panelTrustedLede": {
+        "message": "Quảng cáo và trình theo dõi được phép hoạt động trên các trang này, đúng như ý định của trang."
+    },
+    "panelTrustedCount": {
+        "message": "Trang web tin cậy"
+    },
+    "panelTrustedNote": {
+        "message": "Các trang bị tạm dừng từ thanh công cụ sẽ tự động xuất hiện tại đây."
+    },
+    "panelNoTrusted": {
+        "message": "Không có trang web tin cậy nào"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "Tạm dừng một trang từ thanh công cụ hoặc thêm trang mới bên dưới."
+    },
+    "panelTrustedResumeAll": {
+        "message": "Tiếp tục tất cả"
+    },
+    "panelTrustedRemove": {
+        "message": "Xóa $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "Thêm trang web"
+    },
+    "panelTrustedModeSingle": {
+        "message": "Từng trang một"
+    },
+    "panelTrustedModeBulk": {
+        "message": "Dán danh sách"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "Thêm"
+    },
+    "panelTrustedAddAll": {
+        "message": "Thêm tất cả"
+    },
+    "panelTrustedAdded": {
+        "message": "Đã thêm $1"
+    },
+    "panelTrustedAlready": {
+        "message": "Đã nằm trong danh sách tin cậy"
+    },
+    "panelTrustedInvalid": {
+        "message": "Nhập trang web hợp lệ như example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "Đã đạt giới hạn $1 trang web tin cậy"
+    },
+    "panelTrustedSingleHint": {
+        "message": "Nhập một tên miền. Tính năng lọc sẽ tắt ngay tại đó."
+    },
+    "panelTrustedBulkHint": {
+        "message": "Mỗi dòng một trang. Cũng có thể phân tách bằng dấu phẩy."
+    },
+    "panelTrustedInputLabel": {
+        "message": "Địa chỉ trang web"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "Địa chỉ trang web, mỗi dòng một trang"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "Trang web tin cậy"
+    },
+    "panelTrustedToggleOn": {
+        "message": "Quảng cáo và trình theo dõi được phép trên các trang bên dưới."
+    },
+    "panelTrustedToggleOff": {
+        "message": "Được lưu nhưng không áp dụng. Tính năng lọc chạy ở mọi nơi."
+    },
+    "panelTrustedListTitle": {
+        "message": "Danh sách trang"
+    },
+    "adblockTrustedOff": {
+        "message": "Trang web tin cậy đang tắt"
+    },
+    "adblockTrustedEnable": {
+        "message": "Bật trang web tin cậy"
+    },
+    "filterPhishingName": {
+        "message": "Phishing URL Blocklist"
+    },
+    "filterPhishingDesc": {
+        "message": "Chặn các trang lừa đảo và đánh cắp thông tin đăng nhập. Phục vụ từ bản sao cục bộ; nguồn từ xa chỉ được kiểm tra khi bạn nhấn Làm mới."
+    },
+    "filterScamBlocklistName": {
+        "message": "Scam Blocklist by DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "Chặn các trang mua sắm lừa đảo và giả mạo. Phục vụ từ bản sao cục bộ; nguồn từ xa chỉ được kiểm tra khi bạn nhấn Làm mới."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Social Media"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "Chặn tiện ích mạng xã hội, nút chia sẻ và trình theo dõi. Phục vụ từ bản sao cục bộ; nguồn từ xa chỉ được kiểm tra khi bạn nhấn Làm mới."
+    },
+    "supportTitle": {
+        "message": "Câu chuyện đằng sau tiện ích này"
+    },
+    "supportDesc": {
+        "message": "Chào bạn, mình là Buğra! Mình tự phát triển tiện ích này để giúp thời gian trực tuyến của bạn gọn gàng và tập trung hơn một chút. Hiện tại, mình đang nỗ lực hết sức để theo đuổi đam mê lớn nhất: học ngành Kỹ thuật Phần mềm tại Arizona State University. Nếu công cụ này giúp thói quen hằng ngày của bạn dễ dàng hơn đôi chút, một đóng góp nhỏ cho học phí của mình sẽ giúp dự án tiếp tục phát triển và đưa mình đến gần mục tiêu hơn. Cảm ơn bạn rất nhiều vì đã ủng hộ!"
+    },
+    "supportDonate": {
+        "message": "Ủng hộ dự án"
+    },
+    "supportScan": {
+        "message": "Quét mã QR để quyên góp"
+    },
+    "panelContextMenuTitle": {
+        "message": "Thêm tùy chọn ODAK vào menu chuột phải"
+    },
+    "panelContextMenuDesc": {
+        "message": "Hiển thị các thao tác nhanh của ODAK khi bạn nhấp chuột phải vào trang."
+    },
+    "panelLongPressTitle": {
+        "message": "Hiển thị nút ODAK khi nhấn giữ"
+    },
+    "panelLongPressDesc": {
+        "message": "Hiển thị các thao tác nhanh của ODAK khi bạn nhấn giữ vào vùng trống trên trang."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - Trình chặn quảng cáo"
+    },
+    "contextMenuPauseSite": {
+        "message": "Tạm dừng trên trang này"
+    },
+    "contextMenuResumeSite": {
+        "message": "Bật trên trang này"
+    },
+    "contextMenuHideAds": {
+        "message": "Ẩn quảng cáo thủ công"
+    },
+    "contextMenuPauseProtection": {
+        "message": "Tạm dừng bảo vệ ODAK"
+    },
+    "contextMenuResumeProtection": {
+        "message": "Tiếp tục bảo vệ ODAK"
+    },
+    "contextMenuSettings": {
+        "message": "Cài đặt ODAK"
+    },
+    "panelAppearance": {
+        "message": "Giao diện"
+    },
+    "panelThemeTitle": {
+        "message": "Chủ đề bảng điều khiển"
+    },
+    "panelThemeDesc": {
+        "message": "Chọn giao diện hiển thị cho bảng ODAK. Mặc định sẽ theo giao diện hệ thống của bạn."
+    },
+    "panelThemeDefault": {
+        "message": "Mặc định"
+    },
+    "panelThemeLight": {
+        "message": "Sáng"
+    },
+    "panelThemeDark": {
+        "message": "Tối"
+    },
+    "panelThemeBlack": {
+        "message": "Đen"
+    },
+    "panelThemeWhite": {
+        "message": "Trắng"
+    },
+    "panelThemePaper": {
+        "message": "Giấy - Nâu đỏ"
+    },
+    "panelThemeBlueNight": {
+        "message": "Đêm xanh"
+    }
+}
