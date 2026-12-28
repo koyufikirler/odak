@@ -1,0 +1,782 @@
+{
+    "menuKeys": {
+        "message": "Gyorsbillentyűk"
+    },
+    "keysTitle": {
+        "message": "Billentyűparancsok"
+    },
+    "keysDescription": {
+        "message": "Kattints egy parancsra, majd nyomd le a használni kívánt billentyűket."
+    },
+    "keysReset": {
+        "message": "Alaphelyzet"
+    },
+    "keysNote": {
+        "message": "A parancsok weboldalakon működnek. Nem futnak, ha épp egy mezőbe gépeled a szöveget."
+    },
+    "keysRecording": {
+        "message": "Nyomj le egy billentyűkombinációt…"
+    },
+    "keysConflict": {
+        "message": "Ez a billentyűparancs már használatban van."
+    },
+    "keysSaved": {
+        "message": "Billentyűparancs mentve."
+    },
+    "keysResetSuccess": {
+        "message": "Az alapértelmezett billentyűparancsok visszaállítva."
+    },
+    "shortcutTogglePickMode": {
+        "message": "Kiválasztó mód ki-/bekapcsolása"
+    },
+    "shortcutExitPickMode": {
+        "message": "Kilépés a kiválasztó módból"
+    },
+    "shortcutUndoLast": {
+        "message": "Utolsó visszavonása"
+    },
+    "shortcutRestoreAll": {
+        "message": "Összes visszaállítása"
+    },
+    "extName": {
+        "message": "ODAK hirdetésblokkoló"
+    },
+    "extDesc": {
+        "message": "Blokkolj hirdetéseket, nyomkövetőket és online fenyegetéseket. Rejtsd el a zavaró elemeket a tisztább, biztonságosabb és nyugodtabb böngészésért."
+    },
+    "tagline": {
+        "message": "Fókuszálj arra, ami számít"
+    },
+    "pickModeTitle": {
+        "message": "Kiválasztó mód"
+    },
+    "pickModeInactive": {
+        "message": "Vidd a mutatót az elemek fölé az elrejtésükhöz"
+    },
+    "pickModeActive": {
+        "message": "Kattints bármelyik elemre az eltüntetéséhez"
+    },
+    "pickHintInactive": {
+        "message": "Kattints a kapcsolóra a zavaró elemek elrejtésének megkezdéséhez"
+    },
+    "pickHintActive": {
+        "message": "Mutató: kijelölés • Kattintás: eltüntetés • Esc: leállítás"
+    },
+    "pickHintRestricted": {
+        "message": "Ezen az oldalon nem érhető el"
+    },
+    "pickStatusRestricted": {
+        "message": "Lépj át egy normál weboldalra"
+    },
+    "statsLabel": {
+        "message": "Elrejtve az oldalon"
+    },
+    "badgeInactive": {
+        "message": "Inaktív"
+    },
+    "badgeActive": {
+        "message": "Aktív"
+    },
+    "btnUndo": {
+        "message": "Utolsó visszavonása"
+    },
+    "btnRestore": {
+        "message": "Összes visszaállítása"
+    },
+    "btnDone": {
+        "message": "Kész (Esc)"
+    },
+    "footerText": {
+        "message": "Nyomj Esc billentyűt a kiválasztó módból való kilépéshez"
+    },
+    "footerTextShortcut": {
+        "message": "Nyomd meg a(z) $1 billentyűt a kiválasztó módból való kilépéshez"
+    },
+    "barHidden": {
+        "message": "Elrejtve:"
+    },
+    "settings": {
+        "message": "Beállítások"
+    },
+    "menuHome": {
+        "message": "Vezérlők"
+    },
+    "menuAboutUs": {
+        "message": "Rólunk"
+    },
+    "menuDonate": {
+        "message": "Támogatás"
+    },
+    "aboutTitle": {
+        "message": "Rólunk"
+    },
+    "aboutTagline": {
+        "message": "Tiszta fókusz, nulla zavaró tényező"
+    },
+    "aboutDesc": {
+        "message": "Blokkolj hirdetéseket, nyomkövetőket és online fenyegetéseket. Rejtsd el a zavaró elemeket a tisztább, biztonságosabb és nyugodtabb böngészésért."
+    },
+    "aboutFeature1": {
+        "message": "Azonnali elemeltüntetés"
+    },
+    "aboutFeature2": {
+        "message": "100% privát, nulla követés"
+    },
+    "aboutFeature3": {
+        "message": "Villámgyors és pehelysúlyú"
+    },
+    "aboutVersion": {
+        "message": "Verzió"
+    },
+    "donateTitle": {
+        "message": "Támogass minket"
+    },
+    "donateSubtitle": {
+        "message": "Segíts megőrizni ezt az eszközt ingyenesen és hirdetésmentesen"
+    },
+    "donateDesc": {
+        "message": "Ha szereted a Distraction Hider használatát, fontold meg a további fejlesztés támogatását. Minden hozzájárulás segít a folytatásban!"
+    },
+    "donateCoffee": {
+        "message": "Buy Me a Coffee"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "Értékelés és vélemény"
+    },
+    "btnBack": {
+        "message": "Vissza"
+    },
+    "menuSites": {
+        "message": "Oldalak"
+    },
+    "sitesTotalHidden": {
+        "message": "Összesen elrejtve"
+    },
+    "clearAll": {
+        "message": "Összes törlése"
+    },
+    "sitesEmpty": {
+        "message": "Egyetlen oldalon sincs elrejtett elem"
+    },
+    "siteHiddenCount": {
+        "message": "$1 elrejtve"
+    },
+    "clearSite": {
+        "message": "$1 törlése"
+    },
+    "adblockTitle": {
+        "message": "Hirdetésblokkolás"
+    },
+    "adblockActive": {
+        "message": "Hirdetések és nyomkövetők blokkolva"
+    },
+    "adblockInactive": {
+        "message": "Ki — a hirdetések és nyomkövetők engedélyezve vannak"
+    },
+    "adblockPaused": {
+        "message": "Szüneteltetve ezen az oldalon"
+    },
+    "adblockPause": {
+        "message": "Szüneteltetés ezen az oldalon"
+    },
+    "adblockResume": {
+        "message": "Folytatás ezen az oldalon"
+    },
+    "aboutFeature4": {
+        "message": "Hirdetések és nyomkövetők alapértelmezetten blokkolva"
+    },
+    "adblockManage": {
+        "message": "Szűrők kezelése"
+    },
+    "panelTitle": {
+        "message": "Vezérlőpanel"
+    },
+    "panelGeneral": {
+        "message": "Általános"
+    },
+    "panelFilters": {
+        "message": "Szűrők"
+    },
+    "panelAbout": {
+        "message": "Névjegy"
+    },
+    "panelSupport": {
+        "message": "Támogatás"
+    },
+    "panelOn": {
+        "message": "Védelem bekapcsolva"
+    },
+    "panelOff": {
+        "message": "Védelem kikapcsolva"
+    },
+    "panelProtectionTitle": {
+        "message": "Hirdetésblokkolás"
+    },
+    "panelProtectionDesc": {
+        "message": "Blokkolja a hirdetéseket és a nyomkövetőket minden oldalon."
+    },
+    "panelActiveLists": {
+        "message": "Aktív listák"
+    },
+    "panelPausedCount": {
+        "message": "Szüneteltetett oldalak"
+    },
+    "panelPausedSites": {
+        "message": "Szüneteltetett oldalak"
+    },
+    "panelPausedDesc": {
+        "message": "Ezeken az oldalakon ki van kapcsolva a hirdetésblokkolás. Minden más védett marad."
+    },
+    "panelNoPaused": {
+        "message": "Nincs szüneteltetett oldal"
+    },
+    "panelResumeAll": {
+        "message": "Összes folytatása"
+    },
+    "panelResume": {
+        "message": "Folytatás"
+    },
+    "panelFiltersDesc": {
+        "message": "A böngésző által natívan alkalmazott szűrőszabályok. Semmi sem kerül letöltésre."
+    },
+    "panelFiltersNote": {
+        "message": "A módosítások azonnal érvénybe lépnek. Egy lista letiltása leállítja a hálózati szabályait; semmi más nem változik."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 / $2 lista · $3 domain · $4 szabály"
+    },
+    "panelDomains": {
+        "message": "$1 domain"
+    },
+    "panelRecommended": {
+        "message": "Ajánlott"
+    },
+    "panelVersion": {
+        "message": "Verzió"
+    },
+    "panelAboutDesc": {
+        "message": "Nyugodtabb web. A Kiválasztó mód elrejti a zavaró elemeket; a Hirdetésblokkolás eltávolítja a hirdetéseket és a nyomkövetőket."
+    },
+    "panelFeature1Title": {
+        "message": "Natív blokkolás"
+    },
+    "panelFeature1Desc": {
+        "message": "A szabályok a böngészőn belül futnak, nem pedig minden oldalon külön szkriptben."
+    },
+    "panelFeature2Title": {
+        "message": "Semmi letöltés"
+    },
+    "panelFeature2Desc": {
+        "message": "A listák a bővítménnyel együtt érkeznek. Nincsenek fiókok, nincsenek előfizetések."
+    },
+    "panelFeature3Title": {
+        "message": "Alapértelmezett adatvédelem"
+    },
+    "panelFeature3Desc": {
+        "message": "Nincs telemetria. A böngészésedről semmilyen adat nem kerül továbbításra."
+    },
+    "panelAttributionTitle": {
+        "message": "Szűrőadatok"
+    },
+    "panelAttributionBody": {
+        "message": "Az EasyPrivacy listát az EasyList szerzői tartják karban, és böngészőnatív formátumban van mellékelve. CC BY-SA 3.0 / GPLv3 licenc alatt."
+    },
+    "categoryAds": {
+        "message": "Hirdetések"
+    },
+    "categorySecurity": {
+        "message": "Biztonság"
+    },
+    "categoryRegional": {
+        "message": "Régiók és nyelvek"
+    },
+    "filterAdsName": {
+        "message": "ODAK Reklámok"
+    },
+    "filterAdsDesc": {
+        "message": "Megjelenítési, videós és natív hirdetési hálózatok."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "Nyomkövetők, analitika és munkamenet-rögzítés. Az EasyList szerzői tartják karban."
+    },
+    "filterMobileName": {
+        "message": "Mobilhirdetések"
+    },
+    "filterMobileDesc": {
+        "message": "Alkalmazáson belüli hirdetési SDK-k és közvetítő hálózatok."
+    },
+    "filterRiskyName": {
+        "message": "Felugró ablakok és kockázatos hirdetések"
+    },
+    "filterRiskyDesc": {
+        "message": "Agresszív pop-under ablakok, push értesítések és gyenge minőségű hirdetési hálózatok."
+    },
+    "categoryPrivacy": {
+        "message": "Adatvédelem"
+    },
+    "panelRules": {
+        "message": "$1 szabály"
+    },
+    "panelSearchPlaceholder": {
+        "message": "Listák keresése…"
+    },
+    "panelNoMatches": {
+        "message": "Egyetlen lista sem felel meg a keresésnek."
+    },
+    "panelForYourLanguage": {
+        "message": "A te nyelvedhez"
+    },
+    "filterRegionalDesc": {
+        "message": "Regionális hirdetés- és nyomkövetőlista a következőhöz: $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "A regionális listák az uBlock Origin régiógyűjteményéből lettek átalakítva."
+    },
+    "panelStatistics": {
+        "message": "Statisztikák"
+    },
+    "statsLede": {
+        "message": "Csendes feljegyzés arról, amit megtisztítottál."
+    },
+    "statsHiddenTotal": {
+        "message": "Elrejtett elemek"
+    },
+    "statsActiveDays": {
+        "message": "Aktív napok"
+    },
+    "statsSites": {
+        "message": "Megtisztított oldalak"
+    },
+    "statsRange": {
+        "message": "Elmúlt $1 nap"
+    },
+    "statsPeriodTotal": {
+        "message": "$1 összesen"
+    },
+    "statsDailyAverage": {
+        "message": "$1 / nap"
+    },
+    "statsTopSites": {
+        "message": "Leggyakoribb oldalak"
+    },
+    "statsNoActivity": {
+        "message": "Még nincs aktivitás"
+    },
+    "statsNoActivityHint": {
+        "message": "Böngéssz bekapcsolt védelemmel, vagy rejts el egy elemet a Kiválasztó móddal."
+    },
+    "statsNoSites": {
+        "message": "Még nincsenek elrejtett elemek"
+    },
+    "statsSince": {
+        "message": "Kezdete: $1"
+    },
+    "statsBaselineNote": {
+        "message": "A követés kezdetekor már $1 elem rejtve volt."
+    },
+    "statsPrivacyNote": {
+        "message": "A statisztikák ezen az eszközön maradnak."
+    },
+    "statsClear": {
+        "message": "Statisztikák törlése"
+    },
+    "statsClearConfirmTitle": {
+        "message": "Törlöd a statisztikákat?"
+    },
+    "statsClearConfirm": {
+        "message": "Minden statisztika és diagram alaphelyzetbe áll. Az általad elrejtett hirdetések és zavaró elemek rejtve maradnak. Ez a művelet nem vonható vissza."
+    },
+    "statsClearCancel": {
+        "message": "Mégse"
+    },
+    "statsToday": {
+        "message": "Ma"
+    },
+    "statsChartRange": {
+        "message": "Diagramtartomány"
+    },
+    "statsInsightMore": {
+        "message": "$1%-kal több, mint az előző $2 napban"
+    },
+    "statsInsightFewer": {
+        "message": "$1%-kal kevesebb, mint az előző $2 napban"
+    },
+    "statsInsightSame": {
+        "message": "Körülbelül annyi, mint az előző $1 napban"
+    },
+    "statsNoActivityPeriod": {
+        "message": "Nincs aktivitás ebben az időszakban"
+    },
+    "statsRemovedTotal": {
+        "message": "Eltávolított elemek"
+    },
+    "statsSeriesHidden": {
+        "message": "Általad elrejtve"
+    },
+    "statsSeriesCleaned": {
+        "message": "Automatikusan megtisztítva"
+    },
+    "statsBarAria": {
+        "message": "$1 — $2 összesen ($3 elrejtve, $4 megtisztítva)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "Blokkolja a hirdetéseket a weboldalakon. Helyi másolatból szolgálja ki, amelyet az easylist.to oldalon ellenőriz."
+    },
+    "panelRemoteBadge": {
+        "message": "Távoli"
+    },
+    "panelRemoteLoading": {
+        "message": "Távoli lista lekérése…"
+    },
+    "panelRemoteError": {
+        "message": "Nem sikerült betölteni a távoli listát ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "Távoli · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "Frissítés"
+    },
+    "filterPeterLoweName": {
+        "message": "Peter Lowe's Blocklist"
+    },
+    "filterPeterLoweDesc": {
+        "message": "Hirdetés- és nyomkövető szerverek. Távolról csatlakozik a pgl.yoyo.org címről."
+    },
+    "panelRemotePermission": {
+        "message": "Engedélyezd a(z) $1 elérését a lista betöltéséhez"
+    },
+    "panelRemoteGrant": {
+        "message": "Hozzáférés engedélyezése"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Facebook-, Instagram- és Messenger-nyomkövetők. Távolról csatlakozik a secure.fanboy.co.nz címről."
+    },
+    "categorySocial": {
+        "message": "Közösségi eszközök"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "Közösségi widgetek, megosztás gombok és nyomkövetők. Távolról csatlakozik az easylist.to címről."
+    },
+    "categoryOther": {
+        "message": "Egyéb"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "Harmadik féltől származó webes betűtípusok és betűtípus-ujjlenyomat. Távolról csatlakozik a secure.fanboy.co.nz címről."
+    },
+    "categoryVisual": {
+        "message": "Vizuális zaj"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy's Annoyance List"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "Csendben elrejti a sütiértesítéseket, felugró ablakokat és más felesleges átfedéseket, amelyek zsúfolttá teszik az oldalt."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy's Cookie Monster List"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "Blokkolja a süti-hozzájárulási és engedélykérő ablakokat. Távolról csatlakozik a secure.fanboy.co.nz címről."
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "Kártevő-terjesztés és rosszindulatú URL-ek. Távolról csatlakozik a malware-filter.gitlab.io címről."
+    },
+    "panelCheckUpdates": {
+        "message": "Frissítések keresése"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "Frissítések keresése…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "Naprakész vagy"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "Frissítés érhető el — a szűrők frissítve"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "A frissítések ellenőrzése sikertelen"
+    },
+    "panelAutoUpdates": {
+        "message": "Szűrők frissítése"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "A háttérben naprakészen tartja a védelmi szabályokat és a szűrőlistákat."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "Alapértelmezett"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 óra"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 óra"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 óra"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 óra"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 óra"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "Ki"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Badware risks"
+    },
+    "filterBadwareDesc": {
+        "message": "Rosszindulatú letöltési és kockázatos oldalak. Helyi másolatból szolgálja ki, amelyet az uBlock Origin távolról ellenőriz."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "Automatikusan megtisztítja a felesleges URL-paramétereket, így a linkek egyszerűbbek, olvashatóbbak és könnyebben megoszthatók lesznek. Nem irányít át és nem rejt el linkeket. Tisztább webes élményt nyújt azzal, hogy csak a felesleges ? és & paramétereket távolítja el. Kevesebb zsúfoltság. Tisztább linkek. Átláthatóbb web."
+    },
+    "panelDandelionAttribution": {
+        "message": "Az olyan szűrőlisták, mint a Legitimate URL Shortener, az adfilt adattárban vannak karbantartva."
+    },
+    "filterLanBlockName": {
+        "message": "Külső behatolás blokkolása a helyi hálózatba (LAN)"
+    },
+    "filterLanBlockDesc": {
+        "message": "Megakadályozza, hogy nyilvános internetes oldalak turkáljanak a helyi hálózatod (LAN) fájljai között."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "Az olyan szűrőlisták, mint a Külső behatolás blokkolása a helyi hálózatba (LAN), az uBlock Origin uAssets adattárában vannak karbantartva."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard Tracking Protection"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "Átfogó lista különböző online számlálókról és webes analitikai eszközökről. Használd az online tevékenységed elrejtésére és a nyomon követés elkerülésére. Helyi másolatból szolgálja ki, amelyet az AdGuard távolról ellenőriz."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "Az olyan szűrőlisták, mint az AdGuard Tracking Protection, az AdGuard szűrőnyilvántartásában vannak karbantartva."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL Tracking Filter"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "Növeli az adatvédelmet az URL-ekből származó nyomkövető paraméterek eltávolításával. Helyi másolatból szolgálja ki, amelyet az AdGuard távolról ellenőriz."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "Az olyan szűrőlisták, mint az URL Tracking Filter, az AdGuard szűrőnyilvántartásában vannak karbantartva."
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard Email Tracking Protection"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "Blokkolja a nyomkövető pixeleket és a levelezési kampányok nyomkövetőit az e-mailekben. Helyi másolatból szolgálja ki; a távoli forrást csak a Frissítés gomb megnyomásakor ellenőrzi."
+    },
+    "panelTrusted": {
+        "message": "Megbízható oldalak"
+    },
+    "panelTrustedLede": {
+        "message": "Ezeken az oldalakon a hirdetések és nyomkövetők engedélyezve vannak, pontosan úgy, ahogy azt az oldal szándékozza."
+    },
+    "panelTrustedCount": {
+        "message": "Megbízható oldalak"
+    },
+    "panelTrustedNote": {
+        "message": "Az eszköztárról szüneteltetett oldalak automatikusan megjelennek itt."
+    },
+    "panelNoTrusted": {
+        "message": "Nincsenek megbízható oldalak"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "Szüneteltess egy oldalt az eszköztárról, vagy adj hozzá egyet lent."
+    },
+    "panelTrustedResumeAll": {
+        "message": "Összes folytatása"
+    },
+    "panelTrustedRemove": {
+        "message": "$1 eltávolítása"
+    },
+    "panelAddTrustedTitle": {
+        "message": "Oldal hozzáadása"
+    },
+    "panelTrustedModeSingle": {
+        "message": "Egyenként"
+    },
+    "panelTrustedModeBulk": {
+        "message": "Lista beillesztése"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "Hozzáadás"
+    },
+    "panelTrustedAddAll": {
+        "message": "Összes hozzáadása"
+    },
+    "panelTrustedAdded": {
+        "message": "$1 hozzáadva"
+    },
+    "panelTrustedAlready": {
+        "message": "Már megbízható"
+    },
+    "panelTrustedInvalid": {
+        "message": "Adj meg egy érvényes oldalt, például example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "Elérted a(z) $1 megbízható oldalra vonatkozó limitet"
+    },
+    "panelTrustedSingleHint": {
+        "message": "Adj meg egy domainnevet. A szűrés ott azonnal kikapcsol."
+    },
+    "panelTrustedBulkHint": {
+        "message": "Soronként egy oldal. A vesszők is működnek."
+    },
+    "panelTrustedInputLabel": {
+        "message": "Oldal címe"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "Oldalcímek, soronként egy"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "Megbízható oldalak"
+    },
+    "panelTrustedToggleOn": {
+        "message": "A hirdetések és nyomkövetők engedélyezve vannak az alábbi oldalakon."
+    },
+    "panelTrustedToggleOff": {
+        "message": "Megőrizve, de nincs alkalmazva. A szűrés mindenhol fut."
+    },
+    "panelTrustedListTitle": {
+        "message": "Oldallista"
+    },
+    "adblockTrustedOff": {
+        "message": "A megbízható oldalak ki vannak kapcsolva"
+    },
+    "adblockTrustedEnable": {
+        "message": "Megbízható oldalak bekapcsolása"
+    },
+    "filterPhishingName": {
+        "message": "Phishing URL Blocklist"
+    },
+    "filterPhishingDesc": {
+        "message": "Blokkolja az adathalász és hitelesítőadat-lopó oldalakat. Helyi másolatból szolgálja ki; a távoli forrást csak a Frissítés gomb megnyomásakor ellenőrzi."
+    },
+    "filterScamBlocklistName": {
+        "message": "Scam Blocklist by DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "Blokkolja a csaló webáruházakat és adathalász oldalakat. Helyi másolatból szolgálja ki; a távoli forrást csak a Frissítés gomb megnyomásakor ellenőrzi."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Social Media"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "Blokkolja a közösségi média widgeteket, megosztás gombokat és nyomkövetőket. Helyi másolatból szolgálja ki; a távoli forrást csak a Frissítés gomb megnyomásakor ellenőrzi."
+    },
+    "supportTitle": {
+        "message": "A bővítmény mögötti történet"
+    },
+    "supportDesc": {
+        "message": "Szia, Buğra vagyok! Egyedül fejlesztem ezt a bővítményt, hogy az online töltött időd egy kicsit tisztább és fókuszáltabb legyen. Jelenleg keményen dolgozom azon, hogy követhessem a legnagyobb szenvedélyemet: szoftvermérnöki tanulmányokat folytassak az Arizona State Universityn. Ha ez az eszköz egy kicsit megkönnyíti a mindennapjaidat, már egy kisebb hozzájárulás is a tandíjamhoz sokat segít a projekt növekedésében és közelebb visz a célomhoz. Nagyon köszönöm a támogatásodat!"
+    },
+    "supportDonate": {
+        "message": "Támogasd a projektet"
+    },
+    "supportScan": {
+        "message": "Szkenneld be a QR-kódot az adományozáshoz"
+    },
+    "panelContextMenuTitle": {
+        "message": "ODAK-beállítások hozzáadása a jobb kattintásos menühöz"
+    },
+    "panelContextMenuDesc": {
+        "message": "Gyors ODAK-műveletek megjelenítése az oldalon való jobb kattintáskor."
+    },
+    "panelLongPressTitle": {
+        "message": "ODAK gomb megjelenítése hosszan nyomáskor"
+    },
+    "panelLongPressDesc": {
+        "message": "Gyors ODAK-műveletek megjelenítése, ha hosszan nyomsz egy üres területet az oldalon."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK – Hirdetésblokkoló"
+    },
+    "contextMenuPauseSite": {
+        "message": "Szüneteltetés ezen az oldalon"
+    },
+    "contextMenuResumeSite": {
+        "message": "Engedélyezés ezen az oldalon"
+    },
+    "contextMenuHideAds": {
+        "message": "Hirdetések kézi elrejtése"
+    },
+    "contextMenuPauseProtection": {
+        "message": "ODAK védelem szüneteltetése"
+    },
+    "contextMenuResumeProtection": {
+        "message": "ODAK védelem folytatása"
+    },
+    "contextMenuSettings": {
+        "message": "ODAK beállítások"
+    },
+    "panelAppearance": {
+        "message": "Megjelenés"
+    },
+    "panelThemeTitle": {
+        "message": "Panel témája"
+    },
+    "panelThemeDesc": {
+        "message": "Válaszd ki, hogyan nézzen ki az ODAK panel. Az Alapértelmezett követi a rendszer megjelenését."
+    },
+    "panelThemeDefault": {
+        "message": "Alapértelmezett"
+    },
+    "panelThemeLight": {
+        "message": "Világos"
+    },
+    "panelThemeDark": {
+        "message": "Sötét"
+    },
+    "panelThemeBlack": {
+        "message": "Fekete"
+    },
+    "panelThemeWhite": {
+        "message": "Fehér"
+    },
+    "panelThemePaper": {
+        "message": "Papír - Szépia"
+    },
+    "panelThemeBlueNight": {
+        "message": "Kék éjszaka"
+    }
+}
