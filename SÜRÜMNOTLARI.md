@@ -6,7 +6,7 @@ Her sürüm için kısa notlar. Yeni değişiklik geldikçe ilgili başlığın 
 
 - Panelde destek sekmesi eklendi ve bağış kutuları destek sekmesine taşındı
 - firefox/edge androidte metin seçilirken yüzen tuş gelme sorunu düzeltildi.
-- Ukraynaca eklendi. 
+- Ukraynaca, Yunanca eklendi. 
 
 ## Sürüm 2.5
 

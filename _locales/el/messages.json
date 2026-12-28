@@ -1,0 +1,782 @@
+{
+    "menuKeys": {
+        "message": "Клавіші"
+    },
+    "keysTitle": {
+        "message": "Комбінації клавіш"
+    },
+    "keysDescription": {
+        "message": "Натисніть на комбінацію, а потім натисніть потрібні клавіші."
+    },
+    "keysReset": {
+        "message": "Скинути"
+    },
+    "keysNote": {
+        "message": "Комбінації працюють на вебсторінках. Вони не спрацьовують, коли ви вводите текст у полі."
+    },
+    "keysRecording": {
+        "message": "Натисніть комбінацію клавіш…"
+    },
+    "keysConflict": {
+        "message": "Ця комбінація клавіш уже використовується."
+    },
+    "keysSaved": {
+        "message": "Комбінацію клавіш збережено."
+    },
+    "keysResetSuccess": {
+        "message": "Стандартні комбінації клавіш відновлено."
+    },
+    "shortcutTogglePickMode": {
+        "message": "Увімкнути/вимкнути режим вибору"
+    },
+    "shortcutExitPickMode": {
+        "message": "Вийти з режиму вибору"
+    },
+    "shortcutUndoLast": {
+        "message": "Скасувати останню дію"
+    },
+    "shortcutRestoreAll": {
+        "message": "Відновити все"
+    },
+    "extName": {
+        "message": "ODAK Αποκλειστής Διαφημίσεων"
+    },
+    "extDesc": {
+        "message": "Блокуйте рекламу, трекери та онлайн-загрози. Приховуйте елементи, що відволікають, для чистішого, безпечнішого та спокійнішого користування інтернетом."
+    },
+    "tagline": {
+        "message": "Зосередьтеся на головному"
+    },
+    "pickModeTitle": {
+        "message": "Режим вибору"
+    },
+    "pickModeInactive": {
+        "message": "Наведіть курсор на елементи, щоб приховати їх"
+    },
+    "pickModeActive": {
+        "message": "Натисніть на будь-який елемент, щоб видалити його"
+    },
+    "pickHintInactive": {
+        "message": "Увімкніть перемикач, щоб почати приховувати елементи, що відволікають"
+    },
+    "pickHintActive": {
+        "message": "Наведіть для вибору • Натисніть для видалення • Esc для зупинки"
+    },
+    "pickHintRestricted": {
+        "message": "Недоступно на цій сторінці"
+    },
+    "pickStatusRestricted": {
+        "message": "Перейдіть на звичайну вебсторінку"
+    },
+    "statsLabel": {
+        "message": "Приховано на сторінці"
+    },
+    "badgeInactive": {
+        "message": "Неактивно"
+    },
+    "badgeActive": {
+        "message": "Активно"
+    },
+    "btnUndo": {
+        "message": "Скасувати останню дію"
+    },
+    "btnRestore": {
+        "message": "Відновити все"
+    },
+    "btnDone": {
+        "message": "Готово (Esc)"
+    },
+    "footerText": {
+        "message": "Натисніть Esc, щоб вийти з режиму вибору"
+    },
+    "footerTextShortcut": {
+        "message": "Натисніть $1, щоб вийти з режиму вибору"
+    },
+    "barHidden": {
+        "message": "Приховано:"
+    },
+    "settings": {
+        "message": "Налаштування"
+    },
+    "menuHome": {
+        "message": "Керування"
+    },
+    "menuAboutUs": {
+        "message": "Про нас"
+    },
+    "menuDonate": {
+        "message": "Підтримати"
+    },
+    "aboutTitle": {
+        "message": "Про нас"
+    },
+    "aboutTagline": {
+        "message": "Чистий фокус, нуль відволікань"
+    },
+    "aboutDesc": {
+        "message": "Блокуйте рекламу, трекери та онлайн-загрози. Приховуйте елементи, що відволікають, для чистішого, безпечнішого та спокійнішого користування інтернетом."
+    },
+    "aboutFeature1": {
+        "message": "Миттєве приховування елементів"
+    },
+    "aboutFeature2": {
+        "message": "100% конфіденційність, нуль відстеження"
+    },
+    "aboutFeature3": {
+        "message": "Надшвидкий і легкий"
+    },
+    "aboutVersion": {
+        "message": "Версія"
+    },
+    "donateTitle": {
+        "message": "Підтримайте нас"
+    },
+    "donateSubtitle": {
+        "message": "Допоможіть зберегти цей інструмент безкоштовним і без реклами"
+    },
+    "donateDesc": {
+        "message": "Якщо вам подобається Distraction Hider, підтримайте подальший розвиток проєкту. Кожен внесок допомагає нам рухатися вперед!"
+    },
+    "donateCoffee": {
+        "message": "Buy Me a Coffee"
+    },
+    "donateSponsors": {
+        "message": "GitHub Sponsors"
+    },
+    "donatePatreon": {
+        "message": "Patreon"
+    },
+    "donateOpenCollective": {
+        "message": "Open Collective"
+    },
+    "donateReview": {
+        "message": "Оцінити та залишити відгук"
+    },
+    "btnBack": {
+        "message": "Назад"
+    },
+    "menuSites": {
+        "message": "Сайти"
+    },
+    "sitesTotalHidden": {
+        "message": "Усього приховано"
+    },
+    "clearAll": {
+        "message": "Очистити все"
+    },
+    "sitesEmpty": {
+        "message": "Немає прихованих елементів на жодному сайті"
+    },
+    "siteHiddenCount": {
+        "message": "$1 приховано"
+    },
+    "clearSite": {
+        "message": "Очистити $1"
+    },
+    "adblockTitle": {
+        "message": "Блокування реклами"
+    },
+    "adblockActive": {
+        "message": "Рекламу та трекери заблоковано"
+    },
+    "adblockInactive": {
+        "message": "Вимкнено — реклама та трекери дозволені"
+    },
+    "adblockPaused": {
+        "message": "Призупинено на цьому сайті"
+    },
+    "adblockPause": {
+        "message": "Призупинити на цьому сайті"
+    },
+    "adblockResume": {
+        "message": "Відновити на цьому сайті"
+    },
+    "aboutFeature4": {
+        "message": "Реклама та трекери блокуються за замовчуванням"
+    },
+    "adblockManage": {
+        "message": "Керувати фільтрами"
+    },
+    "panelTitle": {
+        "message": "Панель керування"
+    },
+    "panelGeneral": {
+        "message": "Загальні"
+    },
+    "panelFilters": {
+        "message": "Фільтри"
+    },
+    "panelAbout": {
+        "message": "Про розширення"
+    },
+    "panelSupport": {
+        "message": "Підтримка"
+    },
+    "panelOn": {
+        "message": "Захист увімкнено"
+    },
+    "panelOff": {
+        "message": "Захист вимкнено"
+    },
+    "panelProtectionTitle": {
+        "message": "Блокування реклами"
+    },
+    "panelProtectionDesc": {
+        "message": "Блокує рекламу та трекери на кожному сайті."
+    },
+    "panelActiveLists": {
+        "message": "Активні списки"
+    },
+    "panelPausedCount": {
+        "message": "Призупинені сайти"
+    },
+    "panelPausedSites": {
+        "message": "Призупинені сайти"
+    },
+    "panelPausedDesc": {
+        "message": "Блокування реклами вимкнено на цих сайтах. Усі інші залишаються захищеними."
+    },
+    "panelNoPaused": {
+        "message": "Немає призупинених сайтів"
+    },
+    "panelResumeAll": {
+        "message": "Відновити всі"
+    },
+    "panelResume": {
+        "message": "Відновити"
+    },
+    "panelFiltersDesc": {
+        "message": "Правила фільтрації застосовуються нативно браузером. Нічого не завантажується."
+    },
+    "panelFiltersNote": {
+        "message": "Зміни застосовуються миттєво. Вимкнення списку зупиняє його мережеві правила; усе інше залишається без змін."
+    },
+    "panelFiltersSummary": {
+        "message": "$1 з $2 списків · $3 доменів · $4 правил"
+    },
+    "panelDomains": {
+        "message": "$1 доменів"
+    },
+    "panelRecommended": {
+        "message": "Рекомендовано"
+    },
+    "panelVersion": {
+        "message": "Версія"
+    },
+    "panelAboutDesc": {
+        "message": "Спокійніший інтернет. Режим вибору приховує елементи, що відволікають; блокування реклами видаляє рекламу та трекери."
+    },
+    "panelFeature1Title": {
+        "message": "Нативне блокування"
+    },
+    "panelFeature1Desc": {
+        "message": "Правила виконуються всередині браузера, а не в скрипті на кожній сторінці."
+    },
+    "panelFeature2Title": {
+        "message": "Нічого не завантажується"
+    },
+    "panelFeature2Desc": {
+        "message": "Списки постачаються разом із розширенням. Без облікових записів і підписок."
+    },
+    "panelFeature3Title": {
+        "message": "Конфіденційність за задумом"
+    },
+    "panelFeature3Desc": {
+        "message": "Без телеметрії. Дані про ваш перегляд нікуди не передаються."
+    },
+    "panelAttributionTitle": {
+        "message": "Дані фільтрів"
+    },
+    "panelAttributionBody": {
+        "message": "EasyPrivacy підтримується авторами EasyList і постачається у форматі, нативному для браузера. Ліцензія CC BY-SA 3.0 / GPLv3."
+    },
+    "categoryAds": {
+        "message": "Реклама"
+    },
+    "categorySecurity": {
+        "message": "Безпека"
+    },
+    "categoryRegional": {
+        "message": "Регіони та мови"
+    },
+    "filterAdsName": {
+        "message": "Διαφημίσεις ODAK"
+    },
+    "filterAdsDesc": {
+        "message": "Медійні, відео- та нативні рекламні мережі."
+    },
+    "filterEasyPrivacyName": {
+        "message": "EasyPrivacy"
+    },
+    "filterEasyPrivacyDesc": {
+        "message": "Трекери, аналітика та запис сесій. Підтримується авторами EasyList."
+    },
+    "filterMobileName": {
+        "message": "Мобільна реклама"
+    },
+    "filterMobileDesc": {
+        "message": "Рекламні SDK у застосунках та мережі медіації."
+    },
+    "filterRiskyName": {
+        "message": "Спливні вікна та ризикована реклама"
+    },
+    "filterRiskyDesc": {
+        "message": "Агресивні pop-under вікна, push-сповіщення та низькоякісні рекламні мережі."
+    },
+    "categoryPrivacy": {
+        "message": "Конфіденційність"
+    },
+    "panelRules": {
+        "message": "$1 правил"
+    },
+    "panelSearchPlaceholder": {
+        "message": "Пошук списків…"
+    },
+    "panelNoMatches": {
+        "message": "Жоден список не відповідає вашому пошуку."
+    },
+    "panelForYourLanguage": {
+        "message": "Для вашої мови"
+    },
+    "filterRegionalDesc": {
+        "message": "Регіональний список реклами та трекерів для $1."
+    },
+    "panelRegionalAttribution": {
+        "message": "Регіональні списки конвертовано з колекції регіонів uBlock Origin."
+    },
+    "panelStatistics": {
+        "message": "Статистика"
+    },
+    "statsLede": {
+        "message": "Тихий облік того, що ви очистили."
+    },
+    "statsHiddenTotal": {
+        "message": "Приховано елементів"
+    },
+    "statsActiveDays": {
+        "message": "Активні дні"
+    },
+    "statsSites": {
+        "message": "Очищено сайтів"
+    },
+    "statsRange": {
+        "message": "Останні $1 днів"
+    },
+    "statsPeriodTotal": {
+        "message": "$1 усього"
+    },
+    "statsDailyAverage": {
+        "message": "$1 на день"
+    },
+    "statsTopSites": {
+        "message": "Топ сайтів"
+    },
+    "statsNoActivity": {
+        "message": "Активності ще немає"
+    },
+    "statsNoActivityHint": {
+        "message": "Переглядайте сайти з увімкненим захистом або приховайте елемент за допомогою режиму вибору."
+    },
+    "statsNoSites": {
+        "message": "Прихованих елементів ще немає"
+    },
+    "statsSince": {
+        "message": "З $1"
+    },
+    "statsBaselineNote": {
+        "message": "$1 елементів уже було приховано, коли почалося відстеження."
+    },
+    "statsPrivacyNote": {
+        "message": "Статистика залишається на цьому пристрої."
+    },
+    "statsClear": {
+        "message": "Очистити статистику"
+    },
+    "statsClearConfirmTitle": {
+        "message": "Очистити статистику?"
+    },
+    "statsClearConfirm": {
+        "message": "Усю статистику та графіки буде скинуто. Прихована реклама та елементи, що відволікають, залишаться прихованими. Цю дію неможливо скасувати."
+    },
+    "statsClearCancel": {
+        "message": "Скасувати"
+    },
+    "statsToday": {
+        "message": "Сьогодні"
+    },
+    "statsChartRange": {
+        "message": "Діапазон графіка"
+    },
+    "statsInsightMore": {
+        "message": "На $1% більше, ніж за попередні $2 днів"
+    },
+    "statsInsightFewer": {
+        "message": "На $1% менше, ніж за попередні $2 днів"
+    },
+    "statsInsightSame": {
+        "message": "Приблизно стільки ж, скільки за попередні $1 днів"
+    },
+    "statsNoActivityPeriod": {
+        "message": "Немає активності за цей період"
+    },
+    "statsRemovedTotal": {
+        "message": "Видалено елементів"
+    },
+    "statsSeriesHidden": {
+        "message": "Приховано вами"
+    },
+    "statsSeriesCleaned": {
+        "message": "Очищено автоматично"
+    },
+    "statsBarAria": {
+        "message": "$1 — $2 усього ($3 приховано, $4 очищено)"
+    },
+    "filterEasyListName": {
+        "message": "EasyList"
+    },
+    "filterEasyListDesc": {
+        "message": "Блокує рекламу на вебсайтах. Постачається з локальної копії, яка перевіряється на easylist.to."
+    },
+    "panelRemoteBadge": {
+        "message": "Віддалений"
+    },
+    "panelRemoteLoading": {
+        "message": "Завантаження віддаленого списку…"
+    },
+    "panelRemoteError": {
+        "message": "Не вдалося завантажити віддалений список ($1)"
+    },
+    "panelRemoteSource": {
+        "message": "Віддалений · $1"
+    },
+    "panelRemoteRefresh": {
+        "message": "Оновити"
+    },
+    "filterPeterLoweName": {
+        "message": "Список блокування Peter Lowe"
+    },
+    "filterPeterLoweDesc": {
+        "message": "Рекламні та трекінгові сервери. Підключається віддалено з pgl.yoyo.org."
+    },
+    "panelRemotePermission": {
+        "message": "Надайте доступ до $1, щоб завантажити цей список"
+    },
+    "panelRemoteGrant": {
+        "message": "Надати доступ"
+    },
+    "filterFanboyAntiFacebookName": {
+        "message": "Fanboy's Anti-Facebook List"
+    },
+    "filterFanboyAntiFacebookDesc": {
+        "message": "Трекери Facebook, Instagram та Messenger. Підключається віддалено з secure.fanboy.co.nz."
+    },
+    "categorySocial": {
+        "message": "Соціальні інструменти"
+    },
+    "filterFanboySocialName": {
+        "message": "Fanboy's Social Blocking List"
+    },
+    "filterFanboySocialDesc": {
+        "message": "Соціальні віджети, кнопки поширення та трекери. Підключається віддалено з easylist.to."
+    },
+    "categoryOther": {
+        "message": "Інше"
+    },
+    "filterFanboyAntiFontsName": {
+        "message": "Fanboy's Anti-Fonts List"
+    },
+    "filterFanboyAntiFontsDesc": {
+        "message": "Сторонні вебшрифти та відбитки шрифтів. Підключається віддалено з secure.fanboy.co.nz."
+    },
+    "categoryVisual": {
+        "message": "Візуальний шум"
+    },
+    "filterFanboyAnnoyanceName": {
+        "message": "Fanboy's Annoyance List"
+    },
+    "filterFanboyAnnoyanceDesc": {
+        "message": "Тихо приховує сповіщення про файли cookie, спливні вікна та інші зайві накладання, які захаращують сторінку."
+    },
+    "filterFanboyCookieMonsterName": {
+        "message": "Fanboy's Cookie Monster List"
+    },
+    "filterFanboyCookieMonsterDesc": {
+        "message": "Блокує вікна згоди на файли cookie та запити дозволів. Підключається віддалено з secure.fanboy.co.nz."
+    },
+    "filterUrlhausName": {
+        "message": "URLhaus Malicious URL Blocklist"
+    },
+    "filterUrlhausDesc": {
+        "message": "Поширення шкідливого ПЗ та небезпечні URL-адреси. Підключається віддалено з malware-filter.gitlab.io."
+    },
+    "panelCheckUpdates": {
+        "message": "Перевірити оновлення"
+    },
+    "panelCheckUpdatesChecking": {
+        "message": "Перевірка оновлень…"
+    },
+    "panelCheckUpdatesUpToDate": {
+        "message": "У вас найновіша версія"
+    },
+    "panelCheckUpdatesUpdate": {
+        "message": "Доступне оновлення — фільтри оновлено"
+    },
+    "panelCheckUpdatesFailed": {
+        "message": "Не вдалося перевірити оновлення"
+    },
+    "panelAutoUpdates": {
+        "message": "Оновлення фільтрів"
+    },
+    "panelAutoUpdatesDesc": {
+        "message": "Підтримує правила захисту та списки фільтрів в актуальному стані у фоновому режимі."
+    },
+    "panelAutoUpdatesDefault": {
+        "message": "За замовчуванням"
+    },
+    "panelAutoUpdates48": {
+        "message": "48 годин"
+    },
+    "panelAutoUpdates24": {
+        "message": "24 години"
+    },
+    "panelAutoUpdates12": {
+        "message": "12 годин"
+    },
+    "panelAutoUpdates6": {
+        "message": "6 годин"
+    },
+    "panelAutoUpdates1": {
+        "message": "1 година"
+    },
+    "panelAutoUpdatesOff": {
+        "message": "Вимкнено"
+    },
+    "filterBadwareName": {
+        "message": "uBlock Origin – Badware risks"
+    },
+    "filterBadwareDesc": {
+        "message": "Сайти зі шкідливими завантаженнями та ризиками. Постачається з локальної копії, яка віддалено перевіряється з uBlock Origin."
+    },
+    "filterLegitimateUrlShortenerName": {
+        "message": "Legitimate URL Shortener"
+    },
+    "filterLegitimateUrlShortenerDesc": {
+        "message": "Автоматично очищає зайві параметри URL, роблячи посилання простішими, читабельнішими та зручнішими для поширення. Не перенаправляє та не приховує посилання. Забезпечує чистіший вебдосвід, видаляючи лише непотрібні параметри ? та &. Менше безладу. Чистіші посилання. Прозоріший інтернет."
+    },
+    "panelDandelionAttribution": {
+        "message": "Такі списки фільтрів, як Legitimate URL Shortener, підтримуються в репозиторії adfilt."
+    },
+    "filterLanBlockName": {
+        "message": "Блокування зовнішніх вторгнень у локальну мережу (LAN)"
+    },
+    "filterLanBlockDesc": {
+        "message": "Забороняє публічним інтернет-сайтам звертатися до файлів у вашій локальній мережі (LAN)."
+    },
+    "panelUboAssetsAttribution": {
+        "message": "Такі списки фільтрів, як блокування зовнішніх вторгнень у локальну мережу (LAN), підтримуються в репозиторії uBlock Origin uAssets."
+    },
+    "filterAdguardTrackingProtectionName": {
+        "message": "AdGuard Tracking Protection"
+    },
+    "filterAdguardTrackingProtectionDesc": {
+        "message": "Вичерпний список різноманітних онлайн-лічильників та інструментів вебаналітики. Використовуйте його, щоб приховати свою активність в мережі та уникнути відстеження. Постачається з локальної копії, яка віддалено перевіряється з AdGuard."
+    },
+    "panelAdguardTrackingProtectionAttribution": {
+        "message": "Такі списки фільтрів, як AdGuard Tracking Protection, підтримуються в реєстрі фільтрів AdGuard."
+    },
+    "filterUrlTrackingFilterName": {
+        "message": "URL Tracking Filter"
+    },
+    "filterUrlTrackingFilterDesc": {
+        "message": "Підвищує конфіденційність, видаляючи параметри відстеження з URL-адрес. Постачається з локальної копії, яка віддалено перевіряється з AdGuard."
+    },
+    "panelUrlTrackingFilterAttribution": {
+        "message": "Такі списки фільтрів, як URL Tracking Filter, підтримуються в реєстрі фільтрів AdGuard."
+    },
+    "filterAdguardMailTrackingProtectionName": {
+        "message": "AdGuard Email Tracking Protection"
+    },
+    "filterAdguardMailTrackingProtectionDesc": {
+        "message": "Блокує пікселі відстеження та трекери поштових кампаній в електронних листах. Постачається з локальної копії; віддалене джерело перевіряється лише після натискання кнопки «Оновити»."
+    },
+    "panelTrusted": {
+        "message": "Довірені сайти"
+    },
+    "panelTrustedLede": {
+        "message": "Реклама та трекери дозволені на цих сайтах саме так, як це задумано сайтом."
+    },
+    "panelTrustedCount": {
+        "message": "Довірені сайти"
+    },
+    "panelTrustedNote": {
+        "message": "Сайти, призупинені з панелі інструментів, з’являються тут автоматично."
+    },
+    "panelNoTrusted": {
+        "message": "Немає довірених сайтів"
+    },
+    "panelTrustedEmptyHint": {
+        "message": "Призупиніть сайт на панелі інструментів або додайте його нижче."
+    },
+    "panelTrustedResumeAll": {
+        "message": "Відновити всі"
+    },
+    "panelTrustedRemove": {
+        "message": "Видалити $1"
+    },
+    "panelAddTrustedTitle": {
+        "message": "Додати сайт"
+    },
+    "panelTrustedModeSingle": {
+        "message": "По одному"
+    },
+    "panelTrustedModeBulk": {
+        "message": "Вставити список"
+    },
+    "panelTrustedInputPlaceholder": {
+        "message": "example.com"
+    },
+    "panelTrustedBulkPlaceholder": {
+        "message": "example.com\nexample.org"
+    },
+    "panelTrustedAdd": {
+        "message": "Додати"
+    },
+    "panelTrustedAddAll": {
+        "message": "Додати всі"
+    },
+    "panelTrustedAdded": {
+        "message": "$1 додано"
+    },
+    "panelTrustedAlready": {
+        "message": "Уже в довірених"
+    },
+    "panelTrustedInvalid": {
+        "message": "Введіть дійсний сайт, наприклад example.com"
+    },
+    "panelTrustedLimitReached": {
+        "message": "Досягнуто ліміт у $1 довірених сайтів"
+    },
+    "panelTrustedSingleHint": {
+        "message": "Введіть домен. Фільтрація вимкнеться на ньому миттєво."
+    },
+    "panelTrustedBulkHint": {
+        "message": "Один сайт на рядок. Також можна розділяти комами."
+    },
+    "panelTrustedInputLabel": {
+        "message": "Адреса сайту"
+    },
+    "panelTrustedBulkLabel": {
+        "message": "Адреси сайтів, по одній у рядку"
+    },
+    "panelTrustedToggleTitle": {
+        "message": "Довірені сайти"
+    },
+    "panelTrustedToggleOn": {
+        "message": "Реклама та трекери дозволені на зазначених нижче сайтах."
+    },
+    "panelTrustedToggleOff": {
+        "message": "Збережено, але не застосовано. Фільтрація працює всюди."
+    },
+    "panelTrustedListTitle": {
+        "message": "Список сайтів"
+    },
+    "adblockTrustedOff": {
+        "message": "Довірені сайти вимкнено"
+    },
+    "adblockTrustedEnable": {
+        "message": "Увімкнути довірені сайти"
+    },
+    "filterPhishingName": {
+        "message": "Phishing URL Blocklist"
+    },
+    "filterPhishingDesc": {
+        "message": "Блокує фішингові сайти та сайти для викрадення облікових даних. Постачається з локальної копії; віддалене джерело перевіряється лише після натискання кнопки «Оновити»."
+    },
+    "filterScamBlocklistName": {
+        "message": "Scam Blocklist by DurableNapkin"
+    },
+    "filterScamBlocklistDesc": {
+        "message": "Блокує шахрайські інтернет-магазини та фішингові сайти. Постачається з локальної копії; віддалене джерело перевіряється лише після натискання кнопки «Оновити»."
+    },
+    "filterAdguardSocialName": {
+        "message": "AdGuard Social Media"
+    },
+    "filterAdguardSocialDesc": {
+        "message": "Блокує віджети соціальних мереж, кнопки поширення та трекери. Постачається з локальної копії; віддалене джерело перевіряється лише після натискання кнопки «Оновити»."
+    },
+    "supportTitle": {
+        "message": "Історія створення цього розширення"
+    },
+    "supportDesc": {
+        "message": "Привіт, я Буґра (Buğra)! Я створюю це розширення самотужки, щоб зробити ваш час в інтернеті трохи чистішим і зосередженішим. Зараз я наполегливо працюю над втіленням своєї найбільшої мрії — навчання за спеціальністю «Програмна інженерія» в Університеті штату Аризона (Arizona State University). Якщо цей інструмент робить вашу щоденну рутину трохи простішою, навіть невеликий внесок на моє навчання допоможе проєкту розвиватися й наблизить мене до мети. Щиро дякую за вашу підтримку!"
+    },
+    "supportDonate": {
+        "message": "Підтримати проєкт"
+    },
+    "supportScan": {
+        "message": "Відскануйте QR-код, щоб зробити внесок"
+    },
+    "panelContextMenuTitle": {
+        "message": "Додати параметри ODAK до контекстного меню"
+    },
+    "panelContextMenuDesc": {
+        "message": "Показувати швидкі дії ODAK під час натискання правою кнопкою миші на сторінці."
+    },
+    "panelLongPressTitle": {
+        "message": "Показувати кнопку ODAK при довгому натисканні"
+    },
+    "panelLongPressDesc": {
+        "message": "Показувати швидкі дії ODAK при довгому натисканні на порожню область сторінки."
+    },
+    "contextMenuRoot": {
+        "message": "ODAK - Αποκλειστής διαφημίσεων"
+    },
+    "contextMenuPauseSite": {
+        "message": "Призупинити на цьому сайті"
+    },
+    "contextMenuResumeSite": {
+        "message": "Увімкнути на цьому сайті"
+    },
+    "contextMenuHideAds": {
+        "message": "Приховати рекламу вручну"
+    },
+    "contextMenuPauseProtection": {
+        "message": "Призупинити захист ODAK"
+    },
+    "contextMenuResumeProtection": {
+        "message": "Відновити захист ODAK"
+    },
+    "contextMenuSettings": {
+        "message": "Налаштування ODAK"
+    },
+    "panelAppearance": {
+        "message": "Вигляд"
+    },
+    "panelThemeTitle": {
+        "message": "Тема панелі"
+    },
+    "panelThemeDesc": {
+        "message": "Виберіть, як виглядатиме панель ODAK. Стандартна тема відповідає системним налаштуванням."
+    },
+    "panelThemeDefault": {
+        "message": "За замовчуванням"
+    },
+    "panelThemeLight": {
+        "message": "Світла"
+    },
+    "panelThemeDark": {
+        "message": "Темна"
+    },
+    "panelThemeBlack": {
+        "message": "Чорна"
+    },
+    "panelThemeWhite": {
+        "message": "Біла"
+    },
+    "panelThemePaper": {
+        "message": "Папір — Сепія"
+    },
+    "panelThemeBlueNight": {
+        "message": "Синя ніч"
+    }
+}
