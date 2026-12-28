@@ -723,7 +723,7 @@
     "message": "ODAK-Taste bei langem Drücken anzeigen"
   },
   "panelLongPressDesc": {
-    "message": "Schnellaktionen von ODAK anzeigen, wenn Sie eine Seite lange gedrückt halten."
+    "message": "Schnellaktionen von ODAK anzeigen, wenn Sie einen leeren Bereich einer Seite lange gedrückt halten."
   },
   "contextMenuRoot": {
     "message": "ODAK - Werbeblocker"

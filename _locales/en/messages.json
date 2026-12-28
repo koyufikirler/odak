@@ -723,7 +723,7 @@
     "message": "Show ODAK button on long press"
   },
   "panelLongPressDesc": {
-    "message": "Show quick ODAK actions when you long-press a page."
+    "message": "Show quick ODAK actions when you long-press an empty area of a page."
   },
   "contextMenuRoot": {
     "message": "ODAK - Ad Blocker"

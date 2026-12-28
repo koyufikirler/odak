@@ -723,7 +723,7 @@
     "message": "Ekrana basılı tutunca ODAK tuşunu göster"
   },
   "panelLongPressDesc": {
-    "message": "Sayfaya basılı tuttuğunuzda hızlı ODAK işlemlerini gösterin."
+    "message": "Sayfanın boş bir alanına basılı tuttuğunuzda hızlı ODAK işlemlerini gösterin."
   },
   "contextMenuRoot": {
     "message": "ODAK - Reklam Engelleyici"

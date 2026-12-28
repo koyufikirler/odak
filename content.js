@@ -2048,10 +2048,10 @@
 
   // ── Android long-press floating ODAK button ───────────────────────────────
   // Firefox for Android and Edge for Android have no right-click menu. A long
-  // press fires `contextmenu` there, so we replace the native menu on plain
+  // press fires `contextmenu` there, so we replace the native menu on empty
   // page areas with a floating ODAK button that reveals the same quick actions
-  // as the desktop right-click submenu. Links, images, editable fields and
-  // active text selections keep their native browser menu.
+  // as the desktop right-click submenu. Text, links, images, editable fields
+  // and active selections keep their native browser selection/menu untouched.
   const MOBILE_MENU_EXCLUDE = 'a, button, input, textarea, select, [contenteditable], img, video, audio, iframe, [role="button"], [role="link"]';
 
   function mobileMenuHost(url) {
@@ -2072,6 +2072,80 @@
     window.addEventListener('pointerdown', onMobileMenuOutsidePointerDown, true);
     window.addEventListener('click', onMobileLongPressClick, true);
     window.addEventListener('keydown', onMobileMenuKeyDown, true);
+    document.addEventListener('selectionchange', onMobileMenuSelectionChange);
+  }
+
+  function allowsTextSelection(el) {
+    try {
+      const style = getComputedStyle(el);
+      return style.userSelect !== 'none' && style.webkitUserSelect !== 'none';
+    } catch (e) {
+      return true;
+    }
+  }
+
+  function hasDirectText(el) {
+    for (const node of el.childNodes) {
+      if (node.nodeType === 3 && /\S/.test(node.data || '')) return true;
+    }
+    return false;
+  }
+
+  // On Android the native contextmenu event fires at the start of a long press,
+  // usually before a selection exists yet, so `getSelection()` alone is not
+  // enough to tell text apart from blank space. Check the hit element's own text
+  // and (when available) the caret/range position at the exact press point.
+  function isTextLongPress(event) {
+    const target = event.target;
+    if (target && target.nodeType === 3) return /\S/.test(target.data || '');
+    if (!(target instanceof Element)) return false;
+    if (target.closest(MOBILE_MENU_EXCLUDE)) return true;
+    if (!allowsTextSelection(target)) return false;
+    if (hasDirectText(target)) return true;
+
+    const x = event.clientX;
+    const y = event.clientY;
+    // Firefox exposes the text range under the pointer on the event itself;
+    // Chromium/Edge use caretRangeFromPoint, Firefox also caretPositionFromPoint.
+    let caretNode = event.rangeParent?.nodeType === 3 ? event.rangeParent : null;
+    let caretOffset = caretNode ? (event.rangeOffset || 0) : 0;
+    let caretRect = null;
+    try {
+      if (typeof document.caretRangeFromPoint === 'function') {
+        const range = document.caretRangeFromPoint(x, y);
+        if (range && range.startContainer) {
+          caretNode = range.startContainer;
+          caretOffset = range.startOffset;
+          caretRect = range.getBoundingClientRect?.() || null;
+        }
+      } else if (!caretNode && typeof document.caretPositionFromPoint === 'function') {
+        const pos = document.caretPositionFromPoint(x, y);
+        if (pos && pos.offsetNode) {
+          caretNode = pos.offsetNode;
+          caretOffset = pos.offset || 0;
+        }
+      }
+      if (caretNode && caretNode.nodeType === 3 && !caretRect) {
+        const range = document.createRange();
+        range.setStart(caretNode, Math.min(caretOffset, caretNode.data?.length || 0));
+        range.collapse(true);
+        caretRect = range.getBoundingClientRect();
+      }
+    } catch (e) {}
+    if (!caretNode || caretNode.nodeType !== 3) return false;
+
+    const text = caretNode.data || '';
+    const ch = text[caretOffset] ?? text[caretOffset - 1] ?? '';
+    if (!/\S/.test(ch)) return false;
+    // Only count as a text press when the caret is right next to the touch
+    // point — caret APIs snap to the nearest line and would otherwise treat
+    // blank margins as text.
+    if (caretRect) {
+      const dx = Math.max(0, caretRect.left - x, x - caretRect.right);
+      const dy = Math.max(0, caretRect.top - y, y - caretRect.bottom);
+      return dx <= 12 && dy <= 12;
+    }
+    return true;
   }
 
   function onMobileContextMenu(event) {
@@ -2082,16 +2156,22 @@
       return;
     }
     if (!mobileMenuEnabled) return;
-    if (event.target instanceof Element && event.target.closest(MOBILE_MENU_EXCLUDE)) return;
+    if (mobileMenuEl && mobileMenuEl.contains(event.target)) return;
     const selection = window.getSelection?.();
     if (selection && String(selection).trim()) return;
-    if (mobileMenuEl && mobileMenuEl.contains(event.target)) return;
+    if (isTextLongPress(event)) return;
 
     event.preventDefault();
     event.stopPropagation();
     suppressLongPressClick = true;
     setTimeout(() => { suppressLongPressClick = false; }, 400);
     showMobileMenu();
+  }
+
+  function onMobileMenuSelectionChange() {
+    if (!mobileMenuEl) return;
+    const selection = window.getSelection?.();
+    if (selection && String(selection).trim()) hideMobileMenu();
   }
 
   function onMobileLongPressClick(event) {

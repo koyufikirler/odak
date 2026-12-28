@@ -723,7 +723,7 @@
         "message": "Pokaż przycisk ODAK przy długim naciśnięciu"
     },
     "panelLongPressDesc": {
-        "message": "Pokaż szybkie działania ODAK po długim naciśnięciu strony."
+        "message": "Pokaż szybkie działania ODAK po długim naciśnięciu pustego obszaru strony."
     },
     "contextMenuRoot": {
         "message": "ODAK - Bloker reklam"

@@ -723,7 +723,7 @@
     "message": "Afficher le bouton ODAK lors d'un appui long"
   },
   "panelLongPressDesc": {
-    "message": "Afficher les actions rapides ODAK lors d'un appui long sur une page."
+    "message": "Afficher les actions rapides ODAK lors d'un appui long sur une zone vide d'une page."
   },
   "contextMenuRoot": {
     "message": "ODAK - Bloqueur de publicités"

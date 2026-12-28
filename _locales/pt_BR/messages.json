@@ -723,7 +723,7 @@
         "message": "Mostrar botão ODAK ao pressionar e segurar"
     },
     "panelLongPressDesc": {
-        "message": "Mostre ações rápidas do ODAK ao pressionar e segurar uma página."
+        "message": "Mostre ações rápidas do ODAK ao pressionar e segurar uma área vazia da página."
     },
     "contextMenuRoot": {
         "message": "ODAK - Bloqueador de anúncios"

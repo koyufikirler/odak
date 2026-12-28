@@ -723,7 +723,7 @@
     "message": "Uzun basışda ODAK düyməsini göstər"
   },
   "panelLongPressDesc": {
-    "message": "Səhifəyə uzun basdıqda ODAK-ın sürətli əməliyyatlarını göstərin."
+    "message": "Səhifənin boş sahəsinə uzun basdıqda ODAK-ın sürətli əməliyyatlarını göstərin."
   },
   "contextMenuRoot": {
     "message": "ODAK - Reklam Bloklayıcısı"

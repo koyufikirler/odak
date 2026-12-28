@@ -723,7 +723,7 @@
         "message": "ODAK-knop bij lang indrukken tonen"
     },
     "panelLongPressDesc": {
-        "message": "Toon snelle ODAK-acties wanneer u lang op een pagina drukt."
+        "message": "Toon snelle ODAK-acties wanneer u lang op een leeg gebied van een pagina drukt."
     },
     "contextMenuRoot": {
         "message": "ODAK - Advertentieblokkering"

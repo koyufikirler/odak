@@ -723,7 +723,7 @@
     "message": "长按显示 ODAK 按钮"
   },
   "panelLongPressDesc": {
-    "message": "长按页面时显示 ODAK 快捷操作。"
+    "message": "长按页面空白区域时显示 ODAK 快捷操作。"
   },
   "contextMenuRoot": {
     "message": "ODAK - 广告拦截器"

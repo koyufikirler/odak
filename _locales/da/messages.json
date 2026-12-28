@@ -723,7 +723,7 @@
         "message": "Vis ODAK-knap ved langtryk"
     },
     "panelLongPressDesc": {
-        "message": "Vis hurtige ODAK-handlinger, når du langtrykker på en side."
+        "message": "Vis hurtige ODAK-handlinger, når du langtrykker på et tomt område af en side."
     },
     "contextMenuRoot": {
         "message": "ODAK - annonceblokering"

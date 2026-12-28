@@ -723,7 +723,7 @@
     "message": "Näytä ODAK-painike pitkällä painalluksella"
   },
   "panelLongPressDesc": {
-    "message": "Näytä ODAK-pikatoiminnot, kun pidät sivua painettuna."
+    "message": "Näytä ODAK-pikatoiminnot, kun pidät painettuna sivun tyhjää aluetta."
   },
   "contextMenuRoot": {
     "message": "ODAK - Mainostenesto"

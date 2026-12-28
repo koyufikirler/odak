@@ -723,7 +723,7 @@
     "message": "Mostra il pulsante ODAK alla pressione prolungata"
   },
   "panelLongPressDesc": {
-    "message": "Mostra le azioni rapide di ODAK quando tieni premuta una pagina."
+    "message": "Mostra le azioni rapide di ODAK quando tieni premuta un’area vuota di una pagina."
   },
   "contextMenuRoot": {
     "message": "ODAK - Bloccante di annunci"

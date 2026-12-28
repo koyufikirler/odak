@@ -723,7 +723,7 @@
         "message": "길게 눌러 ODAK 버튼 표시"
     },
     "panelLongPressDesc": {
-        "message": "페이지를 길게 누를 때 ODAK 빠른 작업을 표시합니다."
+        "message": "페이지의 빈 영역을 길게 누를 때 ODAK 빠른 작업을 표시합니다."
     },
     "contextMenuRoot": {
         "message": "ODAK - 광고 차단기"

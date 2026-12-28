@@ -723,7 +723,7 @@
     "message": "長押しで ODAK ボタンを表示"
   },
   "panelLongPressDesc": {
-    "message": "ページを長押ししたときに ODAK のクイック操作を表示します。"
+    "message": "ページの空いた領域を長押ししたときに ODAK のクイック操作を表示します。"
   },
   "contextMenuRoot": {
     "message": "ODAK - 広告ブロッカー"
