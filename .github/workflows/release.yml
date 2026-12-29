@@ -62,6 +62,8 @@ jobs:
             * firefox/edge androidte metin seçilirken yüzen tuş gelme sorunu düzeltildi.
             * Ukraynaca, Yunanca, Macarca eklendi.
             * 9 yeni dil daha eklendi.
+            * Güvenlik bölümüne Dandelion Sprout's Anti-Malware List eklendi (yerel kopya, yalnızca Yenile ile koşullu güncelleme)
+            * Süzgeç son güncelleme tarihi eklendi
           files: |
             release/odak-chrome-${{ steps.version.outputs.VERSION }}.zip
             release/odak-firefox-${{ steps.version.outputs.VERSION }}.zip
