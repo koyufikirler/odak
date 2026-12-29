@@ -266,6 +266,9 @@
   "panelVersion": {
     "message": "Version"
   },
+  "panelChangelog": {
+    "message": "JOURNAL DES MODIFICATIONS"
+  },
   "panelAboutDesc": {
     "message": "Un Web plus calme. Le mode Sélection masque les distractions ; le bloqueur de publicités supprime les publicités et les traceurs."
   },

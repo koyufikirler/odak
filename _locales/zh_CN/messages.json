@@ -266,6 +266,9 @@
   "panelVersion": {
     "message": "版本"
   },
+  "panelChangelog": {
+    "message": "更新日志"
+  },
   "panelAboutDesc": {
     "message": "更清净的网络。选择模式可隐藏干扰元素；广告拦截可移除广告和跟踪器。"
   },

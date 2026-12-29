@@ -266,6 +266,9 @@
     "panelVersion": {
         "message": "Verzió"
     },
+    "panelChangelog": {
+      "message": "VÁLTOZÁSNAPLÓ"
+    },
     "panelAboutDesc": {
         "message": "Nyugodtabb web. A Kiválasztó mód elrejti a zavaró elemeket; a Hirdetésblokkolás eltávolítja a hirdetéseket és a nyomkövetőket."
     },

@@ -266,6 +266,9 @@
     "panelVersion": {
         "message": "Version"
     },
+    "panelChangelog": {
+      "message": "ÆNDRINGSLOG"
+    },
     "panelAboutDesc": {
         "message": "Et roligere web. Vælg-tilstand skjuler forstyrrelser; Reklameblokering fjerner reklamer og trackere."
     },

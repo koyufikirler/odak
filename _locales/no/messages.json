@@ -266,6 +266,9 @@
   "panelVersion": {
     "message": "Versjon"
   },
+  "panelChangelog": {
+    "message": "ENDRINGSLOGG"
+  },
   "panelAboutDesc": {
     "message": "En roligere nett opplevelse. Valgmodus skjuler forstyrrelser; annonseblokkering fjerner annonser og sporere."
   },

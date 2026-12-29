@@ -266,6 +266,9 @@
     "panelVersion": {
         "message": "Versi"
     },
+    "panelChangelog": {
+      "message": "CATATAN PERUBAHAN"
+    },
     "panelAboutDesc": {
         "message": "Web yang lebih tenang. Mode Pilih menyembunyikan gangguan; Pemblokiran Iklan menghapus iklan dan pelacak."
     },

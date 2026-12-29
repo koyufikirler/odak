@@ -266,6 +266,9 @@
   "panelVersion": {
     "message": "Versiya"
   },
+  "panelChangelog": {
+    "message": "DƏYİŞİKLİK GÜNLÜYÜ"
+  },
   "panelAboutDesc": {
     "message": "Daha sakit veb. Seçim rejimi diqqəti yayındıran elementləri gizlədir; Reklam bloklama isə reklamları və izləyiciləri aradan qaldırır."
   },

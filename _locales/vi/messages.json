@@ -266,6 +266,9 @@
     "panelVersion": {
         "message": "Phiên bản"
     },
+    "panelChangelog": {
+      "message": "NHẬT KÝ THAY ĐỔI"
+    },
     "panelAboutDesc": {
         "message": "Một không gian web yên tĩnh hơn. Chế độ Chọn ẩn các yếu tố gây xao nhãng; Chặn quảng cáo loại bỏ quảng cáo và trình theo dõi."
     },

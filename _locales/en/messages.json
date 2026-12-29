@@ -266,6 +266,9 @@
   "panelVersion": {
     "message": "Version"
   },
+  "panelChangelog": {
+    "message": "CHANGELOG"
+  },
   "panelAboutDesc": {
     "message": "A quieter web. Pick Mode hides distractions; Ad Blocking removes ads and trackers."
   },

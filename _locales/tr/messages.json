@@ -266,6 +266,9 @@
   "panelVersion": {
     "message": "Sürüm"
   },
+  "panelChangelog": {
+    "message": "DEĞİŞİKLİK GÜNLÜĞÜ"
+  },
   "panelAboutDesc": {
     "message": "Daha sakin bir web. Seçim Modu dikkat dağıtıcıları gizler; Reklam Engelleyici reklamları ve izleyicileri kaldırır."
   },

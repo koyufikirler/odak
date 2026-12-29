@@ -266,6 +266,9 @@
     "panelVersion": {
         "message": "Wersja"
     },
+    "panelChangelog": {
+      "message": "LISTA ZMIAN"
+    },
     "panelAboutDesc": {
         "message": "Spokojniejszy internet. Tryb wyboru ukrywa rozpraszacze; Blokowanie reklam usuwa reklamy i elementy śledzące."
     },

@@ -266,6 +266,9 @@
   "panelVersion": {
     "message": "バージョン"
   },
+  "panelChangelog": {
+    "message": "変更履歴"
+  },
   "panelAboutDesc": {
     "message": "より静かなウェブへ。選択モードは気が散る要素を隠し、広告ブロックは広告とトラッカーを削除します。"
   },

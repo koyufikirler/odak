@@ -266,6 +266,9 @@
     "panelVersion": {
         "message": "Versiune"
     },
+    "panelChangelog": {
+      "message": "JURNAL DE MODIFICĂRI"
+    },
     "panelAboutDesc": {
         "message": "Un web mai liniștit. Modul de selectare ascunde distragerile; Blocarea reclamelor elimină reclamele și urmăritoarele."
     },

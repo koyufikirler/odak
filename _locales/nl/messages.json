@@ -266,6 +266,9 @@
     "panelVersion": {
         "message": "Versie"
     },
+    "panelChangelog": {
+      "message": "WIJZIGINGSLOG"
+    },
     "panelAboutDesc": {
         "message": "Een rustiger web. Selectiemodus verbergt afleidingen; Advertentieblokkering verwijdert advertenties en trackers."
     },

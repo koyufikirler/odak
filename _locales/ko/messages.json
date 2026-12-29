@@ -266,6 +266,9 @@
     "panelVersion": {
         "message": "버전"
     },
+    "panelChangelog": {
+      "message": "변경 내역"
+    },
     "panelAboutDesc": {
         "message": "더 조용한 웹 환경. 선택 모드는 방해 요소를 숨기고, 광고 차단은 광고와 추적기를 제거합니다."
     },

@@ -266,6 +266,9 @@
   "panelVersion": {
     "message": "Versión"
   },
+  "panelChangelog": {
+    "message": "REGISTRO DE CAMBIOS"
+  },
   "panelAboutDesc": {
     "message": "Una web más tranquila. El modo de selección oculta las distracciones; el bloqueador de anuncios elimina anuncios y rastreadores."
   },

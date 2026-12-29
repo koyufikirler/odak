@@ -266,6 +266,9 @@
     "panelVersion": {
         "message": "Verze"
     },
+    "panelChangelog": {
+      "message": "SEZNAM ZMĚN"
+    },
     "panelAboutDesc": {
         "message": "Klidnější web. Režim výběru skrývá rušivé prvky; blokování reklam odstraňuje reklamy a sledovače."
     },

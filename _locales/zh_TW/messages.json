@@ -266,6 +266,9 @@
     "panelVersion": {
         "message": "版本"
     },
+    "panelChangelog": {
+      "message": "更新日誌"
+    },
     "panelAboutDesc": {
         "message": "更清靜的網路體驗。選取模式可隱藏干擾元素；廣告封鎖可移除廣告與追蹤器。"
     },

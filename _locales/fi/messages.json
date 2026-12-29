@@ -266,6 +266,9 @@
   "panelVersion": {
     "message": "Versio"
   },
+  "panelChangelog": {
+    "message": "MUUTOSLOKI"
+  },
   "panelAboutDesc": {
     "message": "Rauhallisempi verkko. Valintatila piilottaa häiriötekijät; mainosten esto poistaa mainokset ja seurannan."
   },

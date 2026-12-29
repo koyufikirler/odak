@@ -266,6 +266,9 @@
   "panelVersion": {
     "message": "Version"
   },
+  "panelChangelog": {
+    "message": "ÄNDRINGSLOG"
+  },
   "panelAboutDesc": {
     "message": "En lugnare webb. Markeringsläget döljer distraktioner; annonsblockeraren tar bort annonser och spårare."
   },

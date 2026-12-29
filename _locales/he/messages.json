@@ -266,6 +266,9 @@
     "panelVersion": {
         "message": "גרסה"
     },
+    "panelChangelog": {
+      "message": "יומן שינויים"
+    },
     "panelAboutDesc": {
         "message": "אינטרנט שקט יותר. מצב בחירה מסתיר מסיחי דעת; חסימת פרסומות מסירה פרסומות ועוקבים."
     },
