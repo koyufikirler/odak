@@ -698,6 +698,12 @@
     "filterScamBlocklistDesc": {
         "message": "Memblokir situs belanja penipuan dan phishing. Disajikan dari salinan lokal; sumber jarak jauh hanya diperiksa saat Anda menekan Segarkan."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "Memblokir malware, phishing dan domain berbahaya. Disajikan dari salinan lokal; sumber jarak jauh hanya diperiksa saat Anda menekan Segarkan."
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Social Media"
     },

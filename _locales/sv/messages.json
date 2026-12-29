@@ -710,6 +710,12 @@
   "filterScamBlocklistDesc": {
     "message": "Blockerar bedrägliga butiker och nätfiskewebbplatser. Levereras från en lokal kopia; fjärrkällan kontrolleras endast när du trycker på Uppdatera."
   },
+  "filterDandelionAntiMalwareName": {
+    "message": "Dandelion Sprout's Anti-Malware List"
+  },
+  "filterDandelionAntiMalwareDesc": {
+    "message": "Blockerar malware, nätfiske och skadliga domäner. Levereras från en lokal kopia; fjärrkällan kontrolleras endast när du trycker på Uppdatera."
+  },
   "filterAdguardSocialName": {
     "message": "AdGuard sociala medier"
   },

@@ -698,6 +698,12 @@
     "filterScamBlocklistDesc": {
         "message": "Blokuje podvodné nákupní a phishingové weby. Poskytováno z místní kopie; vzdálený zdroj se kontroluje pouze při stisknutí Obnovit."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "Blokuje malware, phishing a škodlivé domény. Poskytováno z místní kopie; vzdálený zdroj se kontroluje pouze při stisknutí Obnovit."
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Social Media"
     },

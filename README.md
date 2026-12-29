@@ -120,6 +120,7 @@ rules/pgl.txt            # Peter Lowe's Blocklist (https://pgl.yoyo.org/adserver
 rules/badware.txt        # uBlock Origin – Badware risks (https://github.com/uBlockOrigin/uAssets)
 rules/phishing.txt       # Phishing URL Blocklist (https://gitlab.com/malware-filter/phishing-filter)
 rules/scam-blocklist.txt # Scam Blocklist by DurableNapkin (https://github.com/durablenapkin/scamblocklist)
+rules/dandelion-anti-malware.txt  # Dandelion Sprout's Anti-Malware List (https://github.com/DandelionSprout/adfilt)
 rules/legitimate-url-shortener.txt  # Legitimate URL Shortener (https://github.com/DandelionSprout/adfilt)
 rules/lan-block.txt      # Block Outsider Intrusion into LAN (https://github.com/uBlockOrigin/uAssets)
 rules/adguard-tracking-protection.txt  # AdGuard Tracking Protection (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
@@ -162,12 +163,15 @@ has already been downloaded.
   re-downloaded when the remote source reports a newer version. AdGuard Email
   Tracking Protection is stricter: it is always served from its bundled local copy
   (`rules/adguard-mail-tracking-protection.txt`) and its remote source is never
-  contacted in the background.
+  contacted in the background. The same holds for Dandelion Sprout's Anti-Malware
+  List (`rules/dandelion-anti-malware.txt`): it is never polled automatically and
+  only reaches the remote source when the user presses **Refresh**, downloading
+  the file only if an upstream change is reported.
 - **Check for updates** (Filters tab): runs the same update check on demand and
   reports the outcome. Lists marked as manual-update-only, such as AdGuard Email
   Tracking Protection, the Phishing URL Blocklist, the Scam Blocklist by
-  DurableNapkin, AdGuard Social Media and the AdGuard Popups filter are skipped
-  here as well.
+  DurableNapkin, Dandelion Sprout's Anti-Malware List, AdGuard Social Media and
+  the AdGuard Popups filter are skipped here as well.
 - **Automatic check**: the service worker polls enabled local-file lists every
   24 hours (matching the remote rules cache TTL) and applies lists that changed.
   Manual-update-only lists are never polled automatically.
@@ -278,3 +282,14 @@ always served from that local copy and is never polled in the background. The
 remote source is contacted only when the user presses **Refresh**; a conditional
 `If-None-Match` request means an unchanged list answers `304 Not Modified` and
 no file body is downloaded.
+
+### Dandelion Sprout's Anti-Malware List
+
+Dandelion Sprout's Anti-Malware List is maintained in the
+[Dandelion Sprout's adfilt repository](https://github.com/DandelionSprout/adfilt)
+and ships as a local file (`rules/dandelion-anti-malware.txt`) inside the
+extension. It is always served from that local copy and is never polled in the
+background. The remote source is contacted only when the user presses
+**Refresh**; a conditional `If-None-Match` request means an unchanged list
+answers `304 Not Modified` and no file body is downloaded. The local copy is
+replaced only when an upstream update is found.

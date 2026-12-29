@@ -698,6 +698,12 @@
     "filterScamBlocklistDesc": {
         "message": "חוסם אתרי קניות הונאה ופישינג. מוגש מעותק מקומי; המקור המרוחק נבדק רק בעת לחיצה על רענן."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "חוסם תוכנות זדוניות, פישינג ודומיינים זדוניים. מוגש מעותק מקומי; המקור המרוחק נבדק רק בעת לחיצה על רענן."
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Social Media"
     },

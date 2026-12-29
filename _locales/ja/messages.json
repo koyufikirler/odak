@@ -710,6 +710,12 @@
   "filterScamBlocklistDesc": {
     "message": "詐欺ショッピングサイトやフィッシングサイトをブロックします。ローカルコピーから提供され、リモートソースは「更新」を押したときにのみ確認されます。"
   },
+  "filterDandelionAntiMalwareName": {
+    "message": "Dandelion Sprout's Anti-Malware List"
+  },
+  "filterDandelionAntiMalwareDesc": {
+    "message": "マルウェア、フィッシング、悪意のあるドメインをブロックします。ローカルコピーから提供され、リモートソースは「更新」を押したときにのみ確認されます。"
+  },
   "filterAdguardSocialName": {
     "message": "AdGuard ソーシャルメディア"
   },

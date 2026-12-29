@@ -710,6 +710,12 @@
   "filterScamBlocklistDesc": {
     "message": "Алаяқ дүкендер мен фишинг сайттарын бұғаттайды. Жергілікті көшірмеден беріледі; қашықтағы дереккөз тек «Жаңарту» түймесін басқанда тексеріледі."
   },
+  "filterDandelionAntiMalwareName": {
+    "message": "Dandelion Sprout's Anti-Malware List"
+  },
+  "filterDandelionAntiMalwareDesc": {
+    "message": "Зиянды бағдарлама, фишинг және зиянды домендерді бұғаттайды. Жергілікті көшірмеден беріледі; қашықтағы дереккөз тек «Жаңарту» түймесін басқанда тексеріледі."
+  },
   "filterAdguardSocialName": {
     "message": "AdGuard Әлеуметтік желілер"
   },

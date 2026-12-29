@@ -94,6 +94,17 @@ The list is always served from its bundled local copy. The remote source is not
 contacted in the background; it is checked only when the user presses Refresh,
 and the local copy is replaced only when an upstream change is reported.
 
+## Dandelion Sprout's Anti-Malware List
+
+`rules/dandelion-anti-malware.txt` is the bundled local copy of
+[Dandelion Sprout's Anti-Malware List](https://github.com/DandelionSprout/adfilt),
+maintained by Dandelion Sprout and licensed under the
+[Dandelicence](https://github.com/DandelionSprout/adfilt/blob/master/LICENSE.md).
+
+The list is always served from its bundled local copy. The remote source is not
+contacted in the background; it is checked only when the user presses Refresh,
+and the local copy is replaced only when an upstream change is reported.
+
 ## AdGuard Social Media
 
 `rules/adguard-social-media.txt` is the bundled local copy of the

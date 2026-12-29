@@ -710,6 +710,12 @@
   "filterScamBlocklistDesc": {
     "message": "Estää valekauppa- ja tietojenkalastelusivustot. Tarjotaan paikallisesta kopiosta; etälähde tarkistetaan vain, kun painat Päivitä."
   },
+  "filterDandelionAntiMalwareName": {
+    "message": "Dandelion Sprout's Anti-Malware List"
+  },
+  "filterDandelionAntiMalwareDesc": {
+    "message": "Estää haittaohjelmat, tietojenkalastelun ja haitalliset verkkotunnukset. Tarjotaan paikallisesta kopiosta; etälähde tarkistetaan vain, kun painat Päivitä."
+  },
   "filterAdguardSocialName": {
     "message": "AdGuard Sosiaalinen media"
   },

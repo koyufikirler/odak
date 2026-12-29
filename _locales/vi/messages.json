@@ -698,6 +698,12 @@
     "filterScamBlocklistDesc": {
         "message": "Chặn các trang mua sắm lừa đảo và giả mạo. Phục vụ từ bản sao cục bộ; nguồn từ xa chỉ được kiểm tra khi bạn nhấn Làm mới."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "Chặn phần mềm độc hại, giả mạo và tên miền độc hại. Phục vụ từ bản sao cục bộ; nguồn từ xa chỉ được kiểm tra khi bạn nhấn Làm mới."
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Social Media"
     },

@@ -698,6 +698,12 @@
     "filterScamBlocklistDesc": {
         "message": "Blokkolja a csaló webáruházakat és adathalász oldalakat. Helyi másolatból szolgálja ki; a távoli forrást csak a Frissítés gomb megnyomásakor ellenőrzi."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "Blokkolja a kártékony szoftvereket, az adathalászatot és a rosszindulatú domaineket. Helyi másolatból szolgálja ki; a távoli forrást csak a Frissítés gomb megnyomásakor ellenőrzi."
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Social Media"
     },

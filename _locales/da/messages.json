@@ -710,6 +710,12 @@
     "filterScamBlocklistDesc": {
         "message": "Blokerer svindel-shopping- og phishing-websteder. Leveres fra en lokal kopi; fjernkilden kontrolleres kun, når du trykker på Opdater."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "Blokerer malware, phishing og skadelige domæner. Leveres fra en lokal kopi; fjernkilden kontrolleres kun, når du trykker på Opdater."
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Social Media"
     },

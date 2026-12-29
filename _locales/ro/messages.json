@@ -698,6 +698,12 @@
     "filterScamBlocklistDesc": {
         "message": "Blochează site-urile de cumpărături frauduloase și phishing. Servit dintr-o copie locală; sursa la distanță este verificată doar când apeși Reîmprospătează."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "Blochează malware-ul, phishingul și domeniile rău intenționate. Servit dintr-o copie locală; sursa la distanță este verificată doar când apeși Reîmprospătează."
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Social Media"
     },

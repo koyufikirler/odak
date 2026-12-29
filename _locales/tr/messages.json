@@ -710,6 +710,12 @@
   "filterScamBlocklistDesc": {
     "message": "Dolandırıcılık yapan sahte alışveriş ve kimlik avı sitelerini engeller. Yerel kopyadan yüklenir; uzak kaynak yalnızca Yenile'ye bastığınızda kontrol edilir."
   },
+  "filterDandelionAntiMalwareName": {
+    "message": "Dandelion Sprout's Anti-Malware List"
+  },
+  "filterDandelionAntiMalwareDesc": {
+    "message": "Kötü amaçlı yazılım, kimlik avı ve zararlı alan adlarını engeller. Yerel kopyadan yüklenir; uzak kaynak yalnızca Yenile'ye bastığınızda kontrol edilir."
+  },
   "filterAdguardSocialName": {
     "message": "AdGuard Sosyal Medya"
   },

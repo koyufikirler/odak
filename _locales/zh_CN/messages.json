@@ -710,6 +710,12 @@
   "filterScamBlocklistDesc": {
     "message": "拦截诈骗购物和钓鱼网站。由本地副本提供；仅在您按下“刷新”时检查远程源。"
   },
+  "filterDandelionAntiMalwareName": {
+    "message": "Dandelion Sprout's Anti-Malware List"
+  },
+  "filterDandelionAntiMalwareDesc": {
+    "message": "拦截恶意软件、钓鱼和恶意域名。由本地副本提供；仅在您按下“刷新”时检查远程源。"
+  },
   "filterAdguardSocialName": {
     "message": "AdGuard 社交媒体"
   },

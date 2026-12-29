@@ -710,6 +710,12 @@
   "filterScamBlocklistDesc": {
     "message": "Saxta alış-veriş və fişinq saytlarını bloklayır. Lokal nüsxədən təqdim olunur; uzaq mənbə yalnız «Yenilə» düyməsini basdığınız zaman yoxlanılır."
   },
+  "filterDandelionAntiMalwareName": {
+    "message": "Dandelion Sprout's Anti-Malware List"
+  },
+  "filterDandelionAntiMalwareDesc": {
+    "message": "Zərərli proqram, fişinq və zərərli domenləri bloklayır. Lokal nüsxədən təqdim olunur; uzaq mənbə yalnız «Yenilə» düyməsini basdığınız zaman yoxlanılır."
+  },
   "filterAdguardSocialName": {
     "message": "AdGuard Sosial Şəbəkələr"
   },

@@ -282,6 +282,19 @@
       "seedEtag": "\"f1c45525fe0fef33309634761c3fbbfe1b8377b3b1d96aa29fd93e35c879a6bf\""
     },
     {
+      "id": "dandelion-anti-malware",
+      "remoteUrl": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Dandelion%20Sprout's%20Anti-Malware%20List.txt",
+      "localFile": "rules/dandelion-anti-malware.txt",
+      "category": "security",
+      "nameKey": "filterDandelionAntiMalwareName",
+      "descKey": "filterDandelionAntiMalwareDesc",
+      "defaultEnabled": false,
+      "recommended": false,
+      "attribution": "Dandelion Sprout",
+      "manualUpdateOnly": true,
+      "seedEtag": "\"1f173745cad210e211fd6b88a614d5664c3550ba9d2ac9de2a6cb8d1427425c2\", W/\"430844ea8e13c774c04cd434f17ca5f03624f5884c714efd3861526ad25134db\""
+    },
+    {
       "id": "badware",
       "remoteUrl": "https://raw.githubusercontent.com/uBlockOrigin/uAssetsCDN/master/filters/badware.txt",
       "localFile": "rules/badware.txt",

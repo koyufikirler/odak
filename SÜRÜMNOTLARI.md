@@ -8,6 +8,7 @@ Her sürüm için kısa notlar. Yeni değişiklik geldikçe ilgili başlığın 
 - firefox/edge androidte metin seçilirken yüzen tuş gelme sorunu düzeltildi.
 - Ukraynaca, Yunanca, Macarca eklendi. 
 - 9 yeni dil daha eklendi.
+- Güvenlik bölümüne Dandelion Sprout's Anti-Malware List eklendi (yerel kopya, yalnızca Yenile ile koşullu güncelleme)
 
 ## Sürüm 2.5
 

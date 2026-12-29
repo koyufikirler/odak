@@ -698,6 +698,12 @@
     "filterScamBlocklistDesc": {
         "message": "บล็อกเว็บไซต์หลอกลวงซื้อของและฟิชชิง ใช้สำเนาในเครื่อง โดยจะตรวจสอบแหล่งข้อมูลระยะไกลเฉพาะเมื่อคุณกดรีเฟรช"
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "บล็อกมัลแวร์ ฟิชชิง และโดเมนที่เป็นอันตราย ใช้สำเนาในเครื่อง โดยจะตรวจสอบแหล่งข้อมูลระยะไกลเฉพาะเมื่อคุณกดรีเฟรช"
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Social Media"
     },

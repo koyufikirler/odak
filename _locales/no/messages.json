@@ -710,6 +710,12 @@
   "filterScamBlocklistDesc": {
     "message": "Blokkerer svindelnettbutikker og phishing-nettsteder. Leveres fra en lokal kopi; den eksterne kilden sjekkes bare når du trykker på Oppdater."
   },
+  "filterDandelionAntiMalwareName": {
+    "message": "Dandelion Sprout's Anti-Malware List"
+  },
+  "filterDandelionAntiMalwareDesc": {
+    "message": "Blokkerer malware, phishing og skadelige domener. Leveres fra en lokal kopi; den eksterne kilden sjekkes bare når du trykker på Oppdater."
+  },
   "filterAdguardSocialName": {
     "message": "AdGuard sosiale medier"
   },

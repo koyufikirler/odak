@@ -698,6 +698,12 @@
     "filterScamBlocklistDesc": {
         "message": "Блокує шахрайські інтернет-магазини та фішингові сайти. Постачається з локальної копії; віддалене джерело перевіряється лише після натискання кнопки «Оновити»."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "Блокує шкідливе ПЗ, фішинг і шкідливі домени. Постачається з локальної копії; віддалене джерело перевіряється лише після натискання кнопки «Оновити»."
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Social Media"
     },

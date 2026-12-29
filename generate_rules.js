@@ -474,6 +474,23 @@ const LISTS = [
     manualUpdateOnly: true,
   },
   {
+    id: 'dandelion-anti-malware',
+    // Dandelion Sprout's Anti-Malware List ships as a local file inside the
+    // extension (rules/dandelion-anti-malware.txt) and is served from there. It
+    // is manual-update-only: the remote source is contacted only when the user
+    // presses Refresh, and a conditional request (If-None-Match) avoids
+    // re-downloading an unchanged list.
+    localFile: 'rules/dandelion-anti-malware.txt',
+    remoteUrl: 'https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Dandelion%20Sprout\'s%20Anti-Malware%20List.txt',
+    category: 'security',
+    nameKey: 'filterDandelionAntiMalwareName',
+    descKey: 'filterDandelionAntiMalwareDesc',
+    defaultEnabled: false,
+    recommended: false,
+    attribution: 'Dandelion Sprout',
+    manualUpdateOnly: true,
+  },
+  {
     id: 'badware',
     // The uBlock Origin – Badware risks list ships as a local file inside the
     // extension (rules/badware.txt) and is served from there; the remote URL is

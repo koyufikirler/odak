@@ -698,6 +698,12 @@
     "filterScamBlocklistDesc": {
         "message": "سایت‌های خرید کلاهبرداری و فیشینگ را مسدود می‌کند. از یک نسخه محلی ارائه می‌شود؛ منبع ریموت فقط زمانی که به‌روزرسانی را بزنید بررسی می‌شود."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "بدافزار، فیشینگ و دامنه‌های مخرب را مسدود می‌کند. از یک نسخه محلی ارائه می‌شود؛ منبع ریموت فقط زمانی که به‌روزرسانی را بزنید بررسی می‌شود."
+    },
     "filterAdguardSocialName": {
         "message": "شبکه‌های اجتماعی AdGuard"
     },

@@ -698,6 +698,12 @@
     "filterScamBlocklistDesc": {
         "message": "घोटाला शॉपिंग और फ़िशिंग साइट्स को ब्लॉक करता है। स्थानीय प्रति से परोसा जाता है; रिमोट स्रोत की जांच केवल तभी की जाती है जब आप रिफ्रेश दबाते हैं।"
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "मैलवेयर, फ़िशिंग और दुर्भावनापूर्ण डोमेन को ब्लॉक करता है। स्थानीय प्रति से परोसा जाता है; रिमोट स्रोत की जांच केवल तभी की जाती है जब आप रिफ्रेश दबाते हैं।"
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Social Media"
     },

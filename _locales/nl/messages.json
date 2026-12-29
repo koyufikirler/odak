@@ -710,6 +710,12 @@
     "filterScamBlocklistDesc": {
         "message": "Blokkeert oplichtingswebwinkels en phishingwebsites. Wordt geleverd vanuit een lokale kopie; de externe bron wordt alleen gecontroleerd wanneer u op Vernieuwen drukt."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "Blokkeert malware, phishing en kwaadaardige domeinen. Wordt geleverd vanuit een lokale kopie; de externe bron wordt alleen gecontroleerd wanneer u op Vernieuwen drukt."
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Sociale media"
     },

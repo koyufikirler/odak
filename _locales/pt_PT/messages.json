@@ -710,6 +710,12 @@
     "filterScamBlocklistDesc": {
         "message": "Bloqueia lojas fraudulentas e sites de phishing. Disponibilizado a partir de uma cópia local; a fonte remota só é verificada quando prime Atualizar."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "Bloqueia malware, phishing e domínios maliciosos. Disponibilizado a partir de uma cópia local; a fonte remota só é verificada quando prime Atualizar."
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Redes Sociais"
     },

@@ -698,6 +698,12 @@
     "filterScamBlocklistDesc": {
         "message": "فراڈ شاپنگ اور فشنگ سائٹس کو بلاک کرتا ہے۔ مقامی کاپی سے پیش کیا جاتا ہے؛ ریموٹ سورس صرف اس وقت چیک ہوتا ہے جب آپ ریفریش دباتے ہیں۔"
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "مالویئر، فشنگ اور نقصان دہ ڈومینز کو بلاک کرتا ہے۔ مقامی کاپی سے پیش کیا جاتا ہے؛ ریموٹ سورس صرف اس وقت چیک ہوتا ہے جب آپ ریفریش دباتے ہیں۔"
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard Social Media"
     },

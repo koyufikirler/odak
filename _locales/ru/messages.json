@@ -710,6 +710,12 @@
   "filterScamBlocklistDesc": {
     "message": "Блокирует мошеннические магазины и фишинговые сайты. Предоставляется из локальной копии; удалённый источник проверяется только при нажатии кнопки «Обновить»."
   },
+  "filterDandelionAntiMalwareName": {
+    "message": "Dandelion Sprout's Anti-Malware List"
+  },
+  "filterDandelionAntiMalwareDesc": {
+    "message": "Блокирует вредоносное ПО, фишинг и вредоносные домены. Предоставляется из локальной копии; удалённый источник проверяется только при нажатии кнопки «Обновить»."
+  },
   "filterAdguardSocialName": {
     "message": "AdGuard Социальные сети"
   },

@@ -710,6 +710,12 @@
     "filterScamBlocklistDesc": {
         "message": "사기 쇼핑몰 및 피싱 사이트를 차단합니다. 로컬 사본에서 제공되며, 새로고침을 누를 때만 원격 소스를 확인합니다."
     },
+    "filterDandelionAntiMalwareName": {
+      "message": "Dandelion Sprout's Anti-Malware List"
+    },
+    "filterDandelionAntiMalwareDesc": {
+      "message": "악성코드, 피싱 및 악성 도메인을 차단합니다. 로컬 사본에서 제공되며, 새로고침을 누를 때만 원격 소스를 확인합니다."
+    },
     "filterAdguardSocialName": {
         "message": "AdGuard 소셜 미디어"
     },

@@ -710,6 +710,12 @@
   "filterScamBlocklistDesc": {
     "message": "تحظر مواقع التسوق الاحتيالية ومواقع التصيد. تُقدَّم من نسخة محلية؛ ولا يتم التحقق من المصدر البعيد إلا عند الضغط على «تحديث»."
   },
+  "filterDandelionAntiMalwareName": {
+    "message": "Dandelion Sprout's Anti-Malware List"
+  },
+  "filterDandelionAntiMalwareDesc": {
+    "message": "تحظر البرامج الضارة والتصيد والنطاقات الضارة. تُقدَّم من نسخة محلية؛ ولا يتم التحقق من المصدر البعيد إلا عند الضغط على «تحديث»."
+  },
   "filterAdguardSocialName": {
     "message": "AdGuard لوسائل التواصل الاجتماعي"
   },
