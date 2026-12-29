@@ -254,6 +254,9 @@
   "panelFiltersSummary": {
     "message": "$1 из $2 списков · $3 доменов · $4 правило"
   },
+  "panelFiltersLastUpdated": {
+    "message": "Последнее обновление: $1"
+  },
   "panelDomains": {
     "message": "$1 доменов"
   },

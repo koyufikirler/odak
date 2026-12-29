@@ -254,6 +254,9 @@
     "panelFiltersSummary": {
         "message": "$2개 중 $1개 목록 · $3개 도메인 · $4 규칙"
     },
+    "panelFiltersLastUpdated": {
+        "message": "마지막 업데이트: $1"
+    },
     "panelDomains": {
         "message": "$1개 도메인"
     },

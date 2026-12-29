@@ -9,6 +9,7 @@ Her sürüm için kısa notlar. Yeni değişiklik geldikçe ilgili başlığın 
 - Ukraynaca, Yunanca, Macarca eklendi. 
 - 9 yeni dil daha eklendi.
 - Güvenlik bölümüne Dandelion Sprout's Anti-Malware List eklendi (yerel kopya, yalnızca Yenile ile koşullu güncelleme)
+- Süzgeç son güncelleme tarihi eklendi
 
 ## Sürüm 2.5
 

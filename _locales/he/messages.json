@@ -254,6 +254,9 @@
     "panelFiltersSummary": {
         "message": "$1 מתוך $2 רשימות · $3 דומיינים · $4 כללים"
     },
+    "panelFiltersLastUpdated": {
+        "message": "עדכון אחרון: $1"
+    },
     "panelDomains": {
         "message": "$1 דומיינים"
     },

@@ -725,6 +725,7 @@ const regional = readRegionalMetadata();
 metadata.push(...regional);
 
 const manifestOut = {
+  updatedAt: new Date().toISOString(),
   categories: CATEGORIES,
   lists: metadata,
 };

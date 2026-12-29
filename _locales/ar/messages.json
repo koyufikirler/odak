@@ -254,6 +254,9 @@
   "panelFiltersSummary": {
     "message": "$1 من $2 قوائم · $3 نطاقات · $4 قواعد"
   },
+  "panelFiltersLastUpdated": {
+    "message": "آخر تحديث: $1"
+  },
   "panelDomains": {
     "message": "$1 نطاقات"
   },

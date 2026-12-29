@@ -254,6 +254,9 @@
     "panelFiltersSummary": {
         "message": "$1 de $2 listas · $3 domínios · $4 regras"
     },
+    "panelFiltersLastUpdated": {
+        "message": "Última atualização: $1"
+    },
     "panelDomains": {
         "message": "$1 domínios"
     },

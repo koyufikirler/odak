@@ -254,6 +254,9 @@
     "panelFiltersSummary": {
         "message": "ใช้งาน $1 จาก $2 รายการ · $3 โดเมน · $4 กฎ"
     },
+    "panelFiltersLastUpdated": {
+        "message": "อัปเดตล่าสุด: $1"
+    },
     "panelDomains": {
         "message": "$1 โดเมน"
     },

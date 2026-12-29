@@ -254,6 +254,9 @@
   "panelFiltersSummary": {
     "message": "$1 av $2 listor · $3 domäner · $4 regel"
   },
+  "panelFiltersLastUpdated": {
+    "message": "Senast uppdaterad: $1"
+  },
   "panelDomains": {
     "message": "$1 domäner"
   },

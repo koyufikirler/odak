@@ -254,6 +254,9 @@
   "panelFiltersSummary": {
     "message": "$2 тізімнің $1-і · $3 домен · $4 ереже"
   },
+  "panelFiltersLastUpdated": {
+    "message": "Соңғы жаңарту: $1"
+  },
   "panelDomains": {
     "message": "$1 домен"
   },

@@ -254,6 +254,9 @@
     "panelFiltersSummary": {
         "message": "$1 از $2 فهرست · $3 دامنه · $4 قانون"
     },
+    "panelFiltersLastUpdated": {
+        "message": "آخرین به‌روزرسانی: $1"
+    },
     "panelDomains": {
         "message": "$1 دامنه"
     },

@@ -254,6 +254,9 @@
   "panelFiltersSummary": {
     "message": "$2 siyahıdan $1 · $3 domen · $4 qayda"
   },
+  "panelFiltersLastUpdated": {
+    "message": "Son yenilənmə: $1"
+  },
   "panelDomains": {
     "message": "$1 domen"
   },

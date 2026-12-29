@@ -254,6 +254,9 @@
   "panelFiltersSummary": {
     "message": "共 $2 个列表，已启用 $1 个 · $3 个域名 · $4 规则"
   },
+  "panelFiltersLastUpdated": {
+    "message": "最后更新：$1"
+  },
   "panelDomains": {
     "message": "$1 个域名"
   },

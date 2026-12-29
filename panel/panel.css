@@ -1534,10 +1534,21 @@ a:hover {
 }
 
 .filters-summary {
+  margin: 0 0 4px;
+  color: var(--text-3);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.filters-updated {
   margin: 0 0 28px;
   color: var(--text-3);
   font-size: 12px;
   font-variant-numeric: tabular-nums;
+}
+
+.filters-updated[hidden] {
+  display: none;
 }
 
 .filters-tools {

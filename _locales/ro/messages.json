@@ -254,6 +254,9 @@
     "panelFiltersSummary": {
         "message": "$1 din $2 liste · $3 domenii · $4 reguli"
     },
+    "panelFiltersLastUpdated": {
+        "message": "Ultima actualizare: $1"
+    },
     "panelDomains": {
         "message": "$1 domenii"
     },

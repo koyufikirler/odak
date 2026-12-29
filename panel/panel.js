@@ -114,6 +114,7 @@ const els = {
   trustedStatus: document.getElementById('trusted-add-status'),
   filterCategories: document.getElementById('filter-categories'),
   filtersSummary: document.getElementById('filters-summary'),
+  filtersUpdated: document.getElementById('filters-updated'),
   filterSearch: document.getElementById('filter-search'),
   filtersEmpty: document.getElementById('filters-empty'),
   checkUpdatesBtn: document.getElementById('check-updates-btn'),
@@ -190,6 +191,28 @@ function formatNumber(value) {
     return new Intl.NumberFormat(UI_LANG || undefined).format(value);
   } catch (e) {
     return String(value);
+  }
+}
+
+function parseTimestamp(value) {
+  if (typeof value !== 'number' && typeof value !== 'string') return null;
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? null : date.getTime();
+}
+
+function formatUpdateTime(value) {
+  const time = parseTimestamp(value);
+  if (time === null) return '';
+  try {
+    return new Intl.DateTimeFormat(UI_LANG || undefined, {
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+    }).format(new Date(time));
+  } catch (e) {
+    return new Date(time).toLocaleString();
   }
 }
 
@@ -1393,6 +1416,22 @@ function renderFilters() {
     '$1 of $2 lists · $3 domains · $4 rules',
     [String(enabled.length), String(meta.lists.length), formatNumber(domains), formatNumber(rules)]
   );
+
+  let lastUpdated = parseTimestamp(meta.updatedAt);
+  for (const list of enabled) {
+    const remote = list.remoteUrl ? state.remoteMeta[list.id] : null;
+    const candidate = parseTimestamp(remote?.updatedAt);
+    if (candidate !== null && (lastUpdated === null || candidate > lastUpdated)) {
+      lastUpdated = candidate;
+    }
+  }
+  if (els.filtersUpdated) {
+    const formatted = formatUpdateTime(lastUpdated);
+    els.filtersUpdated.textContent = formatted
+      ? message('panelFiltersLastUpdated', 'Last updated: $1', formatted)
+      : '';
+    els.filtersUpdated.hidden = !formatted;
+  }
 
   els.filterCategories.textContent = '';
   let shownLists = 0;

@@ -254,6 +254,9 @@
     "panelFiltersSummary": {
         "message": "$1 dari $2 daftar · $3 domain · $4 aturan"
     },
+    "panelFiltersLastUpdated": {
+        "message": "Terakhir diperbarui: $1"
+    },
     "panelDomains": {
         "message": "$1 domain"
     },

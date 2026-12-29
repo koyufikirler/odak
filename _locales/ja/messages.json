@@ -254,6 +254,9 @@
   "panelFiltersSummary": {
     "message": "$2件中 $1件のリスト · $3ドメイン · $4 ルール"
   },
+  "panelFiltersLastUpdated": {
+    "message": "最終更新: $1"
+  },
   "panelDomains": {
     "message": "$1ドメイン"
   },
