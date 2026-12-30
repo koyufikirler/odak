@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "자동으로 정리됨"
     },
+    "statsDataSaved": {
+      "message": "예상 절약 데이터"
+    },
     "statsBarAria": {
         "message": "$1 — 총 $2개 ($3개 숨김, $4개 정리됨)"
     },

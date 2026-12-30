@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "Tự động dọn dẹp"
     },
+    "statsDataSaved": {
+      "message": "Dữ liệu ước tính đã tiết kiệm"
+    },
     "statsBarAria": {
         "message": "$1 — tổng $2 ($3 đã ẩn, $4 đã dọn dẹp)"
     },

@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "Очищено автоматично"
     },
+    "statsDataSaved": {
+      "message": "Орієнтовний обсяг збережених даних"
+    },
     "statsBarAria": {
         "message": "$1 — $2 усього ($3 приховано, $4 очищено)"
     },

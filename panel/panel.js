@@ -33,6 +33,9 @@ const THEME_COLORS = {
 };
 const ADBLOCK_UPDATE_CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
 const ADBLOCK_MAX_TRUSTED = 100;
+// Browser-native blocking does not report transferred byte counts, so saved
+// data is estimated from removed elements at ~50 KB each (banner plus assets).
+const ESTIMATED_BYTES_PER_ELEMENT = 50 * 1024;
 
 const ICONS = {
   globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><line x1="3" y1="12" x2="21" y2="12"></line><path d="M12 3a14 14 0 0 1 3.6 9 14 14 0 0 1-3.6 9 14 14 0 0 1-3.6-9A14 14 0 0 1 12 3z"></path></svg>',
@@ -126,6 +129,7 @@ const els = {
   statsTotal: document.getElementById('stats-total'),
   statsDays: document.getElementById('stats-days'),
   statsSites: document.getElementById('stats-sites'),
+  statsData: document.getElementById('stats-data'),
   statsSince: document.getElementById('stats-since'),
   statsRange: document.getElementById('stats-range'),
   statsRangeLabel: document.getElementById('stats-range-label'),
@@ -413,6 +417,19 @@ function statsDay(stats, key) {
 
 function statsLifetimeTotal(stats) {
   return (Number(stats?.totalHidden) || 0) + (Number(stats?.totalCleaned) || 0);
+}
+
+function formatEstimatedDataSaved(total) {
+  const mb = (Math.max(0, Number(total) || 0) * ESTIMATED_BYTES_PER_ELEMENT) / (1024 * 1024);
+  const decimals = mb > 0 && mb < 10 ? 2 : 1;
+  try {
+    return `${new Intl.NumberFormat(UI_LANG || undefined, {
+      minimumFractionDigits: mb > 0 ? decimals : 0,
+      maximumFractionDigits: decimals,
+    }).format(mb)} MB`;
+  } catch (e) {
+    return `${(Math.round(mb * 100) / 100).toFixed(decimals)} MB`;
+  }
 }
 
 function normalizeHost(host) {
@@ -715,6 +732,7 @@ function renderStats() {
   els.statsTotal.textContent = formatNumber(total);
   els.statsDays.textContent = formatNumber(activeDayCount(stats));
   els.statsSites.textContent = formatNumber((current.sites || []).length);
+  if (els.statsData) els.statsData.textContent = formatEstimatedDataSaved(total);
 
   if (stats.since && total > 0) {
     els.statsSince.hidden = false;

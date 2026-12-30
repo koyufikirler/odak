@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "خودکار طور پر صاف کیے گئے"
     },
+    "statsDataSaved": {
+      "message": "تخمیناً بچایا گیا ڈیٹا"
+    },
     "statsBarAria": {
         "message": "$1 — کل $2 ($3 چھپائے گئے، $4 صاف کیے گئے)"
     },

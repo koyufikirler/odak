@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "Ryddet automatisk"
     },
+    "statsDataSaved": {
+      "message": "Estimeret sparet data"
+    },
     "statsBarAria": {
         "message": "$1 — $2 i alt ($3 skjult, $4 ryddet)"
     },

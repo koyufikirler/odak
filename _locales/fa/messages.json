@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "پاک‌سازی‌شده به‌صورت خودکار"
     },
+    "statsDataSaved": {
+      "message": "داده‌های تخمینی ذخیره‌شده"
+    },
     "statsBarAria": {
         "message": "$1 — $2 در کل ($3 پنهان‌شده، $4 پاک‌سازی‌شده)"
     },

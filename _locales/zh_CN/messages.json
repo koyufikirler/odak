@@ -434,6 +434,9 @@
   "statsSeriesCleaned": {
     "message": "自动清理"
   },
+  "statsDataSaved": {
+    "message": "预计节省的数据"
+  },
   "statsBarAria": {
     "message": "$1 — 共计 $2（已隐藏 $3，自动清理 $4）"
   },

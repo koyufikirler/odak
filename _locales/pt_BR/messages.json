@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "Limpos automaticamente"
     },
+    "statsDataSaved": {
+      "message": "Dados estimados economizados"
+    },
     "statsBarAria": {
         "message": "$1 — $2 no total ($3 ocultos, $4 limpos)"
     },

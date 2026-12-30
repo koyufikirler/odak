@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "Automaticky vyčištěno"
     },
+    "statsDataSaved": {
+      "message": "Odhadovaná ušetřená data"
+    },
     "statsBarAria": {
         "message": "$1 — celkem $2 ($3 skryto, $4 vyčištěno)"
     },

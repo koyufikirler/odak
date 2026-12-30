@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "Automatikusan megtisztítva"
     },
+    "statsDataSaved": {
+      "message": "Becsült megtakarított adat"
+    },
     "statsBarAria": {
         "message": "$1 — $2 összesen ($3 elrejtve, $4 megtisztítva)"
     },

@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "נוקו אוטומטית"
     },
+    "statsDataSaved": {
+      "message": "נתונים משוערים שנחסכו"
+    },
     "statsBarAria": {
         "message": "$1 — $2 סה״כ ($3 מוסתרים, $4 נוקו)"
     },

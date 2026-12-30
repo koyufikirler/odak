@@ -434,6 +434,9 @@
   "statsSeriesCleaned": {
     "message": "Очищено автоматически"
   },
+  "statsDataSaved": {
+    "message": "Предполагаемый объём сохранённых данных"
+  },
   "statsBarAria": {
     "message": "$1 — всего $2 (скрыто: $3, автоматически: $4)"
   },

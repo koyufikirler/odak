@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "ลบออกอัตโนมัติ"
     },
+    "statsDataSaved": {
+      "message": "ข้อมูลที่คาดว่าประหยัดได้"
+    },
     "statsBarAria": {
         "message": "$1 — รวม $2 (ซ่อน $3, ลบอัตโนมัติ $4)"
     },

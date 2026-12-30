@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "Curățate automat"
     },
+    "statsDataSaved": {
+      "message": "Date estimate economisite"
+    },
     "statsBarAria": {
         "message": "$1 — $2 în total ($3 ascunse, $4 curățate)"
     },

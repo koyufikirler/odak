@@ -434,6 +434,9 @@
   "statsSeriesCleaned": {
     "message": "أُزيلت تلقائياً"
   },
+  "statsDataSaved": {
+    "message": "البيانات المقدّرة الموفّرة"
+  },
   "statsBarAria": {
     "message": "$1 — الإجمالي $2 ($3 مخفي، $4 مُزال)"
   },

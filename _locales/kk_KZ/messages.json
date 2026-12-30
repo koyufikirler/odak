@@ -434,6 +434,9 @@
   "statsSeriesCleaned": {
     "message": "Автоматты түрде тазартылған"
   },
+  "statsDataSaved": {
+    "message": "Болжалды үнемделген деректер"
+  },
   "statsBarAria": {
     "message": "$1 — барлығы $2 ($3 жасырылған, $4 тазартылған)"
   },

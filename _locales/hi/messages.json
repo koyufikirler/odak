@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "स्वचालित रूप से साफ़ किए गए"
     },
+    "statsDataSaved": {
+      "message": "अनुमानित सहेजा गया डेटा"
+    },
     "statsBarAria": {
         "message": "$1 — कुल $2 ($3 छिपाए गए, $4 साफ़ किए गए)"
     },

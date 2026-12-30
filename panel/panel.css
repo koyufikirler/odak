@@ -1865,7 +1865,7 @@ a:hover {
 
 .stat-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
   margin-bottom: 18px;
 }
@@ -2752,19 +2752,11 @@ a:hover {
   .stat-grid {
     grid-template-columns: 1fr 1fr;
   }
-
-  .stat-card:first-child {
-    grid-column: 1 / -1;
-  }
 }
 
 @media (max-width: 440px) {
   .stat-grid {
     grid-template-columns: 1fr;
-  }
-
-  .stat-card:first-child {
-    grid-column: auto;
   }
 
   .chart-card {

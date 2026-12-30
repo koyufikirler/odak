@@ -434,6 +434,9 @@
   "statsSeriesCleaned": {
     "message": "Automatiskt rensade"
   },
+  "statsDataSaved": {
+    "message": "Uppskattad sparad data"
+  },
   "statsBarAria": {
     "message": "$1 — totalt $2 ($3 dolda, $4 automatiska)"
   },

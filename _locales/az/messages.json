@@ -434,6 +434,9 @@
   "statsSeriesCleaned": {
     "message": "Avtomatik təmizlənən"
   },
+  "statsDataSaved": {
+    "message": "Təxmini saxlanılan veri"
+  },
   "statsBarAria": {
     "message": "$1 — cəmi $2 ($3 gizlədilən, $4 avtomatik)"
   },

@@ -446,6 +446,9 @@
   "statsSeriesCleaned": {
     "message": "Otomatik temizlenen"
   },
+  "statsDataSaved": {
+    "message": "Tahmini tasarruf edilen veri"
+  },
   "statsBarAria": {
     "message": "$1 — toplam $2 ($3 gizlenen, $4 otomatik)"
   },

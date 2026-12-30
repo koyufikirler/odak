@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "自動清理"
     },
+    "statsDataSaved": {
+      "message": "預計節省的資料"
+    },
     "statsBarAria": {
         "message": "$1 — 總計 $2 個（$3 個已隱藏，$4 個已清理）"
     },

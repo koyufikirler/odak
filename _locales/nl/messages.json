@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "Automatisch opgeruimd"
     },
+    "statsDataSaved": {
+      "message": "Geschatte bespaarde gegevens"
+    },
     "statsBarAria": {
         "message": "$1 — $2 totaal ($3 verborgen, $4 opgeruimd)"
     },

@@ -434,6 +434,9 @@
   "statsSeriesCleaned": {
     "message": "Automaattisesti siivotut"
   },
+  "statsDataSaved": {
+    "message": "Arvioitu säästetty data"
+  },
   "statsBarAria": {
     "message": "$1 — yhteensä $2 ($3 piilotettua, $4 automaattista)"
   },

@@ -446,6 +446,9 @@
   "statsSeriesCleaned": {
     "message": "Automatisch bereinigt"
   },
+  "statsDataSaved": {
+    "message": "Geschätzte eingesparte Daten"
+  },
   "statsBarAria": {
     "message": "$1 — insgesamt $2 ($3 ausgeblendet, $4 automatisch)"
   },

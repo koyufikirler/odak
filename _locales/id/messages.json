@@ -434,6 +434,9 @@
     "statsSeriesCleaned": {
         "message": "Dibersihkan otomatis"
     },
+    "statsDataSaved": {
+      "message": "Perkiraan data yang dihemat"
+    },
     "statsBarAria": {
         "message": "$1 — total $2 ($3 disembunyikan, $4 dibersihkan)"
     },
