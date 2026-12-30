@@ -10,6 +10,7 @@ Her sürüm için kısa notlar. Yeni değişiklik geldikçe ilgili başlığın 
 - 9 yeni dil daha eklendi.
 - Güvenlik bölümüne Dandelion Sprout's Anti-Malware List eklendi (yerel kopya, yalnızca Yenile ile koşullu güncelleme)
 - Süzgeç son güncelleme tarihi eklendi
+- Tahmini tasarruf edilen veri istatistiği eklendi.
 
 ## Sürüm 2.5
 
